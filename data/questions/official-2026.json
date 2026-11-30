@@ -1,0 +1,872 @@
+[
+ {
+  "id": "2026-mod-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "MOD",
+   "item": "C1",
+   "label": "BAC 2026, model, I.C.1",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Os al scheletului membrului inferior este:",
+  "options": [
+   "bicepsul",
+   "femurul",
+   "humerusul",
+   "tricepsul"
+  ],
+  "answer": 1,
+  "explanation": "Femurul e osul coapsei. Bicepsul și tricepsul sunt mușchi, humerusul e osul brațului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-mod-c2",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "MOD",
+   "item": "C2",
+   "label": "BAC 2026, model, I.C.2",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Este muşchi al membrului superior:",
+  "options": [
+   "bicepsul brahial",
+   "croitorul",
+   "oblicul extern",
+   "pectoralul"
+  ],
+  "answer": 0,
+  "explanation": "Bicepsul brahial e mușchi al brațului. Croitorul e al coapsei, oblicul extern al abdomenului, pectoralul al toracelui.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-mod-c3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "MOD",
+   "item": "C3",
+   "label": "BAC 2026, model, I.C.3",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "În cazul analizatorului auditiv, receptorii din urechea internă:",
+  "options": [
+   "constituie segmentul intermediar al analizatorului",
+   "reacționează la stimuli de natură chimică",
+   "sunt reprezentați de celule ciliate",
+   "sunt sediul senzației auditive"
+  ],
+  "answer": 2,
+  "explanation": "Receptorii auditivi sunt celulele ciliate din organul Corti, stimulate mecanic de vibrațiile sonore. Senzația auditivă se formează în scoarță.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-mod-c4",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "MOD",
+   "item": "C4",
+   "label": "BAC 2026, model, I.C.4",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Capacitatea pulmonară (totală) reprezintă suma dintre:",
+  "options": [
+   "capacitatea vitală şi volumul rezidual",
+   "volumul rezidual și volumul curent",
+   "volumul inspirator de rezervă și volumul curent",
+   "volumul curent și volumul expirator de rezervă"
+  ],
+  "answer": 0,
+  "explanation": "Capacitatea pulmonară totală = capacitatea vitală + volumul rezidual.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-mod-c5",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "MOD",
+   "item": "C5",
+   "label": "BAC 2026, model, I.C.5",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Pepsina:",
+  "options": [
+   "este o enzimă cu rol în digestia lipidelor",
+   "este implicată în digestia gastrică",
+   "participă la digestia intestinală a proteinelor",
+   "este produsul de secreție al pancreasului"
+  ],
+  "answer": 1,
+  "explanation": "Pepsina, din sucul gastric, începe digestia proteinelor în stomac.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-mod-d1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "MOD",
+   "item": "D1",
+   "label": "BAC 2026, model, I.D.1",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Segmentul central al analizatorului vizual este reprezentat de retină.",
+  "answer": false,
+  "explanation": "Segmentul periferic al analizatorului vizual este reprezentat de retină (fotoreceptori).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-mod-d2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "MOD",
+   "item": "D2",
+   "label": "BAC 2026, model, I.D.2",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În procesul de eliminare, urina din uretră trece în vezica urinară.",
+  "answer": false,
+  "explanation": "În procesul de eliminare, urina din vezica urinară trece în uretră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-mod-d3",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "MOD",
+   "item": "D3",
+   "label": "BAC 2026, model, I.D.3",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Produşii finali ai digestiei chimice a glucidelor se obţin în intestinul subțire.",
+  "answer": true,
+  "explanation": "Monozaharidele rezultă în intestinul subțire, sub acțiunea enzimelor din sucul pancreatic și intestinal.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sim-c1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SIM",
+   "item": "C1",
+   "label": "BAC 2026, simulare, I.C.1",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Conjunctivita este o afecțiune a analizatorului:",
+  "options": [
+   "auditiv",
+   "cutanat",
+   "vestibular",
+   "vizual"
+  ],
+  "answer": 3,
+  "explanation": "Conjunctivita afectează analizatorul vizual (conjunctiva ochiului).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sim-c2",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SIM",
+   "item": "C2",
+   "label": "BAC 2026, simulare, I.C.2",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Hormonul somatotrop/STH-ul este secretat de:",
+  "options": [
+   "gonada feminină",
+   "hipofiză",
+   "pancreasul endocrin",
+   "tiroidă"
+  ],
+  "answer": 1,
+  "explanation": "STH-ul e secretat de adenohipofiză.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sim-c3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SIM",
+   "item": "C3",
+   "label": "BAC 2026, simulare, I.C.3",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Componentă a sistemului reproducător masculin este:",
+  "options": [
+   "anusul",
+   "ovarul",
+   "testiculul",
+   "uterul"
+  ],
+  "answer": 2,
+  "explanation": "Testiculul e gonada masculină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sim-c4",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SIM",
+   "item": "C4",
+   "label": "BAC 2026, simulare, I.C.4",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu bastonașe:",
+  "options": [
+   "conțin pigmenți fotosensibili",
+   "reprezintă locul formării senzației vizuale",
+   "sunt receptorii vederii în culori",
+   "sunt segmentul central al analizatorului vizual"
+  ],
+  "answer": 0,
+  "explanation": "Bastonașele conțin rodopsină (pigment fotosensibil) și asigură vederea nocturnă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sim-c5",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SIM",
+   "item": "C5",
+   "label": "BAC 2026, simulare, I.C.5",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Spre deosebire de o expirație normală, în timpul unei inspirații normale:",
+  "options": [
+   "mușchiul diafragma se relaxează",
+   "plămânii își micșorează volumul",
+   "presiunea aerului din plămâni scade",
+   "volumul cavității toracice se micșorează"
+  ],
+  "answer": 2,
+  "explanation": "În inspirație toracele se mărește, deci presiunea aerului din plămâni scade.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sim-d1",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SIM",
+   "item": "D1",
+   "label": "BAC 2026, simulare, I.D.1",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Volumul rezidual este unul dintre volumele respiratorii componente ale capacității vitale.",
+  "answer": false,
+  "explanation": "Volumul curent este unul dintre volumele respiratorii componente ale capacității vitale.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sim-d2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SIM",
+   "item": "D2",
+   "label": "BAC 2026, simulare, I.D.2",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Anexita și cistita sunt afecțiuni ale sistemului reproducător.",
+  "answer": false,
+  "explanation": "Anexita și adenomul de prostată sunt afecțiuni ale sistemului reproducător.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sim-d3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SIM",
+   "item": "D3",
+   "label": "BAC 2026, simulare, I.D.3",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În procesul de eliminare, urina din vezica urinară trece în uretră.",
+  "answer": true,
+  "explanation": "La micțiune urina trece din vezică în uretră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v01-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V01",
+   "item": "C1",
+   "label": "BAC 2026, varianta 1, I.C.1",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Carpienele, metacarpienele și falangele sunt oase ale scheletului:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 2,
+  "explanation": "Carpienele, metacarpienele și falangele formează scheletul mâinii (membrul superior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v01-c2",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V01",
+   "item": "C2",
+   "label": "BAC 2026, varianta 1, I.C.2",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Cauza gușei endemice este dereglarea activităţii:",
+  "options": [
+   "ovarului",
+   "pancreasului endocrin",
+   "tiroidei",
+   "testiculului"
+  ],
+  "answer": 2,
+  "explanation": "Gușa endemică apare prin lipsa iodului, care dereglează funcția tiroidei.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v01-c3",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V01",
+   "item": "C3",
+   "label": "BAC 2026, varianta 1, I.C.3",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Meningita este afecțiune a sistemului:",
+  "options": [
+   "osos",
+   "muscular",
+   "nervos",
+   "respirator"
+  ],
+  "answer": 2,
+  "explanation": "Meningita e inflamația meningelor (învelișurile encefalului și măduvei), deci o afecțiune a sistemului nervos.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v01-c4",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V01",
+   "item": "C4",
+   "label": "BAC 2026, varianta 1, I.C.4",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Vasul de sânge prin care circulă sânge oxigenat de la plămâni la inimă este:",
+  "options": [
+   "artera aortă",
+   "artera pulmonară",
+   "vena cavă",
+   "vena pulmonară"
+  ],
+  "answer": 3,
+  "explanation": "Vena pulmonară aduce sânge oxigenat de la plămâni la atriul stâng.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v01-c5",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V01",
+   "item": "C5",
+   "label": "BAC 2026, varianta 1, I.C.5",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorii analizatorului vestibular:",
+  "options": [
+   "reacționează la stimuli de natură chimică",
+   "reprezintă segmentul periferic al acestui analizator",
+   "sunt localizați în urechea externă",
+   "sunt componente ale nervului vestibular"
+  ],
+  "answer": 1,
+  "explanation": "Receptorii vestibulari, din urechea internă, sunt segmentul periferic al analizatorului vestibular. Sunt stimulați mecanic.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v01-d1",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V01",
+   "item": "D1",
+   "label": "BAC 2026, varianta 1, I.D.1",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Volumul rezidual este component al capacității pulmonare (totale).",
+  "answer": true,
+  "explanation": "Capacitatea pulmonară totală = capacitatea vitală + volumul rezidual.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v01-d2",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V01",
+   "item": "D2",
+   "label": "BAC 2026, varianta 1, I.D.2",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Croitorul este un exemplu de os aparținând scheletului membrului inferior.",
+  "answer": false,
+  "explanation": "Croitorul este un exemplu de mușchi aparținând membrului inferior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v01-d3",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V01",
+   "item": "D3",
+   "label": "BAC 2026, varianta 1, I.D.3",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Topografic, sistemul nervos vegetativ se clasifică în simpatic și parasimpatic.",
+  "answer": false,
+  "explanation": "Funcțional, sistemul nervos vegetativ se clasifică în simpatic și parasimpatic.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v03-c1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V03",
+   "item": "C1",
+   "label": "BAC 2026, varianta 3, I.C.1",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_03_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Bicepsul aparține grupei mușchilor scheletici ai:",
+  "options": [
+   "capului",
+   "gâtului",
+   "trunchiului",
+   "membrului superior"
+  ],
+  "answer": 3,
+  "explanation": "Bicepsul brahial e mușchi al membrului superior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v03-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V03",
+   "item": "C2",
+   "label": "BAC 2026, varianta 3, I.C.2",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_03_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Carpienele sunt oase ale scheletului:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 2,
+  "explanation": "Carpienele sunt oasele încheieturii mâinii (membrul superior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v03-c3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V03",
+   "item": "C3",
+   "label": "BAC 2026, varianta 3, I.C.3",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_03_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Ovulele:",
+  "options": [
+   "reprezintă gonadele feminine",
+   "secretă hormoni sexuali",
+   "sunt componente ale gonadelor masculine",
+   "sunt fecundate de spermatozoizi"
+  ],
+  "answer": 3,
+  "explanation": "Ovulele sunt gameți feminini, fecundați de spermatozoizi. Gonadele feminine sunt ovarele.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v03-c4",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V03",
+   "item": "C4",
+   "label": "BAC 2026, varianta 3, I.C.4",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_03_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sucul gastric:",
+  "options": [
+   "are aceeași compoziție cu a bilei",
+   "acționează la nivelul stomacului",
+   "este un suc digestiv lipsit de enzime",
+   "participă la digestia intestinală a alimentelor"
+  ],
+  "answer": 1,
+  "explanation": "Sucul gastric acționează în stomac; conține enzime (pepsina).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v03-c5",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V03",
+   "item": "C5",
+   "label": "BAC 2026, varianta 3, I.C.5",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_03_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorii analizatorului auditiv:",
+  "options": [
+   "reprezintă segmentul central al acestui analizator",
+   "reacționează la stimuli de natură chimică",
+   "sunt componente ale nervului auditiv",
+   "sunt localizaţi în urechea internă"
+  ],
+  "answer": 3,
+  "explanation": "Receptorii auditivi se află în urechea internă (organul Corti) și sunt stimulați mecanic.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v03-d1",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V03",
+   "item": "D1",
+   "label": "BAC 2026, varianta 3, I.D.1",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_03_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Prin contracția ventriculului stâng al inimii, sângele oxigenat este propulsat în venele pulmonare.",
+  "answer": false,
+  "explanation": "Prin contracția ventriculului stâng al inimii, sângele oxigenat este propulsat în artera aortă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v03-d2",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V03",
+   "item": "D2",
+   "label": "BAC 2026, varianta 3, I.D.2",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_03_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Biotopul, componentă a ecosistemului, este reprezentat de totalitatea factorilor abiotici.",
+  "answer": true,
+  "explanation": "Biotopul e mediul fizic, cu factorii abiotici (lumină, temperatură, apă, sol).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v03-d3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V03",
+   "item": "D3",
+   "label": "BAC 2026, varianta 3, I.D.3",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_03_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În procesul eliminării la exterior, urina din vezica urinară trece în uretere.",
+  "answer": false,
+  "explanation": "În procesul eliminării la exterior, urina din vezica urinară trece în uretră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v04-c1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V04",
+   "item": "C1",
+   "label": "BAC 2026, varianta 4, I.C.1",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Muşchi al membrului inferior este:",
+  "options": [
+   "croitorul",
+   "femurul",
+   "radiusul",
+   "tibia"
+  ],
+  "answer": 0,
+  "explanation": "Croitorul e mușchi al coapsei. Femurul, radiusul și tibia sunt oase.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v04-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V04",
+   "item": "C2",
+   "label": "BAC 2026, varianta 4, I.C.2",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Falangele și metacarpienele sunt oase ale scheletului:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 2,
+  "explanation": "Falangele și metacarpienele sunt oase ale mâinii (membrul superior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v04-c3",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V04",
+   "item": "C3",
+   "label": "BAC 2026, varianta 4, I.C.3",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Cauza mixedemului poate fi dereglarea activității secretorii a:",
+  "options": [
+   "gonadei feminine",
+   "gonadei masculine",
+   "pancreasului endocrin",
+   "tiroidei"
+  ],
+  "answer": 3,
+  "explanation": "Mixedemul e hipotiroidismul adultului, produs de hiposecreția tiroidei.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v04-c4",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V04",
+   "item": "C4",
+   "label": "BAC 2026, varianta 4, I.C.4",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Glomerulonefrita este afecțiune a sistemului:",
+  "options": [
+   "circulator",
+   "excretor",
+   "muscular",
+   "reproducător"
+  ],
+  "answer": 1,
+  "explanation": "Glomerulonefrita afectează glomerulii renali (sistemul excretor).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v04-c5",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V04",
+   "item": "C5",
+   "label": "BAC 2026, varianta 4, I.C.5",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Hormon secretat de hipofiză este:",
+  "options": [
+   "insulina",
+   "adrenalina",
+   "STH-ul (hormonul somatotrop)",
+   "tiroxina"
+  ],
+  "answer": 2,
+  "explanation": "STH-ul e hormon hipofizar. Insulina vine din pancreas, adrenalina din suprarenale, tiroxina din tiroidă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v04-d1",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V04",
+   "item": "D1",
+   "label": "BAC 2026, varianta 4, I.D.1",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Nefronul este componenta rinichiului la nivelul căreia se formează urina.",
+  "answer": true,
+  "explanation": "Urina se formează în nefron.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v04-d2",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V04",
+   "item": "D2",
+   "label": "BAC 2026, varianta 4, I.D.2",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Segmentul central al analizatorului cutanat este alcătuit din celule specializate în recepționarea de stimuli.",
+  "answer": false,
+  "explanation": "Segmentul periferic al analizatorului cutanat este alcătuit din celule specializate în recepționarea de stimuli.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-v04-d3",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "V04",
+   "item": "D3",
+   "label": "BAC 2026, varianta 4, I.D.3",
+   "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Parasimpaticul și simpaticul sunt componente ale sistemului nervos somatic.",
+  "answer": false,
+  "explanation": "Parasimpaticul și simpaticul sunt componente ale sistemului nervos vegetativ.",
+  "review_status": "draft"
+ }
+]

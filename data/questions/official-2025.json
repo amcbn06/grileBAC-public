@@ -1,0 +1,854 @@
+[
+ {
+  "id": "2025-mod-c1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "MOD",
+   "item": "C1",
+   "label": "BAC 2025, model, I.C.1",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Mușchi scheletic al brațului este:",
+  "options": [
+   "bicepsul",
+   "croitorul",
+   "humerusul",
+   "marele dorsal"
+  ],
+  "answer": 0,
+  "explanation": "Bicepsul e mușchi al brațului. Humerusul e os, croitorul ține de coapsă, marele dorsal de spate.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-mod-c2",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "MOD",
+   "item": "C2",
+   "label": "BAC 2025, model, I.C.2",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Compartimentul inimii în care se deschid venele pulmonare este:",
+  "options": [
+   "atriul drept",
+   "atriul stâng",
+   "ventriculul drept",
+   "ventriculul stâng"
+  ],
+  "answer": 1,
+  "explanation": "Venele pulmonare se deschid în atriul stâng.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-mod-c3",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "MOD",
+   "item": "C3",
+   "label": "BAC 2025, model, I.C.3",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Os al centurii scapulare este:",
+  "options": [
+   "coxalul",
+   "clavicula",
+   "femurul",
+   "trapezul"
+  ],
+  "answer": 1,
+  "explanation": "Clavicula e os al centurii scapulare. Coxalul ține de centura pelviană; trapezul e mușchi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-mod-c4",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "MOD",
+   "item": "C4",
+   "label": "BAC 2025, model, I.C.4",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele fotosensibile:",
+  "options": [
+   "conțin pigmenți",
+   "sunt componente ale nervului optic",
+   "sunt stimulate de substanțe chimice",
+   "sunt receptori tactili"
+  ],
+  "answer": 0,
+  "explanation": "Fotoreceptorii (conurile și bastonașele) conțin pigmenți și sunt stimulați de lumină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-mod-c5",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "MOD",
+   "item": "C5",
+   "label": "BAC 2025, model, I.C.5",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Ficatul:",
+  "options": [
+   "are rol în digestia chimică a glucidelor",
+   "participă la digestia gastrică a alimentelor",
+   "reprezintă segmentul final al digestiei alimentelor",
+   "secretă un suc digestiv lipsit de enzime"
+  ],
+  "answer": 3,
+  "explanation": "Ficatul secretă bila, un suc digestiv fără enzime.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-mod-d1",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "MOD",
+   "item": "D1",
+   "label": "BAC 2025, model, I.D.1",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În timpul inspirației, presiunea aerului din plămâni scade.",
+  "answer": true,
+  "explanation": "Toracele se mărește, deci presiunea din plămâni scade.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-mod-d2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "MOD",
+   "item": "D2",
+   "label": "BAC 2025, model, I.D.2",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Urina din vezica urinară este eliminată la exterior prin ureter.",
+  "answer": false,
+  "explanation": "Urina din vezica urinară este eliminată la exterior prin uretră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-mod-d3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "MOD",
+   "item": "D3",
+   "label": "BAC 2025, model, I.D.3",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Segmentul central al analizatorului auditiv conţine receptorii auditivi.",
+  "answer": false,
+  "explanation": "Segmentul periferic al analizatorului auditiv conţine receptorii auditivi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sim-c1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SIM",
+   "item": "C1",
+   "label": "BAC 2025, simulare, I.C.1",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Face parte din grupul mușchilor scheletici ai spatelui și cefei:",
+  "options": [
+   "coxalul",
+   "croitorul",
+   "dreptul abdominal",
+   "marele dorsal"
+  ],
+  "answer": 3,
+  "explanation": "Marele dorsal e mușchi al spatelui. Coxalul e os, croitorul ține de coapsă, dreptul abdominal de abdomen.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sim-c2",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SIM",
+   "item": "C2",
+   "label": "BAC 2025, simulare, I.C.2",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "STH-ul este secretat de:",
+  "options": [
+   "hipofiză",
+   "gonade",
+   "suprarenale",
+   "tiroidă"
+  ],
+  "answer": 0,
+  "explanation": "STH-ul e secretat de adenohipofiză.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sim-c3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SIM",
+   "item": "C3",
+   "label": "BAC 2025, simulare, I.C.3",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Componenta rinichiului la nivelul căreia se formează urina este:",
+  "options": [
+   "nefronul",
+   "pelvisul renal",
+   "vezica urinară",
+   "uretra"
+  ],
+  "answer": 0,
+  "explanation": "Nefronul e componenta rinichiului în care se formează urina.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sim-c4",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SIM",
+   "item": "C4",
+   "label": "BAC 2025, simulare, I.C.4",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sensibilitatea tactilă grosieră este condusă prin fasciculul:",
+  "options": [
+   "piramidal direct",
+   "spinocerebelos încrucişat",
+   "spinobulbar",
+   "spinotalamic anterior"
+  ],
+  "answer": 3,
+  "explanation": "Sensibilitatea tactilă grosieră e condusă de fasciculul spinotalamic anterior. Fasciculul piramidal e o cale motorie.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sim-c5",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SIM",
+   "item": "C5",
+   "label": "BAC 2025, simulare, I.C.5",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Produșii finali ai digestiei glucidelor sunt:",
+  "options": [
+   "aminoacizii",
+   "acizii grași",
+   "monozaharidele",
+   "polipeptidele"
+  ],
+  "answer": 2,
+  "explanation": "Glucidele sunt digerate până la monozaharide (glucoză, fructoză, galactoză), care se absorb.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sim-d1",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SIM",
+   "item": "D1",
+   "label": "BAC 2025, simulare, I.D.1",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Anexita este afecțiune a sistemului reproducător masculin.",
+  "answer": false,
+  "explanation": "Anexita este afecțiune a sistemului reproducător feminin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sim-d2",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SIM",
+   "item": "D2",
+   "label": "BAC 2025, simulare, I.D.2",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "La nivelul cavității bucale, unele alimente pot suferi transformări chimice.",
+  "answer": true,
+  "explanation": "În gură amilaza salivară începe digestia chimică a amidonului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sim-d3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SIM",
+   "item": "D3",
+   "label": "BAC 2025, simulare, I.D.3",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Ovarele reprezintă organele anexe ale sistemului reproducător feminin.",
+  "answer": false,
+  "explanation": "Ovarele reprezintă gonadele sistemului reproducător feminin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v01-c1",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V01",
+   "item": "C1",
+   "label": "BAC 2025, varianta 1, I.C.1",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "STH-ul/hormonul de creștere este secretat de:",
+  "options": [
+   "hipofiză",
+   "pancreas",
+   "suprarenale",
+   "tiroidă"
+  ],
+  "answer": 0,
+  "explanation": "STH-ul (hormonul de creștere) e secretat de adenohipofiză.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v01-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V01",
+   "item": "C2",
+   "label": "BAC 2025, varianta 1, I.C.2",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Aparţin scheletului membrului inferior:",
+  "options": [
+   "clavicula şi radiusul",
+   "carpienele şi metacarpienele",
+   "humerusul și radiusul",
+   "tarsienele şi metatarsienele"
+  ],
+  "answer": 3,
+  "explanation": "Tarsienele și metatarsienele sunt oasele piciorului (membrul inferior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v01-c3",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V01",
+   "item": "C3",
+   "label": "BAC 2025, varianta 1, I.C.3",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Produșii finali ai digestiei chimice a proteinelor sunt:",
+  "options": [
+   "acizii grași",
+   "aminoacizii",
+   "monozaharidele",
+   "vitaminele"
+  ],
+  "answer": 1,
+  "explanation": "Proteinele sunt digerate până la aminoacizi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v01-c4",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V01",
+   "item": "C4",
+   "label": "BAC 2025, varianta 1, I.C.4",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Capacitatea vitală este alcătuită din următoarele trei volume respiratorii:",
+  "options": [
+   "volumul curent, volumul expirator de rezervă, volumul rezidual",
+   "volumul inspirator de rezervă, volumul expirator de rezervă, volumul rezidual",
+   "volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă",
+   "volumul inspirator de rezervă, volumul rezidual, volumul curent"
+  ],
+  "answer": 2,
+  "explanation": "Capacitatea vitală = volumul curent + volumul inspirator de rezervă + volumul expirator de rezervă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v01-c5",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V01",
+   "item": "C5",
+   "label": "BAC 2025, varianta 1, I.C.5",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Artera aortă:",
+  "options": [
+   "are comunicare cu ventriculul drept al inimii",
+   "preia sângele oxigenat din ventriculul stâng al inimii",
+   "se aseamănă cu venele cave prin tipul de sânge transportat",
+   "transportă sângele oxigenat din corp către atriul drept al inimii"
+  ],
+  "answer": 1,
+  "explanation": "Aorta preia sângele oxigenat din ventriculul stâng. Venele cave transportă sânge neoxigenat.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v01-d1",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V01",
+   "item": "D1",
+   "label": "BAC 2025, varianta 1, I.D.1",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În timpul unei expiraţii normale, volumul pulmonar crește.",
+  "answer": false,
+  "explanation": "În timpul unei expiraţii normale, volumul pulmonar scade.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v01-d2",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V01",
+   "item": "D2",
+   "label": "BAC 2025, varianta 1, I.D.2",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Industrializarea și urbanizarea pot contribui la deteriorarea unui ecosistem natural.",
+  "answer": true,
+  "explanation": "Amândouă distrug habitate și poluează.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v04-c1",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V04",
+   "item": "C1",
+   "label": "BAC 2025, varianta 4, I.C.1",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Disfuncție endocrină este:",
+  "options": [
+   "enterocolita",
+   "gigantismul",
+   "glaucomul",
+   "nefrita"
+  ],
+  "answer": 1,
+  "explanation": "Gigantismul e o disfuncție endocrină: hipersecreție de STH în copilărie.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v04-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V04",
+   "item": "C2",
+   "label": "BAC 2025, varianta 4, I.C.2",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Unul dintre oasele scheletului membrului superior este:",
+  "options": [
+   "croitorul",
+   "bicepsul",
+   "femurul",
+   "humerusul"
+  ],
+  "answer": 3,
+  "explanation": "Humerusul e osul brațului. Croitorul și bicepsul sunt mușchi, femurul e osul coapsei.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v04-c3",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V04",
+   "item": "C3",
+   "label": "BAC 2025, varianta 4, I.C.3",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Preia sângele oxigenat din ventriculul stâng al inimii:",
+  "options": [
+   "artera aortă",
+   "artera pulmonară",
+   "vena cavă",
+   "vena pulmonară"
+  ],
+  "answer": 0,
+  "explanation": "Artera aortă preia sângele oxigenat din ventriculul stâng.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v04-c4",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V04",
+   "item": "C4",
+   "label": "BAC 2025, varianta 4, I.C.4",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Componentă a sistemului reproducător feminin este:",
+  "options": [
+   "testiculul",
+   "uretra",
+   "vaginul",
+   "vezicula seminală"
+  ],
+  "answer": 2,
+  "explanation": "Vaginul e componentă a sistemului reproducător feminin. Testiculul și vezicula seminală sunt masculine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v04-c5",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V04",
+   "item": "C5",
+   "label": "BAC 2025, varianta 4, I.C.5",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorii analizatorului vizual:",
+  "options": [
+   "reprezintă segmentul central al acestui analizator",
+   "reacționează la stimuli de natură chimică",
+   "sunt celulele cu conuri și celulele cu bastonașe",
+   "sunt componente ale nervului optic"
+  ],
+  "answer": 2,
+  "explanation": "Receptorii vizuali sunt conurile și bastonașele din retină (segmentul periferic). Sunt stimulați de lumină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v04-d1",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V04",
+   "item": "D1",
+   "label": "BAC 2025, varianta 4, I.D.1",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În timpul unei expirații normale, presiunea aerului din plămâni scade.",
+  "answer": false,
+  "explanation": "În timpul unei expirații normale, presiunea aerului din plămâni crește.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v04-d2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V04",
+   "item": "D2",
+   "label": "BAC 2025, varianta 4, I.D.2",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Nefronul are rol în formarea urinei.",
+  "answer": true,
+  "explanation": "Nefronul e unitatea în care se formează urina.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v04-d3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V04",
+   "item": "D3",
+   "label": "BAC 2025, varianta 4, I.D.3",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Concepţia constă într-un ansamblu de metode folosite de către bărbaţi sau de către femei pentru evitarea sarcinii.",
+  "answer": false,
+  "explanation": "Contracepţia constă într-un ansamblu de metode folosite de către bărbaţi sau de către femei pentru evitarea sarcinii.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v06-c1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V06",
+   "item": "C1",
+   "label": "BAC 2025, varianta 6, I.C.1",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Marele dorsal aparține grupului mușchilor:",
+  "options": [
+   "capului",
+   "gâtului",
+   "membrului superior",
+   "spatelui și cefei"
+  ],
+  "answer": 3,
+  "explanation": "Marele dorsal aparține mușchilor spatelui și cefei.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v06-c2",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V06",
+   "item": "C2",
+   "label": "BAC 2025, varianta 6, I.C.2",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Afecțiune a sistemului nervos este:",
+  "options": [
+   "anemia",
+   "coma",
+   "nefrita",
+   "otita"
+  ],
+  "answer": 1,
+  "explanation": "Coma (pierderea stării de conștiență) e o afecțiune a sistemului nervos.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v06-c3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V06",
+   "item": "C3",
+   "label": "BAC 2025, varianta 6, I.C.3",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Urina se formează în:",
+  "options": [
+   "nefron",
+   "pelvisul renal",
+   "ureter",
+   "vezica urinară"
+  ],
+  "answer": 0,
+  "explanation": "Urina se formează în nefron.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v06-c4",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V06",
+   "item": "C4",
+   "label": "BAC 2025, varianta 6, I.C.4",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Secreția biliară:",
+  "options": [
+   "are aceeași compoziție cu a salivei",
+   "conține enzime cu rol în digestia lipidelor",
+   "este secretată de vezica biliară",
+   "participă la digestia intestinală"
+  ],
+  "answer": 3,
+  "explanation": "Bila acționează în intestinul subțire (duoden), unde emulsionează grăsimile. Nu conține enzime și e secretată de ficat.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v06-c5",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V06",
+   "item": "C5",
+   "label": "BAC 2025, varianta 6, I.C.5",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Compartimentul inimii cu care comunică artera aortă este:",
+  "options": [
+   "atriul drept",
+   "atriul stâng",
+   "ventriculul drept",
+   "ventriculul stâng"
+  ],
+  "answer": 3,
+  "explanation": "Aorta pornește din ventriculul stâng.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v06-d1",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V06",
+   "item": "D1",
+   "label": "BAC 2025, varianta 6, I.D.1",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_06_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Pulsul arterial este unul dintre parametrii funcționali ai activității cardiace.",
+  "answer": true,
+  "explanation": "Frecvența cardiacă, debitul cardiac, tensiunea arterială și pulsul arterial sunt parametri funcționali ai inimii.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v06-d2",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V06",
+   "item": "D2",
+   "label": "BAC 2025, varianta 6, I.D.2",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_06_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Receptorii vestibulari reprezintă segmentul central al analizatorului vestibular.",
+  "answer": false,
+  "explanation": "Receptorii vestibulari reprezintă segmentul periferic al analizatorului vestibular.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-v06-d3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "V06",
+   "item": "D3",
+   "label": "BAC 2025, varianta 6, I.D.3",
+   "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_06_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Celulele cu bastonașe asigură vederea colorată.",
+  "answer": false,
+  "explanation": "Celulele cu conuri asigură vederea colorată.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,116 @@
+=== 2015 MOD | 2015/document-2014-11-3-18450556-0-subiect-anat-fiz-gen-2015.pdf
+@ C1 sistemul-osos
+Q: Femurul aparţine scheletului:
+O: capului ;; membrului superior ;; membrului inferior ;; trunchiului
+K: c
+E: Femurul este osul coapsei, deci aparține scheletului membrului inferior.
+@ C2 digestia
+Q: Bila:
+O: are rol în digestia proteinelor şi a glucidelor ;; conţine enzime digestive ;; este secretată de vezica biliară ;; participă la digestia intestinală a alimentelor
+K: d
+E: Bila nu conține enzime: emulsionează grăsimile și ajută astfel digestia intestinală. E secretată de ficat și doar depozitată în vezica biliară.
+@ C3 sistemul-muscular
+Q: Sternocleidomastoidienii sunt muşchi ai:
+O: abdomenului ;; capului ;; gâtului ;; membrelor
+K: c
+E: Sternocleidomastoidienii sunt mușchi ai gâtului; contracția lor înclină și rotește capul.
+@ C4 sistemul-nervos
+Q: Fasciculele spino-bulbare conduc sensibilitatea:
+O: proprioceptivă inconştientă ;; tactilă grosieră ;; tactilă fină ;; termică şi dureroasă
+K: c
+E: Fasciculele spino-bulbare (Goll și Burdach) conduc sensibilitatea tactilă fină (epicritică) și proprioceptivă conștientă. Termica și durerea merg pe spinotalamicul lateral.
+@ C5 glande-endocrine
+Q: Prolactina este hormon secretat de:
+O: gonade ;; hipofiză ;; suprarenale ;; tiroidă
+K: b
+E: Prolactina e secretată de adenohipofiză și stimulează secreția lactată.
+@ D1 excretia
+T: În procesul de eliminare, urina din vezica urinară trece în tubul colector.
+K: F
+E: În procesul de eliminare, urina din vezica urinară trece în uretră.
+@ D2 ecologie-umana
+T: Poluarea poate contribui la deteriorarea mediului.
+K: A
+E: Poluarea (chimică, fizică, biologică) e una dintre formele impactului antropic asupra ecosistemelor.
+@ D3 analizatori
+T: Segmentul intermediar al analizatorului auditiv reprezintă locul unde se formează senzaţia auditivă.
+K: F
+E: Segmentul central al analizatorului auditiv reprezintă locul unde se formează senzaţia auditivă.
+
+=== 2015 V05 | 2015/subiect-anatomie_95674000.pdf
+@ C1 analizatori
+Q: Receptorul analizatorului auditiv este localizat în:
+O: scoarţa cerebrală ;; urechea externă ;; urechea internă ;; urechea medie
+K: c
+E: Receptorii auditivi (celulele ciliate din organul Corti) se află în urechea internă, în melc.
+@ C2 respiratia
+Q: Emfizemul pulmonar este afecţiune a sistemului:
+O: digestiv ;; excretor ;; muscular ;; respirator
+K: d
+E: Emfizemul pulmonar afectează plămânii: alveolele se dilată și își pierd elasticitatea.
+@ C3 excretia
+Q: Urina se formează în:
+O: calicele renale ;; nefron ;; ureter ;; vezica urinară
+K: b
+E: Urina se formează în nefron, unitatea structurală și funcțională a rinichiului. Calicele, ureterul și vezica doar o colectează sau o transportă.
+@ C4 sistemul-osos
+Q: Carpienele şi metacarpienele aparţin scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: c
+E: Carpienele (oasele încheieturii) și metacarpienele (oasele palmei) fac parte din scheletul mâinii, deci al membrului superior.
+@ C5 reproducerea
+Q: Testiculele sunt:
+O: căi genitale ;; gameţi ;; glande anexe ;; gonade
+K: d
+E: Testiculele sunt gonadele masculine: produc spermatozoizi și testosteron.
+@ D1 analizatori
+T: Celulele cu bastonaşe sunt receptorii vederii în culori.
+K: F
+E: Celulele cu conuri sunt receptorii vederii în culori.
+@ D2 respiratia
+T: În timpul unei inspiraţii normale, presiunea aerului din plămâni creşte.
+K: F
+E: În timpul unei inspiraţii normale, presiunea aerului din plămâni scade.
+@ D3 ecologie-umana
+T: Vânatul excesiv are un impact negativ asupra ecosistemelor naturale.
+K: A
+E: Vânatul excesiv e supraexploatare a resurselor biologice și dezechilibrează ecosistemul.
+
+=== 2015 V09 | 2015/e-d-anat-fiz-gen-ec-um-2015-var-09-lro.pdf
+@ C1 respiratia
+Q: Capacitatea vitală reprezintă:
+O: capacitatea pulmonară (totală) + volumul curent + volumul rezidual ;; capacitatea pulmonară (totală) + volumul rezidual ;; volumul curent + volumul inspirator de rezervă + volumul expirator de rezervă ;; volumul inspirator de rezervă + volumul expirator de rezervă
+K: c
+E: Capacitatea vitală = volumul curent + volumul inspirator de rezervă + volumul expirator de rezervă. Volumul rezidual nu intră în ea.
+@ C2 glande-endocrine
+Q: Cauza diabetului zaharat este dereglarea activităţii:
+O: ovarului ;; pancreasului endocrin ;; tiroidei ;; testiculului
+K: b
+E: Diabetul zaharat apare prin hiposecreție de insulină, hormon al pancreasului endocrin.
+@ C3 sistemul-osos
+Q: Oasele care aparţin scheletului membrului inferior sunt:
+O: carpienele şi metacarpienele ;; clavicula şi radiusul ;; omoplatul şi humerusul ;; tarsienele şi metatarsienele
+K: d
+E: Tarsienele și metatarsienele sunt oase ale piciorului, deci ale membrului inferior.
+@ C4 reproducerea
+Q: Gonade sunt:
+O: ovarele ;; ovulele ;; spermatozoizii ;; suprarenalele
+K: a
+E: Ovarele sunt gonadele feminine. Ovulele și spermatozoizii sunt gameți, iar suprarenalele sunt glande endocrine.
+@ C5 analizatori
+Q: Celulele cu bastonaşe:
+O: asigură vederea colorată ;; conţin pigmenţi ;; sunt localizate în coroidă ;; sunt stimulate de substanţe chimice
+K: b
+E: Celulele cu bastonașe conțin rodopsină, un pigment fotosensibil, și asigură vederea nocturnă (alb-negru). Vederea colorată ține de conuri.
+@ D1 respiratia
+T: În timpul unei inspiraţii normale, presiunea aerului din plămâni creşte.
+K: F
+E: În timpul unei inspiraţii normale, presiunea aerului din plămâni scade.
+@ D2 excretia
+T: Cistita, anexita şi glomerulonefrita sunt afecţiuni ale sistemului excretor.
+K: F
+E: Cistita, nefrita şi glomerulonefrita sunt afecţiuni ale sistemului excretor.
+@ D3 ecologie-umana
+T: Biocenoza şi biotopul sunt componente ale unui ecosistem.
+K: A
+E: Ecosistemul = biotop (mediul fizic, factorii abiotici) + biocenoză (organismele vii).

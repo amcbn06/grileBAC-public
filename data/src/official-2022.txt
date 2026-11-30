@@ -1,0 +1,194 @@
+=== 2022 MOD | 2022/E_d_anat_fiz_gen_ec_um_2022_var_model.pdf
+@ C1 glande-endocrine
+Q: Hormon hipofizar este:
+O: ADH-ul ;; insulina ;; STH-ul ;; tiroxina
+K: c
+E: STH-ul (hormonul de creștere) e hormon hipofizar. ADH-ul e și el eliberat de hipofiză (neurohipofiză), dar e produs de hipotalamus; varianta cerută de barem e STH.
+@ C2 circulatia
+Q: Sângele din ventriculul drept al inimii este preluat de:
+O: artera pulmonară ;; artera aortă ;; venele cave ;; venele pulmonare
+K: a
+E: Din ventriculul drept sângele neoxigenat e trimis prin artera pulmonară spre plămâni.
+@ C3 excretia
+Q: Urina se formează în:
+O: nefron ;; ureter ;; uretră ;; vezica urinară
+K: a
+E: Urina se formează în nefron.
+@ C4 reproducerea
+Q: Anexita este afecţiune a sistemului:
+O: digestiv ;; excretor ;; muscular ;; reproducător
+K: d
+E: Anexita e o afecțiune a sistemului reproducător (feminin).
+@ C5 digestia
+Q: Stomacul:
+O: are rol în emulsionarea grăsimilor ;; participă la descompunerea glucozei în amidon ;; reprezintă segmentul final al digestiei alimentelor ;; secretă un suc digestiv care conţine enzime
+K: d
+E: Stomacul secretă suc gastric, care conține enzime (pepsină, labferment, lipază gastrică).
+@ D1 glande-endocrine
+T: Mixedemul este disfuncție endocrină.
+K: A
+E: Mixedemul e hipotiroidismul adultului.
+@ D2 analizatori
+T: Fotoreceptorii sunt reprezentați de celulele ciliate din structura organului Corti.
+K: F
+E: Fonoreceptorii sunt reprezentați de celulele ciliate din structura organului Corti.
+@ D3 reproducerea
+T: Ovulul este glanda reproducătoare feminină.
+K: F
+E: Ovarul este glanda reproducătoare feminină.
+
+=== 2022 SIM | 2022/E_d_anat_fiz_gen_ec_um_2022_var_simulare_LRO.pdf
+@ C1 analizatori
+Q: Receptorii auditivi sunt localizați în:
+O: urechea externă ;; urechea internă ;; urechea medie ;; segmentul central al analizatorului
+K: b
+E: Receptorii auditivi (organul Corti) se află în urechea internă.
+@ C2 sistemul-osos
+Q: Os al centurii scapulare este:
+O: clavicula ;; coxalul ;; humerusul ;; sacrul
+K: a
+E: Clavicula aparține centurii scapulare. Coxalul ține de centura pelviană, sacrul de coloană, humerusul de braț.
+@ C3 sistemul-muscular
+Q: Muşchi al spatelui și cefei este:
+O: bicepsul ;; croitorul ;; marele dorsal ;; sternocleidomastoidianul
+K: c
+E: Marele dorsal e un mușchi al spatelui. Sternocleidomastoidianul e al gâtului.
+@ C4 reproducerea
+Q: Adenomul de prostată este afecțiune a sistemului:
+O: endocrin ;; muscular ;; excretor ;; reproducător
+K: d
+E: Adenomul de prostată e o afecțiune a sistemului reproducător masculin.
+@ C5 digestia
+Q: Sucul pancreatic:
+O: conține enzime cu rol în digestia alimentelor ;; este secretat de partea endocrină a pancreasului ;; participă la digestia gastrică a alimentelor ;; realizează emulsionarea grăsimilor din alimente
+K: a
+E: Sucul pancreatic, produs de pancreasul exocrin, conține enzime (amilază, lipază, tripsină) și acționează în intestinul subțire.
+@ D1 analizatori
+T: Celulele cu bastonașe sunt lipsite de pigmenți fotosensibili.
+K: F
+E: Celulele cu bastonașe conțin pigmenți fotosensibili.
+@ D2 respiratia
+T: În timpul unei expirații normale, presiunea aerului din plămâni crește.
+K: A
+E: În expirație toracele se micșorează și presiunea din plămâni crește.
+@ D3 sistemul-nervos
+T: Reducerea frecvenței cardiace este un efect al stimulării sistemului nervos somatic simpatic.
+K: F
+E: Reducerea frecvenței cardiace este un efect al stimulării parasimpaticului.
+
+=== 2022 V01 | 2022/E_d_anat_fiz_gen_ec_um_2022_var_01_LRO.pdf
+@ C1 sistemul-muscular
+Q: Pectoralii sunt mușchi ai:
+O: capului ;; gâtului ;; trunchiului ;; membrului superior
+K: c
+E: Pectoralii sunt mușchi ai toracelui, deci ai trunchiului.
+@ C2 excretia
+Q: Glomerulonefrita este afecţiune a sistemului:
+O: digestiv ;; excretor ;; respirator ;; reproducător
+K: b
+E: Glomerulonefrita afectează glomerulii renali (sistemul excretor).
+@ C3 sistemul-osos
+Q: Os al scheletului membrului inferior este:
+O: clavicula ;; femurul ;; humerusul ;; radiusul
+K: b
+E: Femurul e os al membrului inferior. Clavicula, humerusul și radiusul țin de membrul superior și de centura lui.
+@ C4 glande-endocrine
+Q: Cauza mixedemului este o disfuncţie a:
+O: gonadei masculine ;; ovarului ;; tiroidei ;; suprarenalei
+K: c
+E: Mixedemul e hipotiroidismul adultului (hiposecreție de hormoni tiroidieni).
+@ C5 digestia
+Q: Sucul pancreatic:
+O: are aceeaşi compoziţie cu a bilei ;; are rol în digestia gastrică a glucidelor ;; conţine enzime cu rol digestiv ;; este secretat de pancreasul endocrin
+K: c
+E: Sucul pancreatic conține enzime digestive; e secretat de pancreasul exocrin, iar insulina de cel endocrin.
+@ D1 digestia
+T: Aminoacizii sunt produşii finali ai digestiei lipidelor.
+K: F
+E: Aminoacizii sunt produşii finali ai digestiei proteinelor.
+@ D2 excretia
+T: În procesul de eliminare, urina trece din uretere în vezica urinară, apoi în uretră.
+K: A
+E: Drumul urinei e rinichi, uretere, vezica urinară, uretră.
+@ D3 sistemul-nervos
+T: Coma este o disfuncție endocrină.
+K: F
+E: Coma este o afecțiune a sistemului nervos.
+
+=== 2022 V04 | 2022/E_d_anat_fiz_gen_ec_um_2022_var_04_LRO.pdf
+@ C1 sistemul-osos
+Q: Os al scheletului membrului superior este:
+O: coxalul ;; femurul ;; radiusul ;; tibia
+K: c
+E: Radiusul e os al antebrațului (membrul superior). Coxalul, femurul și tibia țin de membrul inferior și de centura lui.
+@ C2 sistemul-muscular
+Q: Marele dorsal este unul dintre muşchii scheletici ai:
+O: capului ;; trunchiului ;; membrului inferior ;; membrului superior
+K: b
+E: Marele dorsal e mușchi al spatelui, deci al trunchiului.
+@ C3 reproducerea
+Q: Testiculele sunt:
+O: căi genitale ;; glande anexe ;; gameți ;; gonade
+K: d
+E: Testiculele sunt gonadele masculine.
+@ C4 respiratia
+Q: Componente comune ale capacității vitale și capacității pulmonare (totale) sunt:
+O: volumul curent, volumul rezidual, volumul expirator de rezervă ;; volumul curent, volumul rezidual, volumul inspirator de rezervă ;; volumul rezidual, volumul inspirator de rezervă, volumul expirator de rezervă ;; volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă
+K: d
+E: Ambele capacități conțin volumul curent, volumul inspirator de rezervă și volumul expirator de rezervă; doar capacitatea totală mai include volumul rezidual.
+@ C5 digestia
+Q: Bila:
+O: are rol în emulsionarea grăsimilor din alimente ;; conține enzime cu rol în digestia alimentelor ;; este secretată de vezica biliară ;; participă la digestia gastrică a alimentelor
+K: a
+E: Bila emulsionează grăsimile și nu conține enzime. E secretată de ficat și acționează în intestin.
+@ D1 sistemul-nervos
+T: Simpaticul şi parasimpaticul sunt componente ale sistemului nervos vegetativ.
+K: A
+E: Simpaticul și parasimpaticul formează sistemul nervos vegetativ.
+@ D2 reproducerea
+T: Prostata este glandă anexă a aparatului genital feminin.
+K: F
+E: Prostata este glandă anexă a aparatului genital masculin.
+@ D3 excretia
+T: Urina din vezica urinară este eliminată la exterior prin ureter.
+K: F
+E: Urina din vezica urinară este eliminată la exterior prin uretră.
+
+=== 2022 V05 | 2022/E_d_anat_fiz_gen_ec_um_2022_var_05_LRO.pdf
+@ C1 sistemul-muscular
+Q: Bicepsul aparţine grupei muşchilor scheletici ai:
+O: capului ;; gâtului ;; trunchiului ;; membrului superior
+K: d
+E: Bicepsul brahial aparține membrului superior.
+@ C2 sistemul-osos
+Q: Femurul este unul dintre oasele scheletului:
+O: capului ;; trunchiului ;; membrului inferior ;; membrului superior
+K: c
+E: Femurul e osul coapsei (membrul inferior).
+@ C3 circulatia
+Q: Sângele oxigenat din ventriculul stâng al inimii este propulsat în:
+O: artera aortă ;; artera pulmonară ;; venele cave ;; venele pulmonare
+K: a
+E: Ventriculul stâng propulsează sângele oxigenat în artera aortă.
+@ C4 excretia
+Q: Rinichii sunt:
+O: alcătuiți din nefroni cu rol în formarea urinei ;; căi urinare cu rol în eliminarea urinei ;; lipsiți de vascularizație ;; localizați în cavitatea toracică
+K: a
+E: Rinichii sunt alcătuiți din nefroni, unde se formează urina. Sunt bine vascularizați, se află în abdomen și nu sunt căi urinare.
+@ C5 analizatori
+Q: Celulele cu bastonașe sunt:
+O: componente ale sistemului optic ;; localizate în retină ;; lipsite de pigmenţi fotosensibili ;; receptori ai vederii în culori
+K: b
+E: Bastonașele se află în retină și conțin rodopsină. Vederea în culori ține de conuri.
+@ D1 analizatori
+T: Receptorii vestibulari reprezintă locul formării senzaţiei de echilibru.
+K: F
+E: Segmentul central al analizatorului vestibular reprezintă locul formării senzaţiei de echilibru.
+@ D2 circulatia
+T: Pulsul arterial este unul dintre parametrii funcționali ai activității cardiace.
+K: A
+E: Frecvența cardiacă, debitul cardiac, tensiunea arterială și pulsul arterial sunt parametri funcționali ai inimii.
+@ D3 respiratia
+T: În timpul unei inspirații forțate, presiunea aerului din plămâni crește.
+K: F
+E: În timpul unei inspirații forțate, presiunea aerului din plămâni scade.

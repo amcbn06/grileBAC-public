@@ -1,0 +1,194 @@
+=== 2025 MOD | 2025/E_d_anat_fiz_gen_ec_um_2025_var_model.pdf
+@ C1 sistemul-muscular
+Q: Mușchi scheletic al brațului este:
+O: bicepsul ;; croitorul ;; humerusul ;; marele dorsal
+K: a
+E: Bicepsul e mușchi al brațului. Humerusul e os, croitorul ține de coapsă, marele dorsal de spate.
+@ C2 circulatia
+Q: Compartimentul inimii în care se deschid venele pulmonare este:
+O: atriul drept ;; atriul stâng ;; ventriculul drept ;; ventriculul stâng
+K: b
+E: Venele pulmonare se deschid în atriul stâng.
+@ C3 sistemul-osos
+Q: Os al centurii scapulare este:
+O: coxalul ;; clavicula ;; femurul ;; trapezul
+K: b
+E: Clavicula e os al centurii scapulare. Coxalul ține de centura pelviană; trapezul e mușchi.
+@ C4 analizatori
+Q: Celulele fotosensibile:
+O: conțin pigmenți ;; sunt componente ale nervului optic ;; sunt stimulate de substanțe chimice ;; sunt receptori tactili
+K: a
+E: Fotoreceptorii (conurile și bastonașele) conțin pigmenți și sunt stimulați de lumină.
+@ C5 digestia
+Q: Ficatul:
+O: are rol în digestia chimică a glucidelor ;; participă la digestia gastrică a alimentelor ;; reprezintă segmentul final al digestiei alimentelor ;; secretă un suc digestiv lipsit de enzime
+K: d
+E: Ficatul secretă bila, un suc digestiv fără enzime.
+@ D1 respiratia
+T: În timpul inspirației, presiunea aerului din plămâni scade.
+K: A
+E: Toracele se mărește, deci presiunea din plămâni scade.
+@ D2 excretia
+T: Urina din vezica urinară este eliminată la exterior prin ureter.
+K: F
+E: Urina din vezica urinară este eliminată la exterior prin uretră.
+@ D3 analizatori
+T: Segmentul central al analizatorului auditiv conţine receptorii auditivi.
+K: F
+E: Segmentul periferic al analizatorului auditiv conţine receptorii auditivi.
+
+=== 2025 SIM | 2025/E_d_anat_fiz_gen_ec_um_2025_var_simulare_LRO.pdf
+@ C1 sistemul-muscular
+Q: Face parte din grupul mușchilor scheletici ai spatelui și cefei:
+O: coxalul ;; croitorul ;; dreptul abdominal ;; marele dorsal
+K: d
+E: Marele dorsal e mușchi al spatelui. Coxalul e os, croitorul ține de coapsă, dreptul abdominal de abdomen.
+@ C2 glande-endocrine
+Q: STH-ul este secretat de:
+O: hipofiză ;; gonade ;; suprarenale ;; tiroidă
+K: a
+E: STH-ul e secretat de adenohipofiză.
+@ C3 excretia
+Q: Componenta rinichiului la nivelul căreia se formează urina este:
+O: nefronul ;; pelvisul renal ;; vezica urinară ;; uretra
+K: a
+E: Nefronul e componenta rinichiului în care se formează urina.
+@ C4 sistemul-nervos
+Q: Sensibilitatea tactilă grosieră este condusă prin fasciculul:
+O: piramidal direct ;; spinocerebelos încrucişat ;; spinobulbar ;; spinotalamic anterior
+K: d
+E: Sensibilitatea tactilă grosieră e condusă de fasciculul spinotalamic anterior. Fasciculul piramidal e o cale motorie.
+@ C5 digestia
+Q: Produșii finali ai digestiei glucidelor sunt:
+O: aminoacizii ;; acizii grași ;; monozaharidele ;; polipeptidele
+K: c
+E: Glucidele sunt digerate până la monozaharide (glucoză, fructoză, galactoză), care se absorb.
+@ D1 reproducerea
+T: Anexita este afecțiune a sistemului reproducător masculin.
+K: F
+E: Anexita este afecțiune a sistemului reproducător feminin.
+@ D2 digestia
+T: La nivelul cavității bucale, unele alimente pot suferi transformări chimice.
+K: A
+E: În gură amilaza salivară începe digestia chimică a amidonului.
+@ D3 reproducerea
+T: Ovarele reprezintă organele anexe ale sistemului reproducător feminin.
+K: F
+E: Ovarele reprezintă gonadele sistemului reproducător feminin.
+
+=== 2025 V01 | 2025/E_d_anat_fiz_gen_ec_um_2025_var_01_LRO.pdf
+@ C1 glande-endocrine
+Q: STH-ul/hormonul de creștere este secretat de:
+O: hipofiză ;; pancreas ;; suprarenale ;; tiroidă
+K: a
+E: STH-ul (hormonul de creștere) e secretat de adenohipofiză.
+@ C2 sistemul-osos
+Q: Aparţin scheletului membrului inferior:
+O: clavicula şi radiusul ;; carpienele şi metacarpienele ;; humerusul și radiusul ;; tarsienele şi metatarsienele
+K: d
+E: Tarsienele și metatarsienele sunt oasele piciorului (membrul inferior).
+@ C3 digestia
+Q: Produșii finali ai digestiei chimice a proteinelor sunt:
+O: acizii grași ;; aminoacizii ;; monozaharidele ;; vitaminele
+K: b
+E: Proteinele sunt digerate până la aminoacizi.
+@ C4 respiratia
+Q: Capacitatea vitală este alcătuită din următoarele trei volume respiratorii:
+O: volumul curent, volumul expirator de rezervă, volumul rezidual ;; volumul inspirator de rezervă, volumul expirator de rezervă, volumul rezidual ;; volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă ;; volumul inspirator de rezervă, volumul rezidual, volumul curent
+K: c
+E: Capacitatea vitală = volumul curent + volumul inspirator de rezervă + volumul expirator de rezervă.
+@ C5 circulatia
+Q: Artera aortă:
+O: are comunicare cu ventriculul drept al inimii ;; preia sângele oxigenat din ventriculul stâng al inimii ;; se aseamănă cu venele cave prin tipul de sânge transportat ;; transportă sângele oxigenat din corp către atriul drept al inimii
+K: b
+E: Aorta preia sângele oxigenat din ventriculul stâng. Venele cave transportă sânge neoxigenat.
+@ D1 respiratia
+T: În timpul unei expiraţii normale, volumul pulmonar crește.
+K: F
+E: În timpul unei expiraţii normale, volumul pulmonar scade.
+@ D2 ecologie-umana
+T: Industrializarea și urbanizarea pot contribui la deteriorarea unui ecosistem natural.
+K: A
+E: Amândouă distrug habitate și poluează.
+@ D3 excretia
+T: În procesul de eliminare, urina din uretră trece în vezica urinară.
+K: F
+E: În procesul de eliminare, urina din vezica urinară trece în uretră.
+
+=== 2025 V04 | 2025/E_d_anat_fiz_gen_ec_um_2025_var_04_LRO.pdf
+@ C1 glande-endocrine
+Q: Disfuncție endocrină este:
+O: enterocolita ;; gigantismul ;; glaucomul ;; nefrita
+K: b
+E: Gigantismul e o disfuncție endocrină: hipersecreție de STH în copilărie.
+@ C2 sistemul-osos
+Q: Unul dintre oasele scheletului membrului superior este:
+O: croitorul ;; bicepsul ;; femurul ;; humerusul
+K: d
+E: Humerusul e osul brațului. Croitorul și bicepsul sunt mușchi, femurul e osul coapsei.
+@ C3 circulatia
+Q: Preia sângele oxigenat din ventriculul stâng al inimii:
+O: artera aortă ;; artera pulmonară ;; vena cavă ;; vena pulmonară
+K: a
+E: Artera aortă preia sângele oxigenat din ventriculul stâng.
+@ C4 reproducerea
+Q: Componentă a sistemului reproducător feminin este:
+O: testiculul ;; uretra ;; vaginul ;; vezicula seminală
+K: c
+E: Vaginul e componentă a sistemului reproducător feminin. Testiculul și vezicula seminală sunt masculine.
+@ C5 analizatori
+Q: Receptorii analizatorului vizual:
+O: reprezintă segmentul central al acestui analizator ;; reacționează la stimuli de natură chimică ;; sunt celulele cu conuri și celulele cu bastonașe ;; sunt componente ale nervului optic
+K: c
+E: Receptorii vizuali sunt conurile și bastonașele din retină (segmentul periferic). Sunt stimulați de lumină.
+@ D1 respiratia
+T: În timpul unei expirații normale, presiunea aerului din plămâni scade.
+K: F
+E: În timpul unei expirații normale, presiunea aerului din plămâni crește.
+@ D2 excretia
+T: Nefronul are rol în formarea urinei.
+K: A
+E: Nefronul e unitatea în care se formează urina.
+@ D3 reproducerea
+T: Concepţia constă într-un ansamblu de metode folosite de către bărbaţi sau de către femei pentru evitarea sarcinii.
+K: F
+E: Contracepţia constă într-un ansamblu de metode folosite de către bărbaţi sau de către femei pentru evitarea sarcinii.
+
+=== 2025 V06 | 2025/E_d_anat_fiz_gen_ec_um_2025_var_06_LRO.pdf
+@ C1 sistemul-muscular
+Q: Marele dorsal aparține grupului mușchilor:
+O: capului ;; gâtului ;; membrului superior ;; spatelui și cefei
+K: d
+E: Marele dorsal aparține mușchilor spatelui și cefei.
+@ C2 sistemul-nervos
+Q: Afecțiune a sistemului nervos este:
+O: anemia ;; coma ;; nefrita ;; otita
+K: b
+E: Coma (pierderea stării de conștiență) e o afecțiune a sistemului nervos.
+@ C3 excretia
+Q: Urina se formează în:
+O: nefron ;; pelvisul renal ;; ureter ;; vezica urinară
+K: a
+E: Urina se formează în nefron.
+@ C4 digestia
+Q: Secreția biliară:
+O: are aceeași compoziție cu a salivei ;; conține enzime cu rol în digestia lipidelor ;; este secretată de vezica biliară ;; participă la digestia intestinală
+K: d
+E: Bila acționează în intestinul subțire (duoden), unde emulsionează grăsimile. Nu conține enzime și e secretată de ficat.
+@ C5 circulatia
+Q: Compartimentul inimii cu care comunică artera aortă este:
+O: atriul drept ;; atriul stâng ;; ventriculul drept ;; ventriculul stâng
+K: d
+E: Aorta pornește din ventriculul stâng.
+@ D1 circulatia
+T: Pulsul arterial este unul dintre parametrii funcționali ai activității cardiace.
+K: A
+E: Frecvența cardiacă, debitul cardiac, tensiunea arterială și pulsul arterial sunt parametri funcționali ai inimii.
+@ D2 analizatori
+T: Receptorii vestibulari reprezintă segmentul central al analizatorului vestibular.
+K: F
+E: Receptorii vestibulari reprezintă segmentul periferic al analizatorului vestibular.
+@ D3 analizatori
+T: Celulele cu bastonașe asigură vederea colorată.
+K: F
+E: Celulele cu conuri asigură vederea colorată.

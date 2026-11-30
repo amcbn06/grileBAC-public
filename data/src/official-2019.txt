@@ -1,0 +1,194 @@
+=== 2019 MOD | 2019/E_d_anat_fiz_gen_ec_um_2019_var_model_LRO.pdf
+@ C1 sistemul-osos
+Q: Os al scheletului centurii scapulare este:
+O: femurul ;; humerusul ;; omoplatul ;; tibia
+K: c
+E: Omoplatul face parte din centura scapulară.
+@ C2 glande-endocrine
+Q: Cauza diabetului zaharat este:
+O: hipersecreţia de adrenalină ;; hiposecreţia de adrenalină ;; hipersecreţia de insulină ;; hiposecreţia de insulină
+K: d
+E: Diabetul zaharat e produs de hiposecreția de insulină, care duce la hiperglicemie.
+@ C3 excretia
+Q: Urina se formează la nivelul:
+O: nefronului ;; ureterului ;; uretrei ;; vezicii urinare
+K: a
+E: Urina se formează în nefroni; ureterele, vezica și uretra sunt căi urinare.
+@ C4 sistemul-nervos
+Q: Sensibilitatea dureroasă este condusă prin fasciculul:
+O: spinocerebelos încrucişat ;; spinobulbar ;; spinotalamic anterior ;; spinotalamic lateral
+K: d
+E: Sensibilitatea dureroasă și termică e condusă de fasciculul spinotalamic lateral.
+@ C5 analizatori
+Q: Receptorii analizatorului vizual:
+O: conţin pigmenţi ;; participă la formarea nervului optic ;; sunt localizaţi în sclerotică ;; sunt stimulaţi chimic
+K: a
+E: Fotoreceptorii conțin pigmenți și se află în retină, nu în sclerotică. Sunt stimulați de lumină.
+@ D1 analizatori
+T: Receptorii analizatorului auditiv reprezintă sediul formării senzaţiei auditive.
+K: F
+E: Segmentul central al analizatorului auditiv reprezintă sediul formării senzaţiei auditive.
+@ D2 sistemul-nervos
+T: Simpaticul şi parasimpaticul sunt componente ale sistemului nervos somatic.
+K: F
+E: Simpaticul şi parasimpaticul sunt componente ale sistemului nervos vegetativ.
+@ D3 ecologie-umana
+T: Biotopul şi biocenoza sunt componente ale ecosistemului.
+K: A
+E: Ecosistemul = biotop + biocenoză.
+
+=== 2019 SIM | 2019/E_d_anat_fiz_gen_ec_um_2019_var_simulare_LRO.pdf
+@ C1 glande-endocrine
+Q: Hormon hipofizar este:
+O: adrenalina ;; insulina ;; prolactina ;; tiroxina
+K: c
+E: Prolactina e secretată de hipofiză (adenohipofiză).
+@ C2 reproducerea
+Q: Anexita este afecţiune a sistemului:
+O: circulator ;; excretor ;; muscular ;; reproducător
+K: d
+E: Anexita, inflamația anexelor uterine, e o afecțiune a sistemului reproducător feminin.
+@ C3 reproducerea
+Q: Componentă a sistemului reproducător masculin este:
+O: anusul ;; ovarul ;; prostata ;; uterul
+K: c
+E: Prostata e glandă anexă a sistemului reproducător masculin.
+@ C4 circulatia
+Q: Vasul de sânge care preia sângele neoxigenat din ventriculul drept al inimii este:
+O: artera aortă ;; artera pulmonară ;; vena pulmonară ;; vena cavă
+K: b
+E: Din ventriculul drept sângele neoxigenat pleacă prin artera pulmonară spre plămâni.
+@ C5 analizatori
+Q: Celulele cu bastonaşe din retină:
+O: conţin pigmenţi fotosensibili ;; participă la formarea nervului optic ;; sunt receptori ai vederii în culori ;; sunt stimulate chimic
+K: a
+E: Bastonașele conțin rodopsină, un pigment fotosensibil. Nervul optic e format din axonii celulelor multipolare.
+@ D1 sistemul-osos
+T: Humerusul este os al centurii scapulare.
+K: F
+E: Humerusul este os al membrului superior.
+@ D2 excretia
+T: Urina se formează la nivelul nefronului.
+K: A
+E: Urina se formează în nefron, prin filtrare, reabsorbție și secreție.
+@ D3 sistemul-nervos
+T: Sensibilitatea termică este condusă prin fasciculul spinotalamic anterior.
+K: F
+E: Sensibilitatea termică este condusă prin fasciculul spinotalamic lateral.
+
+=== 2019 V01 | 2019/E_d_anat_fiz_gen_ec_um_2019_var_01_LRO.pdf
+@ C1 excretia
+Q: În procesul de eliminare a urinei, căile urinare sunt, în ordine:
+O: rinichi, vezică urinară, uretere ;; uretră, vezică urinară, uretere ;; uretere, vezică urinară, uretră ;; vezică urinară, uretră, uretere
+K: c
+E: Urina trece din rinichi prin uretere în vezica urinară, apoi prin uretră la exterior.
+@ C2 reproducerea
+Q: Componentă a sistemului reproducător masculin este:
+O: ovarul ;; testiculul ;; uterul ;; vaginul
+K: b
+E: Testiculul e gonada masculină. Ovarul, uterul și vaginul sunt organe feminine.
+@ C3 respiratia
+Q: Capacitatea vitală reprezintă suma următoarelor trei volume respiratorii:
+O: volumul curent, volumul rezidual, volumul inspirator de rezervă ;; volumul inspirator de rezervă, volumul expirator de rezervă, volumul rezidual ;; volumul expirator de rezervă, volumul rezidual, volumul curent ;; volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă
+K: d
+E: Capacitatea vitală = volumul curent + volumul inspirator de rezervă + volumul expirator de rezervă.
+@ C4 excretia
+Q: Glomerulonefrita este afecţiune a sistemului:
+O: digestiv ;; excretor ;; muscular ;; nervos
+K: b
+E: Glomerulonefrita afectează glomerulii renali, deci sistemul excretor.
+@ C5 sistemul-nervos
+Q: Sensibilitatea tactilă fină este condusă prin fasciculul:
+O: spinocerebelos direct ;; spinocerebelos încrucişat ;; spinobulbar ;; spinotalamic anterior
+K: c
+E: Fasciculul spino-bulbar (Goll și Burdach) conduce sensibilitatea tactilă fină și proprioceptivă conștientă.
+@ D1 analizatori
+T: Celulele cu bastonaşe au rol în deosebirea culorilor.
+K: F
+E: Celulele cu conuri au rol în deosebirea culorilor.
+@ D2 sistemul-muscular
+T: Croitorul este muşchi al membrului superior.
+K: F
+E: Croitorul este muşchi al membrului inferior.
+@ D3 ecologie-umana
+T: Poluarea biologică, poluarea chimică şi poluarea fizică pot contribui la deteriorarea unui ecosistem natural.
+K: A
+E: Sunt cele trei tipuri de poluare studiate la ecologia umană.
+
+=== 2019 V02 | 2019/E_d_anat_fiz_gen_ec_um_2019_var_02_LRO.pdf
+@ C1 glande-endocrine
+Q: Adrenalina este secretată de:
+O: hipofiză ;; tiroidă ;; ovare ;; suprarenale
+K: d
+E: Adrenalina e secretată de medulosuprarenală, partea internă a glandelor suprarenale.
+@ C2 excretia
+Q: Una dintre afecţiunile sistemului excretor este:
+O: acromegalia ;; anexita ;; cistita ;; otita
+K: c
+E: Cistita (inflamația vezicii urinare) e afecțiune excretoare. Anexita e reproducătoare, otita auditivă, acromegalia endocrină.
+@ C3 reproducerea
+Q: Spermatozoizii sunt:
+O: celule reproducătoare ;; gonade masculine ;; organe pereche ;; produşi de ovare
+K: a
+E: Spermatozoizii sunt celulele reproducătoare (gameții) masculine, produse de testicule.
+@ C4 sistemul-muscular
+Q: Muşchi al membrului inferior este:
+O: croitorul ;; oblicul ;; pectoralul ;; trapezul
+K: a
+E: Croitorul e cel mai lung mușchi al corpului, pe fața anterioară a coapsei, deci al membrului inferior.
+@ C5 sistemul-nervos
+Q: Sensibilitatea tactilă grosieră este condusă prin fasciculul:
+O: spinocerebelos direct ;; spinocerebelos încrucişat ;; spinotalamic anterior ;; spinotalamic lateral
+K: c
+E: Sensibilitatea tactilă grosieră (protopatică) e condusă de fasciculul spinotalamic anterior.
+@ D1 excretia
+T: Uretra este componentă a sistemului reproducător feminin.
+K: F
+E: Uretra este componentă a sistemului excretor.
+@ D2 ecologie-umana
+T: Supraexploatarea resurselor biologice contribuie la menţinerea echilibrului unui ecosistem antropizat.
+K: F
+E: Supraexploatarea resurselor biologice contribuie la dezechilibrul unui ecosistem antropizat.
+@ D3 respiratia
+T: Spre deosebire de inspiraţie, în timpul unei expiraţii normale diafragma se relaxează.
+K: A
+E: În expirația normală (pasivă) diafragma se relaxează și urcă.
+
+=== 2019 V04 | 2019/E_d_anat_fiz_gen_ec_um_2019_var_04_LRO.pdf
+@ C1 sistemul-osos
+Q: Luxaţiile sunt afecţiuni ale sistemului:
+O: muscular ;; nervos ;; osos ;; respirator
+K: c
+E: Luxația e deplasarea capetelor osoase dintr-o articulație, deci o afecțiune a sistemului osos.
+@ C2 reproducerea
+Q: Gonadele:
+O: secretă hormoni ;; sunt gameţi ;; sunt căi genitale ;; sunt localizate în torace
+K: a
+E: Gonadele au și funcție endocrină: secretă hormoni sexuali (estrogeni, progesteron, testosteron).
+@ C3 excretia
+Q: În procesul de eliminare a urinei, din vezica urinară urina trece în:
+O: calice ;; nefron ;; tub colector ;; uretră
+K: d
+E: Din vezica urinară urina trece în uretră și de acolo la exterior (micțiune).
+@ C4 analizatori
+Q: Receptorii vizuali:
+O: conţin pigmenţi fotosensibili ;; reprezintă locul formării senzaţiei vizuale ;; sunt segmentul intermediar al analizatorului vizual ;; sunt stimulaţi de substanţe chimice
+K: a
+E: Conurile și bastonașele conțin pigmenți fotosensibili și sunt stimulate de lumină. Ele sunt segmentul periferic al analizatorului.
+@ C5 sistemul-osos
+Q: Femurul este os al scheletului:
+O: capului ;; trunchiului ;; membrului inferior ;; membrului superior
+K: c
+E: Femurul e osul coapsei (membrul inferior).
+@ D1 respiratia
+T: În timpul unei expiraţii normale, presiunea aerului din plămâni scade.
+K: F
+E: În timpul unei expiraţii normale, presiunea aerului din plămâni creşte.
+@ D2 sistemul-nervos
+T: Fasciculele spinocerebeloase conduc sensibilitatea tactilă.
+K: F
+E: Fasciculele spinocerebeloase conduc sensibilitatea proprioceptivă inconştientă.
+@ D3 analizatori
+T: Segmentul periferic al analizatorului auditiv este localizat în urechea internă.
+K: A
+E: Receptorii auditivi (organul Corti) se află în urechea internă.

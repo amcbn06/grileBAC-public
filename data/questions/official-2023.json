@@ -1,0 +1,872 @@
+[
+ {
+  "id": "2023-mod-c1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "MOD",
+   "item": "C1",
+   "label": "BAC 2023, model, I.C.1",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Sternocleidomastoidienii sunt mușchi ai:",
+  "options": [
+   "abdomenului",
+   "capului",
+   "gâtului",
+   "membrelor"
+  ],
+  "answer": 2,
+  "explanation": "Sternocleidomastoidienii sunt mușchi ai gâtului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-mod-c2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "MOD",
+   "item": "C2",
+   "label": "BAC 2023, model, I.C.2",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Adenomul de prostată şi anexita sunt afecţiuni ale sistemului:",
+  "options": [
+   "circulator",
+   "muscular",
+   "nervos",
+   "reproducător"
+  ],
+  "answer": 3,
+  "explanation": "Adenomul de prostată (masculin) și anexita (feminin) sunt afecțiuni ale sistemului reproducător.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-mod-c3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "MOD",
+   "item": "C3",
+   "label": "BAC 2023, model, I.C.3",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu bastonașe:",
+  "options": [
+   "asigură vederea colorată",
+   "sunt lipsite de pigmenți",
+   "sunt fotoreceptori",
+   "sunt stimulate chimic"
+  ],
+  "answer": 2,
+  "explanation": "Bastonașele sunt fotoreceptori: conțin rodopsină și sunt stimulate de lumină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-mod-c4",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "MOD",
+   "item": "C4",
+   "label": "BAC 2023, model, I.C.4",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "În timpul inspirației:",
+  "options": [
+   "aerul din plămâni iese la exterior",
+   "diafragma se relaxează",
+   "presiunea aerului din plămâni scade",
+   "volumul cavității toracice se micșorează"
+  ],
+  "answer": 2,
+  "explanation": "În inspirație toracele se mărește, deci presiunea aerului din plămâni scade sub cea atmosferică și aerul intră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-mod-c5",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "MOD",
+   "item": "C5",
+   "label": "BAC 2023, model, I.C.5",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Pancreasul:",
+  "options": [
+   "are rol în emulsionarea acizilor grași",
+   "participă la digestia glucidelor în stomac",
+   "reprezintă segmentul final al digestiei alimentelor",
+   "secretă un suc digestiv care conţine enzime"
+  ],
+  "answer": 3,
+  "explanation": "Pancreasul exocrin secretă suc pancreatic bogat în enzime. Emulsionarea grăsimilor e rolul bilei.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-mod-d1",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "MOD",
+   "item": "D1",
+   "label": "BAC 2023, model, I.D.1",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Fasciculele spino-bulbare conduc sensibilitatea tactilă grosieră.",
+  "answer": false,
+  "explanation": "Fasciculele spino-bulbare conduc sensibilitatea tactilă fină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-mod-d2",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "MOD",
+   "item": "D2",
+   "label": "BAC 2023, model, I.D.2",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Poluarea biologică, fizică și chimică poate avea un impact negativ asupra mediului.",
+  "answer": true,
+  "explanation": "Toate cele trei tipuri de poluare afectează mediul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-mod-d3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "MOD",
+   "item": "D3",
+   "label": "BAC 2023, model, I.D.3",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Urechea internă reprezintă segmentul central al analizatorului auditiv.",
+  "answer": false,
+  "explanation": "Urechea internă reprezintă segmentul periferic al analizatorului auditiv.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sim-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SIM",
+   "item": "C1",
+   "label": "BAC 2023, simulare, I.C.1",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Entorsele sunt afecțiuni ale sistemului:",
+  "options": [
+   "circulator",
+   "muscular",
+   "osos",
+   "nervos"
+  ],
+  "answer": 2,
+  "explanation": "Entorsele sunt leziuni ale ligamentelor articulare, tratate la BAC ca afecțiuni ale sistemului osos.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sim-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SIM",
+   "item": "C2",
+   "label": "BAC 2023, simulare, I.C.2",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Metacarpienele sunt oase ale scheletului:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 2,
+  "explanation": "Metacarpienele sunt oasele palmei (membrul superior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sim-c3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SIM",
+   "item": "C3",
+   "label": "BAC 2023, simulare, I.C.3",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "În procesul de eliminare, urina din vezica urinară trece în:",
+  "options": [
+   "calice",
+   "nefron",
+   "ureter",
+   "uretră"
+  ],
+  "answer": 3,
+  "explanation": "Din vezica urinară urina trece în uretră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sim-c4",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SIM",
+   "item": "C4",
+   "label": "BAC 2023, simulare, I.C.4",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sângele oxigenat de la plămâni ajunge în atriul stâng al inimii prin:",
+  "options": [
+   "artera aortă",
+   "artera pulmonară",
+   "venele cave",
+   "venele pulmonare"
+  ],
+  "answer": 3,
+  "explanation": "Venele pulmonare aduc sângele oxigenat în atriul stâng.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sim-c5",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SIM",
+   "item": "C5",
+   "label": "BAC 2023, simulare, I.C.5",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorii vizuali:",
+  "options": [
+   "constituie segmentul intermediar al analizatorului vizual",
+   "reacționează la stimuli de natură chimică",
+   "reprezintă locul formării senzaţiei vizuale",
+   "sunt celulele cu bastonaşe şi celulele cu conuri"
+  ],
+  "answer": 3,
+  "explanation": "Receptorii vizuali sunt bastonașele și conurile din retină (segmentul periferic). Sunt stimulați de lumină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sim-d1",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SIM",
+   "item": "D1",
+   "label": "BAC 2023, simulare, I.D.1",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Prostata este glandă anexă a sistemului reproducător feminin.",
+  "answer": false,
+  "explanation": "Prostata este glandă anexă a sistemului reproducător masculin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sim-d2",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SIM",
+   "item": "D2",
+   "label": "BAC 2023, simulare, I.D.2",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În timpul inspirației, diafragma se contractă.",
+  "answer": true,
+  "explanation": "Diafragma se contractă și coboară, iar toracele se mărește.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sim-d3",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SIM",
+   "item": "D3",
+   "label": "BAC 2023, simulare, I.D.3",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Croitorul este unul dintre mușchii scheletici ai membrului superior.",
+  "answer": false,
+  "explanation": "Croitorul este unul dintre mușchii scheletici ai membrului inferior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v05-c1",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V05",
+   "item": "C1",
+   "label": "BAC 2023, varianta 5, I.C.1",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Afecţiune a sistemului reproducător masculin este:",
+  "options": [
+   "anexita",
+   "adenomul de prostată",
+   "cistita",
+   "glomerulonefrita"
+  ],
+  "answer": 1,
+  "explanation": "Adenomul de prostată e o afecțiune masculină. Anexita e feminină, iar cistita și glomerulonefrita sunt excretoare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v05-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V05",
+   "item": "C2",
+   "label": "BAC 2023, varianta 5, I.C.2",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Humerusul și radiusul sunt oase ale:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 2,
+  "explanation": "Humerusul (brațul) și radiusul (antebrațul) sunt oase ale membrului superior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v05-c3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V05",
+   "item": "C3",
+   "label": "BAC 2023, varianta 5, I.C.3",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Componenta rinichiului cu rol în formarea de urină este:",
+  "options": [
+   "calicele",
+   "nefronul",
+   "pelvisul renal",
+   "vezica urinară"
+  ],
+  "answer": 1,
+  "explanation": "Nefronul formează urina; calicele, pelvisul renal și vezica o colectează și o elimină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v05-c4",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V05",
+   "item": "C4",
+   "label": "BAC 2023, varianta 5, I.C.4",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sângele oxigenat este propulsat în artera aortă prin contracţia:",
+  "options": [
+   "atriului drept al inimii",
+   "atriului stâng al inimii",
+   "ventriculului drept al inimii",
+   "ventriculului stâng al inimii"
+  ],
+  "answer": 3,
+  "explanation": "Ventriculul stâng propulsează sângele oxigenat în artera aortă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v05-c5",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V05",
+   "item": "C5",
+   "label": "BAC 2023, varianta 5, I.C.5",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorii analizatorului vizual:",
+  "options": [
+   "conţin pigmenţi",
+   "participă la formarea nervului optic",
+   "sunt localizaţi în sclerotică",
+   "sunt stimulaţi chimic"
+  ],
+  "answer": 0,
+  "explanation": "Fotoreceptorii conțin pigmenți și se află în retină, nu în sclerotică. Sunt stimulați de lumină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v05-d1",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V05",
+   "item": "D1",
+   "label": "BAC 2023, varianta 5, I.D.1",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_05_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Biocenoza, componentă a ecosistemului, este reprezentată de totalitatea factorilor biotici.",
+  "answer": true,
+  "explanation": "Biocenoza cuprinde organismele vii (factorii biotici) dintr-un ecosistem.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v05-d2",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V05",
+   "item": "D2",
+   "label": "BAC 2023, varianta 5, I.D.2",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_05_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Urechea medie reprezintă segmentul intermediar/de conducere al analizatorului auditiv.",
+  "answer": false,
+  "explanation": "Calea de conducere (nervul cohlear) reprezintă segmentul intermediar al analizatorului auditiv.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v05-d3",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V05",
+   "item": "D3",
+   "label": "BAC 2023, varianta 5, I.D.3",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_05_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Cele două componente ale sistemului nervos somatic sunt simpaticul și parasimpaticul.",
+  "answer": false,
+  "explanation": "Cele două componente ale sistemului nervos vegetativ sunt simpaticul și parasimpaticul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v06-c1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V06",
+   "item": "C1",
+   "label": "BAC 2023, varianta 6, I.C.1",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Croitorul este muşchi al:",
+  "options": [
+   "capului",
+   "gâtului",
+   "membrului inferior",
+   "membrului superior"
+  ],
+  "answer": 2,
+  "explanation": "Croitorul e mușchi al coapsei (membrul inferior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v06-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V06",
+   "item": "C2",
+   "label": "BAC 2023, varianta 6, I.C.2",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Os al scheletului centurii scapulare este:",
+  "options": [
+   "femurul",
+   "humerusul",
+   "omoplatul",
+   "tibia"
+  ],
+  "answer": 2,
+  "explanation": "Omoplatul face parte din centura scapulară.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v06-c3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V06",
+   "item": "C3",
+   "label": "BAC 2023, varianta 6, I.C.3",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu conuri:",
+  "options": [
+   "alcătuiesc nervul optic",
+   "asigură vederea în culori",
+   "sunt lipsite de pigmenți",
+   "sunt stimulate chimic"
+  ],
+  "answer": 1,
+  "explanation": "Conurile asigură vederea în culori (diurnă). Conțin pigmenți și sunt stimulate de lumină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v06-c4",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V06",
+   "item": "C4",
+   "label": "BAC 2023, varianta 6, I.C.4",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Componentă a sistemului reproducător masculin este:",
+  "options": [
+   "ovarul",
+   "prostata",
+   "uterul",
+   "vaginul"
+  ],
+  "answer": 1,
+  "explanation": "Prostata e glandă anexă a sistemului reproducător masculin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v06-c5",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V06",
+   "item": "C5",
+   "label": "BAC 2023, varianta 6, I.C.5",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Secreția ficatului:",
+  "options": [
+   "are o compoziție chimică diferită de cea a sucului pancreatic",
+   "conține enzime cu rol în digestia lipidelor",
+   "participă împreună cu sucul intestinal la digestia monozaharidelor",
+   "participă la digestia gastrică a lipidelor"
+  ],
+  "answer": 0,
+  "explanation": "Bila (secreția ficatului) nu are enzime, spre deosebire de sucul pancreatic. Monozaharidele nu se mai digeră, se absorb.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v06-d1",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V06",
+   "item": "D1",
+   "label": "BAC 2023, varianta 6, I.D.1",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_06_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Anexita este afecţiune a sistemului excretor.",
+  "answer": false,
+  "explanation": "Anexita este afecţiune a sistemului reproducător feminin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v06-d2",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V06",
+   "item": "D2",
+   "label": "BAC 2023, varianta 6, I.D.2",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_06_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Biotopul şi biocenoza sunt componente ale unui ecosistem.",
+  "answer": true,
+  "explanation": "Ecosistemul = biotop + biocenoză.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v06-d3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V06",
+   "item": "D3",
+   "label": "BAC 2023, varianta 6, I.D.3",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_06_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Segmentul central al analizatorului cutanat este reprezentat de tegument.",
+  "answer": false,
+  "explanation": "Segmentul periferic al analizatorului cutanat este reprezentat de tegument (receptorii din piele).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v07-c1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V07",
+   "item": "C1",
+   "label": "BAC 2023, varianta 7, I.C.1",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_07_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu bastonașe sunt:",
+  "options": [
+   "componente ale nervului optic",
+   "fotoreceptori",
+   "localizate în sclerotică",
+   "lipsite de pigmenți"
+  ],
+  "answer": 1,
+  "explanation": "Bastonașele sunt fotoreceptori din retină, cu rodopsină. Nervul optic e format din axonii celulelor multipolare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v07-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V07",
+   "item": "C2",
+   "label": "BAC 2023, varianta 7, I.C.2",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_07_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Unul dintre oasele membrului inferior este:",
+  "options": [
+   "clavicula",
+   "croitorul",
+   "femurul",
+   "humerusul"
+  ],
+  "answer": 2,
+  "explanation": "Femurul e os al coapsei. Clavicula și humerusul țin de membrul superior, iar croitorul e mușchi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v07-c3",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V07",
+   "item": "C3",
+   "label": "BAC 2023, varianta 7, I.C.3",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_07_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Disfuncție endocrină este:",
+  "options": [
+   "acromegalia",
+   "conjunctivita",
+   "nefrita",
+   "stomatita"
+  ],
+  "answer": 0,
+  "explanation": "Acromegalia e o disfuncție endocrină: hipersecreție de STH la adult. Conjunctivita, nefrita și stomatita nu sunt endocrine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v07-c4",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V07",
+   "item": "C4",
+   "label": "BAC 2023, varianta 7, I.C.4",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_07_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "În procesul de eliminare, urina din uretere trece în:",
+  "options": [
+   "nefron",
+   "pelvisul renal",
+   "tubul colector",
+   "vezica urinară"
+  ],
+  "answer": 3,
+  "explanation": "Ureterele duc urina din rinichi în vezica urinară.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v07-c5",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V07",
+   "item": "C5",
+   "label": "BAC 2023, varianta 7, I.C.5",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_07_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "În timpul unei expirații normale:",
+  "options": [
+   "aerul pătrunde în plămâni",
+   "diafragma se contractă",
+   "presiunea aerului din plămâni crește",
+   "volumul cavității toracice se mărește"
+  ],
+  "answer": 2,
+  "explanation": "În expirație toracele se micșorează, iar presiunea aerului din plămâni crește peste cea atmosferică.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v07-d1",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V07",
+   "item": "D1",
+   "label": "BAC 2023, varianta 7, I.D.1",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_07_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Volumul rezidual este una dintre componentele capacității vitale.",
+  "answer": false,
+  "explanation": "Volumul curent este una dintre componentele capacității vitale.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v07-d2",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V07",
+   "item": "D2",
+   "label": "BAC 2023, varianta 7, I.D.2",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_07_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Industrializarea și defrişarea sunt exemple de activităţi umane care pot contribui la protejarea unui ecosistem natural.",
+  "answer": false,
+  "explanation": "Industrializarea și defrişarea sunt exemple de activităţi umane care pot contribui la deteriorarea unui ecosistem natural.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-v07-d3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "V07",
+   "item": "D3",
+   "label": "BAC 2023, varianta 7, I.D.3",
+   "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_07_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În urechea internă sunt localizate celulele receptoare auditive.",
+  "answer": true,
+  "explanation": "Celulele ciliate din organul Corti, receptorii auditivi, sunt în urechea internă.",
+  "review_status": "draft"
+ }
+]

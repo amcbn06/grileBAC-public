@@ -1,0 +1,13 @@
+data/raw/
+node_modules/
+.env*
+!.env.example
+*.db
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.taste-skill/
+.claude/skills/
+.env.railway
+*.db-*
+__pycache__/

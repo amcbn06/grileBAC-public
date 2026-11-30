@@ -1,0 +1,38 @@
+=== 2027 MOD | 2027/E_d_anat_fiz_gen_ec_um_2027_var_model.pdf
+@ C1 sistemul-osos
+Q: Un os al viscerocraniului este:
+O: temporal ;; occipital ;; parietal ;; zigomatic
+K: d
+E: Zigomaticul (pometele) e os al viscerocraniului (fața). Temporalul, occipitalul și parietalul sunt oase ale neurocraniului.
+@ C2 reproducerea
+Q: Gameții feminini sunt reprezentați de:
+O: foliculi ;; ovare ;; ovule ;; uter
+K: c
+E: Gameții feminini sunt ovulele. Ovarele sunt gonadele, iar foliculii sunt structuri din ovar.
+@ C3 glande-endocrine
+Q: Hipersecreția hormonilor tiroidieni este caracteristică afecțiunii numite:
+O: acromegalie ;; boala Basedow-Graves ;; gușa endemică ;; mixedem
+K: b
+E: Boala Basedow-Graves e hipertiroidismul. Mixedemul și gușa endemică țin de hipotiroidism.
+@ C4 digestia
+Q: În urma digestiei lipidelor emulsionate, sub acțiunea lipazei, rezultă:
+O: amidon și trigliceride ;; aminoacizi și acizi grași ;; acizi grași și glicerol ;; glucide și glicerol
+K: c
+E: Lipaza descompune trigliceridele emulsionate în acizi grași și glicerol.
+@ C5 circulatia
+Q: Venele pulmonare se deschid în:
+O: atriul stâng ;; atriul drept ;; ventricul stâng ;; ventricul drept
+K: a
+E: Venele pulmonare se deschid în atriul stâng.
+@ D1 ecologie-umana
+T: Biocenoza reprezintă totalitatea organismelor vii dintr-un ecosistem antropizat.
+K: A
+E: Biocenoza e totalitatea organismelor vii dintr-un ecosistem, inclusiv dintr-unul antropizat.
+@ D2 excretia
+T: Micțiunea este un act reflex prin care urina este evacuată din prostată.
+K: F
+E: Micțiunea este un act reflex prin care urina este evacuată din vezica urinară.
+@ D3 sistemul-nervos
+T: Căile de conducere ascendente ale măduvei spinării sunt căi ale motilității (motorii).
+K: F
+E: Căile de conducere descendente ale măduvei spinării sunt căi ale motilității (motorii).

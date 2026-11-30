@@ -1,0 +1,506 @@
+[
+ {
+  "id": "2015-mod-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "MOD",
+   "item": "C1",
+   "label": "BAC 2015, model, I.C.1",
+   "pdf": "2015/document-2014-11-3-18450556-0-subiect-anat-fiz-gen-2015.pdf"
+  },
+  "type": "single",
+  "statement": "Femurul aparţine scheletului:",
+  "options": [
+   "capului",
+   "membrului superior",
+   "membrului inferior",
+   "trunchiului"
+  ],
+  "answer": 2,
+  "explanation": "Femurul este osul coapsei, deci aparține scheletului membrului inferior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-mod-c2",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "MOD",
+   "item": "C2",
+   "label": "BAC 2015, model, I.C.2",
+   "pdf": "2015/document-2014-11-3-18450556-0-subiect-anat-fiz-gen-2015.pdf"
+  },
+  "type": "single",
+  "statement": "Bila:",
+  "options": [
+   "are rol în digestia proteinelor şi a glucidelor",
+   "conţine enzime digestive",
+   "este secretată de vezica biliară",
+   "participă la digestia intestinală a alimentelor"
+  ],
+  "answer": 3,
+  "explanation": "Bila nu conține enzime: emulsionează grăsimile și ajută astfel digestia intestinală. E secretată de ficat și doar depozitată în vezica biliară.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-mod-c3",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "MOD",
+   "item": "C3",
+   "label": "BAC 2015, model, I.C.3",
+   "pdf": "2015/document-2014-11-3-18450556-0-subiect-anat-fiz-gen-2015.pdf"
+  },
+  "type": "single",
+  "statement": "Sternocleidomastoidienii sunt muşchi ai:",
+  "options": [
+   "abdomenului",
+   "capului",
+   "gâtului",
+   "membrelor"
+  ],
+  "answer": 2,
+  "explanation": "Sternocleidomastoidienii sunt mușchi ai gâtului; contracția lor înclină și rotește capul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-mod-c4",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "MOD",
+   "item": "C4",
+   "label": "BAC 2015, model, I.C.4",
+   "pdf": "2015/document-2014-11-3-18450556-0-subiect-anat-fiz-gen-2015.pdf"
+  },
+  "type": "single",
+  "statement": "Fasciculele spino-bulbare conduc sensibilitatea:",
+  "options": [
+   "proprioceptivă inconştientă",
+   "tactilă grosieră",
+   "tactilă fină",
+   "termică şi dureroasă"
+  ],
+  "answer": 2,
+  "explanation": "Fasciculele spino-bulbare (Goll și Burdach) conduc sensibilitatea tactilă fină (epicritică) și proprioceptivă conștientă. Termica și durerea merg pe spinotalamicul lateral.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-mod-c5",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "MOD",
+   "item": "C5",
+   "label": "BAC 2015, model, I.C.5",
+   "pdf": "2015/document-2014-11-3-18450556-0-subiect-anat-fiz-gen-2015.pdf"
+  },
+  "type": "single",
+  "statement": "Prolactina este hormon secretat de:",
+  "options": [
+   "gonade",
+   "hipofiză",
+   "suprarenale",
+   "tiroidă"
+  ],
+  "answer": 1,
+  "explanation": "Prolactina e secretată de adenohipofiză și stimulează secreția lactată.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-mod-d1",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "MOD",
+   "item": "D1",
+   "label": "BAC 2015, model, I.D.1",
+   "pdf": "2015/document-2014-11-3-18450556-0-subiect-anat-fiz-gen-2015.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În procesul de eliminare, urina din vezica urinară trece în tubul colector.",
+  "answer": false,
+  "explanation": "În procesul de eliminare, urina din vezica urinară trece în uretră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-mod-d2",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "MOD",
+   "item": "D2",
+   "label": "BAC 2015, model, I.D.2",
+   "pdf": "2015/document-2014-11-3-18450556-0-subiect-anat-fiz-gen-2015.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Poluarea poate contribui la deteriorarea mediului.",
+  "answer": true,
+  "explanation": "Poluarea (chimică, fizică, biologică) e una dintre formele impactului antropic asupra ecosistemelor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-mod-d3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "MOD",
+   "item": "D3",
+   "label": "BAC 2015, model, I.D.3",
+   "pdf": "2015/document-2014-11-3-18450556-0-subiect-anat-fiz-gen-2015.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Segmentul intermediar al analizatorului auditiv reprezintă locul unde se formează senzaţia auditivă.",
+  "answer": false,
+  "explanation": "Segmentul central al analizatorului auditiv reprezintă locul unde se formează senzaţia auditivă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v05-c1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V05",
+   "item": "C1",
+   "label": "BAC 2015, varianta 5, I.C.1",
+   "pdf": "2015/subiect-anatomie_95674000.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorul analizatorului auditiv este localizat în:",
+  "options": [
+   "scoarţa cerebrală",
+   "urechea externă",
+   "urechea internă",
+   "urechea medie"
+  ],
+  "answer": 2,
+  "explanation": "Receptorii auditivi (celulele ciliate din organul Corti) se află în urechea internă, în melc.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v05-c2",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V05",
+   "item": "C2",
+   "label": "BAC 2015, varianta 5, I.C.2",
+   "pdf": "2015/subiect-anatomie_95674000.pdf"
+  },
+  "type": "single",
+  "statement": "Emfizemul pulmonar este afecţiune a sistemului:",
+  "options": [
+   "digestiv",
+   "excretor",
+   "muscular",
+   "respirator"
+  ],
+  "answer": 3,
+  "explanation": "Emfizemul pulmonar afectează plămânii: alveolele se dilată și își pierd elasticitatea.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v05-c3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V05",
+   "item": "C3",
+   "label": "BAC 2015, varianta 5, I.C.3",
+   "pdf": "2015/subiect-anatomie_95674000.pdf"
+  },
+  "type": "single",
+  "statement": "Urina se formează în:",
+  "options": [
+   "calicele renale",
+   "nefron",
+   "ureter",
+   "vezica urinară"
+  ],
+  "answer": 1,
+  "explanation": "Urina se formează în nefron, unitatea structurală și funcțională a rinichiului. Calicele, ureterul și vezica doar o colectează sau o transportă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v05-c4",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V05",
+   "item": "C4",
+   "label": "BAC 2015, varianta 5, I.C.4",
+   "pdf": "2015/subiect-anatomie_95674000.pdf"
+  },
+  "type": "single",
+  "statement": "Carpienele şi metacarpienele aparţin scheletului:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 2,
+  "explanation": "Carpienele (oasele încheieturii) și metacarpienele (oasele palmei) fac parte din scheletul mâinii, deci al membrului superior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v05-c5",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V05",
+   "item": "C5",
+   "label": "BAC 2015, varianta 5, I.C.5",
+   "pdf": "2015/subiect-anatomie_95674000.pdf"
+  },
+  "type": "single",
+  "statement": "Testiculele sunt:",
+  "options": [
+   "căi genitale",
+   "gameţi",
+   "glande anexe",
+   "gonade"
+  ],
+  "answer": 3,
+  "explanation": "Testiculele sunt gonadele masculine: produc spermatozoizi și testosteron.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v05-d1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V05",
+   "item": "D1",
+   "label": "BAC 2015, varianta 5, I.D.1",
+   "pdf": "2015/subiect-anatomie_95674000.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Celulele cu bastonaşe sunt receptorii vederii în culori.",
+  "answer": false,
+  "explanation": "Celulele cu conuri sunt receptorii vederii în culori.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v05-d2",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V05",
+   "item": "D2",
+   "label": "BAC 2015, varianta 5, I.D.2",
+   "pdf": "2015/subiect-anatomie_95674000.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În timpul unei inspiraţii normale, presiunea aerului din plămâni creşte.",
+  "answer": false,
+  "explanation": "În timpul unei inspiraţii normale, presiunea aerului din plămâni scade.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v05-d3",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V05",
+   "item": "D3",
+   "label": "BAC 2015, varianta 5, I.D.3",
+   "pdf": "2015/subiect-anatomie_95674000.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Vânatul excesiv are un impact negativ asupra ecosistemelor naturale.",
+  "answer": true,
+  "explanation": "Vânatul excesiv e supraexploatare a resurselor biologice și dezechilibrează ecosistemul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v09-c1",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V09",
+   "item": "C1",
+   "label": "BAC 2015, varianta 9, I.C.1",
+   "pdf": "2015/e-d-anat-fiz-gen-ec-um-2015-var-09-lro.pdf"
+  },
+  "type": "single",
+  "statement": "Capacitatea vitală reprezintă:",
+  "options": [
+   "capacitatea pulmonară (totală) + volumul curent + volumul rezidual",
+   "capacitatea pulmonară (totală) + volumul rezidual",
+   "volumul curent + volumul inspirator de rezervă + volumul expirator de rezervă",
+   "volumul inspirator de rezervă + volumul expirator de rezervă"
+  ],
+  "answer": 2,
+  "explanation": "Capacitatea vitală = volumul curent + volumul inspirator de rezervă + volumul expirator de rezervă. Volumul rezidual nu intră în ea.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v09-c2",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V09",
+   "item": "C2",
+   "label": "BAC 2015, varianta 9, I.C.2",
+   "pdf": "2015/e-d-anat-fiz-gen-ec-um-2015-var-09-lro.pdf"
+  },
+  "type": "single",
+  "statement": "Cauza diabetului zaharat este dereglarea activităţii:",
+  "options": [
+   "ovarului",
+   "pancreasului endocrin",
+   "tiroidei",
+   "testiculului"
+  ],
+  "answer": 1,
+  "explanation": "Diabetul zaharat apare prin hiposecreție de insulină, hormon al pancreasului endocrin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v09-c3",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V09",
+   "item": "C3",
+   "label": "BAC 2015, varianta 9, I.C.3",
+   "pdf": "2015/e-d-anat-fiz-gen-ec-um-2015-var-09-lro.pdf"
+  },
+  "type": "single",
+  "statement": "Oasele care aparţin scheletului membrului inferior sunt:",
+  "options": [
+   "carpienele şi metacarpienele",
+   "clavicula şi radiusul",
+   "omoplatul şi humerusul",
+   "tarsienele şi metatarsienele"
+  ],
+  "answer": 3,
+  "explanation": "Tarsienele și metatarsienele sunt oase ale piciorului, deci ale membrului inferior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v09-c4",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V09",
+   "item": "C4",
+   "label": "BAC 2015, varianta 9, I.C.4",
+   "pdf": "2015/e-d-anat-fiz-gen-ec-um-2015-var-09-lro.pdf"
+  },
+  "type": "single",
+  "statement": "Gonade sunt:",
+  "options": [
+   "ovarele",
+   "ovulele",
+   "spermatozoizii",
+   "suprarenalele"
+  ],
+  "answer": 0,
+  "explanation": "Ovarele sunt gonadele feminine. Ovulele și spermatozoizii sunt gameți, iar suprarenalele sunt glande endocrine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v09-c5",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V09",
+   "item": "C5",
+   "label": "BAC 2015, varianta 9, I.C.5",
+   "pdf": "2015/e-d-anat-fiz-gen-ec-um-2015-var-09-lro.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu bastonaşe:",
+  "options": [
+   "asigură vederea colorată",
+   "conţin pigmenţi",
+   "sunt localizate în coroidă",
+   "sunt stimulate de substanţe chimice"
+  ],
+  "answer": 1,
+  "explanation": "Celulele cu bastonașe conțin rodopsină, un pigment fotosensibil, și asigură vederea nocturnă (alb-negru). Vederea colorată ține de conuri.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v09-d2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V09",
+   "item": "D2",
+   "label": "BAC 2015, varianta 9, I.D.2",
+   "pdf": "2015/e-d-anat-fiz-gen-ec-um-2015-var-09-lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Cistita, anexita şi glomerulonefrita sunt afecţiuni ale sistemului excretor.",
+  "answer": false,
+  "explanation": "Cistita, nefrita şi glomerulonefrita sunt afecţiuni ale sistemului excretor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-v09-d3",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "V09",
+   "item": "D3",
+   "label": "BAC 2015, varianta 9, I.D.3",
+   "pdf": "2015/e-d-anat-fiz-gen-ec-um-2015-var-09-lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Biocenoza şi biotopul sunt componente ale unui ecosistem.",
+  "answer": true,
+  "explanation": "Ecosistemul = biotop (mediul fizic, factorii abiotici) + biocenoză (organismele vii).",
+  "review_status": "draft"
+ }
+]

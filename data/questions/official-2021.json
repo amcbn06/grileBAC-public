@@ -1,0 +1,662 @@
+[
+ {
+  "id": "2021-mod-c1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "MOD",
+   "item": "C1",
+   "label": "BAC 2021, model, I.C.1",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Muşchi al membrului superior este:",
+  "options": [
+   "oblicul",
+   "sternocleidomastoidianul",
+   "tricepsul",
+   "trapezul"
+  ],
+  "answer": 2,
+  "explanation": "Tricepsul brahial e pe fața posterioară a brațului (membrul superior); extinde antebrațul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-mod-c2",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "MOD",
+   "item": "C2",
+   "label": "BAC 2021, model, I.C.2",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Este hormon adenohipofizar:",
+  "options": [
+   "ADH-ul",
+   "insulina",
+   "tiroxina",
+   "STH-ul"
+  ],
+  "answer": 3,
+  "explanation": "STH-ul (hormonul de creștere) e secretat de adenohipofiză. ADH-ul e eliberat de neurohipofiză.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-mod-c3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "MOD",
+   "item": "C3",
+   "label": "BAC 2021, model, I.C.3",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Anexita este afecţiune a sistemului:",
+  "options": [
+   "digestiv",
+   "circulator",
+   "reproducător feminin",
+   "reproducător masculin"
+  ],
+  "answer": 2,
+  "explanation": "Anexita (inflamația ovarelor și trompelor) e o afecțiune a sistemului reproducător feminin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-mod-c4",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "MOD",
+   "item": "C4",
+   "label": "BAC 2021, model, I.C.4",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Segmentul periferic al analizatorului vizual:",
+  "options": [
+   "conține celule receptoare ciliate stimulate mecanic",
+   "este o structură specializată în recepționarea unor stimuli",
+   "conține căi senzitivo-senzoriale care conduc impulsul nervos",
+   "reprezintă locul unde se formează senzaţia vizuală"
+  ],
+  "answer": 1,
+  "explanation": "Segmentul periferic e format din receptori, structuri specializate care recepționează stimuli (aici lumina). Calea de conducere e segmentul intermediar, iar senzația se formează în segmentul central.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-mod-c5",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "MOD",
+   "item": "C5",
+   "label": "BAC 2021, model, I.C.5",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Volumul respirator din componența capacității pulmonare (totale) prin care aceasta se deosebește de capacitatea vitală se numește:",
+  "options": [
+   "curent",
+   "expirator de rezervă",
+   "inspirator de rezervă",
+   "rezidual"
+  ],
+  "answer": 3,
+  "explanation": "Volumul rezidual face diferența: capacitatea pulmonară totală = capacitatea vitală + volumul rezidual.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-mod-d1",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "MOD",
+   "item": "D1",
+   "label": "BAC 2021, model, I.D.1",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Fasciculele spino-bulbare conduc sensibilitatea termică.",
+  "answer": false,
+  "explanation": "Fasciculele spinotalamice laterale conduc sensibilitatea termică.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-mod-d2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "MOD",
+   "item": "D2",
+   "label": "BAC 2021, model, I.D.2",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Ureterul este calea urinară care preia urina din vezica urinară și o elimină la exterior.",
+  "answer": false,
+  "explanation": "Uretra este calea urinară care preia urina din vezica urinară și o elimină la exterior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-mod-d3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "MOD",
+   "item": "D3",
+   "label": "BAC 2021, model, I.D.3",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Receptorii analizatorului auditiv sunt localizați în urechea internă.",
+  "answer": true,
+  "explanation": "Receptorii auditivi sunt celulele ciliate din organul Corti, în urechea internă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sim-c1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SIM",
+   "item": "C1",
+   "label": "BAC 2021, simulare, I.C.1",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_Simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorii vestibulari ai omului sunt localizaţi în:",
+  "options": [
+   "urechea externă",
+   "urechea internă",
+   "urechea medie",
+   "zona corticală specifică"
+  ],
+  "answer": 1,
+  "explanation": "Receptorii vestibulari (din utriculă, saculă și canalele semicirculare) se află în urechea internă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sim-c2",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SIM",
+   "item": "C2",
+   "label": "BAC 2021, simulare, I.C.2",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_Simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Este mușchi scheletic al brațului:",
+  "options": [
+   "bicepsul",
+   "croitorul",
+   "femurul",
+   "trapezul"
+  ],
+  "answer": 0,
+  "explanation": "Bicepsul brahial e mușchi al brațului. Femurul e os, croitorul ține de coapsă, trapezul de spate.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sim-c3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SIM",
+   "item": "C3",
+   "label": "BAC 2021, simulare, I.C.3",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_Simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Adenomul de prostată este afecţiune a sistemului:",
+  "options": [
+   "digestiv",
+   "circulator",
+   "reproducător feminin",
+   "reproducător masculin"
+  ],
+  "answer": 3,
+  "explanation": "Adenomul de prostată e o tumoră benignă a prostatei (sistemul reproducător masculin).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sim-c4",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SIM",
+   "item": "C4",
+   "label": "BAC 2021, simulare, I.C.4",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_Simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu conuri:",
+  "options": [
+   "asigură vederea nocturnă",
+   "sunt lipsite de pigmenți",
+   "sunt fotoreceptori",
+   "sunt stimulate chimic"
+  ],
+  "answer": 2,
+  "explanation": "Conurile sunt fotoreceptori: conțin pigmenți, sunt stimulate de lumină și asigură vederea în culori, ziua.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sim-c5",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SIM",
+   "item": "C5",
+   "label": "BAC 2021, simulare, I.C.5",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_Simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "În timpul inspirației:",
+  "options": [
+   "aerul iese din plămâni la exterior",
+   "diafragma se contractă",
+   "presiunea aerului din plămâni crește",
+   "volumul plămânilor scade"
+  ],
+  "answer": 1,
+  "explanation": "În inspirație diafragma se contractă și coboară, iar plămânii își măresc volumul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sim-d1",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SIM",
+   "item": "D1",
+   "label": "BAC 2021, simulare, I.D.1",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_Simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Capacitatea vitală este alcătuită din volumele respiratorii: curent, inspirator de rezervă, expirator de rezervă.",
+  "answer": true,
+  "explanation": "CV = volumul curent + VIR + VER.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sim-d2",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SIM",
+   "item": "D2",
+   "label": "BAC 2021, simulare, I.D.2",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_Simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Segmentul periferic al analizatorului vizual conține căi senzitivo-senzoriale care conduc impulsul nervos.",
+  "answer": false,
+  "explanation": "Segmentul intermediar al analizatorului vizual conține căi senzitivo-senzoriale care conduc impulsul nervos.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sim-d3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SIM",
+   "item": "D3",
+   "label": "BAC 2021, simulare, I.D.3",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_Simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Ureterul preia urina din vezica urinară și o elimină la exterior.",
+  "answer": false,
+  "explanation": "Uretra preia urina din vezica urinară și o elimină la exterior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v01-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V01",
+   "item": "C1",
+   "label": "BAC 2021, varianta 1, I.C.1",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Luxaţiile sunt afecţiuni ale sistemului:",
+  "options": [
+   "circulator",
+   "muscular",
+   "osos",
+   "respirator"
+  ],
+  "answer": 2,
+  "explanation": "Luxațiile sunt afecțiuni ale articulațiilor, deci ale sistemului osos.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v01-c2",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V01",
+   "item": "C2",
+   "label": "BAC 2021, varianta 1, I.C.2",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Prin contracţia ventriculului stâng al inimii, sângele este pompat în:",
+  "options": [
+   "artera pulmonară",
+   "artera aortă",
+   "vena cavă",
+   "vena pulmonară"
+  ],
+  "answer": 1,
+  "explanation": "Ventriculul stâng pompează sângele în artera aortă (circulația mare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v01-c3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V01",
+   "item": "C3",
+   "label": "BAC 2021, varianta 1, I.C.3",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu bastonaşe:",
+  "options": [
+   "asigură vederea în culori",
+   "conţin pigmenţi",
+   "sunt localizate în coroidă",
+   "sunt stimulate de substanţe chimice"
+  ],
+  "answer": 1,
+  "explanation": "Bastonașele conțin rodopsină și asigură vederea nocturnă (alb-negru). Sunt în retină, nu în coroidă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v01-c4",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V01",
+   "item": "C4",
+   "label": "BAC 2021, varianta 1, I.C.4",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Carpienele şi falangele sunt oase ale scheletului:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 2,
+  "explanation": "Carpienele și falangele sunt oase ale mâinii (membrul superior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v01-c5",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V01",
+   "item": "C5",
+   "label": "BAC 2021, varianta 1, I.C.5",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Boli ale sistemelor reproducătoare feminin şi masculin sunt:",
+  "options": [
+   "anexita şi adenomul de prostată",
+   "cistita şi nefrita",
+   "enterocolita și mixedemul",
+   "glomerulonefrita și emfizemul"
+  ],
+  "answer": 0,
+  "explanation": "Anexita e o boală a sistemului reproducător feminin, iar adenomul de prostată una a celui masculin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v01-d2",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V01",
+   "item": "D2",
+   "label": "BAC 2021, varianta 1, I.D.2",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Volumul rezidual este componentă a capacităţii vitale.",
+  "answer": false,
+  "explanation": "Volumul curent este componentă a capacităţii vitale.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v01-d3",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V01",
+   "item": "D3",
+   "label": "BAC 2021, varianta 1, I.D.3",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Prin venele pulmonare circulă sânge oxigenat.",
+  "answer": true,
+  "explanation": "Venele pulmonare aduc sângele oxigenat de la plămâni în atriul stâng.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v04-c1",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V04",
+   "item": "C1",
+   "label": "BAC 2021, varianta 4, I.C.1",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Ovarele sunt:",
+  "options": [
+   "căi genitale",
+   "glande anexe",
+   "gameți",
+   "gonade"
+  ],
+  "answer": 3,
+  "explanation": "Ovarele sunt gonadele feminine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v04-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V04",
+   "item": "C2",
+   "label": "BAC 2021, varianta 4, I.C.2",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Femurul este os al scheletului:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 1,
+  "explanation": "Femurul e osul coapsei (membrul inferior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v04-c3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V04",
+   "item": "C3",
+   "label": "BAC 2021, varianta 4, I.C.3",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Cistita este afecţiune a sistemului:",
+  "options": [
+   "digestiv",
+   "excretor",
+   "endocrin",
+   "reproducător"
+  ],
+  "answer": 1,
+  "explanation": "Cistita e inflamația vezicii urinare (sistemul excretor).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v04-c4",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V04",
+   "item": "C4",
+   "label": "BAC 2021, varianta 4, I.C.4",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Fotoreceptorii:",
+  "options": [
+   "conțin pigmenți",
+   "sunt stimulați chimic",
+   "participă la formarea nervului optic",
+   "sunt segmentul central al analizatorului vizual"
+  ],
+  "answer": 0,
+  "explanation": "Fotoreceptorii (conurile și bastonașele) conțin pigmenți fotosensibili și sunt stimulați de lumină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v04-c5",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V04",
+   "item": "C5",
+   "label": "BAC 2021, varianta 4, I.C.5",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sucul gastric:",
+  "options": [
+   "are aceeași compoziție cu a bilei",
+   "conține enzime cu rol în digestie",
+   "este secretat de pancreas",
+   "participă la digestia intestinală"
+  ],
+  "answer": 1,
+  "explanation": "Sucul gastric conține enzime, de exemplu pepsina, care începe digestia proteinelor în stomac.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v04-d2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V04",
+   "item": "D2",
+   "label": "BAC 2021, varianta 4, I.D.2",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Entorsele şi luxaţiile sunt afecţiuni ale sistemului muscular.",
+  "answer": false,
+  "explanation": "Entorsele şi luxaţiile sunt afecţiuni ale sistemului osos.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-v04-d3",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "V04",
+   "item": "D3",
+   "label": "BAC 2021, varianta 4, I.D.3",
+   "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Sternocleidomastoidienii sunt muşchi ai capului.",
+  "answer": false,
+  "explanation": "Sternocleidomastoidienii sunt muşchi ai gâtului.",
+  "review_status": "draft"
+ }
+]

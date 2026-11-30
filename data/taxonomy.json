@@ -1,0 +1,38 @@
+{
+  "subject": "bio",
+  "source": "Programa BAC Biologie, OMECTS 4800/2010, valabilă pentru BAC 2027 (Anatomie și fiziologie umană, genetică și ecologie umană, clasele XI-XII)",
+  "chapters": [
+    { "id": "corpul-uman", "name": "Alcătuirea corpului uman", "class": 11,
+      "topics": ["topografia organelor", "planuri și raporturi anatomice"] },
+
+    { "id": "sistemul-nervos", "name": "Sistemul nervos", "class": 11, "group": "Funcțiile de relație",
+      "topics": ["clasificare topografică și funcțională", "actul reflex", "căi de conducere", "sistemul nervos vegetativ: simpatic și parasimpatic", "patologie: meningită, comă, hemoragii cerebrale"] },
+    { "id": "analizatori", "name": "Analizatorii", "class": 11, "group": "Funcțiile de relație",
+      "topics": ["segmentele unui analizator", "analizatorul vizual", "analizatorul auditiv", "analizatorul vestibular", "analizatorul cutanat", "patologie: herpes, cataractă, glaucom, conjunctivită, otită"] },
+    { "id": "glande-endocrine", "name": "Glandele endocrine", "class": 11, "group": "Funcțiile de relație",
+      "topics": ["hipofiză", "tiroidă", "pancreas endocrin", "suprarenale", "gonade", "disfuncții: nanism hipofizar, gigantism, acromegalie, diabet insipid, Basedow-Graves, mixedem, nanism tiroidian, gușă endemică, diabet zaharat"] },
+    { "id": "sistemul-osos", "name": "Sistemul osos", "class": 11, "group": "Funcțiile de relație",
+      "topics": ["scheletul: alcătuire, rol", "creșterea oaselor în lungime și grosime", "patologie: deformări, fracturi, entorse, luxații"] },
+    { "id": "sistemul-muscular", "name": "Sistemul muscular", "class": 11, "group": "Funcțiile de relație",
+      "topics": ["principalele grupe de mușchi scheletici", "tipuri de contracții", "patologie: oboseală musculară, întinderi, rupturi"] },
+
+    { "id": "digestia", "name": "Digestia și absorbția", "class": 11, "group": "Funcțiile de nutriție",
+      "topics": ["transformări fizico-chimice în tubul digestiv", "absorbția intestinală", "fiziologia intestinului gros", "patologie: carii, stomatită, enterocolite, ciroză, litiază biliară, pancreatită"] },
+    { "id": "circulatia", "name": "Circulația", "class": 11, "group": "Funcțiile de nutriție",
+      "topics": ["grupe sanguine", "imunitate", "activitatea cardiacă și parametri funcționali", "circulația mare și mică", "patologie: cardiopatie ischemică, hemoragii, leucemii, anemii"] },
+    { "id": "respiratia", "name": "Respirația", "class": 11, "group": "Funcțiile de nutriție",
+      "topics": ["ventilația pulmonară", "schimbul și transportul gazelor", "volume și capacități respiratorii", "patologie: gripă, fibroză pulmonară, emfizem"] },
+    { "id": "excretia", "name": "Excreția", "class": 11, "group": "Funcțiile de nutriție",
+      "topics": ["formarea și eliminarea urinei", "patologie: cistită, nefrită, glomerulonefrită"] },
+
+    { "id": "reproducerea", "name": "Funcția de reproducere", "class": 11,
+      "topics": ["sistemul reproducător: componente, fiziologie", "planificare familială, concepție, contracepție", "sarcina și nașterea", "patologie: anexită, adenom de prostată"] },
+
+    { "id": "genetica-moleculara", "name": "Genetică moleculară", "class": 12, "group": "Genetică",
+      "topics": ["acizii nucleici: compoziție chimică", "structura ADN", "tipuri de ARN", "funcția autocatalitică și heterocatalitică", "organizarea materialului genetic: virusuri, procariote, eucariote"] },
+    { "id": "genetica-umana", "name": "Genetică umană", "class": 12, "group": "Genetică",
+      "topics": ["genomul uman", "mutageneza și teratogeneza", "cancerul și agenții carcinogeni", "sfat genetic, diagnostic prenatal, fertilizare in vitro, clonare terapeutică, terapie genică"] },
+    { "id": "ecologie-umana", "name": "Ecologie umană", "class": 12,
+      "topics": ["ecosisteme antropizate", "biotop și biocenoză", "relații interspecifice", "impactul antropic: habitate, specii noi, supraexploatare, urbanizare, poluare"] }
+  ]
+}

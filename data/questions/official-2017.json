@@ -1,0 +1,752 @@
+[
+ {
+  "id": "2017-mod-c1",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "MOD",
+   "item": "C1",
+   "label": "BAC 2017, model, I.C.1",
+   "pdf": "2017/E_d_anat_fiz_um_gen_ec_um_2017_varianta_model.pdf"
+  },
+  "type": "single",
+  "statement": "Sângele neoxigenat de la celulele corpului ajunge în atriul drept al inimii prin:",
+  "options": [
+   "artera aortă",
+   "artera pulmonară",
+   "venele cave",
+   "venele pulmonare"
+  ],
+  "answer": 2,
+  "explanation": "Venele cave (superioară și inferioară) aduc sângele neoxigenat de la corp în atriul drept.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-mod-c2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "MOD",
+   "item": "C2",
+   "label": "BAC 2017, model, I.C.2",
+   "pdf": "2017/E_d_anat_fiz_um_gen_ec_um_2017_varianta_model.pdf"
+  },
+  "type": "single",
+  "statement": "Glomerulonefrita este afecţiune a sistemului:",
+  "options": [
+   "digestiv",
+   "excretor",
+   "nervos",
+   "reproducător"
+  ],
+  "answer": 1,
+  "explanation": "Glomerulonefrita e o inflamație a glomerulilor renali, deci o afecțiune a sistemului excretor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-mod-c3",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "MOD",
+   "item": "C3",
+   "label": "BAC 2017, model, I.C.3",
+   "pdf": "2017/E_d_anat_fiz_um_gen_ec_um_2017_varianta_model.pdf"
+  },
+  "type": "single",
+  "statement": "Omoplatul şi clavicula sunt oase ale scheletului:",
+  "options": [
+   "centurii pelviene",
+   "centurii scapulare",
+   "membrului inferior",
+   "toracelui"
+  ],
+  "answer": 1,
+  "explanation": "Omoplatul (scapula) și clavicula alcătuiesc centura scapulară, care leagă membrul superior de trunchi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-mod-c4",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "MOD",
+   "item": "C4",
+   "label": "BAC 2017, model, I.C.4",
+   "pdf": "2017/E_d_anat_fiz_um_gen_ec_um_2017_varianta_model.pdf"
+  },
+  "type": "single",
+  "statement": "Pancreasul şi stomacul se aseamănă prin următoarea caracteristică:",
+  "options": [
+   "continuă procesele digestive care au avut loc în intestin",
+   "participă la digestia gastrică a glucidelor",
+   "reprezintă segmentul final pentru digestia lipidelor",
+   "secretă sucuri digestive care conţin enzime"
+  ],
+  "answer": 3,
+  "explanation": "Stomacul secretă suc gastric (cu pepsină), iar pancreasul suc pancreatic (cu amilază, lipază, tripsină): amândouă conțin enzime.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-mod-c5",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "MOD",
+   "item": "C5",
+   "label": "BAC 2017, model, I.C.5",
+   "pdf": "2017/E_d_anat_fiz_um_gen_ec_um_2017_varianta_model.pdf"
+  },
+  "type": "single",
+  "statement": "Urina se formează la nivelul:",
+  "options": [
+   "nefronului",
+   "ureterului",
+   "pelvisului renal",
+   "vezicii urinare"
+  ],
+  "answer": 0,
+  "explanation": "Urina se formează la nivelul nefronului, prin filtrare glomerulară, reabsorbție și secreție tubulară.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-mod-d1",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "MOD",
+   "item": "D1",
+   "label": "BAC 2017, model, I.D.1",
+   "pdf": "2017/E_d_anat_fiz_um_gen_ec_um_2017_varianta_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Poluarea chimică poate fi una dintre cauzele deteriorării mediului înconjurător.",
+  "answer": true,
+  "explanation": "Poluarea chimică (pesticide, metale grele, gaze) deteriorează mediul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-mod-d2",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "MOD",
+   "item": "D2",
+   "label": "BAC 2017, model, I.D.2",
+   "pdf": "2017/E_d_anat_fiz_um_gen_ec_um_2017_varianta_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Tiroida are rol în metabolismul glucidelor prin secreţia de insulină.",
+  "answer": false,
+  "explanation": "Pancreasul endocrin are rol în metabolismul glucidelor prin secreţia de insulină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-mod-d3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "MOD",
+   "item": "D3",
+   "label": "BAC 2017, model, I.D.3",
+   "pdf": "2017/E_d_anat_fiz_um_gen_ec_um_2017_varianta_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Gonada feminină este reprezentată de ovul.",
+  "answer": false,
+  "explanation": "Gonada feminină este reprezentată de ovar.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sim-c2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SIM",
+   "item": "C2",
+   "label": "BAC 2017, simulare, I.C.2",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_simulare_lro1.pdf"
+  },
+  "type": "single",
+  "statement": "Cistita este afecţiune a sistemului:",
+  "options": [
+   "circulator",
+   "digestiv",
+   "excretor",
+   "reproducător"
+  ],
+  "answer": 2,
+  "explanation": "Cistita e inflamația vezicii urinare, deci o afecțiune a sistemului excretor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sim-c3",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SIM",
+   "item": "C3",
+   "label": "BAC 2017, simulare, I.C.3",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_simulare_lro1.pdf"
+  },
+  "type": "single",
+  "statement": "Ficatul:",
+  "options": [
+   "are rol în secreţia bilei",
+   "este componentă a tubului digestiv",
+   "participă la digestia gastrică a alimentelor",
+   "secretă un suc digestiv bogat în enzime"
+  ],
+  "answer": 0,
+  "explanation": "Ficatul secretă bila. E glandă anexă a tubului digestiv, nu o componentă a lui, iar bila nu conține enzime.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sim-c4",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SIM",
+   "item": "C4",
+   "label": "BAC 2017, simulare, I.C.4",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_simulare_lro1.pdf"
+  },
+  "type": "single",
+  "statement": "Glandă endocrină este:",
+  "options": [
+   "prostata",
+   "rinichiul",
+   "stomacul",
+   "tiroida"
+  ],
+  "answer": 3,
+  "explanation": "Tiroida e glandă endocrină: secretă hormoni direct în sânge. Prostata e glandă anexă a sistemului reproducător.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sim-c5",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SIM",
+   "item": "C5",
+   "label": "BAC 2017, simulare, I.C.5",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_simulare_lro1.pdf"
+  },
+  "type": "single",
+  "statement": "Din ventriculul stâng al inimii, sângele oxigenat trece în:",
+  "options": [
+   "artera aortă",
+   "artera pulmonară",
+   "vena cavă",
+   "vena pulmonară"
+  ],
+  "answer": 0,
+  "explanation": "Din ventriculul stâng sângele oxigenat pleacă prin artera aortă spre tot corpul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sim-d1",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SIM",
+   "item": "D1",
+   "label": "BAC 2017, simulare, I.D.1",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_simulare_lro1.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Spre deosebire de expiraţie, în timpul unei inspiraţii normale diafragma se relaxează.",
+  "answer": false,
+  "explanation": "Spre deosebire de expiraţie, în timpul unei inspiraţii normale diafragma se contractă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v03-c2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V03",
+   "item": "C2",
+   "label": "BAC 2017, varianta 3, I.C.2",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_03_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Ovarele sunt:",
+  "options": [
+   "căi genitale",
+   "gonade feminine",
+   "glande anexe",
+   "lipsite de vascularizaţie"
+  ],
+  "answer": 1,
+  "explanation": "Ovarele sunt gonadele feminine, bine vascularizate, situate în pelvis.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v03-c3",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V03",
+   "item": "C3",
+   "label": "BAC 2017, varianta 3, I.C.3",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_03_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Artera aortă:",
+  "options": [
+   "aparţine circulaţiei mici a sângelui",
+   "comunică cu ventriculul stâng al inimii",
+   "transportă sânge de la corp spre inimă",
+   "transportă sânge cu CO2"
+  ],
+  "answer": 1,
+  "explanation": "Artera aortă pornește din ventriculul stâng și duce sânge oxigenat spre corp (circulația mare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v03-c4",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V03",
+   "item": "C4",
+   "label": "BAC 2017, varianta 3, I.C.4",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_03_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu conuri sunt:",
+  "options": [
+   "lipsite de pigmenţi",
+   "localizate în retină",
+   "receptori ai vederii nocturne",
+   "stimulate de substanţe chimice"
+  ],
+  "answer": 1,
+  "explanation": "Conurile se află în retină, conțin pigmenți fotosensibili și asigură vederea colorată (diurnă).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v03-c5",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V03",
+   "item": "C5",
+   "label": "BAC 2017, varianta 3, I.C.5",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_03_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Bicepsul aparţine grupei muşchilor:",
+  "options": [
+   "capului",
+   "gâtului",
+   "trunchiului",
+   "membrului superior"
+  ],
+  "answer": 3,
+  "explanation": "Bicepsul brahial e mușchi al brațului, deci al membrului superior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v03-d3",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V03",
+   "item": "D3",
+   "label": "BAC 2017, varianta 3, I.D.3",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_03_lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Capacitatea vitală reprezintă suma a trei volume respiratorii: volumul curent, volumul inspirator de rezervă şi volumul expirator de rezervă.",
+  "answer": true,
+  "explanation": "CV = VC + VIR + VER. Volumul rezidual intră doar în capacitatea pulmonară totală.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v04-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V04",
+   "item": "C1",
+   "label": "BAC 2017, varianta 4, I.C.1",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_04_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Tibia şi tarsienele sunt oase ale scheletului:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 1,
+  "explanation": "Tibia (oasele gambei) și tarsienele (piciorul) aparțin scheletului membrului inferior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v04-c2",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V04",
+   "item": "C2",
+   "label": "BAC 2017, varianta 4, I.C.2",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_04_lro.pdf"
+  },
+  "type": "single",
+  "statement": "O disfuncţie a pancreasului endocrin poate determina apariţia:",
+  "options": [
+   "acromegaliei",
+   "diabetului insipid",
+   "diabetului zaharat",
+   "mixedemului"
+  ],
+  "answer": 2,
+  "explanation": "Lipsa insulinei, secretată de pancreasul endocrin, produce diabetul zaharat. Diabetul insipid vine din lipsa ADH-ului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v04-c3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V04",
+   "item": "C3",
+   "label": "BAC 2017, varianta 4, I.C.3",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_04_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Spermatozoizii sunt:",
+  "options": [
+   "organe pereche",
+   "gonade feminine",
+   "produşi de testicule",
+   "rezultat al unei funcţii endocrine"
+  ],
+  "answer": 2,
+  "explanation": "Spermatozoizii sunt gameții masculini, produși de testicule (funcție exocrină).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v04-c4",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V04",
+   "item": "C4",
+   "label": "BAC 2017, varianta 4, I.C.4",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_04_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Cale urinară este:",
+  "options": [
+   "nefronul",
+   "rinichiul",
+   "uretra",
+   "uterul"
+  ],
+  "answer": 2,
+  "explanation": "Căile urinare sunt ureterele, vezica urinară și uretra. Nefronul și rinichiul formează urina.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v04-c5",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V04",
+   "item": "C5",
+   "label": "BAC 2017, varianta 4, I.C.5",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_04_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorii analizatorului auditiv:",
+  "options": [
+   "conţin mai multe tipuri de pigmenţi",
+   "reprezintă sediul formării senzaţiei auditive",
+   "sunt celule fotoreceptoare",
+   "sunt localizaţi în urechea internă"
+  ],
+  "answer": 3,
+  "explanation": "Receptorii auditivi sunt celulele ciliate din organul Corti, în urechea internă. Senzația auditivă se formează în scoarța cerebrală.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v04-d1",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V04",
+   "item": "D1",
+   "label": "BAC 2017, varianta 4, I.D.1",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_04_lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Anexita şi nefrita sunt afecţiuni ale sistemului reproducător.",
+  "answer": false,
+  "explanation": "Anexita şi adenomul de prostată sunt afecţiuni ale sistemului reproducător.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v04-d2",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V04",
+   "item": "D2",
+   "label": "BAC 2017, varianta 4, I.D.2",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_04_lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Celulele cu conuri reprezintă segmentul central al analizatorului vizual.",
+  "answer": false,
+  "explanation": "Celulele cu conuri reprezintă receptori, adică o parte a segmentului periferic al analizatorului vizual.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v04-d3",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V04",
+   "item": "D3",
+   "label": "BAC 2017, varianta 4, I.D.3",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_04_lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Din punct de vedere funcţional, sistemul nervos vegetativ se clasifică în simpatic şi parasimpatic.",
+  "answer": true,
+  "explanation": "Funcțional, sistemul nervos vegetativ are două componente cu efecte în general opuse, simpaticul și parasimpaticul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v07-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V07",
+   "item": "C1",
+   "label": "BAC 2017, varianta 7, I.C.1",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_07_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Tibia aparţine scheletului:",
+  "options": [
+   "capului",
+   "trunchiului",
+   "membrului inferior",
+   "membrului superior"
+  ],
+  "answer": 2,
+  "explanation": "Tibia e osul principal al gambei, deci al membrului inferior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v07-c2",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V07",
+   "item": "C2",
+   "label": "BAC 2017, varianta 7, I.C.2",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_07_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Afecţiune a analizatorului vizual este:",
+  "options": [
+   "glaucomul",
+   "mixedemul",
+   "otita",
+   "stomatita"
+  ],
+  "answer": 0,
+  "explanation": "Glaucomul (creșterea presiunii intraoculare) afectează analizatorul vizual. Otita afectează urechea.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v07-c3",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V07",
+   "item": "C3",
+   "label": "BAC 2017, varianta 7, I.C.3",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_07_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Pectoralii sunt muşchi ai:",
+  "options": [
+   "capului",
+   "trunchiului",
+   "membrului inferior",
+   "membrului superior"
+  ],
+  "answer": 1,
+  "explanation": "Pectoralii sunt mușchi ai toracelui, deci ai trunchiului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v07-c4",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V07",
+   "item": "C4",
+   "label": "BAC 2017, varianta 7, I.C.4",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_07_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Ficatul se deosebeşte de stomac prin următoarea caracteristică:",
+  "options": [
+   "este situat în cavitatea abdominală",
+   "participă la digestia gastrică a alimentelor",
+   "realizează emulsionarea proteinelor",
+   "secretă un suc digestiv lipsit de enzime"
+  ],
+  "answer": 3,
+  "explanation": "Ficatul secretă bila, un suc digestiv fără enzime; stomacul secretă suc gastric cu enzime.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v07-c5",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V07",
+   "item": "C5",
+   "label": "BAC 2017, varianta 7, I.C.5",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_07_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Venele pulmonare se deosebesc de venele cave prin următoarea caracteristică:",
+  "options": [
+   "fac parte din circulaţia mare a sângelui",
+   "se deschid în ventriculul drept al inimii",
+   "transportă sângele de la inimă spre corp",
+   "transportă sânge încărcat cu oxigen"
+  ],
+  "answer": 3,
+  "explanation": "Venele pulmonare duc sânge oxigenat de la plămâni în atriul stâng (circulația mică); venele cave aduc sânge neoxigenat.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v07-d1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V07",
+   "item": "D1",
+   "label": "BAC 2017, varianta 7, I.D.1",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_07_lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Carpienele şi metacarpienele sunt oase ale scheletului membrului inferior.",
+  "answer": false,
+  "explanation": "Carpienele şi metacarpienele sunt oase ale scheletului membrului superior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v07-d2",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V07",
+   "item": "D2",
+   "label": "BAC 2017, varianta 7, I.D.2",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_07_lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Urechea internă reprezintă sediul formării senzaţiei auditive.",
+  "answer": false,
+  "explanation": "Scoarţa cerebrală (lobul temporal) reprezintă sediul formării senzaţiei auditive.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-v07-d3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "V07",
+   "item": "D3",
+   "label": "BAC 2017, varianta 7, I.D.3",
+   "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_07_lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Celulele cu bastonaşe conţin pigmenţi fotosensibili.",
+  "answer": true,
+  "explanation": "Bastonașele conțin rodopsină, un pigment care se descompune la lumină.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,155 @@
+=== 2020 MOD | 2020/E_d_anat_fiz_gen_ec_um_2020_var_model_LRO.pdf
+@ C1 sistemul-osos
+Q: Tibia este os al scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: b
+E: Tibia e osul principal al gambei (membrul inferior).
+@ C2 sistemul-muscular
+Q: Sternocleidomastoidienii sunt muşchi ai:
+O: abdomenului ;; gâtului ;; membrului inferior ;; membrului superior
+K: b
+E: Sternocleidomastoidienii sunt mușchi ai gâtului.
+@ C3 sistemul-nervos
+Q: Sensibilitatea tactilă fină este condusă prin fasciculul:
+O: spinocerebelos direct ;; spinocerebelos încrucişat ;; spinobulbar ;; spinotalamic anterior
+K: c
+E: Fasciculul spino-bulbar (Goll și Burdach) conduce sensibilitatea tactilă fină și proprioceptivă conștientă.
+@ C4 analizatori
+Q: Celulele cu conuri:
+O: conţin pigmenţi fotosensibili ;; participă la formarea nervului optic ;; reprezintă locul formării senzaţiei vizuale ;; sunt stimulate de substanţe chimice
+K: a
+E: Conurile conțin pigmenți fotosensibili (iodopsine) și asigură vederea colorată. Senzația vizuală se formează în scoarță.
+@ C5 respiratia
+Q: Capacitatea pulmonară (totală) se deosebeşte de capacitatea vitală prin prezenţa în componenţa sa a volumului:
+O: curent ;; expirator de rezervă ;; inspirator de rezervă ;; rezidual
+K: d
+E: Capacitatea pulmonară totală = capacitatea vitală + volumul rezidual.
+@ D1 ecologie-umana
+T: Într-un ecosistem antropizat, biocenoza este reprezentată de totalitatea factorilor abiotici.
+K: F
+E: Într-un ecosistem antropizat, biotopul este reprezentat de totalitatea factorilor abiotici.
+@ D2 sistemul-nervos
+T: Din punct de vedere topografic, sistemul nervos se clasifică în central şi periferic.
+K: A
+E: Topografic, sistemul nervos e central (encefal, măduvă) sau periferic (nervi, ganglioni).
+@ D3 analizatori
+T: Segmentul central al analizatorului auditiv conţine receptorii auditivi.
+K: F
+E: Segmentul periferic al analizatorului auditiv conţine receptorii auditivi.
+
+=== 2020 V02 | 2020/E_d_anat_fiz_gen_ec_um_2020_var_02_LRO.pdf
+@ C1 analizatori
+Q: Celulele cu bastonaşe sunt:
+O: receptori ai vederii ;; lipsite de pigmenţi ;; localizate în coroidă ;; sediul senzaţiilor vizuale
+K: a
+E: Bastonașele sunt fotoreceptori din retină, specializați pentru vederea nocturnă; conțin rodopsină.
+@ C2 reproducerea
+Q: Componentă a sistemului reproducător feminin este:
+O: prostata ;; testiculul ;; uretra ;; vaginul
+K: d
+E: Vaginul e componentă a sistemului reproducător feminin. Prostata și testiculul sunt masculine.
+@ C3 circulatia
+Q: Venele pulmonare:
+O: aparţin circulaţiei mari a sângelui ;; preiau sângele oxigenat din ventriculul stâng al inimii ;; se deschid în atriul drept al inimii ;; transportă sânge cu O2 de la plămâni la inimă
+K: d
+E: Venele pulmonare aduc sânge oxigenat de la plămâni în atriul stâng (circulația mică).
+@ C4 excretia
+Q: Nefrita este afecţiune a sistemului:
+O: excretor ;; muscular ;; osos ;; reproducător
+K: a
+E: Nefrita e inflamația rinichiului, deci o afecțiune excretoare.
+@ C5 respiratia
+Q: Spre deosebire de inspiraţie, în timpul unei expiraţii normale:
+O: diafragma se relaxează ;; plămânii îşi măresc volumul ;; presiunea aerului din plămâni scade ;; volumul cavităţii toracice se măreşte
+K: a
+E: În expirația normală diafragma se relaxează, volumul toracelui scade și presiunea din plămâni crește.
+@ D1 excretia
+T: În procesul de eliminare la exterior, urina trece din uretră în vezica urinară.
+K: F
+E: În procesul de eliminare la exterior, urina trece din vezica urinară în uretră.
+@ D2 sistemul-osos
+T: Coxalele sunt oase ale membrelor superioare.
+K: F
+E: Coxalele sunt oase ale centurii pelviene.
+@ D3 respiratia
+T: Capacitatea vitală reprezintă suma a trei volume respiratorii: volumul inspirator de rezervă, volumul expirator de rezervă şi volumul curent.
+K: A
+E: Ordinea termenilor nu contează, CV = VIR + VER + VC.
+
+=== 2020 V05 | 2020/E_d_anat_fiz_gen_ec_um_2020_var_05_LRO.pdf
+@ C1 sistemul-muscular
+Q: Bicepsul face parte din grupa muşchilor scheletici ai:
+O: capului ;; gâtului ;; trunchiului ;; membrului superior
+K: d
+E: Bicepsul brahial e mușchi al membrului superior.
+@ C2 excretia
+Q: Cistita este afecţiune a sistemului:
+O: circulator ;; excretor ;; reproducător ;; respirator
+K: b
+E: Cistita e inflamația vezicii urinare (sistemul excretor).
+@ C3 digestia
+Q: Pancreasul:
+O: este localizat în cavitatea toracică ;; participă la digestia intestinală a alimentelor ;; prin hiposecreţie, produce diabetul insipid ;; secretă un suc digestiv lipsit de enzime
+K: b
+E: Pancreasul exocrin secretă suc pancreatic, care acționează în duoden (digestie intestinală). E situat în abdomen; hiposecreția lui endocrină dă diabet zaharat, nu insipid.
+@ C4 analizatori
+Q: Celulele cu conuri:
+O: participă la formarea nervului optic ;; sunt receptori ai vederii în culori ;; sunt stimulate chimic ;; sunt lipsite de pigmenţi
+K: b
+E: Conurile sunt receptorii vederii în culori; conțin pigmenți și sunt stimulate de lumină.
+@ C5 reproducerea
+Q: Ovarul este componentă a sistemului:
+O: circulator ;; excretor ;; reproducător feminin ;; reproducător masculin
+K: c
+E: Ovarul e gonada feminină, din sistemul reproducător feminin.
+@ D1 sistemul-osos
+T: Tibia şi omoplatul sunt oase ale scheletului centurii scapulare.
+K: F
+E: Clavicula şi omoplatul sunt oase ale scheletului centurii scapulare.
+@ D2 excretia
+T: Nefronul este una dintre căile urinare, la nivelul acestuia formându-se urina.
+K: F
+E: Nefronul este unitatea structurală şi funcţională a rinichiului, la nivelul acestuia formându-se urina.
+@ D3 respiratia
+T: În timpul unei inspiraţii normale, presiunea aerului din plămâni scade.
+K: A
+E: Toracele se mărește, presiunea din plămâni scade sub cea atmosferică și aerul intră.
+
+=== 2020 V06 | 2020/E_d_anat_fiz_gen_ec_um_2020_var_06_LRO.pdf
+@ C1 glande-endocrine
+Q: Cauza bolii Basedow-Graves este dereglarea activităţii:
+O: ovarului ;; pancreasului endocrin ;; tiroidei ;; testiculului
+K: c
+E: Boala Basedow-Graves e hipertiroidismul (hipersecreție de hormoni tiroidieni).
+@ C2 excretia
+Q: Nefrita, cistita şi glomerulonefrita sunt afecţiuni ale sistemului:
+O: circulator ;; digestiv ;; excretor ;; osos
+K: c
+E: Nefrita, cistita și glomerulonefrita afectează rinichii sau vezica, deci sistemul excretor.
+@ C3 sistemul-osos
+Q: Tarsienele şi metatarsienele aparţin scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: b
+E: Tarsienele și metatarsienele sunt oasele piciorului (membrul inferior).
+@ C4 respiratia
+Q: Alveola pulmonară are rol în realizarea funcției de:
+O: circulaţie ;; digestie ;; relație ;; respiraţie
+K: d
+E: În alveolele pulmonare are loc schimbul de gaze, deci ele servesc respirației.
+@ C5 respiratia
+Q: În timpul unei inspiraţii normale:
+O: aerul din plămâni este eliminat la exterior ;; diafragma se contractă ;; presiunea aerului din plămâni creşte ;; volumul cavităţii toracice se micşorează
+K: b
+E: În inspirație diafragma se contractă, cavitatea toracică se mărește, presiunea din plămâni scade și aerul intră.
+@ D1 glande-endocrine
+T: Insulina este unul dintre hormonii secretaţi de hipofiză.
+K: F
+E: Insulina este unul dintre hormonii secretaţi de pancreasul endocrin.
+@ D2 respiratia
+T: Capacitatea pulmonară (totală) reprezintă suma a trei volume respiratorii: volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă.
+K: F
+E: Capacitatea vitală reprezintă suma a trei volume respiratorii: volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă.
+@ D3 corpul-uman
+T: Sistemul osos şi sistemul muscular participă la realizarea funcţiilor de relație.
+K: A
+E: Oasele și mușchii alcătuiesc aparatul locomotor, care ține de funcțiile de relație.

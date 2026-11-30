@@ -1,0 +1,155 @@
+=== 2021 MOD | 2021/E_d_anat_fiz_gen_ec_um_2021_var_model.pdf
+@ C1 sistemul-muscular
+Q: Muşchi al membrului superior este:
+O: oblicul ;; sternocleidomastoidianul ;; tricepsul ;; trapezul
+K: c
+E: Tricepsul brahial e pe fața posterioară a brațului (membrul superior); extinde antebrațul.
+@ C2 glande-endocrine
+Q: Este hormon adenohipofizar:
+O: ADH-ul ;; insulina ;; tiroxina ;; STH-ul
+K: d
+E: STH-ul (hormonul de creștere) e secretat de adenohipofiză. ADH-ul e eliberat de neurohipofiză.
+@ C3 reproducerea
+Q: Anexita este afecţiune a sistemului:
+O: digestiv ;; circulator ;; reproducător feminin ;; reproducător masculin
+K: c
+E: Anexita (inflamația ovarelor și trompelor) e o afecțiune a sistemului reproducător feminin.
+@ C4 analizatori
+Q: Segmentul periferic al analizatorului vizual:
+O: conține celule receptoare ciliate stimulate mecanic ;; este o structură specializată în recepționarea unor stimuli ;; conține căi senzitivo-senzoriale care conduc impulsul nervos ;; reprezintă locul unde se formează senzaţia vizuală
+K: b
+E: Segmentul periferic e format din receptori, structuri specializate care recepționează stimuli (aici lumina). Calea de conducere e segmentul intermediar, iar senzația se formează în segmentul central.
+@ C5 respiratia
+Q: Volumul respirator din componența capacității pulmonare (totale) prin care aceasta se deosebește de capacitatea vitală se numește:
+O: curent ;; expirator de rezervă ;; inspirator de rezervă ;; rezidual
+K: d
+E: Volumul rezidual face diferența: capacitatea pulmonară totală = capacitatea vitală + volumul rezidual.
+@ D1 sistemul-nervos
+T: Fasciculele spino-bulbare conduc sensibilitatea termică.
+K: F
+E: Fasciculele spinotalamice laterale conduc sensibilitatea termică.
+@ D2 excretia
+T: Ureterul este calea urinară care preia urina din vezica urinară și o elimină la exterior.
+K: F
+E: Uretra este calea urinară care preia urina din vezica urinară și o elimină la exterior.
+@ D3 analizatori
+T: Receptorii analizatorului auditiv sunt localizați în urechea internă.
+K: A
+E: Receptorii auditivi sunt celulele ciliate din organul Corti, în urechea internă.
+
+=== 2021 SIM | 2021/E_d_anat_fiz_gen_ec_um_2021_var_Simulare_LRO.pdf
+@ C1 analizatori
+Q: Receptorii vestibulari ai omului sunt localizaţi în:
+O: urechea externă ;; urechea internă ;; urechea medie ;; zona corticală specifică
+K: b
+E: Receptorii vestibulari (din utriculă, saculă și canalele semicirculare) se află în urechea internă.
+@ C2 sistemul-muscular
+Q: Este mușchi scheletic al brațului:
+O: bicepsul ;; croitorul ;; femurul ;; trapezul
+K: a
+E: Bicepsul brahial e mușchi al brațului. Femurul e os, croitorul ține de coapsă, trapezul de spate.
+@ C3 reproducerea
+Q: Adenomul de prostată este afecţiune a sistemului:
+O: digestiv ;; circulator ;; reproducător feminin ;; reproducător masculin
+K: d
+E: Adenomul de prostată e o tumoră benignă a prostatei (sistemul reproducător masculin).
+@ C4 analizatori
+Q: Celulele cu conuri:
+O: asigură vederea nocturnă ;; sunt lipsite de pigmenți ;; sunt fotoreceptori ;; sunt stimulate chimic
+K: c
+E: Conurile sunt fotoreceptori: conțin pigmenți, sunt stimulate de lumină și asigură vederea în culori, ziua.
+@ C5 respiratia
+Q: În timpul inspirației:
+O: aerul iese din plămâni la exterior ;; diafragma se contractă ;; presiunea aerului din plămâni crește ;; volumul plămânilor scade
+K: b
+E: În inspirație diafragma se contractă și coboară, iar plămânii își măresc volumul.
+@ D1 respiratia
+T: Capacitatea vitală este alcătuită din volumele respiratorii: curent, inspirator de rezervă, expirator de rezervă.
+K: A
+E: CV = volumul curent + VIR + VER.
+@ D2 analizatori
+T: Segmentul periferic al analizatorului vizual conține căi senzitivo-senzoriale care conduc impulsul nervos.
+K: F
+E: Segmentul intermediar al analizatorului vizual conține căi senzitivo-senzoriale care conduc impulsul nervos.
+@ D3 excretia
+T: Ureterul preia urina din vezica urinară și o elimină la exterior.
+K: F
+E: Uretra preia urina din vezica urinară și o elimină la exterior.
+
+=== 2021 V01 | 2021/E_d_anat_fiz_gen_ec_um_2021_var_01_LRO.pdf
+@ C1 sistemul-osos
+Q: Luxaţiile sunt afecţiuni ale sistemului:
+O: circulator ;; muscular ;; osos ;; respirator
+K: c
+E: Luxațiile sunt afecțiuni ale articulațiilor, deci ale sistemului osos.
+@ C2 circulatia
+Q: Prin contracţia ventriculului stâng al inimii, sângele este pompat în:
+O: artera pulmonară ;; artera aortă ;; vena cavă ;; vena pulmonară
+K: b
+E: Ventriculul stâng pompează sângele în artera aortă (circulația mare).
+@ C3 analizatori
+Q: Celulele cu bastonaşe:
+O: asigură vederea în culori ;; conţin pigmenţi ;; sunt localizate în coroidă ;; sunt stimulate de substanţe chimice
+K: b
+E: Bastonașele conțin rodopsină și asigură vederea nocturnă (alb-negru). Sunt în retină, nu în coroidă.
+@ C4 sistemul-osos
+Q: Carpienele şi falangele sunt oase ale scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: c
+E: Carpienele și falangele sunt oase ale mâinii (membrul superior).
+@ C5 reproducerea
+Q: Boli ale sistemelor reproducătoare feminin şi masculin sunt:
+O: anexita şi adenomul de prostată ;; cistita şi nefrita ;; enterocolita și mixedemul ;; glomerulonefrita și emfizemul
+K: a
+E: Anexita e o boală a sistemului reproducător feminin, iar adenomul de prostată una a celui masculin.
+@ D1 analizatori
+T: Segmentul central al analizatorului auditiv conţine receptorii auditivi.
+K: F
+E: Segmentul periferic al analizatorului auditiv conţine receptorii auditivi.
+@ D2 respiratia
+T: Volumul rezidual este componentă a capacităţii vitale.
+K: F
+E: Volumul curent este componentă a capacităţii vitale.
+@ D3 circulatia
+T: Prin venele pulmonare circulă sânge oxigenat.
+K: A
+E: Venele pulmonare aduc sângele oxigenat de la plămâni în atriul stâng.
+
+=== 2021 V04 | 2021/E_d_anat_fiz_gen_ec_um_2021_var_04_LRO.pdf
+@ C1 reproducerea
+Q: Ovarele sunt:
+O: căi genitale ;; glande anexe ;; gameți ;; gonade
+K: d
+E: Ovarele sunt gonadele feminine.
+@ C2 sistemul-osos
+Q: Femurul este os al scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: b
+E: Femurul e osul coapsei (membrul inferior).
+@ C3 excretia
+Q: Cistita este afecţiune a sistemului:
+O: digestiv ;; excretor ;; endocrin ;; reproducător
+K: b
+E: Cistita e inflamația vezicii urinare (sistemul excretor).
+@ C4 analizatori
+Q: Fotoreceptorii:
+O: conțin pigmenți ;; sunt stimulați chimic ;; participă la formarea nervului optic ;; sunt segmentul central al analizatorului vizual
+K: a
+E: Fotoreceptorii (conurile și bastonașele) conțin pigmenți fotosensibili și sunt stimulați de lumină.
+@ C5 digestia
+Q: Sucul gastric:
+O: are aceeași compoziție cu a bilei ;; conține enzime cu rol în digestie ;; este secretat de pancreas ;; participă la digestia intestinală
+K: b
+E: Sucul gastric conține enzime, de exemplu pepsina, care începe digestia proteinelor în stomac.
+@ D1 excretia
+T: Nefronul este componenta rinichiului la nivelul căreia se formează urina.
+K: A
+E: Urina se formează în nefron.
+@ D2 sistemul-osos
+T: Entorsele şi luxaţiile sunt afecţiuni ale sistemului muscular.
+K: F
+E: Entorsele şi luxaţiile sunt afecţiuni ale sistemului osos.
+@ D3 sistemul-muscular
+T: Sternocleidomastoidienii sunt muşchi ai capului.
+K: F
+E: Sternocleidomastoidienii sunt muşchi ai gâtului.

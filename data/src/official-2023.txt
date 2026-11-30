@@ -1,0 +1,194 @@
+=== 2023 MOD | 2023/E_d_anat_fiz_gen_ec_um_2023_var_model.pdf
+@ C1 sistemul-muscular
+Q: Sternocleidomastoidienii sunt mușchi ai:
+O: abdomenului ;; capului ;; gâtului ;; membrelor
+K: c
+E: Sternocleidomastoidienii sunt mușchi ai gâtului.
+@ C2 reproducerea
+Q: Adenomul de prostată şi anexita sunt afecţiuni ale sistemului:
+O: circulator ;; muscular ;; nervos ;; reproducător
+K: d
+E: Adenomul de prostată (masculin) și anexita (feminin) sunt afecțiuni ale sistemului reproducător.
+@ C3 analizatori
+Q: Celulele cu bastonașe:
+O: asigură vederea colorată ;; sunt lipsite de pigmenți ;; sunt fotoreceptori ;; sunt stimulate chimic
+K: c
+E: Bastonașele sunt fotoreceptori: conțin rodopsină și sunt stimulate de lumină.
+@ C4 respiratia
+Q: În timpul inspirației:
+O: aerul din plămâni iese la exterior ;; diafragma se relaxează ;; presiunea aerului din plămâni scade ;; volumul cavității toracice se micșorează
+K: c
+E: În inspirație toracele se mărește, deci presiunea aerului din plămâni scade sub cea atmosferică și aerul intră.
+@ C5 digestia
+Q: Pancreasul:
+O: are rol în emulsionarea acizilor grași ;; participă la digestia glucidelor în stomac ;; reprezintă segmentul final al digestiei alimentelor ;; secretă un suc digestiv care conţine enzime
+K: d
+E: Pancreasul exocrin secretă suc pancreatic bogat în enzime. Emulsionarea grăsimilor e rolul bilei.
+@ D1 sistemul-nervos
+T: Fasciculele spino-bulbare conduc sensibilitatea tactilă grosieră.
+K: F
+E: Fasciculele spino-bulbare conduc sensibilitatea tactilă fină.
+@ D2 ecologie-umana
+T: Poluarea biologică, fizică și chimică poate avea un impact negativ asupra mediului.
+K: A
+E: Toate cele trei tipuri de poluare afectează mediul.
+@ D3 analizatori
+T: Urechea internă reprezintă segmentul central al analizatorului auditiv.
+K: F
+E: Urechea internă reprezintă segmentul periferic al analizatorului auditiv.
+
+=== 2023 SIM | 2023/E_d_anat_fiz_gen_ec_um_2023_var_simulare_LRO.pdf
+@ C1 sistemul-osos
+Q: Entorsele sunt afecțiuni ale sistemului:
+O: circulator ;; muscular ;; osos ;; nervos
+K: c
+E: Entorsele sunt leziuni ale ligamentelor articulare, tratate la BAC ca afecțiuni ale sistemului osos.
+@ C2 sistemul-osos
+Q: Metacarpienele sunt oase ale scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: c
+E: Metacarpienele sunt oasele palmei (membrul superior).
+@ C3 excretia
+Q: În procesul de eliminare, urina din vezica urinară trece în:
+O: calice ;; nefron ;; ureter ;; uretră
+K: d
+E: Din vezica urinară urina trece în uretră.
+@ C4 circulatia
+Q: Sângele oxigenat de la plămâni ajunge în atriul stâng al inimii prin:
+O: artera aortă ;; artera pulmonară ;; venele cave ;; venele pulmonare
+K: d
+E: Venele pulmonare aduc sângele oxigenat în atriul stâng.
+@ C5 analizatori
+Q: Receptorii vizuali:
+O: constituie segmentul intermediar al analizatorului vizual ;; reacționează la stimuli de natură chimică ;; reprezintă locul formării senzaţiei vizuale ;; sunt celulele cu bastonaşe şi celulele cu conuri
+K: d
+E: Receptorii vizuali sunt bastonașele și conurile din retină (segmentul periferic). Sunt stimulați de lumină.
+@ D1 reproducerea
+T: Prostata este glandă anexă a sistemului reproducător feminin.
+K: F
+E: Prostata este glandă anexă a sistemului reproducător masculin.
+@ D2 respiratia
+T: În timpul inspirației, diafragma se contractă.
+K: A
+E: Diafragma se contractă și coboară, iar toracele se mărește.
+@ D3 sistemul-muscular
+T: Croitorul este unul dintre mușchii scheletici ai membrului superior.
+K: F
+E: Croitorul este unul dintre mușchii scheletici ai membrului inferior.
+
+=== 2023 V05 | 2023/E_d_anat_fiz_gen_ec_um_2023_var_05_LRO.pdf
+@ C1 reproducerea
+Q: Afecţiune a sistemului reproducător masculin este:
+O: anexita ;; adenomul de prostată ;; cistita ;; glomerulonefrita
+K: b
+E: Adenomul de prostată e o afecțiune masculină. Anexita e feminină, iar cistita și glomerulonefrita sunt excretoare.
+@ C2 sistemul-osos
+Q: Humerusul și radiusul sunt oase ale:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: c
+E: Humerusul (brațul) și radiusul (antebrațul) sunt oase ale membrului superior.
+@ C3 excretia
+Q: Componenta rinichiului cu rol în formarea de urină este:
+O: calicele ;; nefronul ;; pelvisul renal ;; vezica urinară
+K: b
+E: Nefronul formează urina; calicele, pelvisul renal și vezica o colectează și o elimină.
+@ C4 circulatia
+Q: Sângele oxigenat este propulsat în artera aortă prin contracţia:
+O: atriului drept al inimii ;; atriului stâng al inimii ;; ventriculului drept al inimii ;; ventriculului stâng al inimii
+K: d
+E: Ventriculul stâng propulsează sângele oxigenat în artera aortă.
+@ C5 analizatori
+Q: Receptorii analizatorului vizual:
+O: conţin pigmenţi ;; participă la formarea nervului optic ;; sunt localizaţi în sclerotică ;; sunt stimulaţi chimic
+K: a
+E: Fotoreceptorii conțin pigmenți și se află în retină, nu în sclerotică. Sunt stimulați de lumină.
+@ D1 ecologie-umana
+T: Biocenoza, componentă a ecosistemului, este reprezentată de totalitatea factorilor biotici.
+K: A
+E: Biocenoza cuprinde organismele vii (factorii biotici) dintr-un ecosistem.
+@ D2 analizatori
+T: Urechea medie reprezintă segmentul intermediar/de conducere al analizatorului auditiv.
+K: F
+E: Calea de conducere (nervul cohlear) reprezintă segmentul intermediar al analizatorului auditiv.
+@ D3 sistemul-nervos
+T: Cele două componente ale sistemului nervos somatic sunt simpaticul și parasimpaticul.
+K: F
+E: Cele două componente ale sistemului nervos vegetativ sunt simpaticul și parasimpaticul.
+
+=== 2023 V06 | 2023/E_d_anat_fiz_gen_ec_um_2023_var_06_LRO.pdf
+@ C1 sistemul-muscular
+Q: Croitorul este muşchi al:
+O: capului ;; gâtului ;; membrului inferior ;; membrului superior
+K: c
+E: Croitorul e mușchi al coapsei (membrul inferior).
+@ C2 sistemul-osos
+Q: Os al scheletului centurii scapulare este:
+O: femurul ;; humerusul ;; omoplatul ;; tibia
+K: c
+E: Omoplatul face parte din centura scapulară.
+@ C3 analizatori
+Q: Celulele cu conuri:
+O: alcătuiesc nervul optic ;; asigură vederea în culori ;; sunt lipsite de pigmenți ;; sunt stimulate chimic
+K: b
+E: Conurile asigură vederea în culori (diurnă). Conțin pigmenți și sunt stimulate de lumină.
+@ C4 reproducerea
+Q: Componentă a sistemului reproducător masculin este:
+O: ovarul ;; prostata ;; uterul ;; vaginul
+K: b
+E: Prostata e glandă anexă a sistemului reproducător masculin.
+@ C5 digestia
+Q: Secreția ficatului:
+O: are o compoziție chimică diferită de cea a sucului pancreatic ;; conține enzime cu rol în digestia lipidelor ;; participă împreună cu sucul intestinal la digestia monozaharidelor ;; participă la digestia gastrică a lipidelor
+K: a
+E: Bila (secreția ficatului) nu are enzime, spre deosebire de sucul pancreatic. Monozaharidele nu se mai digeră, se absorb.
+@ D1 reproducerea
+T: Anexita este afecţiune a sistemului excretor.
+K: F
+E: Anexita este afecţiune a sistemului reproducător feminin.
+@ D2 ecologie-umana
+T: Biotopul şi biocenoza sunt componente ale unui ecosistem.
+K: A
+E: Ecosistemul = biotop + biocenoză.
+@ D3 analizatori
+T: Segmentul central al analizatorului cutanat este reprezentat de tegument.
+K: F
+E: Segmentul periferic al analizatorului cutanat este reprezentat de tegument (receptorii din piele).
+
+=== 2023 V07 | 2023/E_d_anat_fiz_gen_ec_um_2023_var_07_LRO.pdf
+@ C1 analizatori
+Q: Celulele cu bastonașe sunt:
+O: componente ale nervului optic ;; fotoreceptori ;; localizate în sclerotică ;; lipsite de pigmenți
+K: b
+E: Bastonașele sunt fotoreceptori din retină, cu rodopsină. Nervul optic e format din axonii celulelor multipolare.
+@ C2 sistemul-osos
+Q: Unul dintre oasele membrului inferior este:
+O: clavicula ;; croitorul ;; femurul ;; humerusul
+K: c
+E: Femurul e os al coapsei. Clavicula și humerusul țin de membrul superior, iar croitorul e mușchi.
+@ C3 glande-endocrine
+Q: Disfuncție endocrină este:
+O: acromegalia ;; conjunctivita ;; nefrita ;; stomatita
+K: a
+E: Acromegalia e o disfuncție endocrină: hipersecreție de STH la adult. Conjunctivita, nefrita și stomatita nu sunt endocrine.
+@ C4 excretia
+Q: În procesul de eliminare, urina din uretere trece în:
+O: nefron ;; pelvisul renal ;; tubul colector ;; vezica urinară
+K: d
+E: Ureterele duc urina din rinichi în vezica urinară.
+@ C5 respiratia
+Q: În timpul unei expirații normale:
+O: aerul pătrunde în plămâni ;; diafragma se contractă ;; presiunea aerului din plămâni crește ;; volumul cavității toracice se mărește
+K: c
+E: În expirație toracele se micșorează, iar presiunea aerului din plămâni crește peste cea atmosferică.
+@ D1 respiratia
+T: Volumul rezidual este una dintre componentele capacității vitale.
+K: F
+E: Volumul curent este una dintre componentele capacității vitale.
+@ D2 ecologie-umana
+T: Industrializarea și defrişarea sunt exemple de activităţi umane care pot contribui la protejarea unui ecosistem natural.
+K: F
+E: Industrializarea și defrişarea sunt exemple de activităţi umane care pot contribui la deteriorarea unui ecosistem natural.
+@ D3 analizatori
+T: În urechea internă sunt localizate celulele receptoare auditive.
+K: A
+E: Celulele ciliate din organul Corti, receptorii auditivi, sunt în urechea internă.

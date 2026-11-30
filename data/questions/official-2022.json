@@ -1,0 +1,836 @@
+[
+ {
+  "id": "2022-mod-c1",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "MOD",
+   "item": "C1",
+   "label": "BAC 2022, model, I.C.1",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Hormon hipofizar este:",
+  "options": [
+   "ADH-ul",
+   "insulina",
+   "STH-ul",
+   "tiroxina"
+  ],
+  "answer": 2,
+  "explanation": "STH-ul (hormonul de creștere) e hormon hipofizar. ADH-ul e și el eliberat de hipofiză (neurohipofiză), dar e produs de hipotalamus; varianta cerută de barem e STH.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-mod-c2",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "MOD",
+   "item": "C2",
+   "label": "BAC 2022, model, I.C.2",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Sângele din ventriculul drept al inimii este preluat de:",
+  "options": [
+   "artera pulmonară",
+   "artera aortă",
+   "venele cave",
+   "venele pulmonare"
+  ],
+  "answer": 0,
+  "explanation": "Din ventriculul drept sângele neoxigenat e trimis prin artera pulmonară spre plămâni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-mod-c3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "MOD",
+   "item": "C3",
+   "label": "BAC 2022, model, I.C.3",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Urina se formează în:",
+  "options": [
+   "nefron",
+   "ureter",
+   "uretră",
+   "vezica urinară"
+  ],
+  "answer": 0,
+  "explanation": "Urina se formează în nefron.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-mod-c4",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "MOD",
+   "item": "C4",
+   "label": "BAC 2022, model, I.C.4",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Anexita este afecţiune a sistemului:",
+  "options": [
+   "digestiv",
+   "excretor",
+   "muscular",
+   "reproducător"
+  ],
+  "answer": 3,
+  "explanation": "Anexita e o afecțiune a sistemului reproducător (feminin).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-mod-c5",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "MOD",
+   "item": "C5",
+   "label": "BAC 2022, model, I.C.5",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Stomacul:",
+  "options": [
+   "are rol în emulsionarea grăsimilor",
+   "participă la descompunerea glucozei în amidon",
+   "reprezintă segmentul final al digestiei alimentelor",
+   "secretă un suc digestiv care conţine enzime"
+  ],
+  "answer": 3,
+  "explanation": "Stomacul secretă suc gastric, care conține enzime (pepsină, labferment, lipază gastrică).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-mod-d1",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "MOD",
+   "item": "D1",
+   "label": "BAC 2022, model, I.D.1",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Mixedemul este disfuncție endocrină.",
+  "answer": true,
+  "explanation": "Mixedemul e hipotiroidismul adultului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-mod-d2",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "MOD",
+   "item": "D2",
+   "label": "BAC 2022, model, I.D.2",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Fotoreceptorii sunt reprezentați de celulele ciliate din structura organului Corti.",
+  "answer": false,
+  "explanation": "Fonoreceptorii sunt reprezentați de celulele ciliate din structura organului Corti.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-mod-d3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "MOD",
+   "item": "D3",
+   "label": "BAC 2022, model, I.D.3",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Ovulul este glanda reproducătoare feminină.",
+  "answer": false,
+  "explanation": "Ovarul este glanda reproducătoare feminină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sim-c1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SIM",
+   "item": "C1",
+   "label": "BAC 2022, simulare, I.C.1",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorii auditivi sunt localizați în:",
+  "options": [
+   "urechea externă",
+   "urechea internă",
+   "urechea medie",
+   "segmentul central al analizatorului"
+  ],
+  "answer": 1,
+  "explanation": "Receptorii auditivi (organul Corti) se află în urechea internă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sim-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SIM",
+   "item": "C2",
+   "label": "BAC 2022, simulare, I.C.2",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Os al centurii scapulare este:",
+  "options": [
+   "clavicula",
+   "coxalul",
+   "humerusul",
+   "sacrul"
+  ],
+  "answer": 0,
+  "explanation": "Clavicula aparține centurii scapulare. Coxalul ține de centura pelviană, sacrul de coloană, humerusul de braț.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sim-c3",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SIM",
+   "item": "C3",
+   "label": "BAC 2022, simulare, I.C.3",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Muşchi al spatelui și cefei este:",
+  "options": [
+   "bicepsul",
+   "croitorul",
+   "marele dorsal",
+   "sternocleidomastoidianul"
+  ],
+  "answer": 2,
+  "explanation": "Marele dorsal e un mușchi al spatelui. Sternocleidomastoidianul e al gâtului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sim-c4",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SIM",
+   "item": "C4",
+   "label": "BAC 2022, simulare, I.C.4",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Adenomul de prostată este afecțiune a sistemului:",
+  "options": [
+   "endocrin",
+   "muscular",
+   "excretor",
+   "reproducător"
+  ],
+  "answer": 3,
+  "explanation": "Adenomul de prostată e o afecțiune a sistemului reproducător masculin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sim-c5",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SIM",
+   "item": "C5",
+   "label": "BAC 2022, simulare, I.C.5",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sucul pancreatic:",
+  "options": [
+   "conține enzime cu rol în digestia alimentelor",
+   "este secretat de partea endocrină a pancreasului",
+   "participă la digestia gastrică a alimentelor",
+   "realizează emulsionarea grăsimilor din alimente"
+  ],
+  "answer": 0,
+  "explanation": "Sucul pancreatic, produs de pancreasul exocrin, conține enzime (amilază, lipază, tripsină) și acționează în intestinul subțire.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sim-d1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SIM",
+   "item": "D1",
+   "label": "BAC 2022, simulare, I.D.1",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Celulele cu bastonașe sunt lipsite de pigmenți fotosensibili.",
+  "answer": false,
+  "explanation": "Celulele cu bastonașe conțin pigmenți fotosensibili.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sim-d2",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SIM",
+   "item": "D2",
+   "label": "BAC 2022, simulare, I.D.2",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În timpul unei expirații normale, presiunea aerului din plămâni crește.",
+  "answer": true,
+  "explanation": "În expirație toracele se micșorează și presiunea din plămâni crește.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sim-d3",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SIM",
+   "item": "D3",
+   "label": "BAC 2022, simulare, I.D.3",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Reducerea frecvenței cardiace este un efect al stimulării sistemului nervos somatic simpatic.",
+  "answer": false,
+  "explanation": "Reducerea frecvenței cardiace este un efect al stimulării parasimpaticului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v01-c1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V01",
+   "item": "C1",
+   "label": "BAC 2022, varianta 1, I.C.1",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Pectoralii sunt mușchi ai:",
+  "options": [
+   "capului",
+   "gâtului",
+   "trunchiului",
+   "membrului superior"
+  ],
+  "answer": 2,
+  "explanation": "Pectoralii sunt mușchi ai toracelui, deci ai trunchiului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v01-c2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V01",
+   "item": "C2",
+   "label": "BAC 2022, varianta 1, I.C.2",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Glomerulonefrita este afecţiune a sistemului:",
+  "options": [
+   "digestiv",
+   "excretor",
+   "respirator",
+   "reproducător"
+  ],
+  "answer": 1,
+  "explanation": "Glomerulonefrita afectează glomerulii renali (sistemul excretor).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v01-c3",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V01",
+   "item": "C3",
+   "label": "BAC 2022, varianta 1, I.C.3",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Os al scheletului membrului inferior este:",
+  "options": [
+   "clavicula",
+   "femurul",
+   "humerusul",
+   "radiusul"
+  ],
+  "answer": 1,
+  "explanation": "Femurul e os al membrului inferior. Clavicula, humerusul și radiusul țin de membrul superior și de centura lui.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v01-c4",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V01",
+   "item": "C4",
+   "label": "BAC 2022, varianta 1, I.C.4",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Cauza mixedemului este o disfuncţie a:",
+  "options": [
+   "gonadei masculine",
+   "ovarului",
+   "tiroidei",
+   "suprarenalei"
+  ],
+  "answer": 2,
+  "explanation": "Mixedemul e hipotiroidismul adultului (hiposecreție de hormoni tiroidieni).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v01-c5",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V01",
+   "item": "C5",
+   "label": "BAC 2022, varianta 1, I.C.5",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sucul pancreatic:",
+  "options": [
+   "are aceeaşi compoziţie cu a bilei",
+   "are rol în digestia gastrică a glucidelor",
+   "conţine enzime cu rol digestiv",
+   "este secretat de pancreasul endocrin"
+  ],
+  "answer": 2,
+  "explanation": "Sucul pancreatic conține enzime digestive; e secretat de pancreasul exocrin, iar insulina de cel endocrin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v01-d1",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V01",
+   "item": "D1",
+   "label": "BAC 2022, varianta 1, I.D.1",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Aminoacizii sunt produşii finali ai digestiei lipidelor.",
+  "answer": false,
+  "explanation": "Aminoacizii sunt produşii finali ai digestiei proteinelor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v01-d2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V01",
+   "item": "D2",
+   "label": "BAC 2022, varianta 1, I.D.2",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În procesul de eliminare, urina trece din uretere în vezica urinară, apoi în uretră.",
+  "answer": true,
+  "explanation": "Drumul urinei e rinichi, uretere, vezica urinară, uretră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v01-d3",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V01",
+   "item": "D3",
+   "label": "BAC 2022, varianta 1, I.D.3",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Coma este o disfuncție endocrină.",
+  "answer": false,
+  "explanation": "Coma este o afecțiune a sistemului nervos.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v04-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V04",
+   "item": "C1",
+   "label": "BAC 2022, varianta 4, I.C.1",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Os al scheletului membrului superior este:",
+  "options": [
+   "coxalul",
+   "femurul",
+   "radiusul",
+   "tibia"
+  ],
+  "answer": 2,
+  "explanation": "Radiusul e os al antebrațului (membrul superior). Coxalul, femurul și tibia țin de membrul inferior și de centura lui.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v04-c2",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V04",
+   "item": "C2",
+   "label": "BAC 2022, varianta 4, I.C.2",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Marele dorsal este unul dintre muşchii scheletici ai:",
+  "options": [
+   "capului",
+   "trunchiului",
+   "membrului inferior",
+   "membrului superior"
+  ],
+  "answer": 1,
+  "explanation": "Marele dorsal e mușchi al spatelui, deci al trunchiului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v04-c3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V04",
+   "item": "C3",
+   "label": "BAC 2022, varianta 4, I.C.3",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Testiculele sunt:",
+  "options": [
+   "căi genitale",
+   "glande anexe",
+   "gameți",
+   "gonade"
+  ],
+  "answer": 3,
+  "explanation": "Testiculele sunt gonadele masculine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v04-c4",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V04",
+   "item": "C4",
+   "label": "BAC 2022, varianta 4, I.C.4",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Componente comune ale capacității vitale și capacității pulmonare (totale) sunt:",
+  "options": [
+   "volumul curent, volumul rezidual, volumul expirator de rezervă",
+   "volumul curent, volumul rezidual, volumul inspirator de rezervă",
+   "volumul rezidual, volumul inspirator de rezervă, volumul expirator de rezervă",
+   "volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă"
+  ],
+  "answer": 3,
+  "explanation": "Ambele capacități conțin volumul curent, volumul inspirator de rezervă și volumul expirator de rezervă; doar capacitatea totală mai include volumul rezidual.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v04-c5",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V04",
+   "item": "C5",
+   "label": "BAC 2022, varianta 4, I.C.5",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Bila:",
+  "options": [
+   "are rol în emulsionarea grăsimilor din alimente",
+   "conține enzime cu rol în digestia alimentelor",
+   "este secretată de vezica biliară",
+   "participă la digestia gastrică a alimentelor"
+  ],
+  "answer": 0,
+  "explanation": "Bila emulsionează grăsimile și nu conține enzime. E secretată de ficat și acționează în intestin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v04-d1",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V04",
+   "item": "D1",
+   "label": "BAC 2022, varianta 4, I.D.1",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Simpaticul şi parasimpaticul sunt componente ale sistemului nervos vegetativ.",
+  "answer": true,
+  "explanation": "Simpaticul și parasimpaticul formează sistemul nervos vegetativ.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v04-d2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V04",
+   "item": "D2",
+   "label": "BAC 2022, varianta 4, I.D.2",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Prostata este glandă anexă a aparatului genital feminin.",
+  "answer": false,
+  "explanation": "Prostata este glandă anexă a aparatului genital masculin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v05-c1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V05",
+   "item": "C1",
+   "label": "BAC 2022, varianta 5, I.C.1",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Bicepsul aparţine grupei muşchilor scheletici ai:",
+  "options": [
+   "capului",
+   "gâtului",
+   "trunchiului",
+   "membrului superior"
+  ],
+  "answer": 3,
+  "explanation": "Bicepsul brahial aparține membrului superior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v05-c2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V05",
+   "item": "C2",
+   "label": "BAC 2022, varianta 5, I.C.2",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Femurul este unul dintre oasele scheletului:",
+  "options": [
+   "capului",
+   "trunchiului",
+   "membrului inferior",
+   "membrului superior"
+  ],
+  "answer": 2,
+  "explanation": "Femurul e osul coapsei (membrul inferior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v05-c3",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V05",
+   "item": "C3",
+   "label": "BAC 2022, varianta 5, I.C.3",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sângele oxigenat din ventriculul stâng al inimii este propulsat în:",
+  "options": [
+   "artera aortă",
+   "artera pulmonară",
+   "venele cave",
+   "venele pulmonare"
+  ],
+  "answer": 0,
+  "explanation": "Ventriculul stâng propulsează sângele oxigenat în artera aortă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v05-c4",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V05",
+   "item": "C4",
+   "label": "BAC 2022, varianta 5, I.C.4",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Rinichii sunt:",
+  "options": [
+   "alcătuiți din nefroni cu rol în formarea urinei",
+   "căi urinare cu rol în eliminarea urinei",
+   "lipsiți de vascularizație",
+   "localizați în cavitatea toracică"
+  ],
+  "answer": 0,
+  "explanation": "Rinichii sunt alcătuiți din nefroni, unde se formează urina. Sunt bine vascularizați, se află în abdomen și nu sunt căi urinare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v05-c5",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V05",
+   "item": "C5",
+   "label": "BAC 2022, varianta 5, I.C.5",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu bastonașe sunt:",
+  "options": [
+   "componente ale sistemului optic",
+   "localizate în retină",
+   "lipsite de pigmenţi fotosensibili",
+   "receptori ai vederii în culori"
+  ],
+  "answer": 1,
+  "explanation": "Bastonașele se află în retină și conțin rodopsină. Vederea în culori ține de conuri.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v05-d1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V05",
+   "item": "D1",
+   "label": "BAC 2022, varianta 5, I.D.1",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_05_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Receptorii vestibulari reprezintă locul formării senzaţiei de echilibru.",
+  "answer": false,
+  "explanation": "Segmentul central al analizatorului vestibular reprezintă locul formării senzaţiei de echilibru.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-v05-d3",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "V05",
+   "item": "D3",
+   "label": "BAC 2022, varianta 5, I.D.3",
+   "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_05_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În timpul unei inspirații forțate, presiunea aerului din plămâni crește.",
+  "answer": false,
+  "explanation": "În timpul unei inspirații forțate, presiunea aerului din plămâni scade.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,194 @@
+=== 2018 MOD | 2018/E_d_anat_fiz_gen_ec_um_2018_var_model.pdf
+@ C1 sistemul-osos
+Q: Femurul este unul dintre oasele scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: b
+E: Femurul e osul coapsei, din scheletul membrului inferior.
+@ C2 circulatia
+Q: Sângele oxigenat este propulsat în artera aortă prin contracţia:
+O: atriului drept al inimii ;; atriului stâng al inimii ;; ventriculului drept al inimii ;; ventriculului stâng al inimii
+K: d
+E: Ventriculul stâng propulsează sângele oxigenat în artera aortă.
+@ C3 reproducerea
+Q: Afecţiune a sistemului reproducător feminin este:
+O: anemia ;; anexita ;; emfizemul ;; nefrita
+K: b
+E: Anexita e inflamația anexelor uterine (ovare, trompe uterine).
+@ C4 excretia
+Q: Componenta rinichiului la nivelul căreia se formează urina este:
+O: nefronul ;; pelvisul renal ;; vezica urinară ;; uretra
+K: a
+E: Nefronul e componenta rinichiului în care se formează urina.
+@ C5 digestia
+Q: Produşii finali ai digestiei proteinelor, care sunt absorbiţi la nivelul intestinului subţire sunt:
+O: acizii graşi ;; aminoacizii ;; monozaharidele ;; vitaminele
+K: b
+E: Proteinele sunt digerate până la aminoacizi, absorbiți în intestinul subțire.
+@ D1 analizatori
+T: Segmentul central al analizatorului auditiv conţine receptorii auditivi.
+K: F
+E: Segmentul periferic al analizatorului auditiv conţine receptorii auditivi.
+@ D2 sistemul-muscular
+T: Croitorul este muşchi al capului.
+K: F
+E: Croitorul este muşchi al membrului inferior.
+@ D3 ecologie-umana
+T: Biotopul şi biocenoza sunt componente ale unui ecosistem.
+K: A
+E: Ecosistemul = biotop + biocenoză.
+
+=== 2018 SIM | 2018/E_d_anat_fiz_gen_ec_um_2018_var_simulare_LRO.pdf
+@ C1 sistemul-osos
+Q: Carpienele şi metacarpienele aparţin scheletului:
+O: capului ;; membrului superior ;; membrului inferior ;; trunchiului
+K: b
+E: Carpienele și metacarpienele sunt oasele mâinii, din scheletul membrului superior.
+@ C2 sistemul-muscular
+Q: Sternocleidomastoidienii sunt muşchi scheletici care aparțin:
+O: abdomenului ;; capului ;; gâtului ;; toracelui
+K: c
+E: Sternocleidomastoidienii sunt mușchi ai gâtului.
+@ C3 reproducerea
+Q: Ovarele şi testiculele:
+O: secretă hormoni ;; sunt căi genitale ;; sunt gameţi ;; sunt localizate în torace
+K: a
+E: Gonadele au și rol endocrin: ovarele secretă estrogeni și progesteron, testiculele testosteron.
+@ C4 glande-endocrine
+Q: Unul dintre hormonii secretați de hipofiză este:
+O: adrenalina ;; insulina ;; prolactina ;; tiroxina
+K: c
+E: Prolactina e hormon adenohipofizar. Adrenalina, insulina și tiroxina vin din alte glande.
+@ C5 digestia
+Q: Ficatul:
+O: degradează lipidele cu ajutorul lipazelor ;; este localizat în cavitatea toracică ;; participă la digestia gastrică a glucidelor ;; secretă un suc digestiv lipsit de enzime
+K: d
+E: Ficatul secretă bila, un suc digestiv fără enzime, și e situat în cavitatea abdominală.
+@ D1 analizatori
+T: Celulele cu bastonaşe au rol în deosebirea culorilor.
+K: F
+E: Celulele cu conuri au rol în deosebirea culorilor.
+@ D2 excretia
+T: În procesul de eliminare, urina trece din uretere în vezica urinară.
+K: A
+E: Ureterele duc urina de la rinichi în vezica urinară.
+@ D3 digestia
+T: Pepsina face parte din compoziția chimică a sucului pancreatic.
+K: F
+E: Pepsina face parte din compoziția chimică a sucului gastric.
+
+=== 2018 V01 | 2018/E_d_anat_fiz_gen_ec_um_2018_var_01_LRO.pdf
+@ C1 sistemul-osos
+Q: Omoplatul este os al scheletului:
+O: capului ;; centurii scapulare ;; centurii pelvine ;; membrului inferior
+K: b
+E: Omoplatul (scapula) aparține centurii scapulare, alături de claviculă.
+@ C2 circulatia
+Q: Venele pulmonare:
+O: aparţin circulaţiei mari a sângelui ;; comunică cu atriul drept al inimii ;; transportă sânge de la inimă spre plămâni ;; transportă sânge cu oxigen
+K: d
+E: Venele pulmonare transportă sânge oxigenat de la plămâni în atriul stâng (circulația mică).
+@ C3 reproducerea
+Q: Afecţiune a sistemului reproducător este:
+O: anexita ;; cistita ;; emfizemul ;; nefrita
+K: a
+E: Anexita e o afecțiune a sistemului reproducător feminin. Cistita și nefrita sunt excretoare, emfizemul e respirator.
+@ C4 analizatori
+Q: Celulele cu bastonaşe:
+O: asigură vederea în culori ;; conţin pigmenţi fotosensibili ;; reprezintă locul formării senzaţiei vizuale ;; sunt stimulate de substanţe chimice
+K: b
+E: Bastonașele conțin rodopsină (pigment fotosensibil) și asigură vederea nocturnă; sunt stimulate de lumină.
+@ C5 excretia
+Q: În procesul de eliminare, urina din vezica urinară trece în:
+O: calice ;; pelvisul renal ;; ureter ;; uretră
+K: d
+E: La micțiune urina trece din vezica urinară în uretră și apoi la exterior.
+@ D1 analizatori
+T: Urechea medie conţine receptorii analizatorului auditiv.
+K: F
+E: Urechea internă conţine receptorii analizatorului auditiv.
+@ D2 respiratia
+T: Capacitatea pulmonară (totală) reprezintă suma următoarelor volume respiratorii: volumul inspirator de rezervă, volumul expirator de rezervă şi volumul rezidual.
+K: F
+E: Capacitatea pulmonară (totală) reprezintă suma următoarelor volume respiratorii: volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă şi volumul rezidual.
+@ D3 sistemul-muscular
+T: Bicepsul este muşchi scheletic.
+K: A
+E: Bicepsul brahial e un mușchi scheletic (striat, voluntar) al brațului.
+
+=== 2018 V02 | 2018/E_d_anat_fiz_gen_ec_um_2018_var_02_LRO.pdf
+@ C1 circulatia
+Q: Vasul de sânge care transportă sânge cu O2, de la plămâni la inimă este:
+O: artera aortă ;; artera pulmonară ;; vena cavă ;; vena pulmonară
+K: d
+E: Venele pulmonare aduc sângele oxigenat de la plămâni în atriul stâng.
+@ C2 glande-endocrine
+Q: STH-ul (hormonul somatotrop) este secretat de:
+O: gonada masculină ;; hipofiză ;; pancreasul endocrin ;; tiroidă
+K: b
+E: STH-ul (hormonul de creștere) e secretat de adenohipofiză.
+@ C3 reproducerea
+Q: Celula sexuală feminină (gametul feminin) este:
+O: ovarul ;; ovulul ;; spermatozoidul ;; testiculul
+K: b
+E: Ovulul e gametul feminin; ovarul e gonada care îl produce.
+@ C4 respiratia
+Q: În timpul unei inspiraţii normale:
+O: aerul din plămâni iese la exterior ;; diafragma se contractă ;; presiunea aerului din plămâni creşte ;; volumul cutiei toracice scade
+K: b
+E: În inspirație diafragma se contractă și coboară, volumul toracelui crește, presiunea din plămâni scade și aerul intră.
+@ C5 sistemul-muscular
+Q: Muşchi al membrului superior este:
+O: bicepsul ;; croitorul ;; oblicul ;; trapezul
+K: a
+E: Bicepsul brahial e mușchi al brațului. Croitorul ține de membrul inferior, oblicul de abdomen, trapezul de spate.
+@ D1 glande-endocrine
+T: Boala Basedow-Graves este provocată de o disfuncţie a pancreasului endocrin.
+K: F
+E: Boala Basedow-Graves este provocată de o disfuncţie a tiroidei.
+@ D2 ecologie-umana
+T: Ecosistemele naturale sunt create şi dirijate de către om.
+K: F
+E: Ecosistemele antropizate sunt create şi dirijate de către om.
+@ D3 analizatori
+T: Celulele cu conuri şi celulele cu bastonaşe din retină conţin pigmenţi fotosensibili.
+K: A
+E: Bastonașele conțin rodopsină, iar conurile iodopsine.
+
+=== 2018 V09 | 2018/E_d_anat_fiz_gen_ec_um_2018_var_09_LRO.pdf
+@ C1 excretia
+Q: Cale urinară este:
+O: nefronul ;; rinichiul ;; ureterul ;; uterul
+K: c
+E: Ureterele duc urina de la rinichi la vezică, deci sunt căi urinare.
+@ C2 sistemul-osos
+Q: Oase ale scheletului membrului superior sunt:
+O: carpienele şi metacarpienele ;; tarsienele şi metatarsienele ;; tibia şi fibula ;; tibia şi tarsienele
+K: a
+E: Carpienele și metacarpienele sunt oasele mâinii (membrul superior). Celelalte variante sunt oase ale membrului inferior.
+@ C3 sistemul-muscular
+Q: Muşchi scheletic al membrului superior este:
+O: bicepsul ;; croitorul ;; oblicul ;; trapezul
+K: a
+E: Bicepsul brahial e mușchi al membrului superior.
+@ C4 sistemul-nervos
+Q: Sensibilitatea termică este condusă prin fasciculul:
+O: spinobulbar ;; spinocerebelos direct ;; spinocerebelos încrucişat ;; spinotalamic lateral
+K: d
+E: Fasciculul spinotalamic lateral conduce sensibilitatea termică și dureroasă.
+@ C5 respiratia
+Q: Capacitatea pulmonară (totală) se deosebeşte de capacitatea vitală prin prezenţa în componenţa sa a volumului:
+O: curent ;; inspirator de rezervă ;; expirator de rezervă ;; rezidual
+K: d
+E: Capacitatea pulmonară totală = capacitatea vitală + volumul rezidual. Volumul rezidual rămâne în plămâni chiar după o expirație forțată.
+@ D1 respiratia
+T: În timpul inspiraţiei, presiunea aerului din plămâni creşte.
+K: F
+E: În timpul inspiraţiei, presiunea aerului din plămâni scade.
+@ D2 excretia
+T: Cistita şi anexita sunt afecţiuni ale sistemului excretor.
+K: F
+E: Cistita şi nefrita sunt afecţiuni ale sistemului excretor.
+@ D3 ecologie-umana
+T: Defrişarea, industrializarea, poluarea sunt exemple de activităţi umane care pot contribui la deteriorarea unui ecosistem natural.
+K: A
+E: Toate sunt forme de impact antropic asupra ecosistemelor naturale.

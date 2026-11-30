@@ -1,0 +1,470 @@
+[
+ {
+  "id": "2016-v04-c1",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V04",
+   "item": "C1",
+   "label": "BAC 2016, varianta 4, I.C.1",
+   "pdf": "2016/anatomie-subiect_66192300.pdf"
+  },
+  "type": "single",
+  "statement": "Cauza guşei endemice este dereglarea activităţii:",
+  "options": [
+   "ovarului",
+   "pancreasului",
+   "suprarenalei",
+   "tiroidei"
+  ],
+  "answer": 3,
+  "explanation": "Gușa endemică apare prin lipsa iodului din alimentație, care dereglează activitatea tiroidei.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v04-c2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V04",
+   "item": "C2",
+   "label": "BAC 2016, varianta 4, I.C.2",
+   "pdf": "2016/anatomie-subiect_66192300.pdf"
+  },
+  "type": "single",
+  "statement": "Ovarele:",
+  "options": [
+   "produc ovule",
+   "sunt gameţii feminini",
+   "sunt localizate în torace",
+   "sunt lipsite de vascularizaţie"
+  ],
+  "answer": 0,
+  "explanation": "Ovarele sunt gonadele feminine: produc ovule și hormoni sexuali (estrogeni, progesteron).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v04-c3",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V04",
+   "item": "C3",
+   "label": "BAC 2016, varianta 4, I.C.3",
+   "pdf": "2016/anatomie-subiect_66192300.pdf"
+  },
+  "type": "single",
+  "statement": "Hipofiza secretă:",
+  "options": [
+   "adrenalină",
+   "insulină",
+   "prolactină",
+   "tiroxină"
+  ],
+  "answer": 2,
+  "explanation": "Hipofiza secretă prolactină. Adrenalina vine din medulosuprarenală, insulina din pancreas, tiroxina din tiroidă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v04-c4",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V04",
+   "item": "C4",
+   "label": "BAC 2016, varianta 4, I.C.4",
+   "pdf": "2016/anatomie-subiect_66192300.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorii vizuali sunt:",
+  "options": [
+   "lipsiţi de pigmenţi",
+   "localizaţi în retină",
+   "sediul senzaţiei vizuale",
+   "stimulaţi de substanţe chimice"
+  ],
+  "answer": 1,
+  "explanation": "Fotoreceptorii (conurile și bastonașele) se află în retină. Senzația vizuală se formează în scoarța cerebrală.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v04-c5",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V04",
+   "item": "C5",
+   "label": "BAC 2016, varianta 4, I.C.5",
+   "pdf": "2016/anatomie-subiect_66192300.pdf"
+  },
+  "type": "single",
+  "statement": "Una dintre afecţiunile sistemului excretor este:",
+  "options": [
+   "acromegalia",
+   "epilepsia",
+   "glaucomul",
+   "glomerulonefrita"
+  ],
+  "answer": 3,
+  "explanation": "Glomerulonefrita afectează glomerulii renali. Acromegalia e endocrină, epilepsia nervoasă, glaucomul vizual.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v04-d1",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V04",
+   "item": "D1",
+   "label": "BAC 2016, varianta 4, I.D.1",
+   "pdf": "2016/anatomie-subiect_66192300.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Defrişarea, urbanizarea şi industrializarea sunt exemple de activităţi umane care pot contribui la protejarea unui ecosistem natural.",
+  "answer": false,
+  "explanation": "Defrişarea, urbanizarea şi industrializarea sunt exemple de activităţi umane care pot contribui la deteriorarea unui ecosistem natural.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v04-d2",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V04",
+   "item": "D2",
+   "label": "BAC 2016, varianta 4, I.D.2",
+   "pdf": "2016/anatomie-subiect_66192300.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Pectoralii sunt muşchi ai gâtului.",
+  "answer": false,
+  "explanation": "Pectoralii sunt muşchi ai trunchiului (toracelui).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v10-c1",
+  "subject": "bio",
+  "chapter": "corpul-uman",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V10",
+   "item": "C1",
+   "label": "BAC 2016, varianta 10, I.C.1",
+   "pdf": "2016/SUBIECT_E_d_anat_fiz_gen_ec_um_2016_var_10_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "La realizarea funcţiilor de nutriţie ale organismului uman participă sistemul:",
+  "options": [
+   "excretor",
+   "muscular",
+   "nervos",
+   "osos"
+  ],
+  "answer": 0,
+  "explanation": "Funcțiile de nutriție sunt realizate de sistemele digestiv, circulator, respirator și excretor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v10-c2",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V10",
+   "item": "C2",
+   "label": "BAC 2016, varianta 10, I.C.2",
+   "pdf": "2016/SUBIECT_E_d_anat_fiz_gen_ec_um_2016_var_10_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sângele oxigenat din ventriculul stâng al inimii trece în:",
+  "options": [
+   "artera aortă",
+   "artera pulmonară",
+   "venele cave",
+   "venele pulmonare"
+  ],
+  "answer": 0,
+  "explanation": "Ventriculul stâng pompează sângele oxigenat în artera aortă, începutul circulației mari.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v10-c3",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V10",
+   "item": "C3",
+   "label": "BAC 2016, varianta 10, I.C.3",
+   "pdf": "2016/SUBIECT_E_d_anat_fiz_gen_ec_um_2016_var_10_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Oase ale membrelor inferioare sunt:",
+  "options": [
+   "carpienele",
+   "claviculele",
+   "metacarpienele",
+   "tarsienele"
+  ],
+  "answer": 3,
+  "explanation": "Tarsienele sunt oase ale piciorului (membrul inferior). Carpienele și metacarpienele țin de mână, claviculele de centura scapulară.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v10-c4",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V10",
+   "item": "C4",
+   "label": "BAC 2016, varianta 10, I.C.4",
+   "pdf": "2016/SUBIECT_E_d_anat_fiz_gen_ec_um_2016_var_10_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Componentă a sistemului reproducător feminin este:",
+  "options": [
+   "ovarul",
+   "prostata",
+   "testiculul",
+   "uretra"
+  ],
+  "answer": 0,
+  "explanation": "Ovarul e gonada feminină. Prostata și testiculul sunt componente masculine, iar uretra e cale urinară.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v10-c5",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V10",
+   "item": "C5",
+   "label": "BAC 2016, varianta 10, I.C.5",
+   "pdf": "2016/SUBIECT_E_d_anat_fiz_gen_ec_um_2016_var_10_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu conuri se deosebesc de celulele cu bastonaşe prin următoarea caracteristică:",
+  "options": [
+   "sunt componente ale nervului optic",
+   "sunt lipsite de pigmenţi",
+   "sunt localizate în retină",
+   "sunt receptori ai vederii în culori"
+  ],
+  "answer": 3,
+  "explanation": "Conurile asigură vederea în culori (diurnă); bastonașele, vederea nocturnă. Ambele se află în retină și conțin pigmenți.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v10-d1",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V10",
+   "item": "D1",
+   "label": "BAC 2016, varianta 10, I.D.1",
+   "pdf": "2016/SUBIECT_E_d_anat_fiz_gen_ec_um_2016_var_10_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Pectoralii şi croitorul sunt muşchi ai trunchiului.",
+  "answer": false,
+  "explanation": "Pectoralii şi dreptul abdominal sunt muşchi ai trunchiului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v10-d3",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V10",
+   "item": "D3",
+   "label": "BAC 2016, varianta 10, I.D.3",
+   "pdf": "2016/SUBIECT_E_d_anat_fiz_gen_ec_um_2016_var_10_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Activitatea umană poate deteriora un ecosistem natural prin poluare chimică, fizică, biologică.",
+  "answer": true,
+  "explanation": "Poluarea chimică, fizică și biologică sunt forme ale impactului antropic.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v09-c1",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V09",
+   "item": "C1",
+   "label": "BAC 2016, varianta 9, I.C.1",
+   "pdf": "2016/e_d_anat_fiz_gen_ec_um_2016_var_09_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Prolactina este secretată de:",
+  "options": [
+   "hipofiză",
+   "ovar",
+   "pancreas",
+   "tiroidă"
+  ],
+  "answer": 0,
+  "explanation": "Prolactina e un hormon al adenohipofizei; stimulează secreția lactată.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v09-c2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V09",
+   "item": "C2",
+   "label": "BAC 2016, varianta 9, I.C.2",
+   "pdf": "2016/e_d_anat_fiz_gen_ec_um_2016_var_09_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Gonadele sunt:",
+  "options": [
+   "componente ale sistemului reproducător",
+   "localizate în cavitatea toracică",
+   "căi genitale",
+   "gameţi"
+  ],
+  "answer": 0,
+  "explanation": "Gonadele (ovarele și testiculele) sunt componentele principale ale sistemului reproducător; sunt situate în pelvis, respectiv în scrot.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v09-c3",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V09",
+   "item": "C3",
+   "label": "BAC 2016, varianta 9, I.C.3",
+   "pdf": "2016/e_d_anat_fiz_gen_ec_um_2016_var_09_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Secreţia digestivă din compoziţia căreia lipsesc enzimele este:",
+  "options": [
+   "bila",
+   "saliva",
+   "sucul gastric",
+   "sucul pancreatic"
+  ],
+  "answer": 0,
+  "explanation": "Bila nu are enzime; sărurile biliare emulsionează grăsimile. Saliva, sucul gastric și cel pancreatic conțin enzime.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v09-c4",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V09",
+   "item": "C4",
+   "label": "BAC 2016, varianta 9, I.C.4",
+   "pdf": "2016/e_d_anat_fiz_gen_ec_um_2016_var_09_lro.pdf"
+  },
+  "type": "single",
+  "statement": "În timpul unei expiraţii normale:",
+  "options": [
+   "aerul atmosferic pătrunde în plămâni",
+   "cavitatea toracică îşi măreşte volumul",
+   "muşchiul diafragm se contractă",
+   "presiunea aerului din plămâni creşte"
+  ],
+  "answer": 3,
+  "explanation": "În expirație diafragma se relaxează, volumul toracelui scade, iar presiunea din plămâni crește peste cea atmosferică și aerul iese.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v09-c5",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V09",
+   "item": "C5",
+   "label": "BAC 2016, varianta 9, I.C.5",
+   "pdf": "2016/e_d_anat_fiz_gen_ec_um_2016_var_09_lro.pdf"
+  },
+  "type": "single",
+  "statement": "Venele cave:",
+  "options": [
+   "fac parte din circulaţia mare a sângelui",
+   "preiau sângele oxigenat din ventriculul stâng al inimii",
+   "se deschid în atriul stâng al inimii",
+   "transportă sânge cu O2 de la corp către inimă"
+  ],
+  "answer": 0,
+  "explanation": "Venele cave aduc sânge neoxigenat de la corp în atriul drept, deci aparțin circulației mari.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v09-d2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V09",
+   "item": "D2",
+   "label": "BAC 2016, varianta 9, I.D.2",
+   "pdf": "2016/e_d_anat_fiz_gen_ec_um_2016_var_09_lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Nefrita şi glomerulonefrita sunt afecţiuni ale sistemului reproducător.",
+  "answer": false,
+  "explanation": "Nefrita şi glomerulonefrita sunt afecţiuni ale sistemului excretor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-v09-d3",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "V09",
+   "item": "D3",
+   "label": "BAC 2016, varianta 9, I.D.3",
+   "pdf": "2016/e_d_anat_fiz_gen_ec_um_2016_var_09_lro.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Urbanizarea şi industrializarea pot contribui la deteriorarea unui ecosistem natural.",
+  "answer": true,
+  "explanation": "Urbanizarea și industrializarea distrug habitate și poluează.",
+  "review_status": "draft"
+ }
+]

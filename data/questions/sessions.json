@@ -1,0 +1,882 @@
+{
+ "2015-mod": {
+  "year": 2015,
+  "session": "MOD",
+  "label": "BAC 2015, model",
+  "pdf": "2015/document-2014-11-3-18450556-0-subiect-anat-fiz-gen-2015.pdf",
+  "items": [
+   "2015-mod-c1",
+   "2015-mod-c2",
+   "2015-mod-c3",
+   "2015-mod-c4",
+   "2015-mod-c5",
+   "2015-mod-d1",
+   "2015-mod-d2",
+   "2015-mod-d3"
+  ]
+ },
+ "2015-v05": {
+  "year": 2015,
+  "session": "V05",
+  "label": "BAC 2015, varianta 5",
+  "pdf": "2015/subiect-anatomie_95674000.pdf",
+  "items": [
+   "2015-v05-c1",
+   "2015-v05-c2",
+   "2015-v05-c3",
+   "2015-v05-c4",
+   "2015-v05-c5",
+   "2015-v05-d1",
+   "2015-v05-d2",
+   "2015-v05-d3"
+  ]
+ },
+ "2015-v09": {
+  "year": 2015,
+  "session": "V09",
+  "label": "BAC 2015, varianta 9",
+  "pdf": "2015/e-d-anat-fiz-gen-ec-um-2015-var-09-lro.pdf",
+  "items": [
+   "2015-v09-c1",
+   "2015-v09-c2",
+   "2015-v09-c3",
+   "2015-v09-c4",
+   "2015-v09-c5",
+   "2015-v05-d2",
+   "2015-v09-d2",
+   "2015-v09-d3"
+  ]
+ },
+ "2016-v04": {
+  "year": 2016,
+  "session": "V04",
+  "label": "BAC 2016, varianta 4",
+  "pdf": "2016/anatomie-subiect_66192300.pdf",
+  "items": [
+   "2016-v04-c1",
+   "2016-v04-c2",
+   "2016-v04-c3",
+   "2016-v04-c4",
+   "2016-v04-c5",
+   "2016-v04-d1",
+   "2016-v04-d2",
+   "2020-mod-d2"
+  ]
+ },
+ "2016-v09": {
+  "year": 2016,
+  "session": "V09",
+  "label": "BAC 2016, varianta 9",
+  "pdf": "2016/e_d_anat_fiz_gen_ec_um_2016_var_09_lro.pdf",
+  "items": [
+   "2016-v09-c1",
+   "2016-v09-c2",
+   "2016-v09-c3",
+   "2016-v09-c4",
+   "2016-v09-c5",
+   "2024-sim-d2",
+   "2016-v09-d2",
+   "2016-v09-d3"
+  ]
+ },
+ "2016-v10": {
+  "year": 2016,
+  "session": "V10",
+  "label": "BAC 2016, varianta 10",
+  "pdf": "2016/SUBIECT_E_d_anat_fiz_gen_ec_um_2016_var_10_LRO.pdf",
+  "items": [
+   "2016-v10-c1",
+   "2016-v10-c2",
+   "2016-v10-c3",
+   "2016-v10-c4",
+   "2016-v10-c5",
+   "2016-v10-d1",
+   "2019-mod-d2",
+   "2016-v10-d3"
+  ]
+ },
+ "2017-mod": {
+  "year": 2017,
+  "session": "MOD",
+  "label": "BAC 2017, model",
+  "pdf": "2017/E_d_anat_fiz_um_gen_ec_um_2017_varianta_model.pdf",
+  "items": [
+   "2017-mod-c1",
+   "2017-mod-c2",
+   "2017-mod-c3",
+   "2017-mod-c4",
+   "2017-mod-c5",
+   "2017-mod-d1",
+   "2017-mod-d2",
+   "2017-mod-d3"
+  ]
+ },
+ "2017-sim": {
+  "year": 2017,
+  "session": "SIM",
+  "label": "BAC 2017, simulare",
+  "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_simulare_lro1.pdf",
+  "items": [
+   "2024-v04-c3",
+   "2017-sim-c2",
+   "2017-sim-c3",
+   "2017-sim-c4",
+   "2017-sim-c5",
+   "2017-sim-d1",
+   "2019-sim-d2",
+   "2021-v04-d3"
+  ]
+ },
+ "2017-v03": {
+  "year": 2017,
+  "session": "V03",
+  "label": "BAC 2017, varianta 3",
+  "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_03_lro.pdf",
+  "items": [
+   "2023-sim-c2",
+   "2017-v03-c2",
+   "2017-v03-c3",
+   "2017-v03-c4",
+   "2017-v03-c5",
+   "2024-sim-d2",
+   "2019-mod-d2",
+   "2017-v03-d3"
+  ]
+ },
+ "2017-v04": {
+  "year": 2017,
+  "session": "V04",
+  "label": "BAC 2017, varianta 4",
+  "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_04_lro.pdf",
+  "items": [
+   "2017-v04-c1",
+   "2017-v04-c2",
+   "2017-v04-c3",
+   "2017-v04-c4",
+   "2017-v04-c5",
+   "2017-v04-d1",
+   "2017-v04-d2",
+   "2017-v04-d3"
+  ]
+ },
+ "2017-v07": {
+  "year": 2017,
+  "session": "V07",
+  "label": "BAC 2017, varianta 7",
+  "pdf": "2017/e_d_anat_fiz_gen_ec_um_2017_var_07_lro.pdf",
+  "items": [
+   "2017-v07-c1",
+   "2017-v07-c2",
+   "2017-v07-c3",
+   "2017-v07-c4",
+   "2017-v07-c5",
+   "2017-v07-d1",
+   "2017-v07-d2",
+   "2017-v07-d3"
+  ]
+ },
+ "2018-mod": {
+  "year": 2018,
+  "session": "MOD",
+  "label": "BAC 2018, model",
+  "pdf": "2018/E_d_anat_fiz_gen_ec_um_2018_var_model.pdf",
+  "items": [
+   "2018-mod-c1",
+   "2023-v05-c4",
+   "2018-mod-c3",
+   "2025-sim-c3",
+   "2018-mod-c5",
+   "2025-mod-d3",
+   "2018-mod-d2",
+   "2023-v06-d2"
+  ]
+ },
+ "2018-sim": {
+  "year": 2018,
+  "session": "SIM",
+  "label": "BAC 2018, simulare",
+  "pdf": "2018/E_d_anat_fiz_gen_ec_um_2018_var_simulare_LRO.pdf",
+  "items": [
+   "2018-sim-c1",
+   "2018-sim-c2",
+   "2018-sim-c3",
+   "2018-sim-c4",
+   "2018-sim-c5",
+   "2019-v01-d1",
+   "2018-sim-d2",
+   "2018-sim-d3"
+  ]
+ },
+ "2018-v01": {
+  "year": 2018,
+  "session": "V01",
+  "label": "BAC 2018, varianta 1",
+  "pdf": "2018/E_d_anat_fiz_gen_ec_um_2018_var_01_LRO.pdf",
+  "items": [
+   "2018-v01-c1",
+   "2018-v01-c2",
+   "2018-v01-c3",
+   "2018-v01-c4",
+   "2018-v01-c5",
+   "2018-v01-d1",
+   "2018-v01-d2",
+   "2018-v01-d3"
+  ]
+ },
+ "2018-v02": {
+  "year": 2018,
+  "session": "V02",
+  "label": "BAC 2018, varianta 2",
+  "pdf": "2018/E_d_anat_fiz_gen_ec_um_2018_var_02_LRO.pdf",
+  "items": [
+   "2018-v02-c1",
+   "2018-v02-c2",
+   "2018-v02-c3",
+   "2018-v02-c4",
+   "2018-v02-c5",
+   "2018-v02-d1",
+   "2018-v02-d2",
+   "2018-v02-d3"
+  ]
+ },
+ "2018-v09": {
+  "year": 2018,
+  "session": "V09",
+  "label": "BAC 2018, varianta 9",
+  "pdf": "2018/E_d_anat_fiz_gen_ec_um_2018_var_09_LRO.pdf",
+  "items": [
+   "2018-v09-c1",
+   "2018-v09-c2",
+   "2018-v09-c3",
+   "2018-v09-c4",
+   "2018-v09-c5",
+   "2018-v09-d1",
+   "2018-v09-d2",
+   "2018-v09-d3"
+  ]
+ },
+ "2019-mod": {
+  "year": 2019,
+  "session": "MOD",
+  "label": "BAC 2019, model",
+  "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_model_LRO.pdf",
+  "items": [
+   "2023-v06-c2",
+   "2019-mod-c2",
+   "2019-mod-c3",
+   "2019-mod-c4",
+   "2023-v05-c5",
+   "2019-mod-d1",
+   "2019-mod-d2",
+   "2019-mod-d3"
+  ]
+ },
+ "2019-sim": {
+  "year": 2019,
+  "session": "SIM",
+  "label": "BAC 2019, simulare",
+  "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_simulare_LRO.pdf",
+  "items": [
+   "2019-sim-c1",
+   "2019-sim-c2",
+   "2019-sim-c3",
+   "2019-sim-c4",
+   "2019-sim-c5",
+   "2019-sim-d1",
+   "2019-sim-d2",
+   "2019-sim-d3"
+  ]
+ },
+ "2019-v01": {
+  "year": 2019,
+  "session": "V01",
+  "label": "BAC 2019, varianta 1",
+  "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_01_LRO.pdf",
+  "items": [
+   "2019-v01-c1",
+   "2019-v01-c2",
+   "2019-v01-c3",
+   "2019-v01-c4",
+   "2020-mod-c3",
+   "2019-v01-d1",
+   "2019-v01-d2",
+   "2019-v01-d3"
+  ]
+ },
+ "2019-v02": {
+  "year": 2019,
+  "session": "V02",
+  "label": "BAC 2019, varianta 2",
+  "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_02_LRO.pdf",
+  "items": [
+   "2019-v02-c1",
+   "2019-v02-c2",
+   "2019-v02-c3",
+   "2019-v02-c4",
+   "2019-v02-c5",
+   "2019-v02-d1",
+   "2019-v02-d2",
+   "2019-v02-d3"
+  ]
+ },
+ "2019-v04": {
+  "year": 2019,
+  "session": "V04",
+  "label": "BAC 2019, varianta 4",
+  "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_04_LRO.pdf",
+  "items": [
+   "2019-v04-c1",
+   "2019-v04-c2",
+   "2019-v04-c3",
+   "2019-v04-c4",
+   "2019-v04-c5",
+   "2019-v04-d1",
+   "2019-v04-d2",
+   "2019-v04-d3"
+  ]
+ },
+ "2020-mod": {
+  "year": 2020,
+  "session": "MOD",
+  "label": "BAC 2020, model",
+  "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_model_LRO.pdf",
+  "items": [
+   "2020-mod-c1",
+   "2020-mod-c2",
+   "2020-mod-c3",
+   "2020-mod-c4",
+   "2020-mod-c5",
+   "2020-mod-d1",
+   "2020-mod-d2",
+   "2025-mod-d3"
+  ]
+ },
+ "2020-v02": {
+  "year": 2020,
+  "session": "V02",
+  "label": "BAC 2020, varianta 2",
+  "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_02_LRO.pdf",
+  "items": [
+   "2020-v02-c1",
+   "2020-v02-c2",
+   "2020-v02-c3",
+   "2020-v02-c4",
+   "2020-v02-c5",
+   "2020-v02-d1",
+   "2020-v02-d2",
+   "2020-v02-d3"
+  ]
+ },
+ "2020-v05": {
+  "year": 2020,
+  "session": "V05",
+  "label": "BAC 2020, varianta 5",
+  "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_05_LRO.pdf",
+  "items": [
+   "2024-mod-c3",
+   "2024-mod-c2",
+   "2020-v05-c3",
+   "2024-mod-c4",
+   "2020-v05-c5",
+   "2020-v05-d1",
+   "2020-v05-d2",
+   "2020-v05-d3"
+  ]
+ },
+ "2020-v06": {
+  "year": 2020,
+  "session": "V06",
+  "label": "BAC 2020, varianta 6",
+  "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_06_LRO.pdf",
+  "items": [
+   "2020-v06-c1",
+   "2020-v06-c2",
+   "2020-v06-c3",
+   "2020-v06-c4",
+   "2020-v06-c5",
+   "2020-v06-d1",
+   "2020-v06-d2",
+   "2020-v06-d3"
+  ]
+ },
+ "2021-mod": {
+  "year": 2021,
+  "session": "MOD",
+  "label": "BAC 2021, model",
+  "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_model.pdf",
+  "items": [
+   "2021-mod-c1",
+   "2021-mod-c2",
+   "2021-mod-c3",
+   "2021-mod-c4",
+   "2021-mod-c5",
+   "2021-mod-d1",
+   "2021-mod-d2",
+   "2021-mod-d3"
+  ]
+ },
+ "2021-sim": {
+  "year": 2021,
+  "session": "SIM",
+  "label": "BAC 2021, simulare",
+  "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_Simulare_LRO.pdf",
+  "items": [
+   "2021-sim-c1",
+   "2021-sim-c2",
+   "2021-sim-c3",
+   "2021-sim-c4",
+   "2021-sim-c5",
+   "2021-sim-d1",
+   "2021-sim-d2",
+   "2021-sim-d3"
+  ]
+ },
+ "2021-v01": {
+  "year": 2021,
+  "session": "V01",
+  "label": "BAC 2021, varianta 1",
+  "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_01_LRO.pdf",
+  "items": [
+   "2021-v01-c1",
+   "2021-v01-c2",
+   "2021-v01-c3",
+   "2021-v01-c4",
+   "2021-v01-c5",
+   "2025-mod-d3",
+   "2021-v01-d2",
+   "2021-v01-d3"
+  ]
+ },
+ "2021-v04": {
+  "year": 2021,
+  "session": "V04",
+  "label": "BAC 2021, varianta 4",
+  "pdf": "2021/E_d_anat_fiz_gen_ec_um_2021_var_04_LRO.pdf",
+  "items": [
+   "2021-v04-c1",
+   "2021-v04-c2",
+   "2021-v04-c3",
+   "2021-v04-c4",
+   "2021-v04-c5",
+   "2026-v04-d1",
+   "2021-v04-d2",
+   "2021-v04-d3"
+  ]
+ },
+ "2022-mod": {
+  "year": 2022,
+  "session": "MOD",
+  "label": "BAC 2022, model",
+  "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_model.pdf",
+  "items": [
+   "2022-mod-c1",
+   "2022-mod-c2",
+   "2022-mod-c3",
+   "2022-mod-c4",
+   "2022-mod-c5",
+   "2022-mod-d1",
+   "2022-mod-d2",
+   "2022-mod-d3"
+  ]
+ },
+ "2022-sim": {
+  "year": 2022,
+  "session": "SIM",
+  "label": "BAC 2022, simulare",
+  "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_simulare_LRO.pdf",
+  "items": [
+   "2022-sim-c1",
+   "2022-sim-c2",
+   "2022-sim-c3",
+   "2022-sim-c4",
+   "2022-sim-c5",
+   "2022-sim-d1",
+   "2022-sim-d2",
+   "2022-sim-d3"
+  ]
+ },
+ "2022-v01": {
+  "year": 2022,
+  "session": "V01",
+  "label": "BAC 2022, varianta 1",
+  "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_01_LRO.pdf",
+  "items": [
+   "2022-v01-c1",
+   "2022-v01-c2",
+   "2022-v01-c3",
+   "2022-v01-c4",
+   "2022-v01-c5",
+   "2022-v01-d1",
+   "2022-v01-d2",
+   "2022-v01-d3"
+  ]
+ },
+ "2022-v04": {
+  "year": 2022,
+  "session": "V04",
+  "label": "BAC 2022, varianta 4",
+  "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_04_LRO.pdf",
+  "items": [
+   "2022-v04-c1",
+   "2022-v04-c2",
+   "2022-v04-c3",
+   "2022-v04-c4",
+   "2022-v04-c5",
+   "2022-v04-d1",
+   "2022-v04-d2",
+   "2025-mod-d2"
+  ]
+ },
+ "2022-v05": {
+  "year": 2022,
+  "session": "V05",
+  "label": "BAC 2022, varianta 5",
+  "pdf": "2022/E_d_anat_fiz_gen_ec_um_2022_var_05_LRO.pdf",
+  "items": [
+   "2022-v05-c1",
+   "2022-v05-c2",
+   "2022-v05-c3",
+   "2022-v05-c4",
+   "2022-v05-c5",
+   "2022-v05-d1",
+   "2025-v06-d1",
+   "2022-v05-d3"
+  ]
+ },
+ "2023-mod": {
+  "year": 2023,
+  "session": "MOD",
+  "label": "BAC 2023, model",
+  "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_model.pdf",
+  "items": [
+   "2023-mod-c1",
+   "2023-mod-c2",
+   "2023-mod-c3",
+   "2023-mod-c4",
+   "2023-mod-c5",
+   "2023-mod-d1",
+   "2023-mod-d2",
+   "2023-mod-d3"
+  ]
+ },
+ "2023-sim": {
+  "year": 2023,
+  "session": "SIM",
+  "label": "BAC 2023, simulare",
+  "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_simulare_LRO.pdf",
+  "items": [
+   "2023-sim-c1",
+   "2023-sim-c2",
+   "2023-sim-c3",
+   "2023-sim-c4",
+   "2023-sim-c5",
+   "2023-sim-d1",
+   "2023-sim-d2",
+   "2023-sim-d3"
+  ]
+ },
+ "2023-v05": {
+  "year": 2023,
+  "session": "V05",
+  "label": "BAC 2023, varianta 5",
+  "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_05_LRO.pdf",
+  "items": [
+   "2023-v05-c1",
+   "2023-v05-c2",
+   "2023-v05-c3",
+   "2023-v05-c4",
+   "2023-v05-c5",
+   "2023-v05-d1",
+   "2023-v05-d2",
+   "2023-v05-d3"
+  ]
+ },
+ "2023-v06": {
+  "year": 2023,
+  "session": "V06",
+  "label": "BAC 2023, varianta 6",
+  "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_06_LRO.pdf",
+  "items": [
+   "2023-v06-c1",
+   "2023-v06-c2",
+   "2023-v06-c3",
+   "2023-v06-c4",
+   "2023-v06-c5",
+   "2023-v06-d1",
+   "2023-v06-d2",
+   "2023-v06-d3"
+  ]
+ },
+ "2023-v07": {
+  "year": 2023,
+  "session": "V07",
+  "label": "BAC 2023, varianta 7",
+  "pdf": "2023/E_d_anat_fiz_gen_ec_um_2023_var_07_LRO.pdf",
+  "items": [
+   "2023-v07-c1",
+   "2023-v07-c2",
+   "2023-v07-c3",
+   "2023-v07-c4",
+   "2023-v07-c5",
+   "2023-v07-d1",
+   "2023-v07-d2",
+   "2023-v07-d3"
+  ]
+ },
+ "2024-mod": {
+  "year": 2024,
+  "session": "MOD",
+  "label": "BAC 2024, model",
+  "pdf": "2024/E_d_anat_fiz_gen_ec_um_2024_var_model.pdf",
+  "items": [
+   "2024-mod-c1",
+   "2024-mod-c2",
+   "2024-mod-c3",
+   "2024-mod-c4",
+   "2024-mod-c5",
+   "2024-mod-d1",
+   "2025-v04-d2",
+   "2024-mod-d3"
+  ]
+ },
+ "2024-sim": {
+  "year": 2024,
+  "session": "SIM",
+  "label": "BAC 2024, simulare",
+  "pdf": "2024/E_d_anat_fiz_gen_ec_um_2024_var_simulare_LRO.pdf",
+  "items": [
+   "2024-sim-c1",
+   "2024-sim-c2",
+   "2024-sim-c3",
+   "2024-sim-c4",
+   "2024-sim-c5",
+   "2024-sim-d1",
+   "2024-sim-d2",
+   "2024-sim-d3"
+  ]
+ },
+ "2024-v03": {
+  "year": 2024,
+  "session": "V03",
+  "label": "BAC 2024, varianta 3",
+  "pdf": "2024/E_d_anat_fiz_gen_ec_um_2024_var_03_LRO.pdf",
+  "items": [
+   "2024-v03-c1",
+   "2024-v03-c2",
+   "2024-v03-c3",
+   "2024-v03-c4",
+   "2024-v03-c5",
+   "2024-v03-d1",
+   "2024-v03-d2",
+   "2024-v03-d3"
+  ]
+ },
+ "2024-v04": {
+  "year": 2024,
+  "session": "V04",
+  "label": "BAC 2024, varianta 4",
+  "pdf": "2024/E_d_anat_fiz_gen_ec_um_2024_var_04_LRO.pdf",
+  "items": [
+   "2024-v04-c1",
+   "2024-v04-c2",
+   "2024-v04-c3",
+   "2024-v04-c4",
+   "2024-v04-c5",
+   "2024-v04-d1",
+   "2024-v04-d2",
+   "2024-v04-d3"
+  ]
+ },
+ "2024-v08": {
+  "year": 2024,
+  "session": "V08",
+  "label": "BAC 2024, varianta 8",
+  "pdf": "2024/E_d_anat_fiz_gen_ec_um_2024_var_08_LRO.pdf",
+  "items": [
+   "2024-v08-c1",
+   "2024-v08-c2",
+   "2024-v08-c3",
+   "2024-v08-c4",
+   "2024-v08-c5",
+   "2024-v08-d1",
+   "2024-v08-d2",
+   "2024-v08-d3"
+  ]
+ },
+ "2025-mod": {
+  "year": 2025,
+  "session": "MOD",
+  "label": "BAC 2025, model",
+  "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_model.pdf",
+  "items": [
+   "2025-mod-c1",
+   "2025-mod-c2",
+   "2025-mod-c3",
+   "2025-mod-c4",
+   "2025-mod-c5",
+   "2025-mod-d1",
+   "2025-mod-d2",
+   "2025-mod-d3"
+  ]
+ },
+ "2025-sim": {
+  "year": 2025,
+  "session": "SIM",
+  "label": "BAC 2025, simulare",
+  "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_simulare_LRO.pdf",
+  "items": [
+   "2025-sim-c1",
+   "2025-sim-c2",
+   "2025-sim-c3",
+   "2025-sim-c4",
+   "2025-sim-c5",
+   "2025-sim-d1",
+   "2025-sim-d2",
+   "2025-sim-d3"
+  ]
+ },
+ "2025-v01": {
+  "year": 2025,
+  "session": "V01",
+  "label": "BAC 2025, varianta 1",
+  "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_01_LRO.pdf",
+  "items": [
+   "2025-v01-c1",
+   "2025-v01-c2",
+   "2025-v01-c3",
+   "2025-v01-c4",
+   "2025-v01-c5",
+   "2025-v01-d1",
+   "2025-v01-d2",
+   "2026-mod-d2"
+  ]
+ },
+ "2025-v04": {
+  "year": 2025,
+  "session": "V04",
+  "label": "BAC 2025, varianta 4",
+  "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_04_LRO.pdf",
+  "items": [
+   "2025-v04-c1",
+   "2025-v04-c2",
+   "2025-v04-c3",
+   "2025-v04-c4",
+   "2025-v04-c5",
+   "2025-v04-d1",
+   "2025-v04-d2",
+   "2025-v04-d3"
+  ]
+ },
+ "2025-v06": {
+  "year": 2025,
+  "session": "V06",
+  "label": "BAC 2025, varianta 6",
+  "pdf": "2025/E_d_anat_fiz_gen_ec_um_2025_var_06_LRO.pdf",
+  "items": [
+   "2025-v06-c1",
+   "2025-v06-c2",
+   "2025-v06-c3",
+   "2025-v06-c4",
+   "2025-v06-c5",
+   "2025-v06-d1",
+   "2025-v06-d2",
+   "2025-v06-d3"
+  ]
+ },
+ "2026-mod": {
+  "year": 2026,
+  "session": "MOD",
+  "label": "BAC 2026, model",
+  "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_model.pdf",
+  "items": [
+   "2026-mod-c1",
+   "2026-mod-c2",
+   "2026-mod-c3",
+   "2026-mod-c4",
+   "2026-mod-c5",
+   "2026-mod-d1",
+   "2026-mod-d2",
+   "2026-mod-d3"
+  ]
+ },
+ "2026-sim": {
+  "year": 2026,
+  "session": "SIM",
+  "label": "BAC 2026, simulare",
+  "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_simulare_LRO.pdf",
+  "items": [
+   "2026-sim-c1",
+   "2026-sim-c2",
+   "2026-sim-c3",
+   "2026-sim-c4",
+   "2026-sim-c5",
+   "2026-sim-d1",
+   "2026-sim-d2",
+   "2026-sim-d3"
+  ]
+ },
+ "2026-v01": {
+  "year": 2026,
+  "session": "V01",
+  "label": "BAC 2026, varianta 1",
+  "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_01_LRO.pdf",
+  "items": [
+   "2026-v01-c1",
+   "2026-v01-c2",
+   "2026-v01-c3",
+   "2026-v01-c4",
+   "2026-v01-c5",
+   "2026-v01-d1",
+   "2026-v01-d2",
+   "2026-v01-d3"
+  ]
+ },
+ "2026-v03": {
+  "year": 2026,
+  "session": "V03",
+  "label": "BAC 2026, varianta 3",
+  "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_03_LRO.pdf",
+  "items": [
+   "2026-v03-c1",
+   "2026-v03-c2",
+   "2026-v03-c3",
+   "2026-v03-c4",
+   "2026-v03-c5",
+   "2026-v03-d1",
+   "2026-v03-d2",
+   "2026-v03-d3"
+  ]
+ },
+ "2026-v04": {
+  "year": 2026,
+  "session": "V04",
+  "label": "BAC 2026, varianta 4",
+  "pdf": "2026/E_d_anat_fiz_gen_ec_um_2026_var_04_LRO.pdf",
+  "items": [
+   "2026-v04-c1",
+   "2026-v04-c2",
+   "2026-v04-c3",
+   "2026-v04-c4",
+   "2026-v04-c5",
+   "2026-v04-d1",
+   "2026-v04-d2",
+   "2026-v04-d3"
+  ]
+ },
+ "2027-mod": {
+  "year": 2027,
+  "session": "MOD",
+  "label": "BAC 2027, model",
+  "pdf": "2027/E_d_anat_fiz_gen_ec_um_2027_var_model.pdf",
+  "items": [
+   "2027-mod-c1",
+   "2027-mod-c2",
+   "2027-mod-c3",
+   "2027-mod-c4",
+   "2027-mod-c5",
+   "2027-mod-d1",
+   "2027-mod-d2",
+   "2027-mod-d3"
+  ]
+ }
+}

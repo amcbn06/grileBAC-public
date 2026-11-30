@@ -1,0 +1,194 @@
+=== 2017 MOD | 2017/E_d_anat_fiz_um_gen_ec_um_2017_varianta_model.pdf
+@ C1 circulatia
+Q: Sângele neoxigenat de la celulele corpului ajunge în atriul drept al inimii prin:
+O: artera aortă ;; artera pulmonară ;; venele cave ;; venele pulmonare
+K: c
+E: Venele cave (superioară și inferioară) aduc sângele neoxigenat de la corp în atriul drept.
+@ C2 excretia
+Q: Glomerulonefrita este afecţiune a sistemului:
+O: digestiv ;; excretor ;; nervos ;; reproducător
+K: b
+E: Glomerulonefrita e o inflamație a glomerulilor renali, deci o afecțiune a sistemului excretor.
+@ C3 sistemul-osos
+Q: Omoplatul şi clavicula sunt oase ale scheletului:
+O: centurii pelviene ;; centurii scapulare ;; membrului inferior ;; toracelui
+K: b
+E: Omoplatul (scapula) și clavicula alcătuiesc centura scapulară, care leagă membrul superior de trunchi.
+@ C4 digestia
+Q: Pancreasul şi stomacul se aseamănă prin următoarea caracteristică:
+O: continuă procesele digestive care au avut loc în intestin ;; participă la digestia gastrică a glucidelor ;; reprezintă segmentul final pentru digestia lipidelor ;; secretă sucuri digestive care conţin enzime
+K: d
+E: Stomacul secretă suc gastric (cu pepsină), iar pancreasul suc pancreatic (cu amilază, lipază, tripsină): amândouă conțin enzime.
+@ C5 excretia
+Q: Urina se formează la nivelul:
+O: nefronului ;; ureterului ;; pelvisului renal ;; vezicii urinare
+K: a
+E: Urina se formează la nivelul nefronului, prin filtrare glomerulară, reabsorbție și secreție tubulară.
+@ D1 ecologie-umana
+T: Poluarea chimică poate fi una dintre cauzele deteriorării mediului înconjurător.
+K: A
+E: Poluarea chimică (pesticide, metale grele, gaze) deteriorează mediul.
+@ D2 glande-endocrine
+T: Tiroida are rol în metabolismul glucidelor prin secreţia de insulină.
+K: F
+E: Pancreasul endocrin are rol în metabolismul glucidelor prin secreţia de insulină.
+@ D3 reproducerea
+T: Gonada feminină este reprezentată de ovul.
+K: F
+E: Gonada feminină este reprezentată de ovar.
+
+=== 2017 SIM | 2017/e_d_anat_fiz_gen_ec_um_2017_var_simulare_lro1.pdf
+@ C1 sistemul-osos
+Q: Humerusul este os al:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: c
+E: Humerusul e osul brațului (membrul superior).
+@ C2 excretia
+Q: Cistita este afecţiune a sistemului:
+O: circulator ;; digestiv ;; excretor ;; reproducător
+K: c
+E: Cistita e inflamația vezicii urinare, deci o afecțiune a sistemului excretor.
+@ C3 digestia
+Q: Ficatul:
+O: are rol în secreţia bilei ;; este componentă a tubului digestiv ;; participă la digestia gastrică a alimentelor ;; secretă un suc digestiv bogat în enzime
+K: a
+E: Ficatul secretă bila. E glandă anexă a tubului digestiv, nu o componentă a lui, iar bila nu conține enzime.
+@ C4 glande-endocrine
+Q: Glandă endocrină este:
+O: prostata ;; rinichiul ;; stomacul ;; tiroida
+K: d
+E: Tiroida e glandă endocrină: secretă hormoni direct în sânge. Prostata e glandă anexă a sistemului reproducător.
+@ C5 circulatia
+Q: Din ventriculul stâng al inimii, sângele oxigenat trece în:
+O: artera aortă ;; artera pulmonară ;; vena cavă ;; vena pulmonară
+K: a
+E: Din ventriculul stâng sângele oxigenat pleacă prin artera aortă spre tot corpul.
+@ D1 respiratia
+T: Spre deosebire de expiraţie, în timpul unei inspiraţii normale diafragma se relaxează.
+K: F
+E: Spre deosebire de expiraţie, în timpul unei inspiraţii normale diafragma se contractă.
+@ D2 excretia
+T: Urina se formează la nivelul nefronului.
+K: A
+E: Urina se formează în nefron, prin filtrare, reabsorbție și secreție.
+@ D3 sistemul-muscular
+T: Sternocleidomastoidienii sunt muşchi ai capului.
+K: F
+E: Sternocleidomastoidienii sunt muşchi ai gâtului.
+
+=== 2017 V03 | 2017/e_d_anat_fiz_gen_ec_um_2017_var_03_lro.pdf
+@ C1 sistemul-osos
+Q: Metacarpienele sunt oase ale scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: c
+E: Metacarpienele sunt oasele palmei (membrul superior).
+@ C2 reproducerea
+Q: Ovarele sunt:
+O: căi genitale ;; gonade feminine ;; glande anexe ;; lipsite de vascularizaţie
+K: b
+E: Ovarele sunt gonadele feminine, bine vascularizate, situate în pelvis.
+@ C3 circulatia
+Q: Artera aortă:
+O: aparţine circulaţiei mici a sângelui ;; comunică cu ventriculul stâng al inimii ;; transportă sânge de la corp spre inimă ;; transportă sânge cu CO2
+K: b
+E: Artera aortă pornește din ventriculul stâng și duce sânge oxigenat spre corp (circulația mare).
+@ C4 analizatori
+Q: Celulele cu conuri sunt:
+O: lipsite de pigmenţi ;; localizate în retină ;; receptori ai vederii nocturne ;; stimulate de substanţe chimice
+K: b
+E: Conurile se află în retină, conțin pigmenți fotosensibili și asigură vederea colorată (diurnă).
+@ C5 sistemul-muscular
+Q: Bicepsul aparţine grupei muşchilor:
+O: capului ;; gâtului ;; trunchiului ;; membrului superior
+K: d
+E: Bicepsul brahial e mușchi al brațului, deci al membrului superior.
+@ D1 analizatori
+T: Segmentul central al analizatorului auditiv este localizat în urechea internă.
+K: F
+E: Segmentul periferic al analizatorului auditiv este localizat în urechea internă.
+@ D2 sistemul-nervos
+T: Simpaticul şi parasimpaticul sunt componente ale sistemului nervos somatic.
+K: F
+E: Simpaticul şi parasimpaticul sunt componente ale sistemului nervos vegetativ.
+@ D3 respiratia
+T: Capacitatea vitală reprezintă suma a trei volume respiratorii: volumul curent, volumul inspirator de rezervă şi volumul expirator de rezervă.
+K: A
+E: CV = VC + VIR + VER. Volumul rezidual intră doar în capacitatea pulmonară totală.
+
+=== 2017 V04 | 2017/e_d_anat_fiz_gen_ec_um_2017_var_04_lro.pdf
+@ C1 sistemul-osos
+Q: Tibia şi tarsienele sunt oase ale scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: b
+E: Tibia (oasele gambei) și tarsienele (piciorul) aparțin scheletului membrului inferior.
+@ C2 glande-endocrine
+Q: O disfuncţie a pancreasului endocrin poate determina apariţia:
+O: acromegaliei ;; diabetului insipid ;; diabetului zaharat ;; mixedemului
+K: c
+E: Lipsa insulinei, secretată de pancreasul endocrin, produce diabetul zaharat. Diabetul insipid vine din lipsa ADH-ului.
+@ C3 reproducerea
+Q: Spermatozoizii sunt:
+O: organe pereche ;; gonade feminine ;; produşi de testicule ;; rezultat al unei funcţii endocrine
+K: c
+E: Spermatozoizii sunt gameții masculini, produși de testicule (funcție exocrină).
+@ C4 excretia
+Q: Cale urinară este:
+O: nefronul ;; rinichiul ;; uretra ;; uterul
+K: c
+E: Căile urinare sunt ureterele, vezica urinară și uretra. Nefronul și rinichiul formează urina.
+@ C5 analizatori
+Q: Receptorii analizatorului auditiv:
+O: conţin mai multe tipuri de pigmenţi ;; reprezintă sediul formării senzaţiei auditive ;; sunt celule fotoreceptoare ;; sunt localizaţi în urechea internă
+K: d
+E: Receptorii auditivi sunt celulele ciliate din organul Corti, în urechea internă. Senzația auditivă se formează în scoarța cerebrală.
+@ D1 reproducerea
+T: Anexita şi nefrita sunt afecţiuni ale sistemului reproducător.
+K: F
+E: Anexita şi adenomul de prostată sunt afecţiuni ale sistemului reproducător.
+@ D2 analizatori
+T: Celulele cu conuri reprezintă segmentul central al analizatorului vizual.
+K: F
+E: Celulele cu conuri reprezintă receptori, adică o parte a segmentului periferic al analizatorului vizual.
+@ D3 sistemul-nervos
+T: Din punct de vedere funcţional, sistemul nervos vegetativ se clasifică în simpatic şi parasimpatic.
+K: A
+E: Funcțional, sistemul nervos vegetativ are două componente cu efecte în general opuse, simpaticul și parasimpaticul.
+
+=== 2017 V07 | 2017/e_d_anat_fiz_gen_ec_um_2017_var_07_lro.pdf
+@ C1 sistemul-osos
+Q: Tibia aparţine scheletului:
+O: capului ;; trunchiului ;; membrului inferior ;; membrului superior
+K: c
+E: Tibia e osul principal al gambei, deci al membrului inferior.
+@ C2 analizatori
+Q: Afecţiune a analizatorului vizual este:
+O: glaucomul ;; mixedemul ;; otita ;; stomatita
+K: a
+E: Glaucomul (creșterea presiunii intraoculare) afectează analizatorul vizual. Otita afectează urechea.
+@ C3 sistemul-muscular
+Q: Pectoralii sunt muşchi ai:
+O: capului ;; trunchiului ;; membrului inferior ;; membrului superior
+K: b
+E: Pectoralii sunt mușchi ai toracelui, deci ai trunchiului.
+@ C4 digestia
+Q: Ficatul se deosebeşte de stomac prin următoarea caracteristică:
+O: este situat în cavitatea abdominală ;; participă la digestia gastrică a alimentelor ;; realizează emulsionarea proteinelor ;; secretă un suc digestiv lipsit de enzime
+K: d
+E: Ficatul secretă bila, un suc digestiv fără enzime; stomacul secretă suc gastric cu enzime.
+@ C5 circulatia
+Q: Venele pulmonare se deosebesc de venele cave prin următoarea caracteristică:
+O: fac parte din circulaţia mare a sângelui ;; se deschid în ventriculul drept al inimii ;; transportă sângele de la inimă spre corp ;; transportă sânge încărcat cu oxigen
+K: d
+E: Venele pulmonare duc sânge oxigenat de la plămâni în atriul stâng (circulația mică); venele cave aduc sânge neoxigenat.
+@ D1 sistemul-osos
+T: Carpienele şi metacarpienele sunt oase ale scheletului membrului inferior.
+K: F
+E: Carpienele şi metacarpienele sunt oase ale scheletului membrului superior.
+@ D2 analizatori
+T: Urechea internă reprezintă sediul formării senzaţiei auditive.
+K: F
+E: Scoarţa cerebrală (lobul temporal) reprezintă sediul formării senzaţiei auditive.
+@ D3 analizatori
+T: Celulele cu bastonaşe conţin pigmenţi fotosensibili.
+K: A
+E: Bastonașele conțin rodopsină, un pigment care se descompune la lumină.

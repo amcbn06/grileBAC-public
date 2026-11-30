@@ -1,0 +1,608 @@
+[
+ {
+  "id": "2020-mod-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "MOD",
+   "item": "C1",
+   "label": "BAC 2020, model, I.C.1",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_model_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Tibia este os al scheletului:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 1,
+  "explanation": "Tibia e osul principal al gambei (membrul inferior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-mod-c2",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "MOD",
+   "item": "C2",
+   "label": "BAC 2020, model, I.C.2",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_model_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sternocleidomastoidienii sunt muşchi ai:",
+  "options": [
+   "abdomenului",
+   "gâtului",
+   "membrului inferior",
+   "membrului superior"
+  ],
+  "answer": 1,
+  "explanation": "Sternocleidomastoidienii sunt mușchi ai gâtului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-mod-c3",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "MOD",
+   "item": "C3",
+   "label": "BAC 2020, model, I.C.3",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_model_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sensibilitatea tactilă fină este condusă prin fasciculul:",
+  "options": [
+   "spinocerebelos direct",
+   "spinocerebelos încrucişat",
+   "spinobulbar",
+   "spinotalamic anterior"
+  ],
+  "answer": 2,
+  "explanation": "Fasciculul spino-bulbar (Goll și Burdach) conduce sensibilitatea tactilă fină și proprioceptivă conștientă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-mod-c4",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "MOD",
+   "item": "C4",
+   "label": "BAC 2020, model, I.C.4",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_model_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu conuri:",
+  "options": [
+   "conţin pigmenţi fotosensibili",
+   "participă la formarea nervului optic",
+   "reprezintă locul formării senzaţiei vizuale",
+   "sunt stimulate de substanţe chimice"
+  ],
+  "answer": 0,
+  "explanation": "Conurile conțin pigmenți fotosensibili (iodopsine) și asigură vederea colorată. Senzația vizuală se formează în scoarță.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-mod-c5",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "MOD",
+   "item": "C5",
+   "label": "BAC 2020, model, I.C.5",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_model_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Capacitatea pulmonară (totală) se deosebeşte de capacitatea vitală prin prezenţa în componenţa sa a volumului:",
+  "options": [
+   "curent",
+   "expirator de rezervă",
+   "inspirator de rezervă",
+   "rezidual"
+  ],
+  "answer": 3,
+  "explanation": "Capacitatea pulmonară totală = capacitatea vitală + volumul rezidual.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-mod-d1",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "MOD",
+   "item": "D1",
+   "label": "BAC 2020, model, I.D.1",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_model_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Într-un ecosistem antropizat, biocenoza este reprezentată de totalitatea factorilor abiotici.",
+  "answer": false,
+  "explanation": "Într-un ecosistem antropizat, biotopul este reprezentat de totalitatea factorilor abiotici.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-mod-d2",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "MOD",
+   "item": "D2",
+   "label": "BAC 2020, model, I.D.2",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_model_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Din punct de vedere topografic, sistemul nervos se clasifică în central şi periferic.",
+  "answer": true,
+  "explanation": "Topografic, sistemul nervos e central (encefal, măduvă) sau periferic (nervi, ganglioni).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v02-c1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V02",
+   "item": "C1",
+   "label": "BAC 2020, varianta 2, I.C.1",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_02_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu bastonaşe sunt:",
+  "options": [
+   "receptori ai vederii",
+   "lipsite de pigmenţi",
+   "localizate în coroidă",
+   "sediul senzaţiilor vizuale"
+  ],
+  "answer": 0,
+  "explanation": "Bastonașele sunt fotoreceptori din retină, specializați pentru vederea nocturnă; conțin rodopsină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v02-c2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V02",
+   "item": "C2",
+   "label": "BAC 2020, varianta 2, I.C.2",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_02_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Componentă a sistemului reproducător feminin este:",
+  "options": [
+   "prostata",
+   "testiculul",
+   "uretra",
+   "vaginul"
+  ],
+  "answer": 3,
+  "explanation": "Vaginul e componentă a sistemului reproducător feminin. Prostata și testiculul sunt masculine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v02-c3",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V02",
+   "item": "C3",
+   "label": "BAC 2020, varianta 2, I.C.3",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_02_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Venele pulmonare:",
+  "options": [
+   "aparţin circulaţiei mari a sângelui",
+   "preiau sângele oxigenat din ventriculul stâng al inimii",
+   "se deschid în atriul drept al inimii",
+   "transportă sânge cu O2 de la plămâni la inimă"
+  ],
+  "answer": 3,
+  "explanation": "Venele pulmonare aduc sânge oxigenat de la plămâni în atriul stâng (circulația mică).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v02-c4",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V02",
+   "item": "C4",
+   "label": "BAC 2020, varianta 2, I.C.4",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_02_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Nefrita este afecţiune a sistemului:",
+  "options": [
+   "excretor",
+   "muscular",
+   "osos",
+   "reproducător"
+  ],
+  "answer": 0,
+  "explanation": "Nefrita e inflamația rinichiului, deci o afecțiune excretoare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v02-c5",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V02",
+   "item": "C5",
+   "label": "BAC 2020, varianta 2, I.C.5",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_02_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Spre deosebire de inspiraţie, în timpul unei expiraţii normale:",
+  "options": [
+   "diafragma se relaxează",
+   "plămânii îşi măresc volumul",
+   "presiunea aerului din plămâni scade",
+   "volumul cavităţii toracice se măreşte"
+  ],
+  "answer": 0,
+  "explanation": "În expirația normală diafragma se relaxează, volumul toracelui scade și presiunea din plămâni crește.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v02-d1",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V02",
+   "item": "D1",
+   "label": "BAC 2020, varianta 2, I.D.1",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_02_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În procesul de eliminare la exterior, urina trece din uretră în vezica urinară.",
+  "answer": false,
+  "explanation": "În procesul de eliminare la exterior, urina trece din vezica urinară în uretră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v02-d2",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V02",
+   "item": "D2",
+   "label": "BAC 2020, varianta 2, I.D.2",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_02_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Coxalele sunt oase ale membrelor superioare.",
+  "answer": false,
+  "explanation": "Coxalele sunt oase ale centurii pelviene.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v02-d3",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V02",
+   "item": "D3",
+   "label": "BAC 2020, varianta 2, I.D.3",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_02_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Capacitatea vitală reprezintă suma a trei volume respiratorii: volumul inspirator de rezervă, volumul expirator de rezervă şi volumul curent.",
+  "answer": true,
+  "explanation": "Ordinea termenilor nu contează, CV = VIR + VER + VC.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v05-c3",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V05",
+   "item": "C3",
+   "label": "BAC 2020, varianta 5, I.C.3",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Pancreasul:",
+  "options": [
+   "este localizat în cavitatea toracică",
+   "participă la digestia intestinală a alimentelor",
+   "prin hiposecreţie, produce diabetul insipid",
+   "secretă un suc digestiv lipsit de enzime"
+  ],
+  "answer": 1,
+  "explanation": "Pancreasul exocrin secretă suc pancreatic, care acționează în duoden (digestie intestinală). E situat în abdomen; hiposecreția lui endocrină dă diabet zaharat, nu insipid.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v05-c5",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V05",
+   "item": "C5",
+   "label": "BAC 2020, varianta 5, I.C.5",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_05_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Ovarul este componentă a sistemului:",
+  "options": [
+   "circulator",
+   "excretor",
+   "reproducător feminin",
+   "reproducător masculin"
+  ],
+  "answer": 2,
+  "explanation": "Ovarul e gonada feminină, din sistemul reproducător feminin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v05-d1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V05",
+   "item": "D1",
+   "label": "BAC 2020, varianta 5, I.D.1",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_05_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Tibia şi omoplatul sunt oase ale scheletului centurii scapulare.",
+  "answer": false,
+  "explanation": "Clavicula şi omoplatul sunt oase ale scheletului centurii scapulare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v05-d2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V05",
+   "item": "D2",
+   "label": "BAC 2020, varianta 5, I.D.2",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_05_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Nefronul este una dintre căile urinare, la nivelul acestuia formându-se urina.",
+  "answer": false,
+  "explanation": "Nefronul este unitatea structurală şi funcţională a rinichiului, la nivelul acestuia formându-se urina.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v05-d3",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V05",
+   "item": "D3",
+   "label": "BAC 2020, varianta 5, I.D.3",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_05_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În timpul unei inspiraţii normale, presiunea aerului din plămâni scade.",
+  "answer": true,
+  "explanation": "Toracele se mărește, presiunea din plămâni scade sub cea atmosferică și aerul intră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v06-c1",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V06",
+   "item": "C1",
+   "label": "BAC 2020, varianta 6, I.C.1",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Cauza bolii Basedow-Graves este dereglarea activităţii:",
+  "options": [
+   "ovarului",
+   "pancreasului endocrin",
+   "tiroidei",
+   "testiculului"
+  ],
+  "answer": 2,
+  "explanation": "Boala Basedow-Graves e hipertiroidismul (hipersecreție de hormoni tiroidieni).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v06-c2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V06",
+   "item": "C2",
+   "label": "BAC 2020, varianta 6, I.C.2",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Nefrita, cistita şi glomerulonefrita sunt afecţiuni ale sistemului:",
+  "options": [
+   "circulator",
+   "digestiv",
+   "excretor",
+   "osos"
+  ],
+  "answer": 2,
+  "explanation": "Nefrita, cistita și glomerulonefrita afectează rinichii sau vezica, deci sistemul excretor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v06-c3",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V06",
+   "item": "C3",
+   "label": "BAC 2020, varianta 6, I.C.3",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Tarsienele şi metatarsienele aparţin scheletului:",
+  "options": [
+   "capului",
+   "membrului inferior",
+   "membrului superior",
+   "trunchiului"
+  ],
+  "answer": 1,
+  "explanation": "Tarsienele și metatarsienele sunt oasele piciorului (membrul inferior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v06-c4",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V06",
+   "item": "C4",
+   "label": "BAC 2020, varianta 6, I.C.4",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Alveola pulmonară are rol în realizarea funcției de:",
+  "options": [
+   "circulaţie",
+   "digestie",
+   "relație",
+   "respiraţie"
+  ],
+  "answer": 3,
+  "explanation": "În alveolele pulmonare are loc schimbul de gaze, deci ele servesc respirației.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v06-c5",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V06",
+   "item": "C5",
+   "label": "BAC 2020, varianta 6, I.C.5",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_06_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "În timpul unei inspiraţii normale:",
+  "options": [
+   "aerul din plămâni este eliminat la exterior",
+   "diafragma se contractă",
+   "presiunea aerului din plămâni creşte",
+   "volumul cavităţii toracice se micşorează"
+  ],
+  "answer": 1,
+  "explanation": "În inspirație diafragma se contractă, cavitatea toracică se mărește, presiunea din plămâni scade și aerul intră.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v06-d1",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V06",
+   "item": "D1",
+   "label": "BAC 2020, varianta 6, I.D.1",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_06_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Insulina este unul dintre hormonii secretaţi de hipofiză.",
+  "answer": false,
+  "explanation": "Insulina este unul dintre hormonii secretaţi de pancreasul endocrin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v06-d2",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V06",
+   "item": "D2",
+   "label": "BAC 2020, varianta 6, I.D.2",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_06_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Capacitatea pulmonară (totală) reprezintă suma a trei volume respiratorii: volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă.",
+  "answer": false,
+  "explanation": "Capacitatea vitală reprezintă suma a trei volume respiratorii: volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-v06-d3",
+  "subject": "bio",
+  "chapter": "corpul-uman",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "V06",
+   "item": "D3",
+   "label": "BAC 2020, varianta 6, I.D.3",
+   "pdf": "2020/E_d_anat_fiz_gen_ec_um_2020_var_06_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Sistemul osos şi sistemul muscular participă la realizarea funcţiilor de relație.",
+  "answer": true,
+  "explanation": "Oasele și mușchii alcătuiesc aparatul locomotor, care ține de funcțiile de relație.",
+  "review_status": "draft"
+ }
+]

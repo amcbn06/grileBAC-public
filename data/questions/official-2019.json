@@ -1,0 +1,800 @@
+[
+ {
+  "id": "2019-mod-c2",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "MOD",
+   "item": "C2",
+   "label": "BAC 2019, model, I.C.2",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_model_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Cauza diabetului zaharat este:",
+  "options": [
+   "hipersecreţia de adrenalină",
+   "hiposecreţia de adrenalină",
+   "hipersecreţia de insulină",
+   "hiposecreţia de insulină"
+  ],
+  "answer": 3,
+  "explanation": "Diabetul zaharat e produs de hiposecreția de insulină, care duce la hiperglicemie.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-mod-c3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "MOD",
+   "item": "C3",
+   "label": "BAC 2019, model, I.C.3",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_model_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Urina se formează la nivelul:",
+  "options": [
+   "nefronului",
+   "ureterului",
+   "uretrei",
+   "vezicii urinare"
+  ],
+  "answer": 0,
+  "explanation": "Urina se formează în nefroni; ureterele, vezica și uretra sunt căi urinare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-mod-c4",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "MOD",
+   "item": "C4",
+   "label": "BAC 2019, model, I.C.4",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_model_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sensibilitatea dureroasă este condusă prin fasciculul:",
+  "options": [
+   "spinocerebelos încrucişat",
+   "spinobulbar",
+   "spinotalamic anterior",
+   "spinotalamic lateral"
+  ],
+  "answer": 3,
+  "explanation": "Sensibilitatea dureroasă și termică e condusă de fasciculul spinotalamic lateral.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-mod-d1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "MOD",
+   "item": "D1",
+   "label": "BAC 2019, model, I.D.1",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_model_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Receptorii analizatorului auditiv reprezintă sediul formării senzaţiei auditive.",
+  "answer": false,
+  "explanation": "Segmentul central al analizatorului auditiv reprezintă sediul formării senzaţiei auditive.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-mod-d2",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "MOD",
+   "item": "D2",
+   "label": "BAC 2019, model, I.D.2",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_model_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Simpaticul şi parasimpaticul sunt componente ale sistemului nervos somatic.",
+  "answer": false,
+  "explanation": "Simpaticul şi parasimpaticul sunt componente ale sistemului nervos vegetativ.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-mod-d3",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "MOD",
+   "item": "D3",
+   "label": "BAC 2019, model, I.D.3",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_model_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Biotopul şi biocenoza sunt componente ale ecosistemului.",
+  "answer": true,
+  "explanation": "Ecosistemul = biotop + biocenoză.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sim-c1",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SIM",
+   "item": "C1",
+   "label": "BAC 2019, simulare, I.C.1",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Hormon hipofizar este:",
+  "options": [
+   "adrenalina",
+   "insulina",
+   "prolactina",
+   "tiroxina"
+  ],
+  "answer": 2,
+  "explanation": "Prolactina e secretată de hipofiză (adenohipofiză).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sim-c2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SIM",
+   "item": "C2",
+   "label": "BAC 2019, simulare, I.C.2",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Anexita este afecţiune a sistemului:",
+  "options": [
+   "circulator",
+   "excretor",
+   "muscular",
+   "reproducător"
+  ],
+  "answer": 3,
+  "explanation": "Anexita, inflamația anexelor uterine, e o afecțiune a sistemului reproducător feminin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sim-c3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SIM",
+   "item": "C3",
+   "label": "BAC 2019, simulare, I.C.3",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Componentă a sistemului reproducător masculin este:",
+  "options": [
+   "anusul",
+   "ovarul",
+   "prostata",
+   "uterul"
+  ],
+  "answer": 2,
+  "explanation": "Prostata e glandă anexă a sistemului reproducător masculin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sim-c4",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SIM",
+   "item": "C4",
+   "label": "BAC 2019, simulare, I.C.4",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Vasul de sânge care preia sângele neoxigenat din ventriculul drept al inimii este:",
+  "options": [
+   "artera aortă",
+   "artera pulmonară",
+   "vena pulmonară",
+   "vena cavă"
+  ],
+  "answer": 1,
+  "explanation": "Din ventriculul drept sângele neoxigenat pleacă prin artera pulmonară spre plămâni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sim-c5",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SIM",
+   "item": "C5",
+   "label": "BAC 2019, simulare, I.C.5",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_simulare_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Celulele cu bastonaşe din retină:",
+  "options": [
+   "conţin pigmenţi fotosensibili",
+   "participă la formarea nervului optic",
+   "sunt receptori ai vederii în culori",
+   "sunt stimulate chimic"
+  ],
+  "answer": 0,
+  "explanation": "Bastonașele conțin rodopsină, un pigment fotosensibil. Nervul optic e format din axonii celulelor multipolare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sim-d1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SIM",
+   "item": "D1",
+   "label": "BAC 2019, simulare, I.D.1",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Humerusul este os al centurii scapulare.",
+  "answer": false,
+  "explanation": "Humerusul este os al membrului superior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sim-d2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SIM",
+   "item": "D2",
+   "label": "BAC 2019, simulare, I.D.2",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Urina se formează la nivelul nefronului.",
+  "answer": true,
+  "explanation": "Urina se formează în nefron, prin filtrare, reabsorbție și secreție.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sim-d3",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SIM",
+   "item": "D3",
+   "label": "BAC 2019, simulare, I.D.3",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_simulare_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Sensibilitatea termică este condusă prin fasciculul spinotalamic anterior.",
+  "answer": false,
+  "explanation": "Sensibilitatea termică este condusă prin fasciculul spinotalamic lateral.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v01-c1",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V01",
+   "item": "C1",
+   "label": "BAC 2019, varianta 1, I.C.1",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "În procesul de eliminare a urinei, căile urinare sunt, în ordine:",
+  "options": [
+   "rinichi, vezică urinară, uretere",
+   "uretră, vezică urinară, uretere",
+   "uretere, vezică urinară, uretră",
+   "vezică urinară, uretră, uretere"
+  ],
+  "answer": 2,
+  "explanation": "Urina trece din rinichi prin uretere în vezica urinară, apoi prin uretră la exterior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v01-c2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V01",
+   "item": "C2",
+   "label": "BAC 2019, varianta 1, I.C.2",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Componentă a sistemului reproducător masculin este:",
+  "options": [
+   "ovarul",
+   "testiculul",
+   "uterul",
+   "vaginul"
+  ],
+  "answer": 1,
+  "explanation": "Testiculul e gonada masculină. Ovarul, uterul și vaginul sunt organe feminine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v01-c3",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V01",
+   "item": "C3",
+   "label": "BAC 2019, varianta 1, I.C.3",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Capacitatea vitală reprezintă suma următoarelor trei volume respiratorii:",
+  "options": [
+   "volumul curent, volumul rezidual, volumul inspirator de rezervă",
+   "volumul inspirator de rezervă, volumul expirator de rezervă, volumul rezidual",
+   "volumul expirator de rezervă, volumul rezidual, volumul curent",
+   "volumul curent, volumul inspirator de rezervă, volumul expirator de rezervă"
+  ],
+  "answer": 3,
+  "explanation": "Capacitatea vitală = volumul curent + volumul inspirator de rezervă + volumul expirator de rezervă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v01-c4",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V01",
+   "item": "C4",
+   "label": "BAC 2019, varianta 1, I.C.4",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_01_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Glomerulonefrita este afecţiune a sistemului:",
+  "options": [
+   "digestiv",
+   "excretor",
+   "muscular",
+   "nervos"
+  ],
+  "answer": 1,
+  "explanation": "Glomerulonefrita afectează glomerulii renali, deci sistemul excretor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v01-d1",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V01",
+   "item": "D1",
+   "label": "BAC 2019, varianta 1, I.D.1",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Celulele cu bastonaşe au rol în deosebirea culorilor.",
+  "answer": false,
+  "explanation": "Celulele cu conuri au rol în deosebirea culorilor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v01-d2",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V01",
+   "item": "D2",
+   "label": "BAC 2019, varianta 1, I.D.2",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Croitorul este muşchi al membrului superior.",
+  "answer": false,
+  "explanation": "Croitorul este muşchi al membrului inferior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v01-d3",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V01",
+   "item": "D3",
+   "label": "BAC 2019, varianta 1, I.D.3",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_01_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Poluarea biologică, poluarea chimică şi poluarea fizică pot contribui la deteriorarea unui ecosistem natural.",
+  "answer": true,
+  "explanation": "Sunt cele trei tipuri de poluare studiate la ecologia umană.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v02-c1",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V02",
+   "item": "C1",
+   "label": "BAC 2019, varianta 2, I.C.1",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_02_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Adrenalina este secretată de:",
+  "options": [
+   "hipofiză",
+   "tiroidă",
+   "ovare",
+   "suprarenale"
+  ],
+  "answer": 3,
+  "explanation": "Adrenalina e secretată de medulosuprarenală, partea internă a glandelor suprarenale.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v02-c2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V02",
+   "item": "C2",
+   "label": "BAC 2019, varianta 2, I.C.2",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_02_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Una dintre afecţiunile sistemului excretor este:",
+  "options": [
+   "acromegalia",
+   "anexita",
+   "cistita",
+   "otita"
+  ],
+  "answer": 2,
+  "explanation": "Cistita (inflamația vezicii urinare) e afecțiune excretoare. Anexita e reproducătoare, otita auditivă, acromegalia endocrină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v02-c3",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V02",
+   "item": "C3",
+   "label": "BAC 2019, varianta 2, I.C.3",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_02_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Spermatozoizii sunt:",
+  "options": [
+   "celule reproducătoare",
+   "gonade masculine",
+   "organe pereche",
+   "produşi de ovare"
+  ],
+  "answer": 0,
+  "explanation": "Spermatozoizii sunt celulele reproducătoare (gameții) masculine, produse de testicule.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v02-c4",
+  "subject": "bio",
+  "chapter": "sistemul-muscular",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V02",
+   "item": "C4",
+   "label": "BAC 2019, varianta 2, I.C.4",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_02_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Muşchi al membrului inferior este:",
+  "options": [
+   "croitorul",
+   "oblicul",
+   "pectoralul",
+   "trapezul"
+  ],
+  "answer": 0,
+  "explanation": "Croitorul e cel mai lung mușchi al corpului, pe fața anterioară a coapsei, deci al membrului inferior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v02-c5",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V02",
+   "item": "C5",
+   "label": "BAC 2019, varianta 2, I.C.5",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_02_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Sensibilitatea tactilă grosieră este condusă prin fasciculul:",
+  "options": [
+   "spinocerebelos direct",
+   "spinocerebelos încrucişat",
+   "spinotalamic anterior",
+   "spinotalamic lateral"
+  ],
+  "answer": 2,
+  "explanation": "Sensibilitatea tactilă grosieră (protopatică) e condusă de fasciculul spinotalamic anterior.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v02-d1",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V02",
+   "item": "D1",
+   "label": "BAC 2019, varianta 2, I.D.1",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_02_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Uretra este componentă a sistemului reproducător feminin.",
+  "answer": false,
+  "explanation": "Uretra este componentă a sistemului excretor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v02-d2",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V02",
+   "item": "D2",
+   "label": "BAC 2019, varianta 2, I.D.2",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_02_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Supraexploatarea resurselor biologice contribuie la menţinerea echilibrului unui ecosistem antropizat.",
+  "answer": false,
+  "explanation": "Supraexploatarea resurselor biologice contribuie la dezechilibrul unui ecosistem antropizat.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v02-d3",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V02",
+   "item": "D3",
+   "label": "BAC 2019, varianta 2, I.D.3",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_02_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Spre deosebire de inspiraţie, în timpul unei expiraţii normale diafragma se relaxează.",
+  "answer": true,
+  "explanation": "În expirația normală (pasivă) diafragma se relaxează și urcă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v04-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V04",
+   "item": "C1",
+   "label": "BAC 2019, varianta 4, I.C.1",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Luxaţiile sunt afecţiuni ale sistemului:",
+  "options": [
+   "muscular",
+   "nervos",
+   "osos",
+   "respirator"
+  ],
+  "answer": 2,
+  "explanation": "Luxația e deplasarea capetelor osoase dintr-o articulație, deci o afecțiune a sistemului osos.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v04-c2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V04",
+   "item": "C2",
+   "label": "BAC 2019, varianta 4, I.C.2",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Gonadele:",
+  "options": [
+   "secretă hormoni",
+   "sunt gameţi",
+   "sunt căi genitale",
+   "sunt localizate în torace"
+  ],
+  "answer": 0,
+  "explanation": "Gonadele au și funcție endocrină: secretă hormoni sexuali (estrogeni, progesteron, testosteron).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v04-c3",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V04",
+   "item": "C3",
+   "label": "BAC 2019, varianta 4, I.C.3",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "În procesul de eliminare a urinei, din vezica urinară urina trece în:",
+  "options": [
+   "calice",
+   "nefron",
+   "tub colector",
+   "uretră"
+  ],
+  "answer": 3,
+  "explanation": "Din vezica urinară urina trece în uretră și de acolo la exterior (micțiune).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v04-c4",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V04",
+   "item": "C4",
+   "label": "BAC 2019, varianta 4, I.C.4",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Receptorii vizuali:",
+  "options": [
+   "conţin pigmenţi fotosensibili",
+   "reprezintă locul formării senzaţiei vizuale",
+   "sunt segmentul intermediar al analizatorului vizual",
+   "sunt stimulaţi de substanţe chimice"
+  ],
+  "answer": 0,
+  "explanation": "Conurile și bastonașele conțin pigmenți fotosensibili și sunt stimulate de lumină. Ele sunt segmentul periferic al analizatorului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v04-c5",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V04",
+   "item": "C5",
+   "label": "BAC 2019, varianta 4, I.C.5",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_04_LRO.pdf"
+  },
+  "type": "single",
+  "statement": "Femurul este os al scheletului:",
+  "options": [
+   "capului",
+   "trunchiului",
+   "membrului inferior",
+   "membrului superior"
+  ],
+  "answer": 2,
+  "explanation": "Femurul e osul coapsei (membrul inferior).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v04-d1",
+  "subject": "bio",
+  "chapter": "respiratia",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V04",
+   "item": "D1",
+   "label": "BAC 2019, varianta 4, I.D.1",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "În timpul unei expiraţii normale, presiunea aerului din plămâni scade.",
+  "answer": false,
+  "explanation": "În timpul unei expiraţii normale, presiunea aerului din plămâni creşte.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v04-d2",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V04",
+   "item": "D2",
+   "label": "BAC 2019, varianta 4, I.D.2",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Fasciculele spinocerebeloase conduc sensibilitatea tactilă.",
+  "answer": false,
+  "explanation": "Fasciculele spinocerebeloase conduc sensibilitatea proprioceptivă inconştientă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-v04-d3",
+  "subject": "bio",
+  "chapter": "analizatori",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "V04",
+   "item": "D3",
+   "label": "BAC 2019, varianta 4, I.D.3",
+   "pdf": "2019/E_d_anat_fiz_gen_ec_um_2019_var_04_LRO.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Segmentul periferic al analizatorului auditiv este localizat în urechea internă.",
+  "answer": true,
+  "explanation": "Receptorii auditivi (organul Corti) se află în urechea internă.",
+  "review_status": "draft"
+ }
+]

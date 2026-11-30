@@ -1,0 +1,116 @@
+=== 2016 V04 | 2016/anatomie-subiect_66192300.pdf
+@ C1 glande-endocrine
+Q: Cauza guşei endemice este dereglarea activităţii:
+O: ovarului ;; pancreasului ;; suprarenalei ;; tiroidei
+K: d
+E: Gușa endemică apare prin lipsa iodului din alimentație, care dereglează activitatea tiroidei.
+@ C2 reproducerea
+Q: Ovarele:
+O: produc ovule ;; sunt gameţii feminini ;; sunt localizate în torace ;; sunt lipsite de vascularizaţie
+K: a
+E: Ovarele sunt gonadele feminine: produc ovule și hormoni sexuali (estrogeni, progesteron).
+@ C3 glande-endocrine
+Q: Hipofiza secretă:
+O: adrenalină ;; insulină ;; prolactină ;; tiroxină
+K: c
+E: Hipofiza secretă prolactină. Adrenalina vine din medulosuprarenală, insulina din pancreas, tiroxina din tiroidă.
+@ C4 analizatori
+Q: Receptorii vizuali sunt:
+O: lipsiţi de pigmenţi ;; localizaţi în retină ;; sediul senzaţiei vizuale ;; stimulaţi de substanţe chimice
+K: b
+E: Fotoreceptorii (conurile și bastonașele) se află în retină. Senzația vizuală se formează în scoarța cerebrală.
+@ C5 excretia
+Q: Una dintre afecţiunile sistemului excretor este:
+O: acromegalia ;; epilepsia ;; glaucomul ;; glomerulonefrita
+K: d
+E: Glomerulonefrita afectează glomerulii renali. Acromegalia e endocrină, epilepsia nervoasă, glaucomul vizual.
+@ D1 ecologie-umana
+T: Defrişarea, urbanizarea şi industrializarea sunt exemple de activităţi umane care pot contribui la protejarea unui ecosistem natural.
+K: F
+E: Defrişarea, urbanizarea şi industrializarea sunt exemple de activităţi umane care pot contribui la deteriorarea unui ecosistem natural.
+@ D2 sistemul-muscular
+T: Pectoralii sunt muşchi ai gâtului.
+K: F
+E: Pectoralii sunt muşchi ai trunchiului (toracelui).
+@ D3 sistemul-nervos
+T: Din punct de vedere topografic, sistemul nervos se clasifică în central şi periferic.
+K: A
+E: Topografic, sistemul nervos e central (encefal, măduvă) sau periferic (nervi, ganglioni).
+
+=== 2016 V10 | 2016/SUBIECT_E_d_anat_fiz_gen_ec_um_2016_var_10_LRO.pdf
+@ C1 corpul-uman
+Q: La realizarea funcţiilor de nutriţie ale organismului uman participă sistemul:
+O: excretor ;; muscular ;; nervos ;; osos
+K: a
+E: Funcțiile de nutriție sunt realizate de sistemele digestiv, circulator, respirator și excretor.
+@ C2 circulatia
+Q: Sângele oxigenat din ventriculul stâng al inimii trece în:
+O: artera aortă ;; artera pulmonară ;; venele cave ;; venele pulmonare
+K: a
+E: Ventriculul stâng pompează sângele oxigenat în artera aortă, începutul circulației mari.
+@ C3 sistemul-osos
+Q: Oase ale membrelor inferioare sunt:
+O: carpienele ;; claviculele ;; metacarpienele ;; tarsienele
+K: d
+E: Tarsienele sunt oase ale piciorului (membrul inferior). Carpienele și metacarpienele țin de mână, claviculele de centura scapulară.
+@ C4 reproducerea
+Q: Componentă a sistemului reproducător feminin este:
+O: ovarul ;; prostata ;; testiculul ;; uretra
+K: a
+E: Ovarul e gonada feminină. Prostata și testiculul sunt componente masculine, iar uretra e cale urinară.
+@ C5 analizatori
+Q: Celulele cu conuri se deosebesc de celulele cu bastonaşe prin următoarea caracteristică:
+O: sunt componente ale nervului optic ;; sunt lipsite de pigmenţi ;; sunt localizate în retină ;; sunt receptori ai vederii în culori
+K: d
+E: Conurile asigură vederea în culori (diurnă); bastonașele, vederea nocturnă. Ambele se află în retină și conțin pigmenți.
+@ D1 sistemul-muscular
+T: Pectoralii şi croitorul sunt muşchi ai trunchiului.
+K: F
+E: Pectoralii şi dreptul abdominal sunt muşchi ai trunchiului.
+@ D2 sistemul-nervos
+T: Simpaticul şi parasimpaticul sunt componente ale sistemului nervos somatic.
+K: F
+E: Simpaticul şi parasimpaticul sunt componente ale sistemului nervos vegetativ.
+@ D3 ecologie-umana
+T: Activitatea umană poate deteriora un ecosistem natural prin poluare chimică, fizică, biologică.
+K: A
+E: Poluarea chimică, fizică și biologică sunt forme ale impactului antropic.
+
+=== 2016 V09 | 2016/e_d_anat_fiz_gen_ec_um_2016_var_09_lro.pdf
+@ C1 glande-endocrine
+Q: Prolactina este secretată de:
+O: hipofiză ;; ovar ;; pancreas ;; tiroidă
+K: a
+E: Prolactina e un hormon al adenohipofizei; stimulează secreția lactată.
+@ C2 reproducerea
+Q: Gonadele sunt:
+O: componente ale sistemului reproducător ;; localizate în cavitatea toracică ;; căi genitale ;; gameţi
+K: a
+E: Gonadele (ovarele și testiculele) sunt componentele principale ale sistemului reproducător; sunt situate în pelvis, respectiv în scrot.
+@ C3 digestia
+Q: Secreţia digestivă din compoziţia căreia lipsesc enzimele este:
+O: bila ;; saliva ;; sucul gastric ;; sucul pancreatic
+K: a
+E: Bila nu are enzime; sărurile biliare emulsionează grăsimile. Saliva, sucul gastric și cel pancreatic conțin enzime.
+@ C4 respiratia
+Q: În timpul unei expiraţii normale:
+O: aerul atmosferic pătrunde în plămâni ;; cavitatea toracică îşi măreşte volumul ;; muşchiul diafragm se contractă ;; presiunea aerului din plămâni creşte
+K: d
+E: În expirație diafragma se relaxează, volumul toracelui scade, iar presiunea din plămâni crește peste cea atmosferică și aerul iese.
+@ C5 circulatia
+Q: Venele cave:
+O: fac parte din circulaţia mare a sângelui ;; preiau sângele oxigenat din ventriculul stâng al inimii ;; se deschid în atriul stâng al inimii ;; transportă sânge cu O2 de la corp către inimă
+K: a
+E: Venele cave aduc sânge neoxigenat de la corp în atriul drept, deci aparțin circulației mari.
+@ D1 analizatori
+T: Segmentul central al analizatorului auditiv este localizat în urechea internă.
+K: F
+E: Segmentul periferic al analizatorului auditiv este localizat în urechea internă.
+@ D2 excretia
+T: Nefrita şi glomerulonefrita sunt afecţiuni ale sistemului reproducător.
+K: F
+E: Nefrita şi glomerulonefrita sunt afecţiuni ale sistemului excretor.
+@ D3 ecologie-umana
+T: Urbanizarea şi industrializarea pot contribui la deteriorarea unui ecosistem natural.
+K: A
+E: Urbanizarea și industrializarea distrug habitate și poluează.

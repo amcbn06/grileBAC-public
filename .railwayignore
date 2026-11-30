@@ -1,0 +1,13 @@
+# ce nu urcă pe Railway (în plus față de .gitignore)
+.claude/
+.taste-skill/
+data/raw/
+data/src/
+pipeline/
+docs/
+brainstorming.txt
+.env
+.env.*
+!.env.example
+*.db
+*.db-*

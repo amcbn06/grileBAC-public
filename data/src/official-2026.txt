@@ -1,0 +1,194 @@
+=== 2026 MOD | 2026/E_d_anat_fiz_gen_ec_um_2026_var_model.pdf
+@ C1 sistemul-osos
+Q: Os al scheletului membrului inferior este:
+O: bicepsul ;; femurul ;; humerusul ;; tricepsul
+K: b
+E: Femurul e osul coapsei. Bicepsul și tricepsul sunt mușchi, humerusul e osul brațului.
+@ C2 sistemul-muscular
+Q: Este muşchi al membrului superior:
+O: bicepsul brahial ;; croitorul ;; oblicul extern ;; pectoralul
+K: a
+E: Bicepsul brahial e mușchi al brațului. Croitorul e al coapsei, oblicul extern al abdomenului, pectoralul al toracelui.
+@ C3 analizatori
+Q: În cazul analizatorului auditiv, receptorii din urechea internă:
+O: constituie segmentul intermediar al analizatorului ;; reacționează la stimuli de natură chimică ;; sunt reprezentați de celule ciliate ;; sunt sediul senzației auditive
+K: c
+E: Receptorii auditivi sunt celulele ciliate din organul Corti, stimulate mecanic de vibrațiile sonore. Senzația auditivă se formează în scoarță.
+@ C4 respiratia
+Q: Capacitatea pulmonară (totală) reprezintă suma dintre:
+O: capacitatea vitală şi volumul rezidual ;; volumul rezidual și volumul curent ;; volumul inspirator de rezervă și volumul curent ;; volumul curent și volumul expirator de rezervă
+K: a
+E: Capacitatea pulmonară totală = capacitatea vitală + volumul rezidual.
+@ C5 digestia
+Q: Pepsina:
+O: este o enzimă cu rol în digestia lipidelor ;; este implicată în digestia gastrică ;; participă la digestia intestinală a proteinelor ;; este produsul de secreție al pancreasului
+K: b
+E: Pepsina, din sucul gastric, începe digestia proteinelor în stomac.
+@ D1 analizatori
+T: Segmentul central al analizatorului vizual este reprezentat de retină.
+K: F
+E: Segmentul periferic al analizatorului vizual este reprezentat de retină (fotoreceptori).
+@ D2 excretia
+T: În procesul de eliminare, urina din uretră trece în vezica urinară.
+K: F
+E: În procesul de eliminare, urina din vezica urinară trece în uretră.
+@ D3 digestia
+T: Produşii finali ai digestiei chimice a glucidelor se obţin în intestinul subțire.
+K: A
+E: Monozaharidele rezultă în intestinul subțire, sub acțiunea enzimelor din sucul pancreatic și intestinal.
+
+=== 2026 SIM | 2026/E_d_anat_fiz_gen_ec_um_2026_var_simulare_LRO.pdf
+@ C1 analizatori
+Q: Conjunctivita este o afecțiune a analizatorului:
+O: auditiv ;; cutanat ;; vestibular ;; vizual
+K: d
+E: Conjunctivita afectează analizatorul vizual (conjunctiva ochiului).
+@ C2 glande-endocrine
+Q: Hormonul somatotrop/STH-ul este secretat de:
+O: gonada feminină ;; hipofiză ;; pancreasul endocrin ;; tiroidă
+K: b
+E: STH-ul e secretat de adenohipofiză.
+@ C3 reproducerea
+Q: Componentă a sistemului reproducător masculin este:
+O: anusul ;; ovarul ;; testiculul ;; uterul
+K: c
+E: Testiculul e gonada masculină.
+@ C4 analizatori
+Q: Celulele cu bastonașe:
+O: conțin pigmenți fotosensibili ;; reprezintă locul formării senzației vizuale ;; sunt receptorii vederii în culori ;; sunt segmentul central al analizatorului vizual
+K: a
+E: Bastonașele conțin rodopsină (pigment fotosensibil) și asigură vederea nocturnă.
+@ C5 respiratia
+Q: Spre deosebire de o expirație normală, în timpul unei inspirații normale:
+O: mușchiul diafragma se relaxează ;; plămânii își micșorează volumul ;; presiunea aerului din plămâni scade ;; volumul cavității toracice se micșorează
+K: c
+E: În inspirație toracele se mărește, deci presiunea aerului din plămâni scade.
+@ D1 respiratia
+T: Volumul rezidual este unul dintre volumele respiratorii componente ale capacității vitale.
+K: F
+E: Volumul curent este unul dintre volumele respiratorii componente ale capacității vitale.
+@ D2 reproducerea
+T: Anexita și cistita sunt afecțiuni ale sistemului reproducător.
+K: F
+E: Anexita și adenomul de prostată sunt afecțiuni ale sistemului reproducător.
+@ D3 excretia
+T: În procesul de eliminare, urina din vezica urinară trece în uretră.
+K: A
+E: La micțiune urina trece din vezică în uretră.
+
+=== 2026 V01 | 2026/E_d_anat_fiz_gen_ec_um_2026_var_01_LRO.pdf
+@ C1 sistemul-osos
+Q: Carpienele, metacarpienele și falangele sunt oase ale scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: c
+E: Carpienele, metacarpienele și falangele formează scheletul mâinii (membrul superior).
+@ C2 glande-endocrine
+Q: Cauza gușei endemice este dereglarea activităţii:
+O: ovarului ;; pancreasului endocrin ;; tiroidei ;; testiculului
+K: c
+E: Gușa endemică apare prin lipsa iodului, care dereglează funcția tiroidei.
+@ C3 sistemul-nervos
+Q: Meningita este afecțiune a sistemului:
+O: osos ;; muscular ;; nervos ;; respirator
+K: c
+E: Meningita e inflamația meningelor (învelișurile encefalului și măduvei), deci o afecțiune a sistemului nervos.
+@ C4 circulatia
+Q: Vasul de sânge prin care circulă sânge oxigenat de la plămâni la inimă este:
+O: artera aortă ;; artera pulmonară ;; vena cavă ;; vena pulmonară
+K: d
+E: Vena pulmonară aduce sânge oxigenat de la plămâni la atriul stâng.
+@ C5 analizatori
+Q: Receptorii analizatorului vestibular:
+O: reacționează la stimuli de natură chimică ;; reprezintă segmentul periferic al acestui analizator ;; sunt localizați în urechea externă ;; sunt componente ale nervului vestibular
+K: b
+E: Receptorii vestibulari, din urechea internă, sunt segmentul periferic al analizatorului vestibular. Sunt stimulați mecanic.
+@ D1 respiratia
+T: Volumul rezidual este component al capacității pulmonare (totale).
+K: A
+E: Capacitatea pulmonară totală = capacitatea vitală + volumul rezidual.
+@ D2 sistemul-muscular
+T: Croitorul este un exemplu de os aparținând scheletului membrului inferior.
+K: F
+E: Croitorul este un exemplu de mușchi aparținând membrului inferior.
+@ D3 sistemul-nervos
+T: Topografic, sistemul nervos vegetativ se clasifică în simpatic și parasimpatic.
+K: F
+E: Funcțional, sistemul nervos vegetativ se clasifică în simpatic și parasimpatic.
+
+=== 2026 V03 | 2026/E_d_anat_fiz_gen_ec_um_2026_var_03_LRO.pdf
+@ C1 sistemul-muscular
+Q: Bicepsul aparține grupei mușchilor scheletici ai:
+O: capului ;; gâtului ;; trunchiului ;; membrului superior
+K: d
+E: Bicepsul brahial e mușchi al membrului superior.
+@ C2 sistemul-osos
+Q: Carpienele sunt oase ale scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: c
+E: Carpienele sunt oasele încheieturii mâinii (membrul superior).
+@ C3 reproducerea
+Q: Ovulele:
+O: reprezintă gonadele feminine ;; secretă hormoni sexuali ;; sunt componente ale gonadelor masculine ;; sunt fecundate de spermatozoizi
+K: d
+E: Ovulele sunt gameți feminini, fecundați de spermatozoizi. Gonadele feminine sunt ovarele.
+@ C4 digestia
+Q: Sucul gastric:
+O: are aceeași compoziție cu a bilei ;; acționează la nivelul stomacului ;; este un suc digestiv lipsit de enzime ;; participă la digestia intestinală a alimentelor
+K: b
+E: Sucul gastric acționează în stomac; conține enzime (pepsina).
+@ C5 analizatori
+Q: Receptorii analizatorului auditiv:
+O: reprezintă segmentul central al acestui analizator ;; reacționează la stimuli de natură chimică ;; sunt componente ale nervului auditiv ;; sunt localizaţi în urechea internă
+K: d
+E: Receptorii auditivi se află în urechea internă (organul Corti) și sunt stimulați mecanic.
+@ D1 circulatia
+T: Prin contracția ventriculului stâng al inimii, sângele oxigenat este propulsat în venele pulmonare.
+K: F
+E: Prin contracția ventriculului stâng al inimii, sângele oxigenat este propulsat în artera aortă.
+@ D2 ecologie-umana
+T: Biotopul, componentă a ecosistemului, este reprezentat de totalitatea factorilor abiotici.
+K: A
+E: Biotopul e mediul fizic, cu factorii abiotici (lumină, temperatură, apă, sol).
+@ D3 excretia
+T: În procesul eliminării la exterior, urina din vezica urinară trece în uretere.
+K: F
+E: În procesul eliminării la exterior, urina din vezica urinară trece în uretră.
+
+=== 2026 V04 | 2026/E_d_anat_fiz_gen_ec_um_2026_var_04_LRO.pdf
+@ C1 sistemul-muscular
+Q: Muşchi al membrului inferior este:
+O: croitorul ;; femurul ;; radiusul ;; tibia
+K: a
+E: Croitorul e mușchi al coapsei. Femurul, radiusul și tibia sunt oase.
+@ C2 sistemul-osos
+Q: Falangele și metacarpienele sunt oase ale scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: c
+E: Falangele și metacarpienele sunt oase ale mâinii (membrul superior).
+@ C3 glande-endocrine
+Q: Cauza mixedemului poate fi dereglarea activității secretorii a:
+O: gonadei feminine ;; gonadei masculine ;; pancreasului endocrin ;; tiroidei
+K: d
+E: Mixedemul e hipotiroidismul adultului, produs de hiposecreția tiroidei.
+@ C4 excretia
+Q: Glomerulonefrita este afecțiune a sistemului:
+O: circulator ;; excretor ;; muscular ;; reproducător
+K: b
+E: Glomerulonefrita afectează glomerulii renali (sistemul excretor).
+@ C5 glande-endocrine
+Q: Hormon secretat de hipofiză este:
+O: insulina ;; adrenalina ;; STH-ul (hormonul somatotrop) ;; tiroxina
+K: c
+E: STH-ul e hormon hipofizar. Insulina vine din pancreas, adrenalina din suprarenale, tiroxina din tiroidă.
+@ D1 excretia
+T: Nefronul este componenta rinichiului la nivelul căreia se formează urina.
+K: A
+E: Urina se formează în nefron.
+@ D2 analizatori
+T: Segmentul central al analizatorului cutanat este alcătuit din celule specializate în recepționarea de stimuli.
+K: F
+E: Segmentul periferic al analizatorului cutanat este alcătuit din celule specializate în recepționarea de stimuli.
+@ D3 sistemul-nervos
+T: Parasimpaticul și simpaticul sunt componente ale sistemului nervos somatic.
+K: F
+E: Parasimpaticul și simpaticul sunt componente ale sistemului nervos vegetativ.

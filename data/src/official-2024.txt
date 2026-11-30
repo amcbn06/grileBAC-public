@@ -1,0 +1,194 @@
+=== 2024 MOD | 2024/E_d_anat_fiz_gen_ec_um_2024_var_model.pdf
+@ C1 reproducerea
+Q: Ovarul este componentă a sistemului:
+O: digestiv ;; excretor ;; reproducător feminin ;; reproducător masculin
+K: c
+E: Ovarul e gonada feminină.
+@ C2 excretia
+Q: Cistita este afecţiune a sistemului:
+O: circulator ;; excretor ;; reproducător ;; respirator
+K: b
+E: Cistita e inflamația vezicii urinare (sistemul excretor).
+@ C3 sistemul-muscular
+Q: Bicepsul face parte din grupa muşchilor scheletici ai:
+O: capului ;; gâtului ;; trunchiului ;; membrului superior
+K: d
+E: Bicepsul brahial e mușchi al membrului superior.
+@ C4 analizatori
+Q: Celulele cu conuri:
+O: participă la formarea nervului optic ;; sunt receptori ai vederii în culori ;; sunt stimulate chimic ;; sunt lipsite de pigmenţi
+K: b
+E: Conurile sunt receptorii vederii în culori; conțin pigmenți și sunt stimulate de lumină.
+@ C5 digestia
+Q: Pancreasul:
+O: cauzează diabetul insipid, în cazul hiposecreției ;; este localizat în cavitatea toracică ;; participă la digestia intestinală a alimentelor ;; secretă un suc digestiv lipsit de enzime
+K: c
+E: Sucul pancreatic acționează în duoden, deci pancreasul participă la digestia intestinală. Diabetul insipid ține de ADH, nu de pancreas.
+@ D1 respiratia
+T: Volumul rezidual, volumul inspirator de rezervă și volumul expirator de rezervă sunt componente ale capacităţii vitale.
+K: F
+E: Volumul curent, volumul inspirator de rezervă și volumul expirator de rezervă sunt componente ale capacităţii vitale.
+@ D2 excretia
+T: Nefronul are rol în formarea urinei.
+K: A
+E: Nefronul e unitatea în care se formează urina.
+@ D3 sistemul-osos
+T: Omoplatul și tibia sunt oase ale scheletului centurii scapulare.
+K: F
+E: Omoplatul și clavicula sunt oase ale scheletului centurii scapulare.
+
+=== 2024 SIM | 2024/E_d_anat_fiz_gen_ec_um_2024_var_simulare_LRO.pdf
+@ C1 sistemul-osos
+Q: Metatarsienele sunt oase ale scheletului:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: b
+E: Metatarsienele sunt oase ale piciorului (membrul inferior).
+@ C2 analizatori
+Q: Fotoreceptorii:
+O: alcătuiesc nervul optic ;; conțin pigmenți ;; sunt sediul senzației vizuale ;; sunt stimulați chimic
+K: b
+E: Fotoreceptorii conțin pigmenți fotosensibili. Senzația vizuală se formează în scoarța occipitală.
+@ C3 sistemul-muscular
+Q: Muşchi al membrului inferior este:
+O: croitorul ;; femurul ;; oblicul ;; trapezul
+K: a
+E: Croitorul e mușchi al coapsei. Femurul e os, oblicul ține de abdomen, trapezul de spate.
+@ C4 excretia
+Q: În procesul de eliminare a urinei, căile urinare sunt, în ordine:
+O: rinichi, uretră, vezică urinară ;; uretere, vezică urinară, uretră ;; uretră, uretere, vezică urinară ;; vezică urinară, uretră, uretere
+K: b
+E: Urina trece din rinichi prin uretere în vezica urinară, apoi prin uretră la exterior.
+@ C5 digestia
+Q: Bila:
+O: are o compoziție chimică diferită de cea a salivei ;; conține enzime cu rol în digestia lipidelor ;; este produsul de secreție al vezicii biliare ;; participă împreună cu sucul gastric la digestia gastrică
+K: a
+E: Bila nu are enzime, iar saliva are (amilază salivară), deci compoziția lor diferă. Bila e secretată de ficat.
+@ D1 sistemul-nervos
+T: Căile ascendente medulare conduc impulsurile motorii la efectori.
+K: F
+E: Căile descendente medulare conduc impulsurile motorii la efectori.
+@ D2 analizatori
+T: Segmentul central al analizatorului auditiv este localizat în urechea internă.
+K: F
+E: Segmentul periferic al analizatorului auditiv este localizat în urechea internă.
+@ D3 respiratia
+T: În timpul unei expiraţii normale, presiunea aerului din plămâni crește.
+K: A
+E: În expirație presiunea din plămâni crește peste cea atmosferică și aerul iese.
+
+=== 2024 V03 | 2024/E_d_anat_fiz_gen_ec_um_2024_var_03_LRO.pdf
+@ C1 analizatori
+Q: Conjunctivita este afecțiune a analizatorului:
+O: auditiv ;; cutanat ;; vestibular ;; vizual
+K: d
+E: Conjunctivita e inflamația conjunctivei, deci o afecțiune a analizatorului vizual.
+@ C2 sistemul-muscular
+Q: Mușchi al membrului superior este:
+O: croitorul ;; bicepsul ;; humerusul ;; radiusul
+K: b
+E: Bicepsul e mușchi al brațului. Humerusul și radiusul sunt oase, croitorul ține de membrul inferior.
+@ C3 reproducerea
+Q: Spermatozoizii sunt:
+O: celule sexuale feminine ;; glande reproducătoare masculine ;; produși de testicule ;; rezultat al funcției endocrine a gonadelor
+K: c
+E: Spermatozoizii sunt produși de testicule (funcție exocrină), ca gameți masculini.
+@ C4 corpul-uman
+Q: La realizarea funcțiilor de relație ale organismului uman participă sistemul:
+O: circulator ;; digestiv ;; nervos ;; excretor
+K: c
+E: Funcțiile de relație sunt realizate de sistemul nervos, analizatori, glandele endocrine și sistemul locomotor (oase și mușchi).
+@ C5 circulatia
+Q: Venele pulmonare:
+O: aparțin circulației mari a sângelui ;; asigură transportul sângelui de la inimă la plămâni ;; preiau sângele cu CO2 din ventriculul drept al inimii ;; se aseamănă cu aorta prin tipul de sânge transportat
+K: d
+E: Venele pulmonare transportă sânge oxigenat, ca aorta. Ele duc sângele de la plămâni la atriul stâng.
+@ D1 ecologie-umana
+T: Poluarea chimică poate contribui la deteriorarea unui ecosistem natural.
+K: A
+E: Poluarea chimică e una dintre formele impactului antropic.
+@ D2 analizatori
+T: Segmentul central al analizatorului cutanat este localizat la nivelul tegumentului/pielii.
+K: F
+E: Segmentul periferic al analizatorului cutanat este localizat la nivelul tegumentului/pielii.
+@ D3 reproducerea
+T: Prostata și vaginul sunt componente ale sistemului reproducător feminin.
+K: F
+E: Ovarele și vaginul sunt componente ale sistemului reproducător feminin.
+
+=== 2024 V04 | 2024/E_d_anat_fiz_gen_ec_um_2024_var_04_LRO.pdf
+@ C1 digestia
+Q: Stomatita este afecţiune a sistemului:
+O: circulator ;; digestiv ;; excretor ;; reproducător
+K: b
+E: Stomatita e inflamația mucoasei bucale, deci o afecțiune a sistemului digestiv.
+@ C2 glande-endocrine
+Q: Cauza diabetului zaharat este hiposecreția de:
+O: ADH ;; insulină ;; tiroxină ;; STH
+K: b
+E: Diabetul zaharat e cauzat de hiposecreția de insulină. Lipsa ADH-ului dă diabet insipid.
+@ C3 sistemul-osos
+Q: Humerusul este os al:
+O: capului ;; membrului inferior ;; membrului superior ;; trunchiului
+K: c
+E: Humerusul e osul brațului (membrul superior).
+@ C4 circulatia
+Q: Sângele oxigenat din ventriculul stâng al inimii trece în:
+O: artera aortă ;; artera pulmonară ;; vena cavă ;; vena pulmonară
+K: a
+E: Ventriculul stâng trimite sângele oxigenat în artera aortă.
+@ C5 digestia
+Q: Ficatul:
+O: are rol în secreţia de bilă ;; asigură digestia chimică a aminoacizilor ;; participă la digestia gastrică a alimentelor ;; secretă un suc digestiv bogat în enzime
+K: a
+E: Ficatul secretă bila, care nu conține enzime. Aminoacizii sunt produși finali și nu se mai digeră.
+@ D1 excretia
+T: Urina este depozitată în uretere.
+K: F
+E: Urina este depozitată în vezica urinară.
+@ D2 sistemul-muscular
+T: Sternocleidomastoidienii sunt muşchi ai gâtului.
+K: A
+E: Sternocleidomastoidienii sunt mușchi ai gâtului.
+@ D3 digestia
+T: Enterocolitele sunt afecțiuni respiratorii.
+K: F
+E: Enterocolitele sunt afecțiuni digestive.
+
+=== 2024 V08 | 2024/E_d_anat_fiz_gen_ec_um_2024_var_08_LRO.pdf
+@ C1 sistemul-osos
+Q: Metacarpienele sunt oase ale scheletului:
+O: capului ;; trunchiului ;; membrului inferior ;; membrului superior
+K: d
+E: Metacarpienele sunt oasele palmei (membrul superior).
+@ C2 excretia
+Q: Componenta rinichiului la nivelul căreia se formează urina se numeşte:
+O: calice ;; nefron ;; ureter ;; uretră
+K: b
+E: Urina se formează în nefron.
+@ C3 sistemul-muscular
+Q: Sternocleidomastoidienii sunt muşchi scheletici care aparţin:
+O: capului ;; gâtului ;; trunchiului ;; membrului superior
+K: b
+E: Sternocleidomastoidienii sunt mușchi ai gâtului.
+@ C4 circulatia
+Q: Vasul de sânge prin care circulă sânge neoxigenat de la inimă la plămâni se numeşte:
+O: arteră aortă ;; arteră pulmonară ;; venă cavă ;; venă pulmonară
+K: b
+E: Artera pulmonară duce sânge neoxigenat din ventriculul drept spre plămâni.
+@ C5 digestia
+Q: Bila:
+O: are aceeaşi compoziţie cu a salivei ;; are rol în digestia gastrică a lipidelor ;; este un suc digestiv lipsit de enzime ;; este secretată de vezica biliară
+K: c
+E: Bila e un suc digestiv fără enzime, secretat de ficat și depozitat în vezica biliară.
+@ D1 reproducerea
+T: Ovulul reprezintă gonada feminină.
+K: F
+E: Ovarul reprezintă gonada feminină.
+@ D2 sistemul-nervos
+T: Din punct de vedere funcțional, sistemul nervos vegetativ se clasifică în central şi periferic.
+K: F
+E: Din punct de vedere funcțional, sistemul nervos vegetativ se clasifică în simpatic şi parasimpatic.
+@ D3 respiratia
+T: Muşchiul diafragma are rol în realizarea ventilaţiei pulmonare.
+K: A
+E: Diafragma e principalul mușchi inspirator.

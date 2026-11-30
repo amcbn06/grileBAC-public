@@ -1,0 +1,962 @@
+[
+ {
+  "id": "gen-adn-baze-1",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar este alcătuit din 192 de nucleotide, dintre care 24 conțin adenină. Câte nucleotide cu guanină conține fragmentul?",
+  "options": [
+   "84",
+   "144",
+   "72",
+   "24"
+  ],
+  "answer": 2,
+  "explanation": "Adenina e complementară cu timina, deci și timina apare de 24 de ori. Celelalte două baze însumează 192 − 2·24 = 144 de nucleotide, în număr egal: 144 : 2 = 72 de nucleotide cu guanină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-baze-2",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar este alcătuit din 614 nucleotide, dintre care 171 conțin adenină. Câte nucleotide cu guanină conține fragmentul?",
+  "options": [
+   "171",
+   "136",
+   "221",
+   "272"
+  ],
+  "answer": 1,
+  "explanation": "Adenina e complementară cu timina, deci și timina apare de 171 de ori. Celelalte două baze însumează 614 − 2·171 = 272 de nucleotide, în număr egal: 272 : 2 = 136 de nucleotide cu guanină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-baze-3",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar este alcătuit din 224 de nucleotide, dintre care 23 conțin citozină. Câte nucleotide cu adenină conține fragmentul?",
+  "options": [
+   "100",
+   "178",
+   "23",
+   "89"
+  ],
+  "answer": 3,
+  "explanation": "Citozina e complementară cu guanina, deci și guanina apare de 23 de ori. Celelalte două baze însumează 224 − 2·23 = 178 de nucleotide, în număr egal: 178 : 2 = 89 de nucleotide cu adenină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-baze-4",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar este alcătuit din 518 nucleotide, dintre care 79 conțin guanină. Câte nucleotide cu timină conține fragmentul?",
+  "options": [
+   "219",
+   "360",
+   "79",
+   "180"
+  ],
+  "answer": 3,
+  "explanation": "Guanina e complementară cu citozina, deci și citozina apare de 79 de ori. Celelalte două baze însumează 518 − 2·79 = 360 de nucleotide, în număr egal: 360 : 2 = 180 de nucleotide cu timină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-baze-5",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar este alcătuit din 340 de nucleotide, dintre care 83 conțin adenină. Câte nucleotide cu guanină conține fragmentul?",
+  "options": [
+   "87",
+   "128",
+   "174",
+   "83"
+  ],
+  "answer": 0,
+  "explanation": "Adenina e complementară cu timina, deci și timina apare de 83 de ori. Celelalte două baze însumează 340 − 2·83 = 174 de nucleotide, în număr egal: 174 : 2 = 87 de nucleotide cu guanină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-baze-6",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar este alcătuit din 170 de nucleotide, dintre care 40 conțin guanină. Câte nucleotide cu timină conține fragmentul?",
+  "options": [
+   "40",
+   "65",
+   "45",
+   "90"
+  ],
+  "answer": 2,
+  "explanation": "Guanina e complementară cu citozina, deci și citozina apare de 40 de ori. Celelalte două baze însumează 170 − 2·40 = 90 de nucleotide, în număr egal: 90 : 2 = 45 de nucleotide cu timină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-baze-7",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar este alcătuit din 690 de nucleotide, dintre care 258 conțin adenină. Câte nucleotide cu guanină conține fragmentul?",
+  "options": [
+   "258",
+   "216",
+   "87",
+   "174"
+  ],
+  "answer": 2,
+  "explanation": "Adenina e complementară cu timina, deci și timina apare de 258 de ori. Celelalte două baze însumează 690 − 2·258 = 174 de nucleotide, în număr egal: 174 : 2 = 87 de nucleotide cu guanină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-baze-8",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar este alcătuit din 522 de nucleotide, dintre care 180 conțin citozină. Câte nucleotide cu adenină conține fragmentul?",
+  "options": [
+   "180",
+   "162",
+   "171",
+   "81"
+  ],
+  "answer": 3,
+  "explanation": "Citozina e complementară cu guanina, deci și guanina apare de 180 de ori. Celelalte două baze însumează 522 − 2·180 = 162 de nucleotide, în număr egal: 162 : 2 = 81 de nucleotide cu adenină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-legaturi-1",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar are 124 de nucleotide, dintre care 42 conțin timină. Câte legături duble și câte legături triple de hidrogen există între cele două catene?",
+  "options": [
+   "84 duble și 40 triple",
+   "42 duble și 20 triple",
+   "42 duble și 40 triple",
+   "20 duble și 42 triple"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare pereche A=T are o legătură dublă, fiecare pereche G≡C una triplă. Timina apare de 42 de ori, deci sunt 42 de perechi A=T, adică 42 de legături duble. Perechile G≡C sunt (124 − 2·42) : 2 = 20, adică 20 de legături triple.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-legaturi-2",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar are 594 de nucleotide, dintre care 231 conțin timină. Câte legături duble și câte legături triple de hidrogen există între cele două catene?",
+  "options": [
+   "231 duble și 132 triple",
+   "66 duble și 231 triple",
+   "462 duble și 132 triple",
+   "231 duble și 66 triple"
+  ],
+  "answer": 3,
+  "explanation": "Fiecare pereche A=T are o legătură dublă, fiecare pereche G≡C una triplă. Timina apare de 231 de ori, deci sunt 231 de perechi A=T, adică 231 de legături duble. Perechile G≡C sunt (594 − 2·231) : 2 = 66, adică 66 de legături triple.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-legaturi-3",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar are 1068 de nucleotide, dintre care 175 conțin timină. Câte legături duble și câte legături triple de hidrogen există între cele două catene?",
+  "options": [
+   "359 duble și 175 triple",
+   "175 duble și 359 triple",
+   "175 duble și 718 triple",
+   "350 duble și 718 triple"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare pereche A=T are o legătură dublă, fiecare pereche G≡C una triplă. Timina apare de 175 de ori, deci sunt 175 de perechi A=T, adică 175 de legături duble. Perechile G≡C sunt (1068 − 2·175) : 2 = 359, adică 359 de legături triple.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-legaturi-4",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar are 394 de nucleotide, dintre care 58 conțin timină. Câte legături duble și câte legături triple de hidrogen există între cele două catene?",
+  "options": [
+   "58 duble și 139 triple",
+   "139 duble și 58 triple",
+   "116 duble și 278 triple",
+   "58 duble și 278 triple"
+  ],
+  "answer": 0,
+  "explanation": "Fiecare pereche A=T are o legătură dublă, fiecare pereche G≡C una triplă. Timina apare de 58 de ori, deci sunt 58 de perechi A=T, adică 58 de legături duble. Perechile G≡C sunt (394 − 2·58) : 2 = 139, adică 139 de legături triple.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-legaturi-5",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar are 144 de nucleotide, dintre care 44 conțin timină. Câte legături duble și câte legături triple de hidrogen există între cele două catene?",
+  "options": [
+   "88 duble și 56 triple",
+   "44 duble și 28 triple",
+   "44 duble și 56 triple",
+   "28 duble și 44 triple"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare pereche A=T are o legătură dublă, fiecare pereche G≡C una triplă. Timina apare de 44 de ori, deci sunt 44 de perechi A=T, adică 44 de legături duble. Perechile G≡C sunt (144 − 2·44) : 2 = 28, adică 28 de legături triple.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-legaturi-6",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar are 948 de nucleotide, dintre care 178 conțin timină. Câte legături duble și câte legături triple de hidrogen există între cele două catene?",
+  "options": [
+   "178 duble și 296 triple",
+   "178 duble și 592 triple",
+   "356 duble și 592 triple",
+   "296 duble și 178 triple"
+  ],
+  "answer": 0,
+  "explanation": "Fiecare pereche A=T are o legătură dublă, fiecare pereche G≡C una triplă. Timina apare de 178 de ori, deci sunt 178 de perechi A=T, adică 178 de legături duble. Perechile G≡C sunt (948 − 2·178) : 2 = 296, adică 296 de legături triple.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-legaturi-7",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar are 410 nucleotide, dintre care 91 conțin timină. Câte legături duble și câte legături triple de hidrogen există între cele două catene?",
+  "options": [
+   "114 duble și 91 triple",
+   "91 duble și 114 triple",
+   "182 duble și 228 triple",
+   "91 duble și 228 triple"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare pereche A=T are o legătură dublă, fiecare pereche G≡C una triplă. Timina apare de 91 de ori, deci sunt 91 de perechi A=T, adică 91 de legături duble. Perechile G≡C sunt (410 − 2·91) : 2 = 114, adică 114 legături triple.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-legaturi-8",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar are 826 de nucleotide, dintre care 268 conțin timină. Câte legături duble și câte legături triple de hidrogen există între cele două catene?",
+  "options": [
+   "268 duble și 290 triple",
+   "268 duble și 145 triple",
+   "536 duble și 290 triple",
+   "145 duble și 268 triple"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare pereche A=T are o legătură dublă, fiecare pereche G≡C una triplă. Timina apare de 268 de ori, deci sunt 268 de perechi A=T, adică 268 de legături duble. Perechile G≡C sunt (826 − 2·268) : 2 = 145, adică 145 de legături triple.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-complementara-1",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Pe catena 3'–5' a unui fragment de ADN, secvența de nucleotide este TACATA. Care este secvența catenei complementare, 5'–3'?",
+  "options": [
+   "ATGTAT",
+   "TACATA",
+   "AUGUAU",
+   "TATGTA"
+  ],
+  "answer": 0,
+  "explanation": "Complementaritate A–T și G–C, bază cu bază, în aceeași ordine: TACATA → ATGTAT. Fiind ADN, conține T, nu U.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-complementara-2",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Pe catena 3'–5' a unui fragment de ADN, secvența de nucleotide este AAATCT. Care este secvența catenei complementare, 5'–3'?",
+  "options": [
+   "UUUAGA",
+   "AGATTT",
+   "TTTAGA",
+   "AAATCT"
+  ],
+  "answer": 2,
+  "explanation": "Complementaritate A–T și G–C, bază cu bază, în aceeași ordine: AAATCT → TTTAGA. Fiind ADN, conține T, nu U.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-complementara-3",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Pe catena 3'–5' a unui fragment de ADN, secvența de nucleotide este TCAACCGT. Care este secvența catenei complementare, 5'–3'?",
+  "options": [
+   "AGUUGGCA",
+   "ACGGTTGA",
+   "TCAACCGT",
+   "AGTTGGCA"
+  ],
+  "answer": 3,
+  "explanation": "Complementaritate A–T și G–C, bază cu bază, în aceeași ordine: TCAACCGT → AGTTGGCA. Fiind ADN, conține T, nu U.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-complementara-4",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Pe catena 3'–5' a unui fragment de ADN, secvența de nucleotide este ATAACAAG. Care este secvența catenei complementare, 5'–3'?",
+  "options": [
+   "CTTGTTAT",
+   "TATTGTTC",
+   "UAUUGUUC",
+   "ATAACAAG"
+  ],
+  "answer": 1,
+  "explanation": "Complementaritate A–T și G–C, bază cu bază, în aceeași ordine: ATAACAAG → TATTGTTC. Fiind ADN, conține T, nu U.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-complementara-5",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Pe catena 3'–5' a unui fragment de ADN, secvența de nucleotide este AGTCGA. Care este secvența catenei complementare, 5'–3'?",
+  "options": [
+   "UCAGCU",
+   "TCGACT",
+   "AGTCGA",
+   "TCAGCT"
+  ],
+  "answer": 3,
+  "explanation": "Complementaritate A–T și G–C, bază cu bază, în aceeași ordine: AGTCGA → TCAGCT. Fiind ADN, conține T, nu U.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-complementara-6",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Pe catena 3'–5' a unui fragment de ADN, secvența de nucleotide este TAAGCC. Care este secvența catenei complementare, 5'–3'?",
+  "options": [
+   "AUUCGG",
+   "TAAGCC",
+   "GGCTTA",
+   "ATTCGG"
+  ],
+  "answer": 3,
+  "explanation": "Complementaritate A–T și G–C, bază cu bază, în aceeași ordine: TAAGCC → ATTCGG. Fiind ADN, conține T, nu U.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-complementara-7",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Pe catena 3'–5' a unui fragment de ADN, secvența de nucleotide este TCCCCCGA. Care este secvența catenei complementare, 5'–3'?",
+  "options": [
+   "AGGGGGCT",
+   "AGGGGGCU",
+   "TCCCCCGA",
+   "TCGGGGGA"
+  ],
+  "answer": 0,
+  "explanation": "Complementaritate A–T și G–C, bază cu bază, în aceeași ordine: TCCCCCGA → AGGGGGCT. Fiind ADN, conține T, nu U.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-complementara-8",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Pe catena 3'–5' a unui fragment de ADN, secvența de nucleotide este AATGTAC. Care este secvența catenei complementare, 5'–3'?",
+  "options": [
+   "UUACAUG",
+   "AATGTAC",
+   "TTACATG",
+   "GTACATT"
+  ],
+  "answer": 2,
+  "explanation": "Complementaritate A–T și G–C, bază cu bază, în aceeași ordine: AATGTAC → TTACATG. Fiind ADN, conține T, nu U.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-arnm-1",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Catena 3'–5' a unui fragment de ADN, folosită ca matriță la transcripție, are secvența CCGGCCT. Ce secvență are ARN-ul mesager sintetizat (5'–3')?",
+  "options": [
+   "CCGGCCU",
+   "GGCAGGA",
+   "AGGCCGG",
+   "GGCCGGA"
+  ],
+  "answer": 3,
+  "explanation": "ARNm e complementar cu catena matriță, dar în locul timinei are uracil: A→U, T→A, G→C, C→G. CCGGCCT → GGCCGGA.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-arnm-2",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Catena 3'–5' a unui fragment de ADN, folosită ca matriță la transcripție, are secvența GTGGCAGT. Ce secvență are ARN-ul mesager sintetizat (5'–3')?",
+  "options": [
+   "CACCGTCA",
+   "GUGGCAGU",
+   "ACUGCCAC",
+   "CACCGUCA"
+  ],
+  "answer": 3,
+  "explanation": "ARNm e complementar cu catena matriță, dar în locul timinei are uracil: A→U, T→A, G→C, C→G. GTGGCAGT → CACCGUCA.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-arnm-3",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Catena 3'–5' a unui fragment de ADN, folosită ca matriță la transcripție, are secvența AAGCCC. Ce secvență are ARN-ul mesager sintetizat (5'–3')?",
+  "options": [
+   "TTCGGG",
+   "UUCGGG",
+   "GGGCUU",
+   "AAGCCC"
+  ],
+  "answer": 1,
+  "explanation": "ARNm e complementar cu catena matriță, dar în locul timinei are uracil: A→U, T→A, G→C, C→G. AAGCCC → UUCGGG.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-arnm-4",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Catena 3'–5' a unui fragment de ADN, folosită ca matriță la transcripție, are secvența ATTCTG. Ce secvență are ARN-ul mesager sintetizat (5'–3')?",
+  "options": [
+   "UAAGAC",
+   "TAAGAC",
+   "CAGAAU",
+   "AUUCUG"
+  ],
+  "answer": 0,
+  "explanation": "ARNm e complementar cu catena matriță, dar în locul timinei are uracil: A→U, T→A, G→C, C→G. ATTCTG → UAAGAC.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-arnm-5",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Catena 3'–5' a unui fragment de ADN, folosită ca matriță la transcripție, are secvența CGAATT. Ce secvență are ARN-ul mesager sintetizat (5'–3')?",
+  "options": [
+   "CGAAUU",
+   "GCUUAA",
+   "GCTTAA",
+   "AAUUCG"
+  ],
+  "answer": 1,
+  "explanation": "ARNm e complementar cu catena matriță, dar în locul timinei are uracil: A→U, T→A, G→C, C→G. CGAATT → GCUUAA.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-arnm-6",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Catena 3'–5' a unui fragment de ADN, folosită ca matriță la transcripție, are secvența CATATG. Ce secvență are ARN-ul mesager sintetizat (5'–3')?",
+  "options": [
+   "GTATAC",
+   "GUAUCC",
+   "CAUAUG",
+   "GUAUAC"
+  ],
+  "answer": 3,
+  "explanation": "ARNm e complementar cu catena matriță, dar în locul timinei are uracil: A→U, T→A, G→C, C→G. CATATG → GUAUAC.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-arnm-7",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Catena 3'–5' a unui fragment de ADN, folosită ca matriță la transcripție, are secvența TTTCGGTC. Ce secvență are ARN-ul mesager sintetizat (5'–3')?",
+  "options": [
+   "AUAGCCAG",
+   "GACCGAAA",
+   "AAAGCCAG",
+   "UUUCGGUC"
+  ],
+  "answer": 2,
+  "explanation": "ARNm e complementar cu catena matriță, dar în locul timinei are uracil: A→U, T→A, G→C, C→G. TTTCGGTC → AAAGCCAG.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-arnm-8",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Catena 3'–5' a unui fragment de ADN, folosită ca matriță la transcripție, are secvența ATAACG. Ce secvență are ARN-ul mesager sintetizat (5'–3')?",
+  "options": [
+   "CGUUAU",
+   "TATTGC",
+   "UAUUGC",
+   "AUAACG"
+  ],
+  "answer": 2,
+  "explanation": "ARNm e complementar cu catena matriță, dar în locul timinei are uracil: A→U, T→A, G→C, C→G. ATAACG → UAUUGC.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-nucleotide-1",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar conține 167 de legături duble și 293 de legături triple de hidrogen. Din câte nucleotide este alcătuit fragmentul?",
+  "options": [
+   "1213",
+   "920",
+   "460",
+   "1380"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare legătură (dublă sau triplă) ține unită o pereche de nucleotide: 167 + 293 = 460 de perechi, deci 2 · 460 = 920 de nucleotide.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-nucleotide-2",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar conține 45 de legături duble și 107 legături triple de hidrogen. Din câte nucleotide este alcătuit fragmentul?",
+  "options": [
+   "456",
+   "304",
+   "152",
+   "411"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare legătură (dublă sau triplă) ține unită o pereche de nucleotide: 45 + 107 = 152 de perechi, deci 2 · 152 = 304 nucleotide.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-nucleotide-3",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar conține 254 de legături duble și 76 de legături triple de hidrogen. Din câte nucleotide este alcătuit fragmentul?",
+  "options": [
+   "660",
+   "990",
+   "736",
+   "330"
+  ],
+  "answer": 0,
+  "explanation": "Fiecare legătură (dublă sau triplă) ține unită o pereche de nucleotide: 254 + 76 = 330 de perechi, deci 2 · 330 = 660 de nucleotide.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-nucleotide-4",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar conține 158 de legături duble și 40 de legături triple de hidrogen. Din câte nucleotide este alcătuit fragmentul?",
+  "options": [
+   "594",
+   "396",
+   "198",
+   "436"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare legătură (dublă sau triplă) ține unită o pereche de nucleotide: 158 + 40 = 198 de perechi, deci 2 · 198 = 396 de nucleotide.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-nucleotide-5",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar conține 49 de legături duble și 52 de legături triple de hidrogen. Din câte nucleotide este alcătuit fragmentul?",
+  "options": [
+   "202",
+   "303",
+   "101",
+   "254"
+  ],
+  "answer": 0,
+  "explanation": "Fiecare legătură (dublă sau triplă) ține unită o pereche de nucleotide: 49 + 52 = 101 perechi, deci 2 · 101 = 202 nucleotide.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-nucleotide-6",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar conține 115 legături duble și 124 de legături triple de hidrogen. Din câte nucleotide este alcătuit fragmentul?",
+  "options": [
+   "602",
+   "478",
+   "717",
+   "239"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare legătură (dublă sau triplă) ține unită o pereche de nucleotide: 115 + 124 = 239 de perechi, deci 2 · 239 = 478 de nucleotide.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-nucleotide-7",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar conține 251 de legături duble și 221 de legături triple de hidrogen. Din câte nucleotide este alcătuit fragmentul?",
+  "options": [
+   "472",
+   "944",
+   "1416",
+   "1165"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare legătură (dublă sau triplă) ține unită o pereche de nucleotide: 251 + 221 = 472 de perechi, deci 2 · 472 = 944 de nucleotide.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-nucleotide-8",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Un fragment de ADN bicatenar conține 257 de legături duble și 69 de legături triple de hidrogen. Din câte nucleotide este alcătuit fragmentul?",
+  "options": [
+   "326",
+   "978",
+   "721",
+   "652"
+  ],
+  "answer": 3,
+  "explanation": "Fiecare legătură (dublă sau triplă) ține unită o pereche de nucleotide: 257 + 69 = 326 de perechi, deci 2 · 326 = 652 de nucleotide.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-codoni-1",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Sinteza unei proteine se realizează pe baza informației unui fragment de ADN bicatenar alcătuit din 2688 de nucleotide. Câți codoni are ARN-ul mesager format prin transcripție (fără maturare)?",
+  "options": [
+   "1344",
+   "448",
+   "224",
+   "896"
+  ],
+  "answer": 1,
+  "explanation": "Se transcrie o singură catenă: 2688 : 2 = 1344 de nucleotide în ARNm. Un codon are 3 nucleotide: 1344 : 3 = 448 de codoni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-codoni-2",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Sinteza unei proteine se realizează pe baza informației unui fragment de ADN bicatenar alcătuit din 1392 de nucleotide. Câți codoni are ARN-ul mesager format prin transcripție (fără maturare)?",
+  "options": [
+   "464",
+   "232",
+   "696",
+   "116"
+  ],
+  "answer": 1,
+  "explanation": "Se transcrie o singură catenă: 1392 : 2 = 696 de nucleotide în ARNm. Un codon are 3 nucleotide: 696 : 3 = 232 de codoni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-codoni-3",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Sinteza unei proteine se realizează pe baza informației unui fragment de ADN bicatenar alcătuit din 1260 de nucleotide. Câți codoni are ARN-ul mesager format prin transcripție (fără maturare)?",
+  "options": [
+   "105",
+   "420",
+   "210",
+   "630"
+  ],
+  "answer": 2,
+  "explanation": "Se transcrie o singură catenă: 1260 : 2 = 630 de nucleotide în ARNm. Un codon are 3 nucleotide: 630 : 3 = 210 codoni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-codoni-4",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Sinteza unei proteine se realizează pe baza informației unui fragment de ADN bicatenar alcătuit din 936 de nucleotide. Câți codoni are ARN-ul mesager format prin transcripție (fără maturare)?",
+  "options": [
+   "468",
+   "156",
+   "312",
+   "78"
+  ],
+  "answer": 1,
+  "explanation": "Se transcrie o singură catenă: 936 : 2 = 468 de nucleotide în ARNm. Un codon are 3 nucleotide: 468 : 3 = 156 de codoni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-codoni-5",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Sinteza unei proteine se realizează pe baza informației unui fragment de ADN bicatenar alcătuit din 288 de nucleotide. Câți codoni are ARN-ul mesager format prin transcripție (fără maturare)?",
+  "options": [
+   "48",
+   "96",
+   "144",
+   "24"
+  ],
+  "answer": 0,
+  "explanation": "Se transcrie o singură catenă: 288 : 2 = 144 de nucleotide în ARNm. Un codon are 3 nucleotide: 144 : 3 = 48 de codoni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-codoni-6",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Sinteza unei proteine se realizează pe baza informației unui fragment de ADN bicatenar alcătuit din 432 de nucleotide. Câți codoni are ARN-ul mesager format prin transcripție (fără maturare)?",
+  "options": [
+   "72",
+   "36",
+   "216",
+   "144"
+  ],
+  "answer": 0,
+  "explanation": "Se transcrie o singură catenă: 432 : 2 = 216 nucleotide în ARNm. Un codon are 3 nucleotide: 216 : 3 = 72 de codoni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-codoni-7",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Sinteza unei proteine se realizează pe baza informației unui fragment de ADN bicatenar alcătuit din 456 de nucleotide. Câți codoni are ARN-ul mesager format prin transcripție (fără maturare)?",
+  "options": [
+   "38",
+   "76",
+   "228",
+   "152"
+  ],
+  "answer": 1,
+  "explanation": "Se transcrie o singură catenă: 456 : 2 = 228 de nucleotide în ARNm. Un codon are 3 nucleotide: 228 : 3 = 76 de codoni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "gen-adn-codoni-8",
+  "subject": "bio",
+  "chapter": "genetica-moleculara",
+  "source": {
+   "kind": "generated",
+   "label": "Problemă generată, tip Subiectul al II-lea"
+  },
+  "type": "single",
+  "statement": "Sinteza unei proteine se realizează pe baza informației unui fragment de ADN bicatenar alcătuit din 2616 nucleotide. Câți codoni are ARN-ul mesager format prin transcripție (fără maturare)?",
+  "options": [
+   "218",
+   "872",
+   "1308",
+   "436"
+  ],
+  "answer": 3,
+  "explanation": "Se transcrie o singură catenă: 2616 : 2 = 1308 nucleotide în ARNm. Un codon are 3 nucleotide: 1308 : 3 = 436 de codoni.",
+  "review_status": "draft"
+ }
+]

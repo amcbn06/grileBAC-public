@@ -1,0 +1,176 @@
+[
+ {
+  "id": "2027-mod-c1",
+  "subject": "bio",
+  "chapter": "sistemul-osos",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "MOD",
+   "item": "C1",
+   "label": "BAC 2027, model, I.C.1",
+   "pdf": "2027/E_d_anat_fiz_gen_ec_um_2027_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Un os al viscerocraniului este:",
+  "options": [
+   "temporal",
+   "occipital",
+   "parietal",
+   "zigomatic"
+  ],
+  "answer": 3,
+  "explanation": "Zigomaticul (pometele) e os al viscerocraniului (fața). Temporalul, occipitalul și parietalul sunt oase ale neurocraniului.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-mod-c2",
+  "subject": "bio",
+  "chapter": "reproducerea",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "MOD",
+   "item": "C2",
+   "label": "BAC 2027, model, I.C.2",
+   "pdf": "2027/E_d_anat_fiz_gen_ec_um_2027_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Gameții feminini sunt reprezentați de:",
+  "options": [
+   "foliculi",
+   "ovare",
+   "ovule",
+   "uter"
+  ],
+  "answer": 2,
+  "explanation": "Gameții feminini sunt ovulele. Ovarele sunt gonadele, iar foliculii sunt structuri din ovar.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-mod-c3",
+  "subject": "bio",
+  "chapter": "glande-endocrine",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "MOD",
+   "item": "C3",
+   "label": "BAC 2027, model, I.C.3",
+   "pdf": "2027/E_d_anat_fiz_gen_ec_um_2027_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Hipersecreția hormonilor tiroidieni este caracteristică afecțiunii numite:",
+  "options": [
+   "acromegalie",
+   "boala Basedow-Graves",
+   "gușa endemică",
+   "mixedem"
+  ],
+  "answer": 1,
+  "explanation": "Boala Basedow-Graves e hipertiroidismul. Mixedemul și gușa endemică țin de hipotiroidism.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-mod-c4",
+  "subject": "bio",
+  "chapter": "digestia",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "MOD",
+   "item": "C4",
+   "label": "BAC 2027, model, I.C.4",
+   "pdf": "2027/E_d_anat_fiz_gen_ec_um_2027_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "În urma digestiei lipidelor emulsionate, sub acțiunea lipazei, rezultă:",
+  "options": [
+   "amidon și trigliceride",
+   "aminoacizi și acizi grași",
+   "acizi grași și glicerol",
+   "glucide și glicerol"
+  ],
+  "answer": 2,
+  "explanation": "Lipaza descompune trigliceridele emulsionate în acizi grași și glicerol.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-mod-c5",
+  "subject": "bio",
+  "chapter": "circulatia",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "MOD",
+   "item": "C5",
+   "label": "BAC 2027, model, I.C.5",
+   "pdf": "2027/E_d_anat_fiz_gen_ec_um_2027_var_model.pdf"
+  },
+  "type": "single",
+  "statement": "Venele pulmonare se deschid în:",
+  "options": [
+   "atriul stâng",
+   "atriul drept",
+   "ventricul stâng",
+   "ventricul drept"
+  ],
+  "answer": 0,
+  "explanation": "Venele pulmonare se deschid în atriul stâng.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-mod-d1",
+  "subject": "bio",
+  "chapter": "ecologie-umana",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "MOD",
+   "item": "D1",
+   "label": "BAC 2027, model, I.D.1",
+   "pdf": "2027/E_d_anat_fiz_gen_ec_um_2027_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Biocenoza reprezintă totalitatea organismelor vii dintr-un ecosistem antropizat.",
+  "answer": true,
+  "explanation": "Biocenoza e totalitatea organismelor vii dintr-un ecosistem, inclusiv dintr-unul antropizat.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-mod-d2",
+  "subject": "bio",
+  "chapter": "excretia",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "MOD",
+   "item": "D2",
+   "label": "BAC 2027, model, I.D.2",
+   "pdf": "2027/E_d_anat_fiz_gen_ec_um_2027_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Micțiunea este un act reflex prin care urina este evacuată din prostată.",
+  "answer": false,
+  "explanation": "Micțiunea este un act reflex prin care urina este evacuată din vezica urinară.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-mod-d3",
+  "subject": "bio",
+  "chapter": "sistemul-nervos",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "MOD",
+   "item": "D3",
+   "label": "BAC 2027, model, I.D.3",
+   "pdf": "2027/E_d_anat_fiz_gen_ec_um_2027_var_model.pdf"
+  },
+  "type": "truefalse",
+  "statement": "Căile de conducere ascendente ale măduvei spinării sunt căi ale motilității (motorii).",
+  "answer": false,
+  "explanation": "Căile de conducere descendente ale măduvei spinării sunt căi ale motilității (motorii).",
+  "review_status": "draft"
+ }
+]
