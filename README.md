@@ -40,6 +40,6 @@ Live: https://biobac.up.railway.app (proiectul Railway `biobac`, serviciul `app`
 - Volum `app-volume` montat la `/data`; baza de date e `DATABASE_PATH=/data/biobac.db` și supraviețuiește deploy-urilor.
 - Variabile: `APP_USERNAME`, `APP_PASSWORD` (parola e și local, în `.env.railway`, ignorat de git), `NODE_ENV=production`, `DEMO_SEED=0`.
 - Administratorul se creează la prima autentificare din `APP_USERNAME`/`APP_PASSWORD`. După aceea parola se schimbă din pagina Cont; variabila nu mai contează.
-- Deploy nou, din acest folder: `railway up --ci --service app` (nu e legat la GitHub). `.railwayignore` ține afară `.env`, PDF-urile, pipeline-ul și baza locală.
+- Deploy automat la fiecare push pe `main` (serviciul e legat la GitHub, `amcbn06/bioBAC`). Manual, din folder: `railway up --ci --service app`; `.railwayignore` ține atunci afară `.env`, PDF-urile și baza locală.
 - Înscrierea liberă e pornită implicit; `SIGNUP_CODE` cere un cod, `SIGNUP_DISABLED=1` o închide, `MAX_USERS` plafonează conturile (implicit 40).
 - Loguri: `railway logs`.
