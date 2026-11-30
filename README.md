@@ -22,7 +22,7 @@ Dezvoltare cu reîncărcare: `npm run dev`. La prima pornire, cu baza de date go
 - **Grile de recuperat**: o grilă greșită iese din listă după 2 răspunsuri corecte la rând, în zile diferite.
 - **Resetare capitol**: șterge progresul și greșelile capitolului; clasamentul rămâne neschimbat.
 - **Clasament**: răspunsurile corecte din prima încercare, pe săptămână (de luni, ora României) și de la început.
-- **Conturi**: le creează administratorul (pagina Cont); fără înscriere publică. Parole cu scrypt, sesiuni în cookie httpOnly, limită de încercări la autentificare.
+- **Conturi**: înscriere din pagina de login (cu cod opțional, plafon de conturi și limită pe IP) sau create de administrator în pagina Cont. Parole cu scrypt, sesiuni în cookie httpOnly, limită de încercări la autentificare.
 - **Greșeli semnalate**: butonul de sub fiecare grilă; administratorul le vede în pagina Cont.
 
 ## Date
@@ -35,10 +35,11 @@ Next.js 16 (App Router), React 19, SQLite prin `node:sqlite` (Node ≥ 22.13), f
 
 ## Deploy pe Railway
 
-Live: https://app-production-89d5029e.up.railway.app (proiectul Railway `biobac`, serviciul `app`, deploy din 2026-11-29).
+Live: https://biobac.up.railway.app (proiectul Railway `biobac`, serviciul `app`, deploy din 2026-11-29).
 
 - Volum `app-volume` montat la `/data`; baza de date e `DATABASE_PATH=/data/biobac.db` și supraviețuiește deploy-urilor.
 - Variabile: `APP_USERNAME`, `APP_PASSWORD` (parola e și local, în `.env.railway`, ignorat de git), `NODE_ENV=production`, `DEMO_SEED=0`.
 - Administratorul se creează la prima autentificare din `APP_USERNAME`/`APP_PASSWORD`. După aceea parola se schimbă din pagina Cont; variabila nu mai contează.
 - Deploy nou, din acest folder: `railway up --ci --service app` (nu e legat la GitHub). `.railwayignore` ține afară `.env`, PDF-urile, pipeline-ul și baza locală.
+- Înscrierea liberă e pornită implicit; `SIGNUP_CODE` cere un cod, `SIGNUP_DISABLED=1` o închide, `MAX_USERS` plafonează conturile (implicit 40).
 - Loguri: `railway logs`.
