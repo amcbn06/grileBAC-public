@@ -13,11 +13,11 @@ export default async function SignupPage() {
       <section className="login-art">
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
           <Mark />
-          <span className="brand-name">bioBAC</span>
+          <span className="brand-name">grileBAC</span>
         </div>
         <p className="greeting">Un cont, progresul tău.</p>
         <p className="lede">
-          Contul ține minte ce ai rezolvat, grilele de recuperat și examenele date. Numele afișat apare în clasament.
+          Contul ține minte ce ai rezolvat la biologie și la matematică, grilele de recuperat și examenele date. Numele afișat apare în clasament.
         </p>
       </section>
       <section className="login-form">

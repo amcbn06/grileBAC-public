@@ -2,12 +2,14 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { ExamPaper, ExamResult } from "@/lib/exam";
+import { Rich } from "@/components/Rich";
 
 const LETTERS = ["A", "B", "C", "D"];
-const POINTS = 2;
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
 export function Exam({ paper }: { paper: ExamPaper }) {
+  const POINTS = paper.points;
+  const base = `/${paper.subject}/examen`;
   const [answers, setAnswers] = useState<Record<string, number | boolean>>({});
   const [fixes, setFixes] = useState<Record<string, string>>({});
   const [seconds, setSeconds] = useState(0);
@@ -71,7 +73,7 @@ export function Exam({ paper }: { paper: ExamPaper }) {
   return (
     <div className="practice">
       <div className="p-head">
-        <Link href="/examen" className="back">← Examen</Link>
+        <Link href={base} className="back">← Examen</Link>
         <span className="score num" aria-label="Timp scurs">{mmss(seconds)}</span>
       </div>
       <h1 className="p-title">{paper.label}, Subiectul I</h1>
@@ -90,12 +92,12 @@ export function Exam({ paper }: { paper: ExamPaper }) {
       )}
 
       <section className="exam-part" aria-labelledby="h-c">
-        <h2 id="h-c" className="exam-h">C. Alege răspunsul corect <span className="muted">10 puncte</span></h2>
+        <h2 id="h-c" className="exam-h">{paper.corrections ? "C. " : ""}Alege răspunsul corect <span className="muted">{grile.length * POINTS} puncte</span></h2>
         {grile.map((q, n) => {
           const r = byId.get(q.id);
           return (
             <article key={q.id} className="exam-item">
-              <p className="exam-q"><span className="num">{n + 1}.</span> {q.statement}</p>
+              <p className="exam-q"><span className="num">{n + 1}.</span> <Rich text={q.statement} format={q.format} /></p>
               <div className="options" role="radiogroup" aria-label={`Item ${n + 1}`}>
                 {q.options!.map((o, i) => {
                   let cls = "opt";
@@ -107,7 +109,7 @@ export function Exam({ paper }: { paper: ExamPaper }) {
                   return (
                     <button key={i} className={cls} role="radio" aria-checked={answers[q.id] === i} disabled={!!graded || phase === "sending"} onClick={() => choose(q.id, i)}>
                       <span className="key">{LETTERS[i]}</span>
-                      <span>{o}</span>
+                      <span className="opt-text"><Rich text={o} format={q.format} /></span>
                     </button>
                   );
                 })}
@@ -115,7 +117,7 @@ export function Exam({ paper }: { paper: ExamPaper }) {
               {graded && (
                 <p className={`exam-verdict ${r!.correct ? "ok" : "bad"}`}>
                   {r!.correct ? `Corect, ${POINTS}p.` : r!.choice === null ? `Necompletat. Răspuns: ${LETTERS[r!.answer as number]}.` : `Greșit. Răspuns: ${LETTERS[r!.answer as number]}.`}{" "}
-                  <span className="muted">{r!.explanation}</span>
+                  <span className="muted"><Rich text={r!.explanation} format={q.format} /></span>
                 </p>
               )}
             </article>
@@ -123,7 +125,7 @@ export function Exam({ paper }: { paper: ExamPaper }) {
         })}
       </section>
 
-      <section className="exam-part" aria-labelledby="h-d">
+      {tf.length > 0 && <section className="exam-part" aria-labelledby="h-d">
         <h2 id="h-d" className="exam-h">D. Adevărat sau fals <span className="muted">10 puncte</span></h2>
         <p className="muted" style={{ marginTop: 0 }}>Dacă o afirmație e falsă, modific-o parțial ca să devină adevărată. Nu se acceptă negația.</p>
         {tf.map((q, n) => {
@@ -171,7 +173,7 @@ export function Exam({ paper }: { paper: ExamPaper }) {
                         <div className="self-check">
                           {fixes[q.id]?.trim() ? <p style={{ margin: "8px 0" }}>Tu ai scris: „{fixes[q.id].trim()}”</p> : <p className="muted" style={{ margin: "8px 0" }}>N-ai scris o corectură.</p>}
                           <div className="segmented" role="group" aria-label="Notează-ți corectura">
-                            <button aria-pressed={selfOk[q.id] === true} onClick={() => markSelf(q.id, true)}>Corectura mea e bună, +2p</button>
+                            <button aria-pressed={selfOk[q.id] === true} onClick={() => markSelf(q.id, true)}>Corectura mea e bună, +{POINTS}p</button>
                             <button aria-pressed={selfOk[q.id] === false} onClick={() => markSelf(q.id, false)}>Nu, 0p</button>
                           </div>
                         </div>
@@ -185,7 +187,7 @@ export function Exam({ paper }: { paper: ExamPaper }) {
             </article>
           );
         })}
-      </section>
+      </section>}
 
       {!graded && (
         <div className="p-actions">
@@ -199,8 +201,8 @@ export function Exam({ paper }: { paper: ExamPaper }) {
       )}
       {graded && (
         <div className="p-actions">
-          <Link className="btn primary" href="/examen/start">Altă variantă</Link>
-          <Link className="btn" href="/examen">Înapoi la examene</Link>
+          <Link className="btn primary" href={`${base}/start`}>Altă variantă</Link>
+          <Link className="btn" href={base}>Înapoi la examene</Link>
           {correctable.length > 0 && Object.keys(selfOk).length < correctable.length && (
             <span className="muted" style={{ fontSize: 13 }}>Notează-ți corecturile de mai sus ca scorul să fie complet.</span>
           )}

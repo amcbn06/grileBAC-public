@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { PublicQuestion } from "@/lib/bank";
 import type { AnswerResult, Mode } from "@/lib/practice";
 import { nr } from "@/lib/format";
+import { Rich } from "@/components/Rich";
 
 type Phase = "loading" | "ask" | "sending" | "answered" | "empty" | "done" | "error";
 const LETTERS = ["A", "B", "C", "D", "E"];
@@ -181,10 +182,10 @@ export function Practice(props: { subject: string; mode: Mode; chapter: string |
 
       {q && (phase === "ask" || phase === "sending" || phase === "answered") && (
         <article className="q-card" aria-labelledby="q-statement">
-          <p className="q-source">{q.source}{mode !== "chapter" ? ` · ${q.chapterName}` : ""}</p>
+          <p className="q-source">{q.source}{q.sourceNote ? ` (${q.sourceNote})` : ""}{mode !== "chapter" ? ` · ${q.chapterName}` : ""}</p>
           {q.type === "single" ? (
             <>
-              <h2 id="q-statement" className="q-statement">{q.statement}</h2>
+              <h2 id="q-statement" className="q-statement"><Rich text={q.statement} format={q.format} /></h2>
               <div className="options" role="group" aria-label="Variante de răspuns">
                 {q.options!.map((o, i) => {
                   let cls = "opt";
@@ -197,7 +198,7 @@ export function Practice(props: { subject: string; mode: Mode; chapter: string |
                   return (
                     <button key={i} className={cls} disabled={phase !== "ask"} onClick={() => answer(i)}>
                       <span className="key">{LETTERS[i]}</span>
-                      <span>{o}</span>
+                      <span className="opt-text"><Rich text={o} format={q.format} /></span>
                       {mark && <span className="mark">{mark}</span>}
                     </button>
                   );
@@ -207,7 +208,7 @@ export function Practice(props: { subject: string; mode: Mode; chapter: string |
           ) : (
             <>
               <p className="q-source" style={{ marginTop: -4 }}>Adevărat sau fals?</p>
-              <h2 id="q-statement" className="q-statement tf">{q.statement}</h2>
+              <h2 id="q-statement" className="q-statement tf"><Rich text={q.statement} format={q.format} /></h2>
               <div className="options tf" role="group" aria-label="Adevărat sau fals">
                 {[true, false].map((v) => {
                   let cls = "opt";
@@ -237,9 +238,9 @@ export function Practice(props: { subject: string; mode: Mode; chapter: string |
                     : `Greșit. Afirmația e ${result.answer ? "adevărată" : "falsă"}.`}
               </p>
               {q.type === "truefalse" && result.answer === false && result.explanation && (
-                <p className="fix">Forma adevărată: {result.explanation}</p>
+                <p className="fix">Forma adevărată: <Rich text={result.explanation} format={q.format} /></p>
               )}
-              {(q.type === "single" || result.answer === true) && result.explanation && <p>{result.explanation}</p>}
+              {(q.type === "single" || result.answer === true) && result.explanation && <p><Rich text={result.explanation} format={q.format} /></p>}
               {result.recovery && (
                 <p className="note">
                   {!result.correct && "A intrat la grilele de recuperat. Iese după 2 răspunsuri corecte, în zile diferite."}

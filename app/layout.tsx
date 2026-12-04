@@ -1,14 +1,15 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Sans, Instrument_Serif } from "next/font/google";
 import { cookies } from "next/headers";
+import "katex/dist/katex.min.css";
 import "./globals.css";
 
 const sans = Instrument_Sans({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600"], variable: "--font-sans" });
 const serif = Instrument_Serif({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-serif" });
 
 export const metadata: Metadata = {
-  title: "bioBAC",
-  description: "Grile de anatomie și fiziologie umană, genetică și ecologie umană pentru BAC",
+  title: "grileBAC",
+  description: "Grile pentru BAC: biologie și matematică",
 };
 export const viewport: Viewport = {
   themeColor: [

@@ -1,8 +1,10 @@
 # ce nu urcă pe Railway (în plus față de .gitignore)
 .claude/
 .taste-skill/
-data/raw/
-data/src/
+data/*/raw/
+data/*/work/
+data/*/src/
+data/*/flashcards/
 pipeline/
 docs/
 brainstorming.txt

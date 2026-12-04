@@ -5,6 +5,7 @@ import { deleteUserAction, logoutAction, themeAction } from "@/app/actions";
 import { cookies } from "next/headers";
 import { Avatar } from "@/components/Avatar";
 import { nr } from "@/lib/format";
+import { Rich } from "@/components/Rich";
 import { CreateUserForm, PasswordForm, ProfileForm, ResetPasswordForm } from "./forms";
 
 const when = new Intl.DateTimeFormat("ro-RO", { timeZone: "Europe/Bucharest", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
@@ -100,7 +101,7 @@ export default async function AccountPage() {
                       <span className="muted" style={{ fontSize: 13 }}>
                         {r.name ?? "cont șters"} · {when.format(r.at)} · {q?.source.label ?? r.question_id}
                       </span>
-                      <span>{q?.statement}</span>
+                      <span>{q && <Rich text={q.statement} format={q.format} />}</span>
                       <b style={{ fontWeight: 500 }}>„{r.text}”</b>
                     </div>
                   );

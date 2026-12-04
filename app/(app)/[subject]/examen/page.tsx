@@ -2,15 +2,18 @@ import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { bank } from "@/lib/bank";
 import { history } from "@/lib/exam";
-import { nr } from "@/lib/format";
+import { examIntro, nr } from "@/lib/format";
+import { requireSubject } from "@/lib/subjects";
 
 const when = new Intl.DateTimeFormat("ro-RO", { timeZone: "Europe/Bucharest", day: "numeric", month: "short" });
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
-export default async function ExamListPage() {
+export default async function ExamListPage({ params }: { params: Promise<{ subject: string }> }) {
+  const s = requireSubject((await params).subject);
+  const base = `/${s.id}/examen`;
   const user = await requireUser();
-  const { sessions } = bank("bio");
-  const past = history(user.id, "bio", 50);
+  const { sessions } = bank(s.id);
+  const past = history(user.id, s.id, 50);
   const best = new Map<string, { points: number; max: number }>();
   for (const e of past) {
     const b = best.get(e.session_key);
@@ -19,10 +22,9 @@ export default async function ExamListPage() {
   const years = [...new Set(sessions.map((s) => s.year))].sort((a, b) => b - a);
   return (
     <div className="column">
-      <h1 className="title">Examen: Subiectul I</h1>
+      <h1 className="title">Examen: {s.exam?.title ?? "Subiectul I"}</h1>
       <p className="lede">
-        O variantă oficială întreagă, cu itemii C (5 grile) și D (3 afirmații adevărat/fals), notată ca la BAC: 2p pe
-        răspuns și 2p pe fiecare corectură. Itemii A și B nu sunt incluși, deci maximul e 20 de puncte, nu 30.
+        {examIntro(s.id)}
       </p>
       <div className="grid top">
         <section className="panel s8" aria-labelledby="h-var">
@@ -37,7 +39,7 @@ export default async function ExamListPage() {
                 {sessions.filter((s) => s.year === y).map((s) => {
                   const b = best.get(s.key);
                   return (
-                    <Link key={s.key} href={`/examen/${s.key}`} className="row">
+                    <Link key={s.key} href={`${base}/${s.key}`} className="row">
                       <span className="grow">{s.label.replace(`BAC ${y}, `, "")}</span>
                       <span className="right num muted">{b ? `${b.points}/${b.max}` : "—"}</span>
                     </Link>
@@ -51,7 +53,7 @@ export default async function ExamListPage() {
           <section className="panel" aria-labelledby="h-start">
             <div className="panel-head"><h2 id="h-start">Începe</h2></div>
             <div className="actions">
-              <Link className="btn primary block" href="/examen/start">Variantă aleatoare</Link>
+              <Link className="btn primary block" href={`${base}/start`}>Variantă aleatoare</Link>
               <p className="hint">Alege una pe care n-ai dat-o încă</p>
             </div>
           </section>
@@ -60,7 +62,7 @@ export default async function ExamListPage() {
             <div className="rows">
               {past.length === 0 && <p className="empty-note">Încă niciun examen.</p>}
               {past.slice(0, 8).map((e) => (
-                <Link key={e.id} href={`/examen/${e.session_key}`} className="row">
+                <Link key={e.id} href={`${base}/${e.session_key}`} className="row">
                   <span className="grow">{e.label.replace("BAC ", "")}<br /><span className="muted" style={{ fontSize: 13 }}>{when.format(e.at)} · {mmss(e.seconds)}</span></span>
                   <span className="right num"><b style={{ fontWeight: 500 }}>{e.points}</b><span className="muted">/{e.max}</span></span>
                 </Link>

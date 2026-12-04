@@ -1,24 +1,26 @@
-import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
+import { subjects } from "@/lib/subjects";
 import { logoutAction } from "@/app/actions";
-import { Mark } from "@/components/Mark";
 import { Avatar } from "@/components/Avatar";
-import { SideNav, TopNav } from "@/components/Nav";
+import { Brand, SideNav, TopNav } from "@/components/Nav";
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
   const user = await requireUser();
-  const { n } = db().prepare("SELECT COUNT(*) AS n FROM wrong WHERE user_id = ?").get(user.id) as { n: number };
+  // grilele de recuperat, pe materii: { bio: n, mate: m }
+  const rows = db().prepare("SELECT subject, COUNT(*) AS n FROM wrong WHERE user_id = ? GROUP BY subject").all(user.id) as {
+    subject: string;
+    n: number;
+  }[];
+  const wrong = Object.fromEntries(rows.map((r) => [r.subject, r.n]));
+  const nav = subjects()
+    .filter((s) => s.available)
+    .map((s) => ({ id: s.id, name: s.name, scope: s.scope, cards: s.cards }));
   return (
     <div className="shell">
       <aside className="side">
-        <Link href="/" className="brand">
-          <Mark />
-          <span className="brand-name">
-            bioBAC<span className="brand-scope">Anatomie · XI–XII</span>
-          </span>
-        </Link>
-        <SideNav wrongCount={n} />
+        <Brand subjects={nav} />
+        <SideNav subjects={nav} wrong={wrong} />
         <div className="side-foot">
           <Avatar name={user.name} hue={user.hue} />
           <div className="who">
@@ -30,11 +32,8 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         </div>
       </aside>
       <header className="topbar">
-        <Link href="/" className="brand" aria-label="bioBAC, acasă">
-          <Mark size={22} />
-          <span className="brand-name">bioBAC</span>
-        </Link>
-        <TopNav />
+        <Brand subjects={nav} compact />
+        <TopNav subjects={nav} wrong={wrong} />
       </header>
       <main className="canvas">{children}</main>
     </div>

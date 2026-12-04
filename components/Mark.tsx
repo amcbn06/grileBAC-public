@@ -1,4 +1,4 @@
-/** Semnul bioBAC: trei vertebre stivuite. */
+/** Semnul grileBAC: trei bare rotunjite stivuite. */
 export function Mark({ size = 26 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 26 26" aria-hidden="true">

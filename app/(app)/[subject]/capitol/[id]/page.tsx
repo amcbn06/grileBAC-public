@@ -5,11 +5,12 @@ import { bank } from "@/lib/bank";
 import { chapterProgress } from "@/lib/practice";
 import { resetChapterAction } from "@/app/actions";
 import { Strip, StripLegend } from "@/components/Strip";
-import { nr } from "@/lib/format";
+import { classLabel, nr } from "@/lib/format";
+import { requireSubject } from "@/lib/subjects";
 
-function sourceLine(chapter: string, total: number) {
+function sourceLine(subject: string, chapter: string, total: number) {
   if (!total) return "Încă nu are grile.";
-  const official = (bank("bio").byChapter.get(chapter) ?? []).filter((q) => q.source.kind === "official").length;
+  const official = (bank(subject).byChapter.get(chapter) ?? []).filter((q) => q.source.kind === "official").length;
   if (official === total) return `${nr(total, "grilă", "grile")} din subiectele oficiale.`;
   if (official === 0) return `${nr(total, "problemă generată", "probleme generate")}, în stilul Subiectului al II-lea.`;
   return `${nr(official, "grilă oficială", "grile oficiale")} și ${nr(total - official, "generată", "generate")}.`;
@@ -19,24 +20,26 @@ export default async function ChapterPage({
   params,
   searchParams,
 }: {
-  params: Promise<{ id: string }>;
+  params: Promise<{ subject: string; id: string }>;
   searchParams: Promise<{ resetat?: string }>;
 }) {
-  const { id } = await params;
+  const { subject, id } = await params;
+  const sub = requireSubject(subject).id;
+  const base = `/${sub}`;
   const { resetat } = await searchParams;
   const user = await requireUser();
-  const chapter = bank("bio").chapterById.get(id);
+  const chapter = bank(sub).chapterById.get(id);
   if (!chapter) notFound();
-  const p = chapterProgress(user.id, "bio").find((c) => c.id === id)!;
+  const p = chapterProgress(user.id, sub).find((c) => c.id === id)!;
   const unseen = p.total - p.seen;
 
   return (
     <div className="column">
-      <p style={{ margin: 0 }}><Link href="/" className="muted">← Acasă</Link></p>
+      <p style={{ margin: 0 }}><Link href={base} className="muted">← Acasă</Link></p>
       <h1 className="title">{chapter.name}</h1>
       <p className="lede">
-        Clasa a {chapter.class === 11 ? "XI" : "XII"}-a{chapter.group ? `, ${chapter.group.toLowerCase()}` : ""}.{" "}
-        {sourceLine(id, p.total)}
+        {classLabel(chapter.class)}{chapter.group ? `, ${chapter.group.toLowerCase()}` : ""}.{" "}
+        {sourceLine(sub, id, p.total)}
       </p>
       {resetat && <p className="notice">Capitolul a fost resetat. Clasamentul păstrează răspunsurile date până acum.</p>}
 
@@ -61,7 +64,7 @@ export default async function ChapterPage({
             <div className={`panel tile s3${p.wrong ? " alert" : ""}`}>
               <span className="label">De recuperat</span>
               <span className="value num">{p.wrong}</span>
-              <span className="cap">{p.wrong ? <Link href={`/exersare?mode=wrong&c=${id}`}>Reia greșelile</Link> : "Niciuna"}</span>
+              <span className="cap">{p.wrong ? <Link href={`${base}/exersare?mode=wrong&c=${id}`}>Reia greșelile</Link> : "Niciuna"}</span>
             </div>
             <div className="panel tile s3">
               <span className="label">Nevăzute</span>
@@ -69,9 +72,9 @@ export default async function ChapterPage({
               <span className="cap">{unseen ? "Exersarea le arată întâi pe acestea" : "Le-ai văzut pe toate"}</span>
             </div>
             <div className="panel tile s3" style={{ justifyContent: "center", gap: 8 }}>
-              <Link className="btn primary block" href={`/exersare?mode=chapter&c=${id}`}>Exersează capitolul</Link>
+              <Link className="btn primary block" href={`${base}/exersare?mode=chapter&c=${id}`}>Exersează capitolul</Link>
               {p.wrong > 0 && (
-                <Link className="btn block" href={`/exersare?mode=wrong&c=${id}`}>
+                <Link className="btn block" href={`${base}/exersare?mode=wrong&c=${id}`}>
                   Reia greșelile <span className="num">{p.wrong}</span>
                 </Link>
               )}
@@ -103,7 +106,7 @@ export default async function ChapterPage({
           <details className="danger">
             <summary>Resetează capitolul</summary>
             <form action={resetChapterAction}>
-              <input type="hidden" name="subject" value="bio" />
+              <input type="hidden" name="subject" value={sub} />
               <input type="hidden" name="chapter" value={id} />
               <button className="btn danger" type="submit" disabled={p.seen === 0}>
                 Da, resetează {chapter.name}

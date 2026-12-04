@@ -3,15 +3,23 @@ import { requireUser } from "@/lib/auth";
 import { leaderboard } from "@/lib/practice";
 import { Avatar } from "@/components/Avatar";
 import { nr } from "@/lib/format";
+import { requireSubject } from "@/lib/subjects";
 
-export default async function LeaderboardPage({ searchParams }: { searchParams: Promise<{ p?: string }> }) {
+export default async function LeaderboardPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ subject: string }>;
+  searchParams: Promise<{ p?: string }>;
+}) {
+  const s = requireSubject((await params).subject);
   const user = await requireUser();
   const period = (await searchParams).p === "tot" ? "all" : "week";
-  const rows = leaderboard("bio", period);
+  const rows = leaderboard(s.id, period);
   const leader = rows[0];
   return (
     <div className="column">
-      <h1 className="title">Clasament</h1>
+      <h1 className="title">Clasament: {s.name}</h1>
       <p className="lede">
         {leader && leader.ok > 0 ? (
           <><b>{leader.id === user.id ? "Tu ești" : `${leader.name} e`} pe primul loc</b> {period === "week" ? "săptămâna asta" : "de la început"}, cu {nr(leader.ok, "grilă corectă", "grile corecte")} din prima.</>
@@ -21,8 +29,8 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
         Se numără doar prima încercare la fiecare grilă, deci reîncercările nu urcă pe nimeni.
       </p>
       <nav className="tabs" aria-label="Perioada">
-        <Link href="/clasament" aria-current={period === "week" ? "page" : undefined}>Săptămâna asta</Link>
-        <Link href="/clasament?p=tot" aria-current={period === "all" ? "page" : undefined}>De la început</Link>
+        <Link href={`/${s.id}/clasament`} aria-current={period === "week" ? "page" : undefined}>Săptămâna asta</Link>
+        <Link href={`/${s.id}/clasament?p=tot`} aria-current={period === "all" ? "page" : undefined}>De la început</Link>
       </nav>
       <div className="grid" style={{ marginTop: 20 }}>
         <section className="panel s12" aria-label="Clasament">
