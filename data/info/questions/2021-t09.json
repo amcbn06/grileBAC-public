@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-t09-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t09",
+   "item": "1",
+   "label": "BAC 2021, test de antrenament 9, item 1"
+  },
+  "statement": "Variabila x este de tip întreg și memorează un număr natural de cel puțin două cifre. Indicați o instrucțiune C/C++ în urma executării căreia se memorează în variabila x numărul obținut din valoarea sa inițială, prin inserarea cifrei 4 între cifra zecilor și cifra unităților.",
+  "options": [
+   "`x=(x/10*10+4)*10+x%10;`",
+   "`x=x/10+4+x%10;`",
+   "`x=(x%10*10+4)*10+x/10;`",
+   "`x=(x/10+4)*10+x%10;`"
+  ],
+  "answer": 0,
+  "explanation": "x/10*10 păstrează toate cifrele fără ultima (urmată de 0), adăugând 4 se pune cifra 4 pe locul unităților, apoi înmulțirea cu 10 și adunarea lui x%10 readuce ultima cifră. De exemplu, pentru 123: (120+4)*10+3 = 1243.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t09-2",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t09",
+   "item": "2",
+   "label": "BAC 2021, test de antrenament 9, item 2"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate posibilitățile de a planta de-a lungul unei străzi cinci arbori din mulțimea {salcie, carpen, larice, fag, ulm}. Două soluții sunt diferite dacă ordinea arborilor diferă. Primele patru soluții obținute sunt, în această ordine: (salcie, carpen, larice, fag, ulm), (salcie, carpen, larice, ulm, fag), (salcie, carpen, fag, larice, ulm), (salcie, carpen, fag, ulm, larice). Indicați antepenultima soluție generată.",
+  "options": [
+   "(ulm, fag, larice, salcie, carpen)",
+   "(ulm, salcie, larice, fag, carpen)",
+   "(ulm, fag, carpen, larice, salcie)",
+   "(ulm, fag, carpen, salcie, larice)"
+  ],
+  "answer": 2,
+  "explanation": "Soluțiile sunt permutările mulțimii, în ordinea elementelor din enunț (salcie, carpen, larice, fag, ulm). Ultimele trei sunt (ulm, fag, carpen, larice, salcie) pe locul al treilea de la coadă, urmate de (ulm, fag, larice, carpen, salcie)... mai exact, în ordine descrescătoare ale ultimelor: ulm fag larice carpen salcie, ulm fag larice salcie carpen se află după, deci antepenultima e (ulm, fag, carpen, larice, salcie).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t09-3",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t09",
+   "item": "3",
+   "label": "BAC 2021, test de antrenament 9, item 3"
+  },
+  "statement": "Indicați o declarare corectă pentru o variabilă x care să memoreze simultan tensiunea electrică (număr întreg) și intensitatea curentului electric (număr real) într-un circuit.",
+  "options": [
+   "```struct circuit { int x.tensiune; double x.intensitate; };```",
+   "```struct x { int tensiune; double intensitate; };```",
+   "```int x.tensiune; double x.intensitate;```",
+   "```struct { int tensiune; double intensitate; } x;```"
+  ],
+  "answer": 3,
+  "explanation": "Variabila x trebuie declarată împreună cu tipul structurii (anonimă sau nu), așa cum face varianta d. Variantele a și c folosesc nume invalide pentru câmpuri (`x.tensiune`), iar varianta b declară un tip numit x, nu o variabilă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t09-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t09",
+   "item": "4",
+   "label": "BAC 2021, test de antrenament 9, item 4"
+  },
+  "statement": "Într-un arbore cu rădăcină un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina). Un arbore are 8 noduri, numerotate de la 1 la 8, și muchiile [1,3], [1,7], [1,8], [2,4], [3,5], [3,6], [4,5]. Indicați două noduri care pot fi alese drept rădăcină astfel încât, pentru fiecare dintre arborii obținuți, pe nivelul 2 să fie un număr maxim de noduri.",
+  "options": [
+   "3,5",
+   "4,7",
+   "5,7",
+   "6,8"
+  ],
+  "answer": 0,
+  "explanation": "Numărul de noduri aflate la distanța 2 de rădăcină e 3 pentru rădăcinile 3 și 5, 2 pentru 1, 6, 7 și 8, și 1 pentru 2 și 4. Maximul e 3, deci perechea este 3, 5 (verificat prin enumerare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t09-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t09",
+   "item": "5",
+   "label": "BAC 2021, test de antrenament 9, item 5"
+  },
+  "statement": "Un graf neorientat cu 5 noduri, numerotate de la 1 la 5, are muchiile [2,5], [3,1], [5,3], [5,4]. Indicați numărul minim de muchii care pot fi adăugate, astfel încât în graful obținut să existe cel puțin un ciclu elementar care să conțină toate nodurile acestuia.",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Graful este un arbore: lanțul 1–3–5–2 și muchia 5–4. Pentru un ciclu care trece prin toate cele 5 noduri trebuie un lanț hamiltonian, iar cu o singură muchie nu se poate; cu două (de exemplu [4,1] și [2,4]) se obține ciclul 1–3–5–2–4–1 (verificat prin enumerare).",
+  "review_status": "draft"
+ }
+]

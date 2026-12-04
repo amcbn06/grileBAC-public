@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2019-sim-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "sim",
+   "item": "1",
+   "label": "BAC 2019, simulare, item 1"
+  },
+  "statement": "Indicați expresia C/C++ cu valoarea 1.",
+  "options": [
+   "`21/3*19==3/19*21`",
+   "`21/19*3==19/3*21`",
+   "`19/3*21==3/21*19`",
+   "`19/21*3==3/19*21`"
+  ],
+  "answer": 3,
+  "explanation": "Împărțirea dintre întregi se face cu trunchiere. În d, 19/21 = 0 și 3/19 = 0, deci ambele părți sunt 0. În a: 133 față de 0; în b: 3 față de 126; în c: 126 față de 0 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-sim-2",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "sim",
+   "item": "2",
+   "label": "BAC 2019, simulare, item 2"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate drapelele formate din câte 3 culori distincte din mulțimea {alb, galben, negru, roșu, verde}. Două drapele sunt distincte dacă diferă prin cel puțin o culoare sau prin ordinea culorilor. Primele patru soluții obținute sunt, în această ordine: (alb, galben, negru), (alb, galben, roșu), (alb, galben, verde) și (alb, negru, galben). Indicați soluția generată imediat înainte de (galben, verde, alb).",
+  "options": [
+   "(negru, roșu, verde)",
+   "(negru, alb, galben)",
+   "(galben, verde, roșu)",
+   "(galben, roșu, verde)"
+  ],
+  "answer": 3,
+  "explanation": "Soluțiile sunt aranjamente în ordine lexicografică după poziția culorilor în mulțime. Cele cu galben pe primul loc și verde pe al doilea sunt (galben, verde, alb), (galben, verde, negru), ...; înaintea celei cerute se află ultima soluție cu galben, roșu: (galben, roșu, verde) (verificat prin enumerare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-sim-3",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "sim",
+   "item": "3",
+   "label": "BAC 2019, simulare, item 3"
+  },
+  "statement": "Subprogramul f alăturat este incomplet definit. Indicați expresia cu care pot fi înlocuite punctele de suspensie, astfel încât valoarea lui f(2019,1) să fie egală cu numărul divizorilor pozitivi ai lui 2019.\n```cpp\nint f(int n, int d)\n{ if(..........) return 0;\n  if(d*d==n) return 1;\n  if(n%d==0) return 2+f(n,d+1);\n  return f(n,d+1);\n}\n```",
+  "options": [
+   "`d*d>n`",
+   "`d>n/2`",
+   "`d>n`",
+   "`d>2*n`"
+  ],
+  "answer": 0,
+  "explanation": "Funcția numără divizorii în perechi (d, n/d) pentru d cu d*d<n, deci trebuie să se oprească când d*d>n. Pentru 2019 = 3·673 găsește 1 și 3 (fiecare cu perechea sa), deci 4 divizori; cu celelalte condiții de oprire ar număra și perechile a doua oară (verificat prin rulare pentru varianta a).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-sim-4",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "sim",
+   "item": "4",
+   "label": "BAC 2019, simulare, item 4"
+  },
+  "statement": "Un graf neorientat cu 8 noduri, numerotate de la 1 la 8, are muchiile [1,2], [1,6], [4,6], [3,6], [6,5], [5,3], [3,4], [7,8], [8,2]. Trei noduri care nu aparțin niciunui ciclu în acest graf pot fi:",
+  "options": [
+   "1, 3, 4",
+   "2, 7, 8",
+   "3, 5, 6",
+   "5, 6, 8"
+  ],
+  "answer": 1,
+  "explanation": "Ciclurile sunt formate doar din nodurile 3, 4, 5, 6 (de exemplu 3-4-6-5-3), iar nodurile 1, 2, 8 și 7 formează un lanț 6-1-2-8-7 atașat grafului, fără cicluri. Deci 2, 7, 8 nu aparțin niciunui ciclu; în celelalte variante apare cel puțin un nod din 3, 4, 5, 6.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-sim-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "sim",
+   "item": "5",
+   "label": "BAC 2019, simulare, item 5"
+  },
+  "statement": "Un arbore cu 19 noduri, numerotate de la 1 la 19, are ca rădăcină nodul numerotat cu 1; nodul 1 are un singur fiu, și anume nodul 2, iar fiecare nod i (i≥2) fie este frunză, fie are drept fii (descendenți direcți) noduri numerotate cu valori din intervalul [i+1,2·i-1]. Numărul maxim de frunze ale arborelui este:",
+  "options": [
+   "9",
+   "12",
+   "13",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "Nodul 2 poate avea fii doar din [3,3], deci 3; nodul 3 are fii în [4,5]; fiecare nod intern trebuie să aibă măcar un fiu, iar fiii unui nod sunt într-un interval care se îndepărtează încet de el. Căutarea exhaustivă a mulțimii de noduri interne arată că maximul este 13 frunze (verificat prin enumerare).",
+  "review_status": "draft"
+ }
+]

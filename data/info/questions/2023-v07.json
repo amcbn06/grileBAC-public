@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2023-v07-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v07",
+   "item": "1",
+   "label": "BAC 2023, varianta 7, item 1"
+  },
+  "statement": "Indicați numerele pe care le pot memora variabilele întregi x și y, astfel încât valoarea expresiei C/C++ de mai jos să fie 1.\n```cpp\ny%x–(x/y)*3!=0\n```",
+  "options": [
+   "x=25 și y=75",
+   "x=25 și y=15",
+   "x=15 și y=0",
+   "x=10 și y=30"
+  ],
+  "answer": 1,
+  "explanation": "Pentru x=25, y=75: 0 − 0 = 0. Pentru x=25, y=15: 15 − 1*3 = 12 ≠ 0, deci valoarea e 1. Pentru y=0 apare împărțire la zero, iar pentru x=10, y=30: 0 − 0 = 0.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v07-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v07",
+   "item": "2",
+   "label": "BAC 2023, varianta 7, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea `f(3,2)`.\n```cpp\nint f(int x, int y)\n{ int z;\n  if (y==0) return 1;\n  z=f(x,y/2);\n  if (y%2!=0) return z*z*x;\n  return z*z;\n}\n```",
+  "options": [
+   "1",
+   "2",
+   "9",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "f(3,0)=1; f(3,1): z=1, y impar → 1*1*3 = 3; f(3,2): z=3, y par → 3*3 = 9 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v07-3",
+  "subject": "info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v07",
+   "item": "3",
+   "label": "BAC 2023, varianta 7, item 3"
+  },
+  "statement": "Variabila s poate accesa un șir cu cel mult 20 de caractere. Indicați șirul accesat prin s în urma executării secvenței de mai jos.\n```cpp\nstrcpy(s,\"2019\");\nstrcpy(s+3,\"23\");\n```",
+  "options": [
+   "20123",
+   "201923",
+   "202223",
+   "2023"
+  ],
+  "answer": 0,
+  "explanation": "s+3 indică poziția 3, unde era '9'. Se copiază acolo \"23\" (cu terminator), deci rămân primele trei caractere \"201\", urmate de \"23\": \"20123\".",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v07-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v07",
+   "item": "4",
+   "label": "BAC 2023, varianta 7, item 4"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate parfumurile formate prin amestecarea a câte 3 esențe distincte din mulțimea {bergamotă, cireș, iris, lămâie, salcâm}. Două parfumuri sunt distincte dacă diferă prin cel puțin o esență. Primele patru soluții obținute sunt, în această ordine: (bergamotă, cireș, iris), (bergamotă, cireș, lămâie), (bergamotă, cireș, salcâm) și (bergamotă, iris, lămâie). Indicați penultima soluție generată.",
+  "options": [
+   "(cireș, iris, salcâm)",
+   "(cireș, lămâie, salcâm)",
+   "(lămâie, iris, salcâm)",
+   "(iris, lămâie, salcâm)"
+  ],
+  "answer": 1,
+  "explanation": "Sunt combinări de 5 luate câte 3, generate în ordinea mulțimii. Ultima soluție e (iris, lămâie, salcâm), iar cea dinaintea ei (cireș, lămâie, salcâm).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v07-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v07",
+   "item": "5",
+   "label": "BAC 2023, varianta 7, item 5"
+  },
+  "statement": "Un graf neorientat are 5 noduri, numerotate de la 1 la 5, cu gradele 2, x, 3, 3 și y (nodul 1 are gradul 2, nodul 2 are gradul x, nodul 3 are gradul 3, nodul 4 are gradul 3, nodul 5 are gradul y). Indicați o pereche de valori posibile pentru x și y.",
+  "options": [
+   "0 și 4",
+   "1 și 5",
+   "2 și 3",
+   "3 și 3"
+  ],
+  "answer": 3,
+  "explanation": "Suma gradelor trebuie să fie pară. 1 și 5: gradul 5 nu e posibil cu 5 noduri. 2 și 3: suma 13 e impară. 0 și 4: nodul 5 ar avea 4 vecini, dar nodul 2 e izolat. Pentru 3 și 3 (gradele 2,3,3,3,3, suma 14 = 7 muchii) graful există (verificat prin algoritmul Havel–Hakimi).",
+  "review_status": "draft"
+ }
+]

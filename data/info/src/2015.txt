@@ -1,0 +1,145 @@
+=== 2015 v02 | BAC 2015, sesiunea august, varianta 2
+@ 1 expresii | I.1
+Q: Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă numărul natural memorat în variabila întreagă n este divizibil cu 2, dar NU și cu 5.
+O: `!((n%2==1) || (n%5==0))` ;; `(n%2==0) && (n%5==0)` ;; `(n%10==0) || (n%5!=0)` ;; `(n%10==0) && (n%2==0)`
+K: a
+S: Prin legile lui De Morgan, !((n%2==1) || (n%5==0)) este echivalentă cu n%2!=1 și n%5!=0, adică n par și nedivizibil cu 5. Celelalte variante cer divizibilitate cu 5 sau cu 10.
+@ 2 structuri | II.1
+Q: Variabila z, declarată mai jos, memorează partea reală și partea imaginară a unui număr complex. Expresia care are valoarea egală cu pătratul modulului acestui număr (suma dintre pătratul părții reale și pătratul părții imaginare) este:
+```cpp
+struct complex
+{ float re;
+  float im;
+}z;
+```
+O: `complex(re)*complex(re)+complex(im)*complex(im)` ;; `complex.z(re)*complex.z(re)+complex.z(im)*complex.z(im)` ;; `re.z*re.z+im.z*im.z` ;; `z.re*z.re+z.im*z.im`
+K: d
+S: Câmpurile unei structuri se accesează cu operatorul punct, în forma variabilă.câmp, deci z.re și z.im. Celelalte forme nu sunt sintaxă C/C++ validă pentru acest acces.
+@ 3 grafuri-neorientate | II.2
+Q: Numărul maxim de muchii ale unui graf neorientat, cu 100 de noduri, care nu conține niciun ciclu, este:
+O: 50 ;; 99 ;; 100 ;; 4950
+K: b
+S: Un graf fără cicluri este o pădure, iar o pădure cu n noduri și c componente conexe are n−c muchii. Maximul se obține pentru o singură componentă (un arbore): 100−1 = 99 muchii.
+@ 4 backtracking | III.1
+Q: Utilizând metoda backtracking, se generează toate parfumurile formate prin amestecarea a câte 3 esențe distincte din mulțimea {ambră, cedru, iris, mosc, santal}. Primele patru soluții obținute sunt, în această ordine: (ambră, cedru, iris), (ambră, cedru, mosc), (ambră, cedru, santal) și (ambră, iris, mosc). Indicați submulțimea care trebuie eliminată din enumerarea următoare, astfel încât soluțiile rămase să apară în ordinea generării lor: (ambră, mosc, santal), (cedru, mosc, santal), (cedru, iris, mosc), (cedru, iris, santal).
+O: (ambră, mosc, santal) ;; (cedru, mosc, santal) ;; (cedru, iris, mosc) ;; (cedru, iris, santal)
+K: b
+S: Combinațiile apar în ordinea esențelor din mulțime: ... (ambră, mosc, santal), (cedru, iris, mosc), (cedru, iris, santal), (cedru, mosc, santal), ... Soluția (cedru, mosc, santal) e pusă prea devreme, deci ea trebuie eliminată pentru ca restul să fie în ordine.
+
+=== 2015 v05 | BAC 2015, sesiunea specială, varianta 5
+@ 1 expresii | I.1
+Q: Expresia C/C++ de mai jos are valoarea:
+```cpp
+4+5%7*2
+```
+O: 4 ;; 8 ;; 9 ;; 14
+K: d
+S: Operatorii % și * au aceeași precedență și se evaluează de la stânga la dreapta: 5%7 = 5, apoi 5*2 = 10, apoi 4+10 = 14.
+@ 2 structuri | II.1
+Q: În declarările de mai jos, variabilele A și B memorează coordonatele câte unui punct în sistemul de coordonate xOy. Indicați expresia care are valoarea 1 dacă și numai dacă cele două puncte coincid.
+```cpp
+struct punct
+{ int x,y;
+}A,B;
+```
+O: `A[x]==B[x] && A[y]==B[y]` ;; `A.x==B.x && A.y==B.y` ;; `x[A]==x[B] && y[A]==y[B]` ;; `x.A==x.B && y.A==y.B`
+K: b
+S: Câmpurile unei structuri se accesează prin variabilă.câmp. Punctele coincid când ambele coordonate sunt egale: A.x==B.x && A.y==B.y.
+@ 3 grafuri-orientate | II.2
+Q: Un graf orientat cu 5 vârfuri, numerotate de la 1 la 5, are arcele (1,2), (1,4), (2,3), (3,1), (3,4), (4,2), (4,5), (5,1), (5,4). Numărul maxim de arce care se pot elimina, astfel încât graful parțial obținut să fie tare conex, este:
+O: 2 ;; 3 ;; 4 ;; 5
+K: c
+S: Un graf tare conex cu 5 vârfuri are cel puțin 5 arce, iar un circuit hamiltonian are exact 5: 1→2→3→4→5→1. Din cele 9 arce se pot elimina deci 9−5 = 4 (verificat prin enumerare). (În subiect graful e dat printr-un desen; aici e descris prin arce.)
+@ 4 backtracking | III.1
+Q: Utilizând metoda backtracking, se generează toate șiragurile formate din câte 5 pietre distincte din mulțimea {opal, rubin, safir, smarald, topaz}. Două șiraguri sunt distincte dacă pietrele sunt dispuse în altă ordine. Primele patru soluții obținute sunt, în această ordine: (opal, rubin, safir, smarald, topaz), (opal, rubin, safir, topaz, smarald), (opal, rubin, smarald, safir, topaz) și (opal, rubin, smarald, topaz, safir). Indicați soluția care trebuie eliminată din enumerarea următoare, astfel încât cele rămase să apară în ordinea generării lor, pe poziții consecutive: (smarald, safir, opal, topaz, rubin), (smarald, safir, topaz, opal, rubin), (smarald, safir, topaz, rubin, opal), (smarald, topaz, opal, rubin, safir).
+O: (smarald, safir, opal, topaz, rubin) ;; (smarald, safir, topaz, opal, rubin) ;; (smarald, safir, topaz, rubin, opal) ;; (smarald, topaz, opal, rubin, safir)
+K: a
+S: Între prima soluție și a doua s-ar genera încă două (cu rubin înaintea lui topaz, după „smarald, safir”), așa că ele nu sunt consecutive. Prin eliminarea primei, rămân (smarald, safir, topaz, opal, rubin), (smarald, safir, topaz, rubin, opal), (smarald, topaz, opal, rubin, safir), care apar exact una după alta în ordinea generării.
+
+=== 2015 v09 | BAC 2015, sesiunea iunie, varianta 9
+@ 1 expresii | I.1
+Q: Variabila întreagă x memorează un număr natural cu cel puțin patru cifre nenule distincte. Expresia C/C++ a cărei valoare este egală cu cifra sutelor acestui număr este:
+O: `x/100` ;; `x%100` ;; `(x/10)%10` ;; `(x/100)%10`
+K: d
+S: x/100 elimină ultimele două cifre, iar %10 păstrează ultima cifră a rezultatului, care e cifra sutelor. Fără %10, x/100 ar include și cifrele mai mari (n-ar fi o singură cifră).
+@ 2 structuri | II.1
+Q: Variabila c, declarată mai jos, memorează titlul și prețul unei cărți. Expresia C/C++ a cărei valoare reprezintă prețul cărții respective majorat cu 50% este:
+```cpp
+struct carte
+{ char titlu[21];
+  float pret;
+}c;
+```
+O: `c.pret*3/2` ;; `pret.c*3/2` ;; `c(pret)*3/2` ;; `pret[c]*3/2`
+K: a
+S: Câmpul se accesează cu c.pret, iar majorarea cu 50% înseamnă înmulțirea cu 1,5 = 3/2. Fiind float, c.pret*3/2 nu pierde partea fracționară.
+@ 3 arbori | II.2
+Q: Un arbore cu 37 de noduri, numerotate de la 1 la 37, are ca rădăcină nodul numerotat cu 1, iar tatăl fiecărui nod i (i∈[2,37]) este numerotat cu partea întreagă a rădăcinii pătrate a lui i. Numărul de frunze ale arborelui este:
+O: 36 ;; 31 ;; 21 ;; 6
+K: b
+S: Tații posibili sunt valorile [√i] pentru i de la 2 la 37, adică 1, 2, 3, 4, 5, 6. Doar aceste 6 noduri au fii, deci frunzele sunt 37−6 = 31.
+@ 4 backtracking | III.1
+Q: Utilizând metoda backtracking, se generează toate numerele naturale din intervalul [100,999] care au suma cifrelor egală cu 5. Primele cinci soluții obținute sunt, în această ordine: 104, 113, 122, 131, 140. Utilizând același algoritm, se generează toate numerele naturale din intervalul [1000,9999] care au suma cifrelor egală cu 6. Al treilea număr generat este:
+O: 1005 ;; 1023 ;; 1031 ;; 1041
+K: b
+S: Numerele cu suma cifrelor 6 se generează în ordine crescătoare: 1005, 1014, 1023, ... Al treilea este 1023 (verificat prin enumerare).
+
+=== 2015 model | BAC 2015, model
+@ 1 expresii | I.1
+Q: Valoarea expresiei C/C++ de mai jos este:
+```cpp
+5*9/2*3
+```
+O: 7 ;; 7.5 ;; 66 ;; 67.5
+K: c
+S: Operatorii * și / se evaluează de la stânga la dreapta, cu numere întregi: 5*9 = 45, 45/2 = 22 (împărțire întreagă), 22*3 = 66.
+@ 2 arbori | II.1
+Q: Un arbore cu 4 noduri, numerotate de la 1 la 4, poate fi reprezentat prin vectorul de „tați”:
+O: `(2,0,3,1)` ;; `(2,1,0,3)` ;; `(4,3,2,1)` ;; `(4,3,4,0)`
+K: d
+S: Vectorul de tați trebuie să aibă un singur 0 (rădăcina) și să nu conțină circuite. În (4,3,4,0) rădăcina e 4, iar 1 și 3 au tatăl 4, iar 2 are tatăl 3: este arbore. În (2,0,3,1) nodul 3 e propriul tată, iar în (2,1,0,3) nodurile 1 și 2 formează un circuit; (4,3,2,1) nu are rădăcină.
+@ 3 siruri | II.2
+Q: Variabila s poate memora un șir cu maximum 20 de caractere. În urma executării secvenței de instrucțiuni de mai jos se afișează:
+```cpp
+strcpy(s,"3x2y1");
+s[2]='x'+2;
+strcpy(s,s+1);
+strcpy(s+3,s+4);
+cout<<s;
+```
+O: xzy ;; xyy ;; 3x417 ;; 42241
+K: a
+S: Inițial s = "3x2y1". 'x'+2 = 'z', deci s = "3xzy1". strcpy(s,s+1) dă "xzy1". strcpy(s+3,s+4) copiază șirul vid peste „1”, deci s = "xzy".
+@ 4 backtracking | III.1
+Q: Utilizând metoda backtracking, se generează toate posibilitățile de a forma succesiuni de câte 5 tipuri de creații literare din mulțimea {baladă, basm, eseu, epopee, poem}, astfel încât în fiecare succesiune eseul precede epopeea. Două succesiuni sunt distincte dacă tipurile de creații literare sunt în altă ordine. Primele cinci soluții generate sunt, în această ordine, (baladă, basm, eseu, epopee, poem), (baladă, basm, eseu, poem, epopee), (baladă, basm, poem, eseu, epopee), (baladă, eseu, basm, epopee, poem), (baladă, eseu, basm, poem, epopee). Imediat înainte de (poem, eseu, epopee, baladă, basm) este generată soluția:
+O: (basm, baladă, epopee, eseu, poem) ;; (basm, baladă, eseu, epopee, poem) ;; (poem, eseu, basm, epopee, baladă) ;; (poem, basm, eseu, epopee, baladă)
+K: c
+S: Soluțiile sunt generate în ordinea lexicografică după poziția elementelor în mulțime (baladă, basm, eseu, epopee, poem). Cu poem pe prima poziție și eseu pe a doua, ultima soluție care îl precede pe (poem, eseu, epopee, baladă, basm) este (poem, eseu, basm, epopee, baladă) (verificat prin enumerare).
+
+=== 2015 sim | BAC 2015, simulare
+@ 1 expresii | I.1
+Q: Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă cifra zecilor numărului natural memorat în variabila întreagă n este 2 sau 7.
+O: `(n/10)%10==2 || (n/10)%10==7` ;; `(n/10)%10==2 && (n/10)%10==7` ;; `(n%10)/10==2 || (n%10)/10==7` ;; `(n%10)/10==2 && (n%10)/10==7`
+K: a
+S: Cifra zecilor este (n/10)%10, iar condiția „2 sau 7” cere ||. Cu && condiția ar fi imposibilă, iar (n%10)/10 e mereu 0.
+@ 2 structuri | II.1
+Q: Variabila A, declarată mai jos, memorează lungimile celor două catete ale unui triunghi dreptunghic. Indicați expresia C/C++ care are ca valoare pătratul lungimii ipotenuzei acestui triunghi.
+```cpp
+struct TD
+{
+  float x,y;
+} A;
+```
+O: `A(x)*A(x)+A(y)*A(y)` ;; `A.x*A.x+A.y*A.y` ;; `TD(A).x*TD(A).x+TD(A).y*TD(A).y` ;; `TD.x*TD.x+TD.y*TD.y`
+K: b
+S: Conform teoremei lui Pitagora, pătratul ipotenuzei este x²+y², iar câmpurile variabilei A se accesează cu A.x și A.y. Celelalte variante nu sunt sintaxă C/C++ validă.
+@ 3 grafuri-orientate | II.2
+Q: Un graf orientat are trei vârfuri, 1, 2 și 3, și arcele (3,1) și (3,2). O matrice de adiacență prin care poate fi reprezentat acesta este:
+O: `0 1 0 / 0 0 1 / 0 0 0` ;; `0 1 0 / 0 0 0 / 0 1 0` ;; `0 0 0 / 0 0 0 / 1 1 0` ;; `0 0 0 / 0 1 0 / 1 0 0`
+K: c
+S: Arcul (i,j) înseamnă a[i][j]=1. Arcele pleacă din vârful 3 spre 1 și 2, deci doar linia 3 conține 1 pe coloanele 1 și 2: „0 0 0 / 0 0 0 / 1 1 0”. (În subiect graful e dat printr-un desen, iar matricele sunt scrise aici pe o linie, cu „/” între rânduri.)
+@ 4 backtracking | III.1
+Q: Utilizând metoda backtracking, se generează toate aranjamentele florale de câte 5 flori distincte din mulțimea {frezie, iris, lalea, mac, nard}. Două aranjamente sunt distincte dacă florile sunt dispuse în altă ordine. Primele patru soluții obținute sunt, în această ordine: (frezie, iris, lalea, mac, nard), (frezie, iris, lalea, nard, mac), (frezie, iris, mac, lalea, nard), (frezie, iris, mac, nard, lalea). A cincea soluție generată este:
+O: (frezie, iris, nard, lalea, mac) ;; (frezie, iris, nard, mac, lalea) ;; (frezie, lalea, iris, mac, nard) ;; (frezie, lalea, iris, nard, mac)
+K: a
+S: Cu frezie și iris fixate, ultimele trei flori (lalea, mac, nard) apar în ordinea permutărilor lexicografice: lmn, lnm, mln, mnl, nlm. A cincea soluție este deci (frezie, iris, nard, lalea, mac).

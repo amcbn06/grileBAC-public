@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2019-v01-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v01",
+   "item": "1",
+   "label": "BAC 2019, sesiunea specială, varianta 1, item 1"
+  },
+  "statement": "Variabilele x și y sunt întregi. Indicați expresia C/C++ echivalentă cu cea de mai jos.\n```cpp\n(x<3)&&(y>=5)\n```",
+  "options": [
+   "`!((x<3)||(y>=5))`",
+   "`!(x>=3)&&(y<5)`",
+   "`!(!(x<3)||!(y>=5))`",
+   "`!((x>=3)&&(y<5))`"
+  ],
+  "answer": 2,
+  "explanation": "Din legile lui De Morgan, !(!A||!B) = A&&B, deci varianta c are exact valoarea expresiei date. Celelalte variante sunt: a = (x>=3)&&(y<5); b = (x<3)&&(y<5); d = (x<3)||(y>=5).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v01-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v01",
+   "item": "2",
+   "label": "BAC 2019, sesiunea specială, varianta 1, item 2"
+  },
+  "statement": "Subprogramul f este incomplet definit mai jos. Indicați expresia cu care pot fi înlocuite punctele de suspensie, astfel încât, în urma apelului de mai jos, să se afișeze cel mai mare divizor comun al numerelor nenule memorate în variabilele întregi x și y.\n```cpp\nvoid f(int m, int n, int d)\n{ if(n%d==0 && m%d==0)\n      cout<<d;\n  else f(.........);\n}\n```\n```cpp\nf(x,y,x);\n```",
+  "options": [
+   "`m,n,d+1`",
+   "`m,n,d-1`",
+   "`m+1,n+1,d`",
+   "`m-1,n-1,d`"
+  ],
+  "answer": 1,
+  "explanation": "Apelul pornește de la d=x și scade d cu 1 până când d împarte ambele numere; prima valoare găsită, mergând descrescător, este cel mai mare divizor comun. Dacă d ar crește (varianta a) s-ar depăși x fără a se găsi garantat un divizor, iar variantele c și d schimbă m și n, nu divizorul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v01-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v01",
+   "item": "3",
+   "label": "BAC 2019, sesiunea specială, varianta 1, item 3"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate băuturile obținute amestecând sucurile a cel puțin două fructe distincte din mulțimea {afine, caise, lămâi, mere, pere}. Primele cinci soluții obținute sunt, în această ordine: (afine, caise), (afine, caise, lămâi), (afine, caise, lămâi, mere), (afine, caise, lămâi, mere, pere) și (afine, caise, lămâi, pere). A șasea soluție este:",
+  "options": [
+   "(afine, caise, mere)",
+   "(afine, caise, mere, pere)",
+   "(afine, mere, pere)",
+   "(afine, lămâi, mere, pere)"
+  ],
+  "answer": 0,
+  "explanation": "După ce toate soluțiile care încep cu (afine, caise, lămâi, ...) au fost generate, urmează cele cu (afine, caise, mere, ...). Prima dintre ele este chiar (afine, caise, mere), pentru că o soluție se afișează imediat ce are cel puțin două fructe (verificat prin enumerare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v01-4",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v01",
+   "item": "4",
+   "label": "BAC 2019, sesiunea specială, varianta 1, item 4"
+  },
+  "statement": "Indicați un lanț elementar în graful neorientat cu 5 noduri, numerotate de la 1 la 5, având muchiile [1,2], [1,3], [1,5], [2,3], [3,4].",
+  "options": [
+   "1,2,3,1",
+   "1,2,3,4",
+   "1,2,3,4,5",
+   "1,3,2,1,5"
+  ],
+  "answer": 1,
+  "explanation": "(În subiect graful e dat printr-un desen; aici e descris prin muchii.) Un lanț elementar nu repetă noduri. Variantele a și d repetă nodul 1; în c nu există muchia [4,5]. Lanțul 1,2,3,4 folosește muchiile [1,2], [2,3], [3,4] și toate nodurile sunt distincte.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v01-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v01",
+   "item": "5",
+   "label": "BAC 2019, sesiunea specială, varianta 1, item 5"
+  },
+  "statement": "Indicați valorile ce pot reprezenta numărul de fii ai fiecăruia dintre cele șase noduri ale unui arbore cu rădăcină.",
+  "options": [
+   "0,0,0,1,2,3",
+   "0,0,0,0,2,3",
+   "0,0,0,3,3,3",
+   "1,1,1,1,1,1"
+  ],
+  "answer": 1,
+  "explanation": "Un arbore cu 6 noduri are 5 muchii, deci suma numerelor de fii trebuie să fie 5. Sumele sunt 6, 5, 9 și 6, deci doar varianta b convine.",
+  "review_status": "draft"
+ }
+]

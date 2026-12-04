@@ -46,11 +46,13 @@ def parse(text: str):
 
 
 def main():
+    check = "--check" in sys.argv  # doar validează sursele, fără să scrie nimic
     out = DATA / "questions"
-    out.mkdir(exist_ok=True)
-    for old in out.glob("*.json"):
-        old.unlink()
-    sessions, errors = {}, []
+    if not check:
+        out.mkdir(exist_ok=True)
+        for old in out.glob("*.json"):
+            old.unlink()
+    sessions, errors, total = {}, [], 0
     for src in sorted((DATA / "src").glob("*.txt")):
         for year, var, label, items in parse(src.read_text()):
             key = f"{year}-{var}"
@@ -72,10 +74,15 @@ def main():
                     "explanation": "\n".join(it["S"]).strip(),
                     "review_status": "draft",
                 })
-            (out / f"{key}.json").write_text(json.dumps(qs, ensure_ascii=False, indent=1) + "\n")
+            if not check:
+                (out / f"{key}.json").write_text(json.dumps(qs, ensure_ascii=False, indent=1) + "\n")
+            total += len(qs)
             if len(qs) == 5:
                 sessions[key] = {"year": year, "session": var, "label": label, "items": [q["id"] for q in qs]}
-    (out / "sessions.json").write_text(json.dumps(sessions, ensure_ascii=False, indent=1) + "\n")
+    if not check:
+        (out / "sessions.json").write_text(json.dumps(sessions, ensure_ascii=False, indent=1) + "\n")
+    else:
+        print(f"check: {total} grile, {len(sessions)} variante complete")
     for e in errors:
         print("!", e)
     return 1 if errors else 0

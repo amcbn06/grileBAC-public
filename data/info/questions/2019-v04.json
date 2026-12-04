@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2019-v04-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v04",
+   "item": "1",
+   "label": "BAC 2019, sesiunea iunie-iulie, varianta 4, item 1"
+  },
+  "statement": "Indicați numerele pe care le pot memora variabilele întregi x și y, astfel încât valoarea expresiei C/C++ de mai jos să fie 1.\n```cpp\nx/2+x%y-x/y==0\n```",
+  "options": [
+   "x=4 și y=2",
+   "x=6 și y=3",
+   "x=8 și y=4",
+   "x=10 și y=0"
+  ],
+  "answer": 0,
+  "explanation": "Pentru x=4, y=2: 2+0-2 = 0, deci egalitatea e adevărată. Pentru x=6, y=3: 3+0-2 = 1; pentru x=8, y=4: 4+0-2 = 2; pentru y=0 apare împărțire la zero (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v04-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v04",
+   "item": "2",
+   "label": "BAC 2019, sesiunea iunie-iulie, varianta 4, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Valoarea lui f(6) este:\n```cpp\nint f(int n)\n{ if (n<=2) return n;\n  if (n%2==1) return f(n-2)-f(n-1);\n  return f(n-1)-f(n-2);\n}\n```",
+  "options": [
+   "6",
+   "5",
+   "2",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "f(1)=1, f(2)=2, f(3)=f(1)-f(2)=-1, f(4)=f(3)-f(2)=-3, f(5)=f(3)-f(4)=2, f(6)=f(5)-f(4)=2-(-3)=5 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v04-3",
+  "subject": "info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v04",
+   "item": "3",
+   "label": "BAC 2019, sesiunea iunie-iulie, varianta 4, item 3"
+  },
+  "statement": "Variabila x este de tip char și memorează o literă mică a alfabetului englez. Indicați expresia C/C++ care are valoare nenulă dacă și numai dacă litera memorată în variabila x este o vocală. Se consideră vocale literele a, e, i, o, u.",
+  "options": [
+   "`strcmp(x,\"aeiou\")==0`",
+   "`strchr(\"aeiou\",x)`",
+   "`'a'<=x && x<='u'`",
+   "`x==a || x==e || x==i || x==o || x==u`"
+  ],
+  "answer": 1,
+  "explanation": "strchr(\"aeiou\",x) întoarce un pointer nenul dacă x apare în șirul \"aeiou\" și NULL altfel. Varianta a compară x (un caracter, nu un șir) cu \"aeiou\", c acceptă orice literă între a și u (inclusiv consoane), iar în d a, e, ... sunt identificatori, nu caractere.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v04-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v04",
+   "item": "4",
+   "label": "BAC 2019, sesiunea iunie-iulie, varianta 4, item 4"
+  },
+  "statement": "Utilizând metoda backtracking, se generează, în ordine strict descrescătoare, toate numerele naturale de câte patru cifre distincte din mulțimea {0, 1, 2, 3, 4, 5}. Primele șase numere generate sunt, în această ordine: 5432, 5431, 5430, 5423, 5421, 5420. Al șaptelea număr generat este:",
+  "options": [
+   "5415",
+   "5413",
+   "5342",
+   "5340"
+  ],
+  "answer": 1,
+  "explanation": "După 5420 (ultimul cu 542...) urmează numerele care încep cu 541; cea mai mare cifră rămasă pentru ultima poziție, diferită de 5, 4, 1, este 3, deci 5413 (verificat prin enumerare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v04-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v04",
+   "item": "5",
+   "label": "BAC 2019, sesiunea iunie-iulie, varianta 4, item 5"
+  },
+  "statement": "Un graf neorientat are 20 de noduri și 10 muchii. Numărul maxim de componente conexe pe care le poate avea acest graf este:",
+  "options": [
+   "5",
+   "10",
+   "16",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "Pentru cât mai multe componente, cele 10 muchii se pun între cât mai puține noduri: 5 noduri legate complet au 5·4/2 = 10 muchii. Restul de 15 noduri rămân izolate, deci 1 + 15 = 16 componente.",
+  "review_status": "draft"
+ }
+]

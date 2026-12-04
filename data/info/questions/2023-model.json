@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2023-model-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "model",
+   "item": "1",
+   "label": "BAC 2023, model, item 1"
+  },
+  "statement": "Indicați două valori pe care le poate avea variabila întreagă x, astfel încât, pentru fiecare dintre acestea, expresia C/C++ de mai jos să aibă valoarea 1.\n```cpp\nx%20==x/23\n```",
+  "options": [
+   "`{20, 40}`",
+   "`{20,41}`",
+   "`{40, 62}`",
+   "`{60, 83}`"
+  ],
+  "answer": 1,
+  "explanation": "Pentru 20: 20%20 = 0 și 20/23 = 0. Pentru 41: 41%20 = 1 și 41/23 = 1. La celelalte seturi apare câte o valoare pentru care părțile diferă (de exemplu 40: 0 față de 1).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-model-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "model",
+   "item": "2",
+   "label": "BAC 2023, model, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați un apel în urma căruia în șirul afișat există două valori egale cu 23.\n```cpp\nvoid f(int m, int n)\n{ cout<<(m+n)/2<<' ';\n  if(m<=n) f(m+1,n-2);\n}\n```",
+  "options": [
+   "`f(20,23);`",
+   "`f(20,26);`",
+   "`f(21,25);`",
+   "`f(21,27);`"
+  ],
+  "answer": 3,
+  "explanation": "Pentru f(21,27) se afișează 24, apoi f(22,25) → 23, f(23,23) → 23, f(24,21) → 22 și se oprește (m>n). Apar două valori de 23 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-model-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "model",
+   "item": "3",
+   "label": "BAC 2023, model, item 3"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate torturile formate din trei straturi de tipuri distincte de cremă din mulțimea {castane, mousse, frișcă, șerbet, ganache}. Ultimul strat este de frișcă sau de ganache, iar aceste tipuri de cremă nu pot apărea pe primele două straturi. Două torturi cu straturi din aceleași tipuri de cremă sunt diferite dacă acestea sunt dispuse în altă ordine. Primele patru soluții generate sunt, în această ordine: (castane, mousse, frișcă), (castane, mousse, ganache), (castane, șerbet, frișcă), (castane, șerbet, ganache). Indicați a șasea soluție generată.",
+  "options": [
+   "(mousse, castane, ganache)",
+   "(mousse, șerbet, frișcă)",
+   "(șerbet, castane, frișcă)",
+   "(șerbet, mousse, ganache)"
+  ],
+  "answer": 0,
+  "explanation": "Primele două straturi sunt aranjamente din {castane, mousse, șerbet}, al treilea e frișcă sau ganache. După cele patru cu castane la început urmează (mousse, castane, frișcă) și apoi (mousse, castane, ganache) (verificat prin enumerare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-model-4",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "model",
+   "item": "4",
+   "label": "BAC 2023, model, item 4"
+  },
+  "statement": "Un graf orientat cu 8 vârfuri, numerotate de la 1 la 8, are arcele (1,2), (1,3), (2,3), (2,6), (3,2), (3,4), (3,6), (4,5), (4,7), (6,1), (7,4). Indicați numărul total de vârfuri ale componentei tare conexe din care face parte vârful 3.",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Din 3 se ajunge la 2 și 6, iar 6→1→3 închide circuitul, deci 1, 2, 3 și 6 sunt tare conexe între ele. Vârfurile 4 și 7 se ajung din 3, dar nu se mai întorc. Componenta are 4 vârfuri.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-model-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "model",
+   "item": "5",
+   "label": "BAC 2023, model, item 5"
+  },
+  "statement": "Un graf neorientat admite un ciclu eulerian, de lungime 11, precum și un ciclu hamiltonian, de lungime 7. Indicați numărul de muchii care pot fi eliminate din graf, astfel încât graful parțial obținut să fie arbore.",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Ciclul eulerian trece prin toate muchiile, deci graful are 11 muchii; ciclul hamiltonian trece prin toate nodurile, deci are 7 noduri. Un arbore parțial are 7−1 = 6 muchii, deci se elimină 11−6 = 5.",
+  "review_status": "draft"
+ }
+]

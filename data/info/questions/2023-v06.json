@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2023-v06-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v06",
+   "item": "1",
+   "label": "BAC 2023, varianta 6, item 1"
+  },
+  "statement": "Variabilele întregi m și n memorează câte un număr natural. Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă fiecare dintre numerele memorate în variabilele m și n este par.",
+  "options": [
+   "`(m+n)%2==0`",
+   "`(m-n)%2==0`",
+   "`m%2+n%2==0`",
+   "`m%2-n%2==0`"
+  ],
+  "answer": 2,
+  "explanation": "m%2 și n%2 sunt 0 sau 1, deci suma lor e 0 doar când ambele sunt 0, adică ambele numere sunt pare. Expresiile a, b și d sunt adevărate și când ambele numere sunt impare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v06-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v06",
+   "item": "2",
+   "label": "BAC 2023, varianta 6, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea `f(35,3)`.\n```cpp\nint f(int n,int k)\n{ if(n==0 || k==0) return 0;\n  return n%k+10*f(n/k,k);\n}\n```",
+  "options": [
+   "1022",
+   "355",
+   "102",
+   "33"
+  ],
+  "answer": 0,
+  "explanation": "f(35,3) = 2+10*f(11,3), f(11,3) = 2+10*f(3,3), f(3,3) = 0+10*f(1,3), f(1,3) = 1. Deci f(3,3)=10, f(11,3)=102, f(35,3)=1022 (cifrele lui 35 în baza 3, citite invers; verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v06-3",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v06",
+   "item": "3",
+   "label": "BAC 2023, varianta 6, item 3"
+  },
+  "statement": "Variabila p, declarată mai jos, memorează dimensiunile unui paralelipiped dreptunghic: lungimea, lățimea, respectiv înălțimea.\n```cpp\nstruct paralelipiped\n{ float lg,lt,h;\n}p;\n```\nVolumul paralelipipedului este egal cu produsul celor trei dimensiuni ale sale. Indicați o instrucțiune prin care i se atribuie variabilei reale v valoarea volumului paralelipipedului corespunzător variabilei p.",
+  "options": [
+   "`v=lg*lt*h;`",
+   "`v=lg.p*lt.p*h.p;`",
+   "`v=p(lg*lt*h);`",
+   "`v=p.lg*p.lt*p.h;`"
+  ],
+  "answer": 3,
+  "explanation": "Câmpurile unei variabile de tip structură se accesează cu `variabila.câmp`, deci p.lg, p.lt, p.h. Celelalte forme nu sunt expresii valide de acces.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v06-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v06",
+   "item": "4",
+   "label": "BAC 2023, varianta 6, item 4"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate șirurile de 5 litere distincte din mulțimea {A, M, U, R, G}, astfel încât în fiecare șir litera R precede literele A și M. Primele cinci soluții generate sunt, în această ordine: URAMG, URAGM, URMAG, URMGA, URGAM. Indicați soluția generată imediat după GURMA.",
+  "options": [
+   "GARUM",
+   "GRAMU",
+   "GRAUM",
+   "GRUAM"
+  ],
+  "answer": 1,
+  "explanation": "Literele se încearcă în ordinea A, M, U, R, G. GURMA e ultimul șir cu prefixul GU (după el nu mai există variantă cu U pe poziția a doua). Se trece la R pe poziția a doua, apoi A, M, U în ordinea mulțimii: GRAMU (verificat prin enumerare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v06-5",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v06",
+   "item": "5",
+   "label": "BAC 2023, varianta 6, item 5"
+  },
+  "statement": "Într-o zonă sunt 23 de obiective turistice, numerotate de la 1 la 23; zona este reprezentată ca un graf orientat în care vârfurile corespund acestor obiective, iar arcele sunt stabilite în funcție de modalitatea de deplasare între două obiective, astfel: de la fiecare obiectiv numerotat cu i (i∈[1,23]) se poate merge direct doar la obiectivul numerotat cu 2*i, dacă acesta există, sau doar la obiectivul numerotat cu i-1, în caz contrar. Indicați numărul maxim de vârfuri ale unui drum elementar în acest graf, cu extremitatea inițială 1.",
+  "options": [
+   "5",
+   "11",
+   "16",
+   "21"
+  ],
+  "answer": 2,
+  "explanation": "Din fiecare vârf pleacă un singur arc, deci drumul e unic: 1, 2, 4, 8, 16, 15, 14, 13, 12, 11, 22, 21, 20, 19, 18, 17, iar de la 17 s-ar merge la 16, deja vizitat. Sunt 16 vârfuri (verificat prin enumerare).",
+  "review_status": "draft"
+ }
+]

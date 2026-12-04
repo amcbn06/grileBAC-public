@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2023-sim-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "sim",
+   "item": "1",
+   "label": "BAC 2023, simulare, item 1"
+  },
+  "statement": "Indicați numerele pe care le pot memora variabilele întregi x și y, astfel încât valoarea expresiei C/C++ de mai jos să fie 23.\n```cpp\nx/2+y%3\n```",
+  "options": [
+   "x=8 și y=23",
+   "x=20 și y=39",
+   "x=23 și y=66",
+   "x=43 și y=20"
+  ],
+  "answer": 3,
+  "explanation": "Pentru x=43, y=20: 43/2 = 21 și 20%3 = 2, suma 23. Celelalte dau 4+2 = 6, 10+0 = 10 și 11+0 = 11.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-sim-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "sim",
+   "item": "2",
+   "label": "BAC 2023, simulare, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea lui `f(2023)`.\n```cpp\nint f(int n)\n{ if(n==0) return 0;\n  if(n%10==2) return f(n/10)*10+3;\n  return f(n/10)*10+2;\n}\n```",
+  "options": [
+   "2303",
+   "3232",
+   "3332",
+   "5355"
+  ],
+  "answer": 1,
+  "explanation": "Subprogramul înlocuiește fiecare cifră 2 cu 3, iar orice altă cifră cu 2. Pentru 2023: 2→3, 0→2, 2→3, 3→2, deci 3232 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-sim-3",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "sim",
+   "item": "3",
+   "label": "BAC 2023, simulare, item 3"
+  },
+  "statement": "Expresiile m.an, m.dm.garda și m.dm.lungime au ca valori trei numere naturale reprezentând, în această ordine, următoarele informații memorate pentru o motocicletă: anul fabricației și dimensiuni specifice (garda la sol și lungimea). Indicați o declarare corespunzătoare a variabilei m.",
+  "options": [
+   "`struct { int an; struct{int garda, lungime;}dm; }m;`",
+   "`struct { int m.an; struct{int garda, lungime;}m.dm; };`",
+   "`struct { int an, dm.garda, dm.lungime; }m;`",
+   "`struct m { int an, dm (garda,lungime); };`"
+  ],
+  "answer": 0,
+  "explanation": "Expresia m.dm.garda cere ca m să aibă un câmp dm, iar acesta să fie la rândul lui o structură cu câmpurile garda și lungime. Doar varianta a declară asta; în celelalte numele câmpurilor conțin puncte sau paranteze, ceea ce nu e permis.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-sim-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "sim",
+   "item": "4",
+   "label": "BAC 2023, simulare, item 4"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate pachetele formate din câte 3 tipuri distincte de ceai din mulțimea {matcha, mate, moringa, oolong, tulsi}. Două amestecuri sunt distincte dacă diferă prin cel puțin un tip de ceai. Primele patru soluții obținute sunt, în această ordine: (matcha, mate, moringa), (matcha, mate, oolong), (matcha, mate, tulsi) și (matcha, moringa, oolong). Indicați succesiunea care NU se obține, prin această metodă, în ordinea dată.",
+  "options": [
+   "(matcha, moringa, tulsi)",
+   "(moringa, oolong, tulsi)",
+   "(mate, moringa, oolong)",
+   "(oolong, tulsi, mate)"
+  ],
+  "answer": 3,
+  "explanation": "Soluțiile sunt combinări, cu elementele în ordinea din mulțime. (oolong, tulsi, mate) are mate după tulsi, deci nu poate fi generat în această ordine; celelalte trei sunt combinări scrise corect.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-sim-5",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "sim",
+   "item": "5",
+   "label": "BAC 2023, simulare, item 5"
+  },
+  "statement": "Într-un magazin sunt 8 raioane, distribuite în trei zone importante, în fiecare zonă fiind un număr par, nenul, de raioane. În scopul fluidificării deplasării clienților se marchează unele culoare, astfel încât fiecare culoar să conecteze două raioane, iar deplasarea pe el să se facă într-un singur sens. Se realizează o hartă, sub forma unui graf orientat, în care vârfurile reprezintă raioanele din magazin, iar arcele reprezintă culoarele marcate. Indicați numărul maxim de culoare care se pot marca, astfel încât graful să aibă trei componente tare conexe, fiecare componentă fiind reprezentarea pe hartă a câte uneia dintre cele trei zone importante din magazin.",
+  "options": [
+   "20",
+   "28",
+   "36",
+   "56"
+  ],
+  "answer": 2,
+  "explanation": "Zonele au 2, 2 și 4 raioane (singura împărțire a lui 8 în trei numere pare nenule). În interiorul unei zone sunt maximum n(n−1) arce: 2+2+12 = 16. Între zone arcele pot merge doar într-un sens (altfel componentele s-ar uni): 2·2+2·4+2·4 = 20. Total 36.",
+  "review_status": "draft"
+ }
+]

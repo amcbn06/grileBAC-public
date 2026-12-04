@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-t08-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t08",
+   "item": "1",
+   "label": "BAC 2021, test de antrenament 8, item 1"
+  },
+  "statement": "Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul natural memorat în variabila întreagă x are cel mult două cifre.",
+  "options": [
+   "`x/10==0`",
+   "`x%10==0`",
+   "`(x/10)/10==0`",
+   "`(x%10)%10==0`"
+  ],
+  "answer": 2,
+  "explanation": "Un număr are cel mult două cifre dacă x<100, adică x/10<10, deci (x/10)/10 = 0. `x/10==0` e adevărată doar pentru o cifră, iar celelalte două testează cifra unităților.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t08-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t08",
+   "item": "2",
+   "label": "BAC 2021, test de antrenament 8, item 2"
+  },
+  "statement": "Se consideră subprogramele f și g definite mai jos.\n```cpp\nint g(int x)\n{ if (x>9) return (x/10 + x%10);\n  return x;\n}\nint f(int c)\n{ if (c<1) return 1;\n  return g(c+f(c-1));\n}\n```\nIndicați o mulțime de valori posibile pentru variabila întreagă a, astfel încât, pentru fiecare dintre acestea, valoarea f(a) să fie egală cu 2.",
+  "options": [
+   "{4,6}",
+   "{7,9}",
+   "{1,3,8}",
+   "{1,4,7}"
+  ],
+  "answer": 3,
+  "explanation": "f(0)=1, f(1)=g(2)=2, f(2)=g(4)=4, f(3)=g(7)=7, f(4)=g(11)=2, f(5)=7, f(6)=4, f(7)=2. Valorile 1, 4 și 7 dau 2, pe când 3 dă 7 și 6 dă 4 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t08-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t08",
+   "item": "3",
+   "label": "BAC 2021, test de antrenament 8, item 3"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate modalitățile de a pregăti o ținută, luând, într-o anumită ordine, articolele din mulțimea {cămașă, cravată, pantaloni, pantofi, sacou, șosete}, având în vedere următoarele restricții: cămașa va fi luată înaintea cravatei, cravata înaintea sacoului și atât șosetele, cât și pantalonii, înaintea pantofilor. Primele trei soluții generate sunt, în această ordine: (cămașă, cravată, pantaloni, sacou, șosete, pantofi), (cămașă, cravată, pantaloni, șosete, pantofi, sacou), (cămașă, cravată, pantaloni, șosete, sacou, pantofi). Indicați numărul soluțiilor generate care au pe primele două poziții articolele cămașă, respectiv cravată.",
+  "options": [
+   "6",
+   "8",
+   "12",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "După cămașă și cravată rămân de așezat patru articole: pantaloni, pantofi, sacou, șosete (sacoul poate veni oricând, fiind după cravată). Singura restricție e ca pantofii să fie după pantaloni și șosete, adică 4!/3 = 8 ordini.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t08-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t08",
+   "item": "4",
+   "label": "BAC 2021, test de antrenament 8, item 4"
+  },
+  "statement": "Un arbore cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (5,3,0,1,3,3,8,3,1). Indicați un nod de tip “frate” cu nodul 6.",
+  "options": [
+   "1",
+   "3",
+   "5",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "Nodul 6 are tatăl 3. Fiii lui 3 sunt 2, 5, 6 și 8, deci frații lui 6 sunt 2, 5 și 8; dintre variante, doar 5 e frate cu 6.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t08-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t08",
+   "item": "5",
+   "label": "BAC 2021, test de antrenament 8, item 5"
+  },
+  "statement": "Matricea de adiacență a unui graf neorientat cu 2021 de noduri are 202 elemente nenule. Indicați numărul minim de componente conexe ale grafului.",
+  "options": [
+   "2006",
+   "2000",
+   "1980",
+   "1920"
+  ],
+  "answer": 3,
+  "explanation": "Matricea e simetrică, deci graful are 202/2 = 101 muchii. Numărul de componente e cel puțin 2021 − 101 = 1920, valoare atinsă când muchiile formează un arbore pe 102 noduri, restul fiind izolate.",
+  "review_status": "draft"
+ }
+]

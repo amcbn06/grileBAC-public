@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2023-v05-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v05",
+   "item": "1",
+   "label": "BAC 2023, varianta 5, item 1"
+  },
+  "statement": "Indicați expresia C/C++ care are cea mai mare valoare, comparativ cu celelalte trei expresii.",
+  "options": [
+   "`20*23/(2*2)`",
+   "`20/2*23/2`",
+   "`(20*23)/2`",
+   "`(20*23)/2*2`"
+  ],
+  "answer": 3,
+  "explanation": "Valorile sunt 460/4 = 115, 10*23/2 = 230/2 = 115, 460/2 = 230 și 230*2 = 460 (împărțirile sunt întregi, evaluate de la stânga la dreapta). Cea mai mare e 460.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v05-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v05",
+   "item": "2",
+   "label": "BAC 2023, varianta 5, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(23);`.\n```cpp\nvoid f(int n)\n{ if(n!=0) f(n/2);\n  cout<<n%2;\n}\n```",
+  "options": [
+   "100111",
+   "111010",
+   "010111",
+   "01251123"
+  ],
+  "answer": 2,
+  "explanation": "Apelurile coboară prin f(11), f(5), f(2), f(1), f(0), iar afișarea se face la revenire: 0 (pentru n=0), apoi 1%2=1, 2%2=0, 5%2=1, 11%2=1, 23%2=1. Rezultat: 010111 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v05-3",
+  "subject": "info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v05",
+   "item": "3",
+   "label": "BAC 2023, varianta 5, item 3"
+  },
+  "statement": "Variabila k este de tip întreg, iar variabila s permite memorarea unui șir de maximum 50 de caractere. Indicați valoarea variabilei k în urma executării secvenței de mai jos.\n```cpp\nstrcpy(s,\"bac2023\");\ns[s[2]-'a']='\\0';\nk=strlen(s);\n```",
+  "options": [
+   "7",
+   "6",
+   "2",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "s[2] este 'c', iar 'c'-'a' = 2. Se pune '\\0' pe poziția 2, deci șirul devine \"ba\" și strlen dă 2.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v05-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v05",
+   "item": "4",
+   "label": "BAC 2023, varianta 5, item 4"
+  },
+  "statement": "Indicați un vector de „tați” corespunzător unui arbore cu 7 noduri, în care cel puțin unul dintre noduri are trei ascendenți.",
+  "options": [
+   "`0,1,2,1,1,1,2`",
+   "`3,0,2,1,3,2,1`",
+   "`4,3,0,3,4,4,3`",
+   "`5,4,3,0,2,3,4`"
+  ],
+  "answer": 1,
+  "explanation": "Un nod cu trei ascendenți e la adâncimea 3 față de rădăcină. În varianta b rădăcina e 2 și lanțul 4 → 1 → 3 → 2 dă nodului 4 trei ascendenți (1, 3, 2). Variantele a și c au adâncimea maximă 2, iar în d tatăl lui 3 este 3 însuși, deci nu e arbore (verificat prin calcul).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2023-v05-5",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "v05",
+   "item": "5",
+   "label": "BAC 2023, varianta 5, item 5"
+  },
+  "statement": "O companie de colectare a fructelor are 6 depozite, numerotate de la 1 la 6: depozitele 1, 3 și 5 conțin mere, depozitele 2 și 4 conțin pere, iar depozitul 6 conține piersici. Compania a construit 4 benzi de transport unidirecțional: de la depozitul 1 la depozitul 5, de la depozitul 5 la depozitul 2, de la depozitul 5 la depozitul 4 și de la depozitul 6 la depozitul 1. Dacă depozitele reprezintă vârfurile unui graf orientat, iar benzile de transport reprezintă arcele acestuia, indicați numărul minim de benzi de transport care pot fi adăugate, astfel încât graful obținut să aibă trei componente tare conexe, fiecare dintre acestea având vârfuri care corespund depozitelor cu același tip de fructe.",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Componentele sunt {1,3,5}, {2,4} și {6}. Pentru {2,4} trebuie ambele arce 2→4 și 4→2 (2 arce). Pentru {1,3,5} există 1→5; mai trebuie ca 3 să fie pe un ciclu cu ele, de exemplu 5→3 și 3→1 (2 arce). În total 4 (verificat prin enumerare).",
+  "review_status": "draft"
+ }
+]

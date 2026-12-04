@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2015-v09-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v09",
+   "item": "I.1",
+   "label": "BAC 2015, sesiunea iunie, varianta 9, item I.1"
+  },
+  "statement": "Variabila întreagă x memorează un număr natural cu cel puțin patru cifre nenule distincte. Expresia C/C++ a cărei valoare este egală cu cifra sutelor acestui număr este:",
+  "options": [
+   "`x/100`",
+   "`x%100`",
+   "`(x/10)%10`",
+   "`(x/100)%10`"
+  ],
+  "answer": 3,
+  "explanation": "x/100 elimină ultimele două cifre, iar %10 păstrează ultima cifră a rezultatului, care e cifra sutelor. Fără %10, x/100 ar include și cifrele mai mari (n-ar fi o singură cifră).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-v09-2",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v09",
+   "item": "II.1",
+   "label": "BAC 2015, sesiunea iunie, varianta 9, item II.1"
+  },
+  "statement": "Variabila c, declarată mai jos, memorează titlul și prețul unei cărți. Expresia C/C++ a cărei valoare reprezintă prețul cărții respective majorat cu 50% este:\n```cpp\nstruct carte\n{ char titlu[21];\n  float pret;\n}c;\n```",
+  "options": [
+   "`c.pret*3/2`",
+   "`pret.c*3/2`",
+   "`c(pret)*3/2`",
+   "`pret[c]*3/2`"
+  ],
+  "answer": 0,
+  "explanation": "Câmpul se accesează cu c.pret, iar majorarea cu 50% înseamnă înmulțirea cu 1,5 = 3/2. Fiind float, c.pret*3/2 nu pierde partea fracționară.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-v09-3",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v09",
+   "item": "II.2",
+   "label": "BAC 2015, sesiunea iunie, varianta 9, item II.2"
+  },
+  "statement": "Un arbore cu 37 de noduri, numerotate de la 1 la 37, are ca rădăcină nodul numerotat cu 1, iar tatăl fiecărui nod i (i∈[2,37]) este numerotat cu partea întreagă a rădăcinii pătrate a lui i. Numărul de frunze ale arborelui este:",
+  "options": [
+   "36",
+   "31",
+   "21",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Tații posibili sunt valorile [√i] pentru i de la 2 la 37, adică 1, 2, 3, 4, 5, 6. Doar aceste 6 noduri au fii, deci frunzele sunt 37−6 = 31.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-v09-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v09",
+   "item": "III.1",
+   "label": "BAC 2015, sesiunea iunie, varianta 9, item III.1"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate numerele naturale din intervalul [100,999] care au suma cifrelor egală cu 5. Primele cinci soluții obținute sunt, în această ordine: 104, 113, 122, 131, 140. Utilizând același algoritm, se generează toate numerele naturale din intervalul [1000,9999] care au suma cifrelor egală cu 6. Al treilea număr generat este:",
+  "options": [
+   "1005",
+   "1023",
+   "1031",
+   "1041"
+  ],
+  "answer": 1,
+  "explanation": "Numerele cu suma cifrelor 6 se generează în ordine crescătoare: 1005, 1014, 1023, ... Al treilea este 1023 (verificat prin enumerare).",
+  "review_status": "draft"
+ }
+]

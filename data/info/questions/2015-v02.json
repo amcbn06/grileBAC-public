@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2015-v02-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v02",
+   "item": "I.1",
+   "label": "BAC 2015, sesiunea august, varianta 2, item I.1"
+  },
+  "statement": "Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă numărul natural memorat în variabila întreagă n este divizibil cu 2, dar NU și cu 5.",
+  "options": [
+   "`!((n%2==1) || (n%5==0))`",
+   "`(n%2==0) && (n%5==0)`",
+   "`(n%10==0) || (n%5!=0)`",
+   "`(n%10==0) && (n%2==0)`"
+  ],
+  "answer": 0,
+  "explanation": "Prin legile lui De Morgan, !((n%2==1) || (n%5==0)) este echivalentă cu n%2!=1 și n%5!=0, adică n par și nedivizibil cu 5. Celelalte variante cer divizibilitate cu 5 sau cu 10.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-v02-2",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v02",
+   "item": "II.1",
+   "label": "BAC 2015, sesiunea august, varianta 2, item II.1"
+  },
+  "statement": "Variabila z, declarată mai jos, memorează partea reală și partea imaginară a unui număr complex. Expresia care are valoarea egală cu pătratul modulului acestui număr (suma dintre pătratul părții reale și pătratul părții imaginare) este:\n```cpp\nstruct complex\n{ float re;\n  float im;\n}z;\n```",
+  "options": [
+   "`complex(re)*complex(re)+complex(im)*complex(im)`",
+   "`complex.z(re)*complex.z(re)+complex.z(im)*complex.z(im)`",
+   "`re.z*re.z+im.z*im.z`",
+   "`z.re*z.re+z.im*z.im`"
+  ],
+  "answer": 3,
+  "explanation": "Câmpurile unei structuri se accesează cu operatorul punct, în forma variabilă.câmp, deci z.re și z.im. Celelalte forme nu sunt sintaxă C/C++ validă pentru acest acces.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-v02-3",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v02",
+   "item": "II.2",
+   "label": "BAC 2015, sesiunea august, varianta 2, item II.2"
+  },
+  "statement": "Numărul maxim de muchii ale unui graf neorientat, cu 100 de noduri, care nu conține niciun ciclu, este:",
+  "options": [
+   "50",
+   "99",
+   "100",
+   "4950"
+  ],
+  "answer": 1,
+  "explanation": "Un graf fără cicluri este o pădure, iar o pădure cu n noduri și c componente conexe are n−c muchii. Maximul se obține pentru o singură componentă (un arbore): 100−1 = 99 muchii.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-v02-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v02",
+   "item": "III.1",
+   "label": "BAC 2015, sesiunea august, varianta 2, item III.1"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate parfumurile formate prin amestecarea a câte 3 esențe distincte din mulțimea {ambră, cedru, iris, mosc, santal}. Primele patru soluții obținute sunt, în această ordine: (ambră, cedru, iris), (ambră, cedru, mosc), (ambră, cedru, santal) și (ambră, iris, mosc). Indicați submulțimea care trebuie eliminată din enumerarea următoare, astfel încât soluțiile rămase să apară în ordinea generării lor: (ambră, mosc, santal), (cedru, mosc, santal), (cedru, iris, mosc), (cedru, iris, santal).",
+  "options": [
+   "(ambră, mosc, santal)",
+   "(cedru, mosc, santal)",
+   "(cedru, iris, mosc)",
+   "(cedru, iris, santal)"
+  ],
+  "answer": 1,
+  "explanation": "Combinațiile apar în ordinea esențelor din mulțime: ... (ambră, mosc, santal), (cedru, iris, mosc), (cedru, iris, santal), (cedru, mosc, santal), ... Soluția (cedru, mosc, santal) e pusă prea devreme, deci ea trebuie eliminată pentru ca restul să fie în ordine.",
+  "review_status": "draft"
+ }
+]

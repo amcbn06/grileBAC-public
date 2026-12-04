@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-t10-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t10",
+   "item": "1",
+   "label": "BAC 2021, test de antrenament 10, item 1"
+  },
+  "statement": "Expresia C/C++ de mai jos are valoarea 1 dacă și numai dacă valoarea memorată de variabila reală a aparține:\n```cpp\n!(a<2001) && (a<=2002) || (a>=2020) && !(a>2021)\n```",
+  "options": [
+   "[2001,2002] ∩ {2020,2021}",
+   "[2001,2002] ∪ [2020,2021]",
+   "{2001} ∪ [2002,2020] ∪ {2021}",
+   "[2001,2002] ∩ {2020} ∩ {2021}"
+  ],
+  "answer": 1,
+  "explanation": "Primul termen e a≥2001 și a≤2002, adică [2001,2002]; al doilea e a≥2020 și a≤2021, adică [2020,2021]. Termenii sunt legați prin ||, deci mulțimea e reuniunea lor.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t10-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t10",
+   "item": "2",
+   "label": "BAC 2021, test de antrenament 10, item 2"
+  },
+  "statement": "Subprogramul afis este definit mai jos. Indicați ce se afișează în urma apelului afis(12345);\n```cpp\nvoid afis (int a)\n{ cout<<\"+\";\n  if(a>0)\n  { afis(a/1000);\n    cout<<a;\n  }\n  cout<<\"+\";\n}\n```",
+  "options": [
+   "+12345+123+1+",
+   "+1+123+12345+",
+   "++++12+12345+",
+   "++++112312345"
+  ],
+  "answer": 2,
+  "explanation": "afis(0) afișează „++”. afis(12) afișează „+” + afis(0) + „12” + „+” = „+++12+”. afis(12345) afișează „+” + afis(12) + „12345” + „+”, adică „++++12+12345+”.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t10-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t10",
+   "item": "3",
+   "label": "BAC 2021, test de antrenament 10, item 3"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate modalitățile de forma un grup de patru persoane din mulțimea {Ana, Ioana, Lia, Maria, Miruna, Simona}. Două grupuri diferă prin cel puțin o persoană. Primele cinci soluții generate sunt, în această ordine: (Ana, Ioana, Lia, Maria), (Ana, Ioana, Lia, Miruna), (Ana, Ioana, Lia, Simona), (Ana, Ioana, Maria, Miruna), (Ana, Ioana, Maria, Simona). Indicați o enumerare generată ca soluție, în această formă.",
+  "options": [
+   "(Ana, Lia, Maria, Miruna, Simona)",
+   "(Ioana, Maria, Miruna, Simona)",
+   "(Lia, Ioana, Maria, Simona)",
+   "(Maria, Miruna, Lia, Simona)"
+  ],
+  "answer": 1,
+  "explanation": "Soluțiile sunt submulțimi cu 4 persoane, scrise în ordinea din mulțime. Varianta a are 5 persoane, iar c și d nu respectă ordinea (Lia înaintea Ioanei, respectiv Miruna înaintea Liei). Doar (Ioana, Maria, Miruna, Simona) e o soluție.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t10-4",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t10",
+   "item": "4",
+   "label": "BAC 2021, test de antrenament 10, item 4"
+  },
+  "statement": "Un graf neorientat are 6 noduri, numerotate de la 1 la 6, și muchiile [1,2], [1,3], [2,3], [2,4], [2,5], [2,6], [3,4], [4,5]. Indicați numărul nodurilor care au gradul un număr par.",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "Gradele sunt: 1→2, 2→5, 3→3, 4→3, 5→2, 6→1. Grade pare au doar nodurile 1 și 5, deci 2 noduri.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t10-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t10",
+   "item": "5",
+   "label": "BAC 2021, test de antrenament 10, item 5"
+  },
+  "statement": "Un graf neorientat are 20 de noduri și 4 componente conexe, fiecare dintre acestea fiind arbore. Indicați numărul de muchii ale grafului.",
+  "options": [
+   "7",
+   "11",
+   "16",
+   "19"
+  ],
+  "answer": 2,
+  "explanation": "Un arbore cu k noduri are k−1 muchii. Adunând pe cele 4 componente, numărul de muchii e 20 − 4 = 16.",
+  "review_status": "draft"
+ }
+]

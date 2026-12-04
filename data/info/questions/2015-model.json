@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2015-model-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "model",
+   "item": "I.1",
+   "label": "BAC 2015, model, item I.1"
+  },
+  "statement": "Valoarea expresiei C/C++ de mai jos este:\n```cpp\n5*9/2*3\n```",
+  "options": [
+   "7",
+   "7.5",
+   "66",
+   "67.5"
+  ],
+  "answer": 2,
+  "explanation": "Operatorii * și / se evaluează de la stânga la dreapta, cu numere întregi: 5*9 = 45, 45/2 = 22 (împărțire întreagă), 22*3 = 66.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-model-2",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "model",
+   "item": "II.1",
+   "label": "BAC 2015, model, item II.1"
+  },
+  "statement": "Un arbore cu 4 noduri, numerotate de la 1 la 4, poate fi reprezentat prin vectorul de „tați”:",
+  "options": [
+   "`(2,0,3,1)`",
+   "`(2,1,0,3)`",
+   "`(4,3,2,1)`",
+   "`(4,3,4,0)`"
+  ],
+  "answer": 3,
+  "explanation": "Vectorul de tați trebuie să aibă un singur 0 (rădăcina) și să nu conțină circuite. În (4,3,4,0) rădăcina e 4, iar 1 și 3 au tatăl 4, iar 2 are tatăl 3: este arbore. În (2,0,3,1) nodul 3 e propriul tată, iar în (2,1,0,3) nodurile 1 și 2 formează un circuit; (4,3,2,1) nu are rădăcină.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-model-3",
+  "subject": "info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "model",
+   "item": "II.2",
+   "label": "BAC 2015, model, item II.2"
+  },
+  "statement": "Variabila s poate memora un șir cu maximum 20 de caractere. În urma executării secvenței de instrucțiuni de mai jos se afișează:\n```cpp\nstrcpy(s,\"3x2y1\");\ns[2]='x'+2;\nstrcpy(s,s+1);\nstrcpy(s+3,s+4);\ncout<<s;\n```",
+  "options": [
+   "xzy",
+   "xyy",
+   "3x417",
+   "42241"
+  ],
+  "answer": 0,
+  "explanation": "Inițial s = \"3x2y1\". 'x'+2 = 'z', deci s = \"3xzy1\". strcpy(s,s+1) dă \"xzy1\". strcpy(s+3,s+4) copiază șirul vid peste „1”, deci s = \"xzy\".",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-model-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "model",
+   "item": "III.1",
+   "label": "BAC 2015, model, item III.1"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate posibilitățile de a forma succesiuni de câte 5 tipuri de creații literare din mulțimea {baladă, basm, eseu, epopee, poem}, astfel încât în fiecare succesiune eseul precede epopeea. Două succesiuni sunt distincte dacă tipurile de creații literare sunt în altă ordine. Primele cinci soluții generate sunt, în această ordine, (baladă, basm, eseu, epopee, poem), (baladă, basm, eseu, poem, epopee), (baladă, basm, poem, eseu, epopee), (baladă, eseu, basm, epopee, poem), (baladă, eseu, basm, poem, epopee). Imediat înainte de (poem, eseu, epopee, baladă, basm) este generată soluția:",
+  "options": [
+   "(basm, baladă, epopee, eseu, poem)",
+   "(basm, baladă, eseu, epopee, poem)",
+   "(poem, eseu, basm, epopee, baladă)",
+   "(poem, basm, eseu, epopee, baladă)"
+  ],
+  "answer": 2,
+  "explanation": "Soluțiile sunt generate în ordinea lexicografică după poziția elementelor în mulțime (baladă, basm, eseu, epopee, poem). Cu poem pe prima poziție și eseu pe a doua, ultima soluție care îl precede pe (poem, eseu, epopee, baladă, basm) este (poem, eseu, basm, epopee, baladă) (verificat prin enumerare).",
+  "review_status": "draft"
+ }
+]

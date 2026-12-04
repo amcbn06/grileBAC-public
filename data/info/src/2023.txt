@@ -1,0 +1,192 @@
+=== 2023 v05 | BAC 2023, varianta 5
+@ 1 expresii
+Q: Indicați expresia C/C++ care are cea mai mare valoare, comparativ cu celelalte trei expresii.
+O: `20*23/(2*2)` ;; `20/2*23/2` ;; `(20*23)/2` ;; `(20*23)/2*2`
+K: d
+S: Valorile sunt 460/4 = 115, 10*23/2 = 230/2 = 115, 460/2 = 230 și 230*2 = 460 (împărțirile sunt întregi, evaluate de la stânga la dreapta). Cea mai mare e 460.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(23);`.
+```cpp
+void f(int n)
+{ if(n!=0) f(n/2);
+  cout<<n%2;
+}
+```
+O: 100111 ;; 111010 ;; 010111 ;; 01251123
+K: c
+S: Apelurile coboară prin f(11), f(5), f(2), f(1), f(0), iar afișarea se face la revenire: 0 (pentru n=0), apoi 1%2=1, 2%2=0, 5%2=1, 11%2=1, 23%2=1. Rezultat: 010111 (verificat prin rulare).
+@ 3 siruri
+Q: Variabila k este de tip întreg, iar variabila s permite memorarea unui șir de maximum 50 de caractere. Indicați valoarea variabilei k în urma executării secvenței de mai jos.
+```cpp
+strcpy(s,"bac2023");
+s[s[2]-'a']='\0';
+k=strlen(s);
+```
+O: 7 ;; 6 ;; 2 ;; 1
+K: c
+S: s[2] este 'c', iar 'c'-'a' = 2. Se pune '\0' pe poziția 2, deci șirul devine "ba" și strlen dă 2.
+@ 4 arbori
+Q: Indicați un vector de „tați” corespunzător unui arbore cu 7 noduri, în care cel puțin unul dintre noduri are trei ascendenți.
+O: `0,1,2,1,1,1,2` ;; `3,0,2,1,3,2,1` ;; `4,3,0,3,4,4,3` ;; `5,4,3,0,2,3,4`
+K: b
+S: Un nod cu trei ascendenți e la adâncimea 3 față de rădăcină. În varianta b rădăcina e 2 și lanțul 4 → 1 → 3 → 2 dă nodului 4 trei ascendenți (1, 3, 2). Variantele a și c au adâncimea maximă 2, iar în d tatăl lui 3 este 3 însuși, deci nu e arbore (verificat prin calcul).
+@ 5 grafuri-orientate
+Q: O companie de colectare a fructelor are 6 depozite, numerotate de la 1 la 6: depozitele 1, 3 și 5 conțin mere, depozitele 2 și 4 conțin pere, iar depozitul 6 conține piersici. Compania a construit 4 benzi de transport unidirecțional: de la depozitul 1 la depozitul 5, de la depozitul 5 la depozitul 2, de la depozitul 5 la depozitul 4 și de la depozitul 6 la depozitul 1. Dacă depozitele reprezintă vârfurile unui graf orientat, iar benzile de transport reprezintă arcele acestuia, indicați numărul minim de benzi de transport care pot fi adăugate, astfel încât graful obținut să aibă trei componente tare conexe, fiecare dintre acestea având vârfuri care corespund depozitelor cu același tip de fructe.
+O: 4 ;; 3 ;; 2 ;; 1
+K: a
+S: Componentele sunt {1,3,5}, {2,4} și {6}. Pentru {2,4} trebuie ambele arce 2→4 și 4→2 (2 arce). Pentru {1,3,5} există 1→5; mai trebuie ca 3 să fie pe un ciclu cu ele, de exemplu 5→3 și 3→1 (2 arce). În total 4 (verificat prin enumerare).
+
+=== 2023 v06 | BAC 2023, varianta 6
+@ 1 expresii
+Q: Variabilele întregi m și n memorează câte un număr natural. Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă fiecare dintre numerele memorate în variabilele m și n este par.
+O: `(m+n)%2==0` ;; `(m-n)%2==0` ;; `m%2+n%2==0` ;; `m%2-n%2==0`
+K: c
+S: m%2 și n%2 sunt 0 sau 1, deci suma lor e 0 doar când ambele sunt 0, adică ambele numere sunt pare. Expresiile a, b și d sunt adevărate și când ambele numere sunt impare.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea `f(35,3)`.
+```cpp
+int f(int n,int k)
+{ if(n==0 || k==0) return 0;
+  return n%k+10*f(n/k,k);
+}
+```
+O: 1022 ;; 355 ;; 102 ;; 33
+K: a
+S: f(35,3) = 2+10*f(11,3), f(11,3) = 2+10*f(3,3), f(3,3) = 0+10*f(1,3), f(1,3) = 1. Deci f(3,3)=10, f(11,3)=102, f(35,3)=1022 (cifrele lui 35 în baza 3, citite invers; verificat prin rulare).
+@ 3 structuri
+Q: Variabila p, declarată mai jos, memorează dimensiunile unui paralelipiped dreptunghic: lungimea, lățimea, respectiv înălțimea.
+```cpp
+struct paralelipiped
+{ float lg,lt,h;
+}p;
+```
+Volumul paralelipipedului este egal cu produsul celor trei dimensiuni ale sale. Indicați o instrucțiune prin care i se atribuie variabilei reale v valoarea volumului paralelipipedului corespunzător variabilei p.
+O: `v=lg*lt*h;` ;; `v=lg.p*lt.p*h.p;` ;; `v=p(lg*lt*h);` ;; `v=p.lg*p.lt*p.h;`
+K: d
+S: Câmpurile unei variabile de tip structură se accesează cu `variabila.câmp`, deci p.lg, p.lt, p.h. Celelalte forme nu sunt expresii valide de acces.
+@ 4 backtracking
+Q: Utilizând metoda backtracking se generează toate șirurile de 5 litere distincte din mulțimea {A, M, U, R, G}, astfel încât în fiecare șir litera R precede literele A și M. Primele cinci soluții generate sunt, în această ordine: URAMG, URAGM, URMAG, URMGA, URGAM. Indicați soluția generată imediat după GURMA.
+O: GARUM ;; GRAMU ;; GRAUM ;; GRUAM
+K: b
+S: Literele se încearcă în ordinea A, M, U, R, G. GURMA e ultimul șir cu prefixul GU (după el nu mai există variantă cu U pe poziția a doua). Se trece la R pe poziția a doua, apoi A, M, U în ordinea mulțimii: GRAMU (verificat prin enumerare).
+@ 5 grafuri-orientate
+Q: Într-o zonă sunt 23 de obiective turistice, numerotate de la 1 la 23; zona este reprezentată ca un graf orientat în care vârfurile corespund acestor obiective, iar arcele sunt stabilite în funcție de modalitatea de deplasare între două obiective, astfel: de la fiecare obiectiv numerotat cu i (i∈[1,23]) se poate merge direct doar la obiectivul numerotat cu 2*i, dacă acesta există, sau doar la obiectivul numerotat cu i-1, în caz contrar. Indicați numărul maxim de vârfuri ale unui drum elementar în acest graf, cu extremitatea inițială 1.
+O: 5 ;; 11 ;; 16 ;; 21
+K: c
+S: Din fiecare vârf pleacă un singur arc, deci drumul e unic: 1, 2, 4, 8, 16, 15, 14, 13, 12, 11, 22, 21, 20, 19, 18, 17, iar de la 17 s-ar merge la 16, deja vizitat. Sunt 16 vârfuri (verificat prin enumerare).
+
+=== 2023 v07 | BAC 2023, varianta 7
+@ 1 expresii
+Q: Indicați numerele pe care le pot memora variabilele întregi x și y, astfel încât valoarea expresiei C/C++ de mai jos să fie 1.
+```cpp
+y%x–(x/y)*3!=0
+```
+O: x=25 și y=75 ;; x=25 și y=15 ;; x=15 și y=0 ;; x=10 și y=30
+K: b
+S: Pentru x=25, y=75: 0 − 0 = 0. Pentru x=25, y=15: 15 − 1*3 = 12 ≠ 0, deci valoarea e 1. Pentru y=0 apare împărțire la zero, iar pentru x=10, y=30: 0 − 0 = 0.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea `f(3,2)`.
+```cpp
+int f(int x, int y)
+{ int z;
+  if (y==0) return 1;
+  z=f(x,y/2);
+  if (y%2!=0) return z*z*x;
+  return z*z;
+}
+```
+O: 1 ;; 2 ;; 9 ;; 18
+K: c
+S: f(3,0)=1; f(3,1): z=1, y impar → 1*1*3 = 3; f(3,2): z=3, y par → 3*3 = 9 (verificat prin rulare).
+@ 3 siruri
+Q: Variabila s poate accesa un șir cu cel mult 20 de caractere. Indicați șirul accesat prin s în urma executării secvenței de mai jos.
+```cpp
+strcpy(s,"2019");
+strcpy(s+3,"23");
+```
+O: 20123 ;; 201923 ;; 202223 ;; 2023
+K: a
+S: s+3 indică poziția 3, unde era '9'. Se copiază acolo "23" (cu terminator), deci rămân primele trei caractere "201", urmate de "23": "20123".
+@ 4 backtracking
+Q: Utilizând metoda backtracking, se generează toate parfumurile formate prin amestecarea a câte 3 esențe distincte din mulțimea {bergamotă, cireș, iris, lămâie, salcâm}. Două parfumuri sunt distincte dacă diferă prin cel puțin o esență. Primele patru soluții obținute sunt, în această ordine: (bergamotă, cireș, iris), (bergamotă, cireș, lămâie), (bergamotă, cireș, salcâm) și (bergamotă, iris, lămâie). Indicați penultima soluție generată.
+O: (cireș, iris, salcâm) ;; (cireș, lămâie, salcâm) ;; (lămâie, iris, salcâm) ;; (iris, lămâie, salcâm)
+K: b
+S: Sunt combinări de 5 luate câte 3, generate în ordinea mulțimii. Ultima soluție e (iris, lămâie, salcâm), iar cea dinaintea ei (cireș, lămâie, salcâm).
+@ 5 grafuri-neorientate
+Q: Un graf neorientat are 5 noduri, numerotate de la 1 la 5, cu gradele 2, x, 3, 3 și y (nodul 1 are gradul 2, nodul 2 are gradul x, nodul 3 are gradul 3, nodul 4 are gradul 3, nodul 5 are gradul y). Indicați o pereche de valori posibile pentru x și y.
+O: 0 și 4 ;; 1 și 5 ;; 2 și 3 ;; 3 și 3
+K: d
+S: Suma gradelor trebuie să fie pară. 1 și 5: gradul 5 nu e posibil cu 5 noduri. 2 și 3: suma 13 e impară. 0 și 4: nodul 5 ar avea 4 vecini, dar nodul 2 e izolat. Pentru 3 și 3 (gradele 2,3,3,3,3, suma 14 = 7 muchii) graful există (verificat prin algoritmul Havel–Hakimi).
+
+=== 2023 model | BAC 2023, model
+@ 1 expresii
+Q: Indicați două valori pe care le poate avea variabila întreagă x, astfel încât, pentru fiecare dintre acestea, expresia C/C++ de mai jos să aibă valoarea 1.
+```cpp
+x%20==x/23
+```
+O: `{20, 40}` ;; `{20,41}` ;; `{40, 62}` ;; `{60, 83}`
+K: b
+S: Pentru 20: 20%20 = 0 și 20/23 = 0. Pentru 41: 41%20 = 1 și 41/23 = 1. La celelalte seturi apare câte o valoare pentru care părțile diferă (de exemplu 40: 0 față de 1).
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați un apel în urma căruia în șirul afișat există două valori egale cu 23.
+```cpp
+void f(int m, int n)
+{ cout<<(m+n)/2<<' ';
+  if(m<=n) f(m+1,n-2);
+}
+```
+O: `f(20,23);` ;; `f(20,26);` ;; `f(21,25);` ;; `f(21,27);`
+K: d
+S: Pentru f(21,27) se afișează 24, apoi f(22,25) → 23, f(23,23) → 23, f(24,21) → 22 și se oprește (m>n). Apar două valori de 23 (verificat prin rulare).
+@ 3 backtracking
+Q: Utilizând metoda backtracking, se generează toate torturile formate din trei straturi de tipuri distincte de cremă din mulțimea {castane, mousse, frișcă, șerbet, ganache}. Ultimul strat este de frișcă sau de ganache, iar aceste tipuri de cremă nu pot apărea pe primele două straturi. Două torturi cu straturi din aceleași tipuri de cremă sunt diferite dacă acestea sunt dispuse în altă ordine. Primele patru soluții generate sunt, în această ordine: (castane, mousse, frișcă), (castane, mousse, ganache), (castane, șerbet, frișcă), (castane, șerbet, ganache). Indicați a șasea soluție generată.
+O: (mousse, castane, ganache) ;; (mousse, șerbet, frișcă) ;; (șerbet, castane, frișcă) ;; (șerbet, mousse, ganache)
+K: a
+S: Primele două straturi sunt aranjamente din {castane, mousse, șerbet}, al treilea e frișcă sau ganache. După cele patru cu castane la început urmează (mousse, castane, frișcă) și apoi (mousse, castane, ganache) (verificat prin enumerare).
+@ 4 grafuri-orientate
+Q: Un graf orientat cu 8 vârfuri, numerotate de la 1 la 8, are arcele (1,2), (1,3), (2,3), (2,6), (3,2), (3,4), (3,6), (4,5), (4,7), (6,1), (7,4). Indicați numărul total de vârfuri ale componentei tare conexe din care face parte vârful 3.
+O: 2 ;; 3 ;; 4 ;; 5
+K: c
+S: Din 3 se ajunge la 2 și 6, iar 6→1→3 închide circuitul, deci 1, 2, 3 și 6 sunt tare conexe între ele. Vârfurile 4 și 7 se ajung din 3, dar nu se mai întorc. Componenta are 4 vârfuri.
+@ 5 grafuri-neorientate
+Q: Un graf neorientat admite un ciclu eulerian, de lungime 11, precum și un ciclu hamiltonian, de lungime 7. Indicați numărul de muchii care pot fi eliminate din graf, astfel încât graful parțial obținut să fie arbore.
+O: 2 ;; 3 ;; 4 ;; 5
+K: d
+S: Ciclul eulerian trece prin toate muchiile, deci graful are 11 muchii; ciclul hamiltonian trece prin toate nodurile, deci are 7 noduri. Un arbore parțial are 7−1 = 6 muchii, deci se elimină 11−6 = 5.
+
+=== 2023 sim | BAC 2023, simulare
+@ 1 expresii
+Q: Indicați numerele pe care le pot memora variabilele întregi x și y, astfel încât valoarea expresiei C/C++ de mai jos să fie 23.
+```cpp
+x/2+y%3
+```
+O: x=8 și y=23 ;; x=20 și y=39 ;; x=23 și y=66 ;; x=43 și y=20
+K: d
+S: Pentru x=43, y=20: 43/2 = 21 și 20%3 = 2, suma 23. Celelalte dau 4+2 = 6, 10+0 = 10 și 11+0 = 11.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea lui `f(2023)`.
+```cpp
+int f(int n)
+{ if(n==0) return 0;
+  if(n%10==2) return f(n/10)*10+3;
+  return f(n/10)*10+2;
+}
+```
+O: 2303 ;; 3232 ;; 3332 ;; 5355
+K: b
+S: Subprogramul înlocuiește fiecare cifră 2 cu 3, iar orice altă cifră cu 2. Pentru 2023: 2→3, 0→2, 2→3, 3→2, deci 3232 (verificat prin rulare).
+@ 3 structuri
+Q: Expresiile m.an, m.dm.garda și m.dm.lungime au ca valori trei numere naturale reprezentând, în această ordine, următoarele informații memorate pentru o motocicletă: anul fabricației și dimensiuni specifice (garda la sol și lungimea). Indicați o declarare corespunzătoare a variabilei m.
+O: `struct { int an; struct{int garda, lungime;}dm; }m;` ;; `struct { int m.an; struct{int garda, lungime;}m.dm; };` ;; `struct { int an, dm.garda, dm.lungime; }m;` ;; `struct m { int an, dm (garda,lungime); };`
+K: a
+S: Expresia m.dm.garda cere ca m să aibă un câmp dm, iar acesta să fie la rândul lui o structură cu câmpurile garda și lungime. Doar varianta a declară asta; în celelalte numele câmpurilor conțin puncte sau paranteze, ceea ce nu e permis.
+@ 4 backtracking
+Q: Utilizând metoda backtracking, se generează toate pachetele formate din câte 3 tipuri distincte de ceai din mulțimea {matcha, mate, moringa, oolong, tulsi}. Două amestecuri sunt distincte dacă diferă prin cel puțin un tip de ceai. Primele patru soluții obținute sunt, în această ordine: (matcha, mate, moringa), (matcha, mate, oolong), (matcha, mate, tulsi) și (matcha, moringa, oolong). Indicați succesiunea care NU se obține, prin această metodă, în ordinea dată.
+O: (matcha, moringa, tulsi) ;; (moringa, oolong, tulsi) ;; (mate, moringa, oolong) ;; (oolong, tulsi, mate)
+K: d
+S: Soluțiile sunt combinări, cu elementele în ordinea din mulțime. (oolong, tulsi, mate) are mate după tulsi, deci nu poate fi generat în această ordine; celelalte trei sunt combinări scrise corect.
+@ 5 grafuri-orientate
+Q: Într-un magazin sunt 8 raioane, distribuite în trei zone importante, în fiecare zonă fiind un număr par, nenul, de raioane. În scopul fluidificării deplasării clienților se marchează unele culoare, astfel încât fiecare culoar să conecteze două raioane, iar deplasarea pe el să se facă într-un singur sens. Se realizează o hartă, sub forma unui graf orientat, în care vârfurile reprezintă raioanele din magazin, iar arcele reprezintă culoarele marcate. Indicați numărul maxim de culoare care se pot marca, astfel încât graful să aibă trei componente tare conexe, fiecare componentă fiind reprezentarea pe hartă a câte uneia dintre cele trei zone importante din magazin.
+O: 20 ;; 28 ;; 36 ;; 56
+K: c
+S: Zonele au 2, 2 și 4 raioane (singura împărțire a lui 8 în trei numere pare nenule). În interiorul unei zone sunt maximum n(n−1) arce: 2+2+12 = 16. Între zone arcele pot merge doar într-un sens (altfel componentele s-ar uni): 2·2+2·4+2·4 = 20. Total 36.

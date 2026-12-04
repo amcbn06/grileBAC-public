@@ -1,4 +1,196 @@
 {
+ "2019-v01": {
+  "year": 2019,
+  "session": "v01",
+  "label": "BAC 2019, sesiunea specială, varianta 1",
+  "items": [
+   "inf-2019-v01-1",
+   "inf-2019-v01-2",
+   "inf-2019-v01-3",
+   "inf-2019-v01-4",
+   "inf-2019-v01-5"
+  ]
+ },
+ "2019-v02": {
+  "year": 2019,
+  "session": "v02",
+  "label": "BAC 2019, sesiunea august, varianta 2",
+  "items": [
+   "inf-2019-v02-1",
+   "inf-2019-v02-2",
+   "inf-2019-v02-3",
+   "inf-2019-v02-4",
+   "inf-2019-v02-5"
+  ]
+ },
+ "2019-v04": {
+  "year": 2019,
+  "session": "v04",
+  "label": "BAC 2019, sesiunea iunie-iulie, varianta 4",
+  "items": [
+   "inf-2019-v04-1",
+   "inf-2019-v04-2",
+   "inf-2019-v04-3",
+   "inf-2019-v04-4",
+   "inf-2019-v04-5"
+  ]
+ },
+ "2019-model": {
+  "year": 2019,
+  "session": "model",
+  "label": "BAC 2019, model",
+  "items": [
+   "inf-2019-model-1",
+   "inf-2019-model-2",
+   "inf-2019-model-3",
+   "inf-2019-model-4",
+   "inf-2019-model-5"
+  ]
+ },
+ "2019-sim": {
+  "year": 2019,
+  "session": "sim",
+  "label": "BAC 2019, simulare",
+  "items": [
+   "inf-2019-sim-1",
+   "inf-2019-sim-2",
+   "inf-2019-sim-3",
+   "inf-2019-sim-4",
+   "inf-2019-sim-5"
+  ]
+ },
+ "2021-t07": {
+  "year": 2021,
+  "session": "t07",
+  "label": "BAC 2021, test de antrenament 7",
+  "items": [
+   "inf-2021-t07-1",
+   "inf-2021-t07-2",
+   "inf-2021-t07-3",
+   "inf-2021-t07-4",
+   "inf-2021-t07-5"
+  ]
+ },
+ "2021-t08": {
+  "year": 2021,
+  "session": "t08",
+  "label": "BAC 2021, test de antrenament 8",
+  "items": [
+   "inf-2021-t08-1",
+   "inf-2021-t08-2",
+   "inf-2021-t08-3",
+   "inf-2021-t08-4",
+   "inf-2021-t08-5"
+  ]
+ },
+ "2021-t09": {
+  "year": 2021,
+  "session": "t09",
+  "label": "BAC 2021, test de antrenament 9",
+  "items": [
+   "inf-2021-t09-1",
+   "inf-2021-t09-2",
+   "inf-2021-t09-3",
+   "inf-2021-t09-4",
+   "inf-2021-t09-5"
+  ]
+ },
+ "2021-t10": {
+  "year": 2021,
+  "session": "t10",
+  "label": "BAC 2021, test de antrenament 10",
+  "items": [
+   "inf-2021-t10-1",
+   "inf-2021-t10-2",
+   "inf-2021-t10-3",
+   "inf-2021-t10-4",
+   "inf-2021-t10-5"
+  ]
+ },
+ "2021-t11": {
+  "year": 2021,
+  "session": "t11",
+  "label": "BAC 2021, test de antrenament 11",
+  "items": [
+   "inf-2021-t11-1",
+   "inf-2021-t11-2",
+   "inf-2021-t11-3",
+   "inf-2021-t11-4",
+   "inf-2021-t11-5"
+  ]
+ },
+ "2021-t12": {
+  "year": 2021,
+  "session": "t12",
+  "label": "BAC 2021, test de antrenament 12",
+  "items": [
+   "inf-2021-t12-1",
+   "inf-2021-t12-2",
+   "inf-2021-t12-3",
+   "inf-2021-t12-4",
+   "inf-2021-t12-5"
+  ]
+ },
+ "2023-v05": {
+  "year": 2023,
+  "session": "v05",
+  "label": "BAC 2023, varianta 5",
+  "items": [
+   "inf-2023-v05-1",
+   "inf-2023-v05-2",
+   "inf-2023-v05-3",
+   "inf-2023-v05-4",
+   "inf-2023-v05-5"
+  ]
+ },
+ "2023-v06": {
+  "year": 2023,
+  "session": "v06",
+  "label": "BAC 2023, varianta 6",
+  "items": [
+   "inf-2023-v06-1",
+   "inf-2023-v06-2",
+   "inf-2023-v06-3",
+   "inf-2023-v06-4",
+   "inf-2023-v06-5"
+  ]
+ },
+ "2023-v07": {
+  "year": 2023,
+  "session": "v07",
+  "label": "BAC 2023, varianta 7",
+  "items": [
+   "inf-2023-v07-1",
+   "inf-2023-v07-2",
+   "inf-2023-v07-3",
+   "inf-2023-v07-4",
+   "inf-2023-v07-5"
+  ]
+ },
+ "2023-model": {
+  "year": 2023,
+  "session": "model",
+  "label": "BAC 2023, model",
+  "items": [
+   "inf-2023-model-1",
+   "inf-2023-model-2",
+   "inf-2023-model-3",
+   "inf-2023-model-4",
+   "inf-2023-model-5"
+  ]
+ },
+ "2023-sim": {
+  "year": 2023,
+  "session": "sim",
+  "label": "BAC 2023, simulare",
+  "items": [
+   "inf-2023-sim-1",
+   "inf-2023-sim-2",
+   "inf-2023-sim-3",
+   "inf-2023-sim-4",
+   "inf-2023-sim-5"
+  ]
+ },
  "2025-v01": {
   "year": 2025,
   "session": "v01",

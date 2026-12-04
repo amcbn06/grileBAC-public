@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2019-model-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "model",
+   "item": "1",
+   "label": "BAC 2019, model, item 1"
+  },
+  "statement": "Variabila întreagă n memorează un număr natural. Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă numărul memorat în n este divizibil cu 20, dar NU și cu 19.",
+  "options": [
+   "`n%380==0 && n/20==0`",
+   "`n%380!=0 || !(n%19==0)`",
+   "`n%20==0 && n/19==0`",
+   "`!(n%20!=0 || n%19==0)`"
+  ],
+  "answer": 3,
+  "explanation": "!(n%20!=0 || n%19==0) = (n%20==0) && (n%19!=0), adică exact divizibil cu 20 și nedivizibil cu 19. Variantele a și c folosesc împărțirea întreagă (n/20==0, n/19==0), iar b folosește „sau”.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-model-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "model",
+   "item": "2",
+   "label": "BAC 2019, model, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați apelul care determină afișarea, în ordine strict descrescătoare, a tuturor divizorilor proprii pozitivi ai numărului 1000 (divizori diferiți de 1 și de 1000).\n```cpp\nvoid f (int n, int d)\n{ if(d<n/2) f(n, d+1);\n  if(n%d==0)\n     cout<<d<<' ';\n}\n```",
+  "options": [
+   "`f(1000,2);`",
+   "`f(999,2);`",
+   "`f(500,2);`",
+   "`f(32,2);`"
+  ],
+  "answer": 0,
+  "explanation": "Apelurile recursive merg de la d=2 până la d=n/2, iar afișarea se face la revenire, deci de la cel mai mare d la cel mai mic. Pentru n=1000 se afișează 500 250 200 125 100 50 40 25 20 10 8 5 4 2, adică exact divizorii proprii (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-model-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "model",
+   "item": "3",
+   "label": "BAC 2019, model, item 3"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate parfumurile formate prin amestecarea a câte 3 esențe distincte din mulțimea {agar, geranium, iasomie, paciuli, tuberoze}. Primele patru soluții obținute sunt, în această ordine: (agar, geranium, iasomie), (agar, geranium, paciuli), (agar, geranium, tuberoze) și (agar, iasomie, paciuli). Indicați soluția generată imediat înainte de (geranium, iasomie, paciuli).",
+  "options": [
+   "(agar, iasomie, paciuli)",
+   "(agar, paciuli, tuberoze)",
+   "(geranium, paciuli, iasomie)",
+   "(geranium, agar, iasomie)"
+  ],
+  "answer": 1,
+  "explanation": "Soluțiile cu agar se termină cu (agar, paciuli, tuberoze), ultima combinație cu agar. Imediat după ea începe primul parfum fără agar, (geranium, iasomie, paciuli) (verificat prin enumerare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-model-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "model",
+   "item": "4",
+   "label": "BAC 2019, model, item 4"
+  },
+  "statement": "Un arbore cu 10 noduri, numerotate de la 1 la 10, este reprezentat prin vectorul de „tați” (6,5,7,5,9,9,6,7,0,5). Numărul nodurilor de tip „frunză” ale arborelui este:",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "Nodurile care apar ca tați în vector sunt 5, 6, 7 și 9 (rădăcina e nodul 9, cu tatăl 0). Celelalte 10 - 4 = 6 noduri (1, 2, 3, 4, 8, 10) nu sunt tați, deci sunt frunze.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-model-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "model",
+   "item": "5",
+   "label": "BAC 2019, model, item 5"
+  },
+  "statement": "Un graf neorientat are 10 muchii și este conex. Numărul maxim de noduri ale sale este:",
+  "options": [
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "answer": 3,
+  "explanation": "Un graf conex cu n noduri are cel puțin n-1 muchii. Cu 10 muchii, n-1 ≤ 10, deci n ≤ 11, valoare atinsă de un arbore cu 11 noduri.",
+  "review_status": "draft"
+ }
+]

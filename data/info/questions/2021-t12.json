@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-t12-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t12",
+   "item": "1",
+   "label": "BAC 2021, test de antrenament 12, item 1"
+  },
+  "statement": "Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul memorat în variabila întreagă x aparține reuniunii de intervale [-2021,-2020] ∪ [2020,2021].",
+  "options": [
+   "`x>=-2021 || x<=-2020 || x>=2020 || x<=2021`",
+   "`x>=-2021 && x<=-2020 && x>=2020 && x<=2021`",
+   "`!(x<-2021 || x>-2020) || !(x<2020 || x>2021)`",
+   "`!(x<-2021 && x>2021 && x>-2020 || x<2020)`"
+  ],
+  "answer": 2,
+  "explanation": "!(x<-2021 || x>-2020) este -2021≤x≤-2020, iar !(x<2020 || x>2021) este 2020≤x≤2021; legate prin || dau exact reuniunea. Varianta a e adevărată pentru orice x, iar b nu e adevărată pentru niciun x.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t12-2",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t12",
+   "item": "2",
+   "label": "BAC 2021, test de antrenament 12, item 2"
+  },
+  "statement": "Variabila x este declarată mai jos. Indicați o instrucțiune de atribuire corectă din punctul de vedere sintactic.\n```cpp\nstruct masina\n{ char serie;\n  int rating;\n}x;\n```",
+  "options": [
+   "`x.rating=x.serie-'A';`",
+   "`x.masina.rating=2021;`",
+   "`x(serie)='A';`",
+   "`x=(2021,'A',10);`"
+  ],
+  "answer": 0,
+  "explanation": "Câmpurile se accesează cu `x.nume_câmp`, iar `serie` e un char, deci `x.serie-'A'` e un întreg care se poate memora în `x.rating`. Celelalte variante folosesc sintaxe inexistente pentru structuri.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t12-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t12",
+   "item": "3",
+   "label": "BAC 2021, test de antrenament 12, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate posibilitățile de a forma șiraguri din câte 3 mărgele de culori distincte din mulțimea {roșu,galben,verde,albastru,violet}. Două șiraguri sunt distincte dacă diferă prin cel puțin o culoare a mărgelelor sau prin ordinea acestora. Primele patru soluții generate sunt, în această ordine: (roșu, galben, verde), (roșu, galben, albastru), (roșu, galben, violet), (roșu, verde, galben). Indicați a zecea soluție generată.",
+  "options": [
+   "(galben,roșu,verde)",
+   "(roșu,albastru,violet)",
+   "(roșu,violet,verde)",
+   "(roșu,violet,galben)"
+  ],
+  "answer": 3,
+  "explanation": "Se generează aranjamentele de 5 luate câte 3 în ordine lexicografică după poziția culorii în mulțime: roșu galben verde, roșu galben albastru, roșu galben violet, roșu verde galben, roșu verde albastru, roșu verde violet, roșu albastru galben, roșu albastru verde, roșu albastru violet, roșu violet galben. A zecea este (roșu, violet, galben).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t12-4",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t12",
+   "item": "4",
+   "label": "BAC 2021, test de antrenament 12, item 4"
+  },
+  "statement": "Subprogramul f este definit mai jos, parțial. Indicați o expresie care poate înlocui punctele de suspensie astfel încât f(2021, 1880) să aibă valoarea celui mai mare divizor comun al numerelor 2021 și 1880.\n```cpp\nint f (int x, int y)\n{ if(y==0) return x;\n  else return .............;\n}\n```",
+  "options": [
+   "`f(x,y%x)`",
+   "`f(y,x%y);`",
+   "`f(x%y,y)`",
+   "`f(y%x,x)`"
+  ],
+  "answer": 1,
+  "explanation": "Este algoritmul lui Euclid: cmmdc(x,y) = cmmdc(y, x%y), până când y devine 0. 2021 și 1880 dau 2021 → 141 (resturi 2021%1880), 1880%141 = 56... până la cmmdc 1 sau mai mare conform algoritmului; celelalte variante nu păstrează cmmdc sau nu se opresc.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t12-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t12",
+   "item": "5",
+   "label": "BAC 2021, test de antrenament 12, item 5"
+  },
+  "statement": "Un arbore are 5 noduri, numerotate de la 1 la 5. Indicați o succesiune de valori care pot reprezenta gradele nodurilor unui astfel de arbore.",
+  "options": [
+   "0,1,1,1,5",
+   "1,1,1,1,3",
+   "1,1,2,2,2",
+   "1,1,2,2,3"
+  ],
+  "answer": 2,
+  "explanation": "Un arbore cu 5 noduri are 4 muchii, deci suma gradelor e 8, iar gradele sunt toate cel puțin 1. Suma e 8 doar la 1,1,2,2,2 (a are un grad 0 și suma 8, dar nod izolat nu există într-un arbore conex; b are suma 7; d are suma 9).",
+  "review_status": "draft"
+ }
+]

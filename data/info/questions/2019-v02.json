@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2019-v02-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v02",
+   "item": "1",
+   "label": "BAC 2019, sesiunea august, varianta 2, item 1"
+  },
+  "statement": "O expresie C/C++ care are valoarea 0 este:",
+  "options": [
+   "`'m'<'n'`",
+   "`'m'=='M'`",
+   "`'M'=='m'+'N'-'n'`",
+   "`'N'=='M'+1`"
+  ],
+  "answer": 1,
+  "explanation": "Codurile ASCII ale literelor mici sunt mai mari decât ale celor mari, deci 'm'<'n' e adevărată (1), iar 'm'=='M' e falsă (0). În c, 'm'+'N'-'n' = 'M' (diferența dintre literele mari și mici e aceeași), deci e 1; în d, 'M'+1 = 'N', deci tot 1.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v02-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v02",
+   "item": "2",
+   "label": "BAC 2019, sesiunea august, varianta 2, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului de mai jos.\n```cpp\nvoid f(int i, int j)\n{ cout<<i<<\" \";\n  if(i!=j)\n   { if(i<j){ i=i+j; j=i-j; i=i-j; }\n     f(i-j,j);\n   }\n}\n```\n```cpp\nf(75,30);\n```",
+  "options": [
+   "75 30 45",
+   "75 45 15",
+   "75 45 15 15",
+   "75 30 45 15"
+  ],
+  "answer": 2,
+  "explanation": "f(75,30) afișează 75 și apelează f(45,30). Se afișează 45, apoi f(15,30): se afișează 15, i<j, deci i și j se interschimbă (30 și 15) și se apelează f(15,15), care afișează 15 și se oprește. Rezultat: 75 45 15 15 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v02-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v02",
+   "item": "3",
+   "label": "BAC 2019, sesiunea august, varianta 2, item 3"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate torturile formate din trei straturi de tipuri distincte de cremă din mulțimea {caramel, ciocolată, frișcă, nuci, vanilie}. Ultimul strat este de frișcă sau de vanilie, iar aceste tipuri de cremă nu pot apărea pe primele două straturi. Două torturi cu straturi din aceleași tipuri de cremă sunt diferite dacă acestea sunt dispuse în altă ordine. Primele patru soluții generate sunt, în această ordine: (caramel, ciocolată, frișcă), (caramel, ciocolată, vanilie), (caramel, nuci, frișcă), (caramel, nuci, vanilie). A cincea soluție este:",
+  "options": [
+   "(ciocolată, caramel, frișcă)",
+   "(ciocolată, nuci, frișcă)",
+   "(nuci, caramel, vanilie)",
+   "(nuci, ciocolată, vanilie)"
+  ],
+  "answer": 0,
+  "explanation": "Cu primul strat caramel s-au epuizat variantele (ciocolată sau nuci pe stratul 2, frișcă sau vanilie pe stratul 3). Urmează primul strat ciocolată, al doilea caramel (primul în ordinea din mulțime) și ultimul frișcă: (ciocolată, caramel, frișcă) (verificat prin enumerare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v02-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v02",
+   "item": "4",
+   "label": "BAC 2019, sesiunea august, varianta 2, item 4"
+  },
+  "statement": "Numărul de noduri ale unui arbore cu 4 muchii este:",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Un arbore cu n noduri are n-1 muchii, deci cu 4 muchii are 5 noduri.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2019-v02-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "v02",
+   "item": "5",
+   "label": "BAC 2019, sesiunea august, varianta 2, item 5"
+  },
+  "statement": "Valorile care pot reprezenta gradele nodurilor unui graf neorientat, cu 6 noduri, sunt:",
+  "options": [
+   "1,0,0,2,2,2",
+   "2,2,3,4,0,3",
+   "2,2,5,5,0,1",
+   "6,5,4,3,2,1"
+  ],
+  "answer": 1,
+  "explanation": "Suma gradelor trebuie să fie pară: varianta a are suma 7 (imposibil). În b suma e 14 și cel mai mare grad, 4, încape printre ceilalți 4 noduri neizolați. În c ar fi două noduri de grad 5 într-un graf cu un nod izolat (ar avea doar 4 vecini posibili), iar în d gradul 6 e imposibil cu 6 noduri.",
+  "review_status": "draft"
+ }
+]

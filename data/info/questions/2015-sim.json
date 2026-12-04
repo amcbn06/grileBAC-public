@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2015-sim-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "sim",
+   "item": "I.1",
+   "label": "BAC 2015, simulare, item I.1"
+  },
+  "statement": "Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă cifra zecilor numărului natural memorat în variabila întreagă n este 2 sau 7.",
+  "options": [
+   "`(n/10)%10==2 || (n/10)%10==7`",
+   "`(n/10)%10==2 && (n/10)%10==7`",
+   "`(n%10)/10==2 || (n%10)/10==7`",
+   "`(n%10)/10==2 && (n%10)/10==7`"
+  ],
+  "answer": 0,
+  "explanation": "Cifra zecilor este (n/10)%10, iar condiția „2 sau 7” cere ||. Cu && condiția ar fi imposibilă, iar (n%10)/10 e mereu 0.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-sim-2",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "sim",
+   "item": "II.1",
+   "label": "BAC 2015, simulare, item II.1"
+  },
+  "statement": "Variabila A, declarată mai jos, memorează lungimile celor două catete ale unui triunghi dreptunghic. Indicați expresia C/C++ care are ca valoare pătratul lungimii ipotenuzei acestui triunghi.\n```cpp\nstruct TD\n{\n  float x,y;\n} A;\n```",
+  "options": [
+   "`A(x)*A(x)+A(y)*A(y)`",
+   "`A.x*A.x+A.y*A.y`",
+   "`TD(A).x*TD(A).x+TD(A).y*TD(A).y`",
+   "`TD.x*TD.x+TD.y*TD.y`"
+  ],
+  "answer": 1,
+  "explanation": "Conform teoremei lui Pitagora, pătratul ipotenuzei este x²+y², iar câmpurile variabilei A se accesează cu A.x și A.y. Celelalte variante nu sunt sintaxă C/C++ validă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-sim-3",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "sim",
+   "item": "II.2",
+   "label": "BAC 2015, simulare, item II.2"
+  },
+  "statement": "Un graf orientat are trei vârfuri, 1, 2 și 3, și arcele (3,1) și (3,2). O matrice de adiacență prin care poate fi reprezentat acesta este:",
+  "options": [
+   "`0 1 0 / 0 0 1 / 0 0 0`",
+   "`0 1 0 / 0 0 0 / 0 1 0`",
+   "`0 0 0 / 0 0 0 / 1 1 0`",
+   "`0 0 0 / 0 1 0 / 1 0 0`"
+  ],
+  "answer": 2,
+  "explanation": "Arcul (i,j) înseamnă a[i][j]=1. Arcele pleacă din vârful 3 spre 1 și 2, deci doar linia 3 conține 1 pe coloanele 1 și 2: „0 0 0 / 0 0 0 / 1 1 0”. (În subiect graful e dat printr-un desen, iar matricele sunt scrise aici pe o linie, cu „/” între rânduri.)",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-sim-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "sim",
+   "item": "III.1",
+   "label": "BAC 2015, simulare, item III.1"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate aranjamentele florale de câte 5 flori distincte din mulțimea {frezie, iris, lalea, mac, nard}. Două aranjamente sunt distincte dacă florile sunt dispuse în altă ordine. Primele patru soluții obținute sunt, în această ordine: (frezie, iris, lalea, mac, nard), (frezie, iris, lalea, nard, mac), (frezie, iris, mac, lalea, nard), (frezie, iris, mac, nard, lalea). A cincea soluție generată este:",
+  "options": [
+   "(frezie, iris, nard, lalea, mac)",
+   "(frezie, iris, nard, mac, lalea)",
+   "(frezie, lalea, iris, mac, nard)",
+   "(frezie, lalea, iris, nard, mac)"
+  ],
+  "answer": 0,
+  "explanation": "Cu frezie și iris fixate, ultimele trei flori (lalea, mac, nard) apar în ordinea permutărilor lexicografice: lmn, lnm, mln, mnl, nlm. A cincea soluție este deci (frezie, iris, nard, lalea, mac).",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2015-v05-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v05",
+   "item": "I.1",
+   "label": "BAC 2015, sesiunea specială, varianta 5, item I.1"
+  },
+  "statement": "Expresia C/C++ de mai jos are valoarea:\n```cpp\n4+5%7*2\n```",
+  "options": [
+   "4",
+   "8",
+   "9",
+   "14"
+  ],
+  "answer": 3,
+  "explanation": "Operatorii % și * au aceeași precedență și se evaluează de la stânga la dreapta: 5%7 = 5, apoi 5*2 = 10, apoi 4+10 = 14.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-v05-2",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v05",
+   "item": "II.1",
+   "label": "BAC 2015, sesiunea specială, varianta 5, item II.1"
+  },
+  "statement": "În declarările de mai jos, variabilele A și B memorează coordonatele câte unui punct în sistemul de coordonate xOy. Indicați expresia care are valoarea 1 dacă și numai dacă cele două puncte coincid.\n```cpp\nstruct punct\n{ int x,y;\n}A,B;\n```",
+  "options": [
+   "`A[x]==B[x] && A[y]==B[y]`",
+   "`A.x==B.x && A.y==B.y`",
+   "`x[A]==x[B] && y[A]==y[B]`",
+   "`x.A==x.B && y.A==y.B`"
+  ],
+  "answer": 1,
+  "explanation": "Câmpurile unei structuri se accesează prin variabilă.câmp. Punctele coincid când ambele coordonate sunt egale: A.x==B.x && A.y==B.y.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-v05-3",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v05",
+   "item": "II.2",
+   "label": "BAC 2015, sesiunea specială, varianta 5, item II.2"
+  },
+  "statement": "Un graf orientat cu 5 vârfuri, numerotate de la 1 la 5, are arcele (1,2), (1,4), (2,3), (3,1), (3,4), (4,2), (4,5), (5,1), (5,4). Numărul maxim de arce care se pot elimina, astfel încât graful parțial obținut să fie tare conex, este:",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Un graf tare conex cu 5 vârfuri are cel puțin 5 arce, iar un circuit hamiltonian are exact 5: 1→2→3→4→5→1. Din cele 9 arce se pot elimina deci 9−5 = 4 (verificat prin enumerare). (În subiect graful e dat printr-un desen; aici e descris prin arce.)",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2015-v05-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "v05",
+   "item": "III.1",
+   "label": "BAC 2015, sesiunea specială, varianta 5, item III.1"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate șiragurile formate din câte 5 pietre distincte din mulțimea {opal, rubin, safir, smarald, topaz}. Două șiraguri sunt distincte dacă pietrele sunt dispuse în altă ordine. Primele patru soluții obținute sunt, în această ordine: (opal, rubin, safir, smarald, topaz), (opal, rubin, safir, topaz, smarald), (opal, rubin, smarald, safir, topaz) și (opal, rubin, smarald, topaz, safir). Indicați soluția care trebuie eliminată din enumerarea următoare, astfel încât cele rămase să apară în ordinea generării lor, pe poziții consecutive: (smarald, safir, opal, topaz, rubin), (smarald, safir, topaz, opal, rubin), (smarald, safir, topaz, rubin, opal), (smarald, topaz, opal, rubin, safir).",
+  "options": [
+   "(smarald, safir, opal, topaz, rubin)",
+   "(smarald, safir, topaz, opal, rubin)",
+   "(smarald, safir, topaz, rubin, opal)",
+   "(smarald, topaz, opal, rubin, safir)"
+  ],
+  "answer": 0,
+  "explanation": "Între prima soluție și a doua s-ar genera încă două (cu rubin înaintea lui topaz, după „smarald, safir”), așa că ele nu sunt consecutive. Prin eliminarea primei, rămân (smarald, safir, topaz, opal, rubin), (smarald, safir, topaz, rubin, opal), (smarald, topaz, opal, rubin, safir), care apar exact una după alta în ordinea generării.",
+  "review_status": "draft"
+ }
+]
