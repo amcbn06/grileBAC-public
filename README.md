@@ -48,7 +48,7 @@ Next.js 16 (App Router), React 19, SQLite prin `node:sqlite` (Node ≥ 22.13), K
 
 ## Deploy pe Railway
 
-Live: https://grilebac.up.railway.app (proiectul Railway `biobac`, serviciul `app`, deploy din 2026-11-29; adresa schimbată din `biobac.up.railway.app` pe 2026-12-04). Redenumirea repo-ului și oprirea serviciului `subiectul-1` se fac manual (vezi `docs/PLAN-GRILEBAC.md`, „Pași manuali”).
+Live: https://grilebac.up.railway.app (proiectul Railway `biobac`, serviciul `app`, deploy din 2026-11-29; adresa schimbată din `biobac.up.railway.app` pe 2026-12-04). Vechiul serviciu `subiectul-1` a fost oprit pe 2026-12-04.
 
 - Volum `app-volume` montat la `/data`; baza de date e `DATABASE_PATH=/data/biobac.db` și supraviețuiește deploy-urilor.
 - Variabile: `APP_USERNAME`, `APP_PASSWORD` (parola e și local, în `.env.railway`, ignorat de git), `NODE_ENV=production`, `DEMO_SEED=0`.
