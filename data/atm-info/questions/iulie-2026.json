@@ -1,0 +1,227 @@
+[
+ {
+  "id": "atm-iulie-2026-1",
+  "subject": "atm-info",
+  "chapter": "algoritmi",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "iulie-2026",
+   "item": "1",
+   "label": "Admitere ATM, iulie 2026, problema 1",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Indicați ce afișează funcția definită mai jos pentru n, un număr natural nenul.\n```cpp\nvoid fun(int n) {\n    int v[10] = { 0 };\n    while (n > 0) {\n        v[n % 10]++;\n        n /= 10;\n    }\n    int s = 0, i;\n    for (i = 0; i < 10; i++){\n        s += v[i];\n    }\n    printf(\"%d\", s);\n}\n```",
+  "options": [
+   "produsul cifrelor lui n",
+   "cea mai mare cifră din componența lui n",
+   "numărul de cifre ale lui n",
+   "suma pătratelor cifrelor lui n"
+  ],
+  "answer": 2,
+  "explanation": "v[c] numără aparițiile cifrei c; suma tuturor contoarelor este numărul de cifre ale lui n.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2026-2",
+  "subject": "atm-info",
+  "chapter": "algoritmi",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "iulie-2026",
+   "item": "2",
+   "label": "Admitere ATM, iulie 2026, problema 2",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Funcția de mai jos implementează un algoritm de căutare pentru a determina poziția unei valori target într-un vector de numere întregi distincte, sortat crescător. Dacă valoarea target nu există în vector, funcția returnează poziția unde valoarea target trebuie inserată pentru a menține ordinea crescătoare în vector.\nCompletați instrucțiunea lipsă marcată cu /* ??? */ astfel încât funcția să fie corectă.\n```cpp\nint fun(int vec[], int L, int target) {\n    int x = 0;\n    int y = L - 1;\n    int m = 0;\n    while (x <= y) {\n        int m = x + (y - x) / 2;\n        if (vec[m] == target)\n            return m;\n        else if (vec[m] < target)\n            /* ??? */\n        else\n            y = m - 1;\n    }\n    return x;\n}\n```",
+  "options": [
+   "x = m;",
+   "x = m + 1;",
+   "x = 0;",
+   "m = x + 1;"
+  ],
+  "answer": 1,
+  "explanation": "E o căutare binară. Dacă vec[m] < target, căutarea continuă în dreapta lui m, deci x = m + 1. La final x este poziția de inserare. Cu x = m bucla poate să nu se termine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2026-3",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "iulie-2026",
+   "item": "3",
+   "label": "Admitere ATM, iulie 2026, problema 3",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Indicați care sunt elementele matricei mat după execuția funcției func de mai jos.\n```cpp\nvoid func(char mat[3][3]) {\n    int i, j;\n    for (i = 0; i < 3; i++) {\n        for (j = 0; j < 3; j++) {\n            if ((i + j) % 2 && (i + j) < 3)\n                mat[i][j] = 'x';\n            else if (!((i + j) % 2) && (i + j) > 1)\n                mat[i][j] = 'y';\n            else\n                mat[i][j] = '1';\n        }\n    }\n}\n```",
+  "options": [
+   "x 1 y / 1 x y / y x 1",
+   "1 x y / x 1 y / y 1 x",
+   "1 x y / x y 1 / y 1 y",
+   "1 1 1 / y y y / x x y"
+  ],
+  "answer": 2,
+  "explanation": "Pentru i + j impar și mai mic decât 3 (adică 1) se pune x: pozițiile (0,1) și (1,0). Pentru i + j par și mai mare decât 1 (2 sau 4) se pune y: (0,2), (1,1), (2,0), (2,2). Restul primesc '1': (0,0), (1,2), (2,1). Rezultă matricea 1 x y / x y 1 / y 1 y.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2026-4",
+  "subject": "atm-info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "iulie-2026",
+   "item": "4",
+   "label": "Admitere ATM, iulie 2026, problema 4",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Se consideră funcția de mai jos. Indicați ce returnează apelul f(25).\n```cpp\nint f(int n) {\n    if (n == 0)\n        return 0;\n    return n%2 + f(n/2);\n}\n```",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Funcția numără cifrele de 1 din scrierea binară: 25 = 11001(2), deci 3.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2026-5",
+  "subject": "atm-info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "iulie-2026",
+   "item": "5",
+   "label": "Admitere ATM, iulie 2026, problema 5",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Fie un arbore cu 63 de noduri (rădăcina, nodurile intermediare și frunzele). Fiecare nod al arborelui are exact 0 sau 2 copii. Câte muchii trebuie adăugate pentru a obține din acest arbore un graf neorientat complet?",
+  "options": [
+   "1891",
+   "1892",
+   "63",
+   "3969"
+  ],
+  "answer": 0,
+  "explanation": "Arborele are 62 de muchii, iar graful complet cu 63 de noduri are 63·62/2 = 1953. Se adaugă 1953 − 62 = 1891.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2026-6",
+  "subject": "atm-info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "iulie-2026",
+   "item": "6",
+   "label": "Admitere ATM, iulie 2026, problema 6",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Se consideră o rețea socială modelată sub forma unui graf neorientat. Nodurile semnifică utilizatorii rețelei, iar muchiile relațiile de prietenie dintre aceștia.\nNotăm utilizatorii de la 1 la 8 inclusiv și considerăm următoarele relații de prietenie: [1,7], [2,3], [2,4], [2,5], [3,5], [6,7]. Se dau următoarele afirmații:\nA. Cel mai prietenos utilizator este 2.\nB. Rețeaua conține 3 grupuri de prieteni (numărul de componente conexe).\nC. Cel mai neprietenos utilizator este 8.\nCâte dintre afirmațiile de mai sus sunt adevărate?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Gradele sunt: 2 are 3 (maxim, unic), 8 are 0 (minim, unic). Componentele sunt {1, 6, 7}, {2, 3, 4, 5} și {8}, deci 3. Toate cele trei afirmații sunt adevărate.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2026-7",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "iulie-2026",
+   "item": "7",
+   "label": "Admitere ATM, iulie 2026, problema 7",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Indicați care este valoarea variabilei s după execuția secvenței de program de mai jos, dacă M este o matrice identitate cu 100 de linii și 100 de coloane.\n```cpp\nint s = 0, i=0, j=0;\nfor (i = 0; i < 100; i++) {\n    for (j = 0; j < 100; j++) {\n        if ((i + j) % 2 == 0) {\n            s += M[i][j];\n        }\n        else {\n            s -= M[i][j];\n        }\n    }\n}\n```",
+  "options": [
+   "0",
+   "1",
+   "200",
+   "100"
+  ],
+  "answer": 3,
+  "explanation": "Doar elementele de pe diagonală sunt nenule (1), iar acolo i + j = 2i este par, deci se adună. Cele 100 de elemente dau s = 100.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2026-8",
+  "subject": "atm-info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "iulie-2026",
+   "item": "8",
+   "label": "Admitere ATM, iulie 2026, problema 8",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Fie un arbore cu n noduri. Din acest arbore se șterge un nod de grad k, împreună cu toate muchiile incidente lui. Câte componente conexe va avea graful neorientat rămas?",
+  "options": [
+   "2",
+   "n",
+   "n - 1",
+   "k"
+  ],
+  "answer": 3,
+  "explanation": "Într-un arbore, fiecare dintre cei k vecini ai nodului șters ajunge într-o componentă diferită, pentru că nu există alt drum între ei. Rămân k componente.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2026-9",
+  "subject": "atm-info",
+  "chapter": "algoritmi",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "iulie-2026",
+   "item": "9",
+   "label": "Admitere ATM, iulie 2026, problema 9",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Pentru funcția f definită mai jos și vectorul v={3,1,4,2,5}, indicați ce afișează apelul f(v,5).\n```cpp\nvoid f(int v[], int n) {\n    int i, j, min_idx, aux;\n    for (i = 0; i < n; i++) {\n        min_idx = i;\n        for (j = i + 1; j < n; j++)\n        {\n            if (v[j] < v[min_idx])\n                min_idx = j;\n        }\n        aux = v[i];\n        v[i] = v[min_idx];\n        v[min_idx] = aux;\n        printf(\"%d \", v[i]);\n    }\n}\n```",
+  "options": [
+   "1 2 3 4 5",
+   "1 3 2 5 4",
+   "5 4 3 2 1",
+   "5 1 4 2 3"
+  ],
+  "answer": 0,
+  "explanation": "E sortarea prin selecție; după fiecare pas se afișează minimul rămas, în ordine: 1, 2, 3, 4, 5.",
+  "review_status": "draft"
+ }
+]

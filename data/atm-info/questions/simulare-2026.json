@@ -1,0 +1,227 @@
+[
+ {
+  "id": "atm-simulare-2026-1",
+  "subject": "atm-info",
+  "chapter": "algoritmi",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "simulare-2026",
+   "item": "1",
+   "label": "Admitere ATM, simulare 2026, problema 1",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Se consideră subprogramul f, de mai jos. Indicați ce se afișează în urma apelului acestuia, dacă v = {5, 1, 8, 4} și n = 4?\n```cpp\nvoid f(int v[], int n) {\n    int i, j;\n    int maxVal, poz;\n    for (i = 0; i < n; i++) {\n        maxVal = -1;\n        j = 0;\n        while (j < n) {\n            if (v[j] > maxVal) {\n                maxVal = v[j];\n                poz = j;\n            }\n            j++;\n        }\n        printf(\"%d \", maxVal);\n        v[poz] = -1;\n    }\n}\n```",
+  "options": [
+   "1 4 5 8",
+   "8 5 4 1",
+   "8 4 5 1",
+   "5 8 4 1"
+  ],
+  "answer": 1,
+  "explanation": "La fiecare pas se afișează maximul rămas și se marchează cu −1. Ordinea: 8, 5, 4, 1.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-simulare-2026-2",
+  "subject": "atm-info",
+  "chapter": "algoritmi",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "simulare-2026",
+   "item": "2",
+   "label": "Admitere ATM, simulare 2026, problema 2",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Indicați ce se afișează pe ecran în urma execuției secvenței de program următoare.\n```cpp\nvoid count(int value) {\n    int res = 0;\n    while (value > 0) {\n        if ((value % 10) % 2)\n            res += value % 10;\n        value = value / 10;\n    }\n    printf(\"%d\", res);\n}\nint main( ) {\n    count(4872319);\n    return 0;\n}\n```",
+  "options": [
+   "16",
+   "18",
+   "20",
+   "19"
+  ],
+  "answer": 2,
+  "explanation": "Se adună cifrele impare ale lui 4872319: 7 + 3 + 1 + 9 = 20.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-simulare-2026-3",
+  "subject": "atm-info",
+  "chapter": "algoritmi",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "simulare-2026",
+   "item": "3",
+   "label": "Admitere ATM, simulare 2026, problema 3",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Fie un vector v de n elemente întregi distincte și sortate crescător. Se dorește determinarea numărului de elemente mai mici decât X, unde X este un element din vector. Care este complexitatea temporală pentru o implementare eficientă a algoritmului solicitat?",
+  "options": [
+   "O(2n)",
+   "O(1)",
+   "O(n)",
+   "O(log(n))"
+  ],
+  "answer": 3,
+  "explanation": "Numărul de elemente mai mici decât X este poziția lui X în vectorul sortat, aflată prin căutare binară în O(log n).",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-simulare-2026-4",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "simulare-2026",
+   "item": "4",
+   "label": "Admitere ATM, simulare 2026, problema 4",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Indicați valoarea variabilei sum, după execuția următoarei secvențe de cod.\n```cpp\nint matrix[9][9] = { 0 };\nint i, j, n = 9;\nint sum = 0;\nfor (i = 0; i < n; i++) {\n    matrix[i][n - i - 1] = 1;\n    matrix[i][i] = -1;\n}\nfor (i = 0; i < n; i++) {\n    for (j = 0; j < n; j++) {\n        sum += matrix[i][j];\n    }\n}\n```",
+  "options": [
+   "1",
+   "0",
+   "–1",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "Diagonala principală are 9 valori de −1. Pe diagonala secundară sunt 8 valori de 1, pentru că elementul central (4, 4) e suprascris cu −1. Suma: 8 − 9 = −1.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-simulare-2026-5",
+  "subject": "atm-info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "simulare-2026",
+   "item": "5",
+   "label": "Admitere ATM, simulare 2026, problema 5",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Indicați ce se afișează pe ecran în urma execuției programului de mai jos.\n```cpp\nvoid fun(char s[], int index) {\n    if (s[index] == '\\0')\n        return;\n    printf(\"%c\", s[index]);\n    fun(s, index + 3);\n}\nint main( ) {\n    char str[20] = \"Admitere ATM\";\n    fun(str, 0);\n    return 0;\n}\n```",
+  "options": [
+   "AirA",
+   "AmrT",
+   "Admitere ATM",
+   "AmtrAM"
+  ],
+  "answer": 0,
+  "explanation": "Se afișează caracterele de pe pozițiile 0, 3, 6, 9: A, i, r, A. Pe poziția 12 este terminatorul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-simulare-2026-6",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "simulare-2026",
+   "item": "6",
+   "label": "Admitere ATM, simulare 2026, problema 6",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Indicați ce valoare returnează funcția fun, dacă este apelată pentru matricea de mai jos. (Variabilele m și n reprezintă numărul de linii și de coloane ale matricei, adică 4, respectiv 4)\n```cpp\n1 0 2 3\n4 5 2 5\n0 0 0 2\n1 0 0 5\n```\n```cpp\nint fun(int m, int n, int matrix[4][4])\n{\n    int i=0, j=0, c=0;\n    for (i = 0; i < m; i++)\n    {\n        for (j = 0; j <= i; j++)\n        {\n            if (matrix[i][j] - 1 == 0)\n                c++;\n        }\n    }\n    return c;\n}\n```",
+  "options": [
+   "2",
+   "5",
+   "4",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Se numără valorile 1 de pe și de sub diagonala principală: (0,0) și (3,0). Rezultat 2.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-simulare-2026-7",
+  "subject": "atm-info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "simulare-2026",
+   "item": "7",
+   "label": "Admitere ATM, simulare 2026, problema 7",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Fie graful neorientat complet G, cu noduri notate de la 1 la 10 inclusiv. Se dorește eliminarea succesivă a muchiilor, astfel încât graful G să fie conex și să conțină exact un ciclu elementar. Câte muchii trebuie să fie eliminate?",
+  "options": [
+   "0",
+   "35",
+   "1",
+   "26"
+  ],
+  "answer": 1,
+  "explanation": "Graful complet cu 10 noduri are 45 de muchii. Un graf conex cu exact un ciclu are tot atâtea muchii câte noduri, adică 10. Se elimină 45 − 10 = 35.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-simulare-2026-8",
+  "subject": "atm-info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "simulare-2026",
+   "item": "8",
+   "label": "Admitere ATM, simulare 2026, problema 8",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Fie un arbore binar A cu n=2026 de noduri. Se numește arbore binar, un arbore în care fiecare nod are cel mult 2 fii. Se cunoaște faptul că arborele A conține același număr de noduri cu 1 fiu și cu 2 fii. Care este numărul de noduri frunză al arborelui A?",
+  "options": [
+   "676",
+   "675",
+   "1013",
+   "1012"
+  ],
+  "answer": 0,
+  "explanation": "Fie k numărul de noduri cu 2 fii; atunci sunt k noduri cu 1 fiu și k + 1 frunze. Din 3k + 1 = 2026 rezultă k = 675, deci 676 frunze.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-simulare-2026-9",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "simulare-2026",
+   "item": "9",
+   "label": "Admitere ATM, simulare 2026, problema 9",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Se consideră o matrice care reprezintă o hartă, în care valoarea 1 indică pământul, iar valoarea 0 indică apa. Se presupune că zona de pământ formează o singură insulă, complet înconjurată de apă. Nu există lacuri interioare. Perimetrul insulei se definește ca suma lungimilor tuturor muchiilor celulelor de pământ care sunt în contact direct cu apa. Muchia unei celule reprezintă o distanță de 100 m. Se dă funcția fun (harta este în subiectul oficial). Completați linia marcată cu ...... astfel încât funcția să returneze corect perimetrul insulei.\n```cpp\nint fun(int n, int m,int grid[8][8]) {\n    int perimetru = 0, i=0, j=0;\n    for (i = 0; i < n; i++) {\n        for (j = 0; j < m; j++) {\n            if (grid[i][j] == 1) {\n                if (i == 0 || grid[i - 1][j] == 0)\n                    perimetru++;\n                if (……………………………)\n                    perimetru++;\n                if (j == 0 || grid[i][j - 1] == 0)\n                    perimetru++;\n                if (j == m - 1 || grid[i][j + 1] == 0)\n                    perimetru++;\n            }\n        }\n    }\n    return perimetru*100;\n}\n```",
+  "options": [
+   "i == n - 1 || grid[i + 1][j] == 0",
+   "i == n - 1 || grid[i + 1][j] == 1",
+   "i == m - 1 || grid[i + 1][j] == 0",
+   "i == n - 1 || grid[i + 1][0] == 0"
+  ],
+  "answer": 0,
+  "explanation": "Liniile cu i − 1, j − 1 și j + 1 verifică vecinul de sus, din stânga și din dreapta. Lipsește vecinul de jos: ultimul rând este i == n − 1, altfel se verifică grid[i + 1][j] == 0.",
+  "review_status": "draft"
+ }
+]

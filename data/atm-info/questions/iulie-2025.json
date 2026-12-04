@@ -1,0 +1,227 @@
+[
+ {
+  "id": "atm-iulie-2025-1",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "iulie-2025",
+   "item": "1",
+   "label": "Admitere ATM, iulie 2025, problema 1",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Precizați valoarea variabilei n, după execuția secvenței următoare de cod:\n```cpp\nint a = 2025, b = 11, n;\nn = a / 10 + a % 10 + (++b) + (a-1);\n```",
+  "options": [
+   "1986",
+   "2243",
+   "4250",
+   "6200"
+  ],
+  "answer": 1,
+  "explanation": "a/10 = 202, a%10 = 5, ++b = 12, a-1 = 2024. Suma: 202 + 5 + 12 + 2024 = 2243.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2025-2",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "iulie-2025",
+   "item": "2",
+   "label": "Admitere ATM, iulie 2025, problema 2",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Precizați ce se afișează în urma execuției programului de mai jos.\n```cpp\nvoid main() {\n    int size = 3, r;\n    int matrix[3][3] = {\n        {5, 2, 9},\n        {3, 8, 4},\n        {7, 6, 1}\n    };\n    for (r = 0; r < size; r++) {\n        printf(\"%d %d \", matrix[size - r - 1][r], matrix[r][r]);\n    }\n}\n```",
+  "options": [
+   "1 8 1 7 8 9",
+   "5 9 8 8 1 7",
+   "7 5 8 8 9 1",
+   "4 1 8 8 9 5"
+  ],
+  "answer": 2,
+  "explanation": "Pentru r = 0, 1, 2 se afișează perechile (matrix[2][0], matrix[0][0]) = 7 5, (matrix[1][1], matrix[1][1]) = 8 8 și (matrix[0][2], matrix[2][2]) = 9 1.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2025-3",
+  "subject": "atm-info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "iulie-2025",
+   "item": "3",
+   "label": "Admitere ATM, iulie 2025, problema 3",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Se consideră un graf neorientat cu nodurile numerotate de la 1 la 8 și următoarele muchii: [1,2], [1,3], [2,5], [2,6], [3,4], [3,7], [5,8].\nConsiderând graful ca fiind un arbore cu rădăcină, pentru care nod ales ca rădăcină arborele rezultat ar avea exact 4 noduri frunză?",
+  "options": [
+   "Nodul 1",
+   "Nodul 4",
+   "Nodul 6",
+   "Nodul 8"
+  ],
+  "answer": 0,
+  "explanation": "Nodurile de grad 1 sunt 4, 6, 7 și 8. Dacă rădăcina este un astfel de nod, ea nu mai e frunză și rămân 3 frunze. Nodul 1 are gradul 2, deci cele 4 noduri de grad 1 rămân frunze.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2025-4",
+  "subject": "atm-info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "iulie-2025",
+   "item": "4",
+   "label": "Admitere ATM, iulie 2025, problema 4",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Precizați ce se afișează în urma execuției programului de mai jos.\n```cpp\nint func(int array[], int left, int right, int target) {\n    if (left > right)\n        return -1;\n    int m = left + (right - left) / 2;\n    printf(\"%d \", array[m]);\n    if (array[m] == target)\n        return m;\n    if (array[m] > target)\n        return func(array, left, m - 1, target);\n    else\n        return func(array, m + 1, right, target);\n}\nvoid main() {\n    int array[] = { 3, 4, 7, 12, 15, 25, 29 };\n    int result = func(array, 0, 6, 15);\n}\n```",
+  "options": [
+   "12 25 15",
+   "15 3 12",
+   "7 15",
+   "29 15"
+  ],
+  "answer": 0,
+  "explanation": "Căutare binară: m = 3 (12 < 15), apoi m = 5 (25 > 15), apoi m = 4 (15, găsit). Se afișează 12 25 15.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2025-5",
+  "subject": "atm-info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "iulie-2025",
+   "item": "5",
+   "label": "Admitere ATM, iulie 2025, problema 5",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Fie un graf conex, aciclic și neorientat cu n noduri. Considerând faptul că fiecare nod al grafului are gradul maxim 2, care este lungimea celui mai lung lanț elementar din graf? Se numește lanț elementar un lanț pentru care nu se trece de 2 ori prin același nod.\nObservație: Lungimea lanțului este reprezentată de numărul de muchii.",
+  "options": [
+   "2n",
+   "5n",
+   "n/3",
+   "n − 1"
+  ],
+  "answer": 3,
+  "explanation": "Un graf conex și aciclic este arbore; cu gradele cel mult 2 este un lanț cu n noduri și n − 1 muchii, iar cel mai lung lanț elementar le conține pe toate.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2025-6",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "iulie-2025",
+   "item": "6",
+   "label": "Admitere ATM, iulie 2025, problema 6",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Fie a un vector de n elemente întregi, unde n este impar. Fiecare element din vectorul a are o pereche (un element de pe altă poziție din vector având aceeași valoare). Un singur element face excepție, acesta neavând pereche.\nConsiderând funcția de mai jos, menționați ce returnează aceasta.\n```cpp\nint f(int a[], int n) {\n    int i, j;\n    for (i = 0; i < n; i++)\n    {\n        int count = 0;\n        for (j = 0; j < n; j++)\n            if (a[i] == a[j])\n                count++;\n        if (count%2 == 1)\n            return a[i];\n    }\n    return -1;\n}\n```",
+  "options": [
+   "Elementele pare din vector",
+   "Valoarea elementelor fără pereche",
+   "Ultimul element par din vector",
+   "Produsul dintre numerele pare și cele impare"
+  ],
+  "answer": 1,
+  "explanation": "count este numărul de apariții ale lui a[i] (inclusiv el însuși). Valorile cu pereche au un număr par de apariții, deci count impar apare doar la elementul fără pereche.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2025-7",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "iulie-2025",
+   "item": "7",
+   "label": "Admitere ATM, iulie 2025, problema 7",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Indicați ce se afișează pe ecran după execuția secvenței de program de mai jos.\n```cpp\nint mat[4][4] =\n  { { 1, 2, 3, 4},\n    { 5, 6, 7, 8},\n    { 9, 10, 11, 12},\n    {13, 14, 15, 16}};\nint col, i, j;\nfor (col = 3; col >= 0; col--){\n    i = 0; j = col;\n    while (i < 4 && j < 4) {\n        printf(\"%d \", mat[i][j]);\n        i++;\n        j++;\n    }\n}\n```",
+  "options": [
+   "9 2 9 2 9 2 13 10 7 4",
+   "1 3 9 14 5 10 15 1 6 11 16",
+   "8 5 8 5 13 10 7 4",
+   "4 3 8 2 7 12 1 6 11 16"
+  ],
+  "answer": 3,
+  "explanation": "Se parcurg diagonalele paralele cu cea principală, de la colțul din dreapta sus: (4), (3 8), (2 7 12), (1 6 11 16).",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2025-8",
+  "subject": "atm-info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "iulie-2025",
+   "item": "8",
+   "label": "Admitere ATM, iulie 2025, problema 8",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Indicați care este valoarea variabilei k după execuția secvenței de program de mai jos.\n```cpp\nchar x[6] = \"AEIOU\";\nchar sir[] = \"ACADEMIA TEHNICA MILITARA\";\nint i=0,j=0,k=0;\nwhile (i<strlen(sir))\n{\n    for (j = 0; j < 5; j++)\n    {\n        if (sir[i] == x[j])\n            k++;\n    }\n    i++;\n}\n```",
+  "options": [
+   "3",
+   "26",
+   "12",
+   "0"
+  ],
+  "answer": 2,
+  "explanation": "k numără vocalele din șir: ACADEMIA (5), TEHNICA (3), MILITARA (4). Total 12.",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2025-9",
+  "subject": "atm-info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "iulie-2025",
+   "item": "9",
+   "label": "Admitere ATM, iulie 2025, problema 9",
+   "note": "răspuns calculat, fără grilă oficială"
+  },
+  "statement": "Indicați câte cuvinte se afișează pe ecran după execuția secvenței de program de mai jos.\n```cpp\nchar sir[] = \"ACADEMIA TEHNICA MILITARA\";\nchar printSir[100] = { 0 };\nint i;\nfor (i = 0; i < strlen(sir); i++) {\n    if (sir[i] == ' ') { //caracterul spatiu\n        sir[i] = 0;\n        strcpy(printSir, sir);\n        printf(\"%s\\n\", printSir);\n        sir[i] = ' '; //caracterul spatiu\n    }\n}\n```",
+  "options": [
+   "0",
+   "3",
+   "28",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "La primul spațiu se afișează „ACADEMIA” (1 cuvânt), la al doilea „ACADEMIA TEHNICA” (2 cuvinte). Total 3 cuvinte.",
+  "review_status": "draft"
+ }
+]

@@ -57,9 +57,9 @@ Ce ai rezolvat, cât ai nimerit din prima, ce ai de recuperat și cum stai la fi
 | **Biologie** | 460 | 55 | Anatomie și fiziologie umană, genetică și ecologie umană (clasele XI–XII). 48 dintre ele sunt probleme de genetică generate de calculator, cu rezolvarea pas cu pas. |
 | **Matematică** | 1106 | 176 | Subiectul I, profilul mate-info, din 2008 până în 2027. Plus 259 de flashcarduri cu formule. |
 | **Informatică** | 327 | 53 | Subiectul I, mate-info, limbajul C/C++, din 2015 până în 2027. Din 2015–2018 sunt doar grilele cu variante (4 pe variantă, din subiectele I, II și III), deci acele variante apar la exersare, nu ca examen întreg. |
-| **Informatică · ATM** | 377 | 6 | Admitere la Academia Tehnică Militară, C/C++: 323 de probleme din culegerea ATM 2025 (ușor-mediu și mediu-dificil) și cele 6 chestionare oficiale din 2021–2024. Chestionarele apar ca examen, problemele din culegere doar la exersare. |
+| **Informatică · ATM** | 442 | 10 | Admitere la Academia Tehnică Militară, C/C++: 352 de probleme din culegerea ATM 2025 (ușor-mediu și mediu-dificil), cele 6 chestionare oficiale din 2021–2024 și subiectele din 2025–2026 (iulie și simulare; fără barem oficial, răspunsurile sunt calculate). Chestionarele și subiectele apar ca examen, problemele din culegere doar la exersare. |
 
-**Urmează:** informatica de la UPB și subiectele ATM din 2025–2026.
+**Urmează:** informatica de la UPB.
 
 ### De unde vin grilele
 - **Subiectele și baremele** sunt cele oficiale, publicate de Ministerul Educației. Răspunsul corect vine din barem.

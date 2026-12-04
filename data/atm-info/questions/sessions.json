@@ -94,5 +94,69 @@
    "atm-septembrie-2024-8",
    "atm-septembrie-2024-9"
   ]
+ },
+ "iulie-2025": {
+  "year": 2025,
+  "session": "iulie-2025",
+  "label": "Admitere ATM, iulie 2025",
+  "items": [
+   "atm-iulie-2025-1",
+   "atm-iulie-2025-2",
+   "atm-iulie-2025-3",
+   "atm-iulie-2025-4",
+   "atm-iulie-2025-5",
+   "atm-iulie-2025-6",
+   "atm-iulie-2025-7",
+   "atm-iulie-2025-8",
+   "atm-iulie-2025-9"
+  ]
+ },
+ "simulare-2025": {
+  "year": 2025,
+  "session": "simulare-2025",
+  "label": "Admitere ATM, simulare 2025",
+  "items": [
+   "atm-simulare-2025-1",
+   "atm-simulare-2025-2",
+   "atm-simulare-2025-3",
+   "atm-simulare-2025-4",
+   "atm-simulare-2025-5",
+   "atm-simulare-2025-6",
+   "atm-simulare-2025-7",
+   "atm-simulare-2025-8",
+   "atm-simulare-2025-9"
+  ]
+ },
+ "simulare-2026": {
+  "year": 2026,
+  "session": "simulare-2026",
+  "label": "Admitere ATM, simulare 2026",
+  "items": [
+   "atm-simulare-2026-1",
+   "atm-simulare-2026-2",
+   "atm-simulare-2026-3",
+   "atm-simulare-2026-4",
+   "atm-simulare-2026-5",
+   "atm-simulare-2026-6",
+   "atm-simulare-2026-7",
+   "atm-simulare-2026-8",
+   "atm-simulare-2026-9"
+  ]
+ },
+ "iulie-2026": {
+  "year": 2026,
+  "session": "iulie-2026",
+  "label": "Admitere ATM, iulie 2026",
+  "items": [
+   "atm-iulie-2026-1",
+   "atm-iulie-2026-2",
+   "atm-iulie-2026-3",
+   "atm-iulie-2026-4",
+   "atm-iulie-2026-5",
+   "atm-iulie-2026-6",
+   "atm-iulie-2026-7",
+   "atm-iulie-2026-8",
+   "atm-iulie-2026-9"
+  ]
  }
 }

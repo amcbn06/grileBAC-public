@@ -1,0 +1,653 @@
+=== official iulie-2025 2025 | Admitere ATM, iulie 2025
+@ 1 expresii
+Q: Precizați valoarea variabilei n, după execuția secvenței următoare de cod:
+```cpp
+int a = 2025, b = 11, n;
+n = a / 10 + a % 10 + (++b) + (a-1);
+```
+O: 1986 ;; 2243 ;; 4250 ;; 6200
+K: b
+N: răspuns calculat, fără grilă oficială
+S: a/10 = 202, a%10 = 5, ++b = 12, a-1 = 2024. Suma: 202 + 5 + 12 + 2024 = 2243.
+
+@ 2 tablouri
+Q: Precizați ce se afișează în urma execuției programului de mai jos.
+```cpp
+void main() {
+    int size = 3, r;
+    int matrix[3][3] = {
+        {5, 2, 9},
+        {3, 8, 4},
+        {7, 6, 1}
+    };
+    for (r = 0; r < size; r++) {
+        printf("%d %d ", matrix[size - r - 1][r], matrix[r][r]);
+    }
+}
+```
+O: 1 8 1 7 8 9 ;; 5 9 8 8 1 7 ;; 7 5 8 8 9 1 ;; 4 1 8 8 9 5
+K: c
+N: răspuns calculat, fără grilă oficială
+S: Pentru r = 0, 1, 2 se afișează perechile (matrix[2][0], matrix[0][0]) = 7 5, (matrix[1][1], matrix[1][1]) = 8 8 și (matrix[0][2], matrix[2][2]) = 9 1.
+
+@ 3 arbori
+Q: Se consideră un graf neorientat cu nodurile numerotate de la 1 la 8 și următoarele muchii: [1,2], [1,3], [2,5], [2,6], [3,4], [3,7], [5,8].
+Considerând graful ca fiind un arbore cu rădăcină, pentru care nod ales ca rădăcină arborele rezultat ar avea exact 4 noduri frunză?
+O: Nodul 1 ;; Nodul 4 ;; Nodul 6 ;; Nodul 8
+K: a
+N: răspuns calculat, fără grilă oficială
+S: Nodurile de grad 1 sunt 4, 6, 7 și 8. Dacă rădăcina este un astfel de nod, ea nu mai e frunză și rămân 3 frunze. Nodul 1 are gradul 2, deci cele 4 noduri de grad 1 rămân frunze.
+
+@ 4 subprograme
+Q: Precizați ce se afișează în urma execuției programului de mai jos.
+```cpp
+int func(int array[], int left, int right, int target) {
+    if (left > right)
+        return -1;
+    int m = left + (right - left) / 2;
+    printf("%d ", array[m]);
+    if (array[m] == target)
+        return m;
+    if (array[m] > target)
+        return func(array, left, m - 1, target);
+    else
+        return func(array, m + 1, right, target);
+}
+void main() {
+    int array[] = { 3, 4, 7, 12, 15, 25, 29 };
+    int result = func(array, 0, 6, 15);
+}
+```
+O: 12 25 15 ;; 15 3 12 ;; 7 15 ;; 29 15
+K: a
+N: răspuns calculat, fără grilă oficială
+S: Căutare binară: m = 3 (12 < 15), apoi m = 5 (25 > 15), apoi m = 4 (15, găsit). Se afișează 12 25 15.
+
+@ 5 arbori
+Q: Fie un graf conex, aciclic și neorientat cu n noduri. Considerând faptul că fiecare nod al grafului are gradul maxim 2, care este lungimea celui mai lung lanț elementar din graf? Se numește lanț elementar un lanț pentru care nu se trece de 2 ori prin același nod.
+Observație: Lungimea lanțului este reprezentată de numărul de muchii.
+O: 2n ;; 5n ;; n/3 ;; n − 1
+K: d
+N: răspuns calculat, fără grilă oficială
+S: Un graf conex și aciclic este arbore; cu gradele cel mult 2 este un lanț cu n noduri și n − 1 muchii, iar cel mai lung lanț elementar le conține pe toate.
+
+@ 6 tablouri
+Q: Fie a un vector de n elemente întregi, unde n este impar. Fiecare element din vectorul a are o pereche (un element de pe altă poziție din vector având aceeași valoare). Un singur element face excepție, acesta neavând pereche.
+Considerând funcția de mai jos, menționați ce returnează aceasta.
+```cpp
+int f(int a[], int n) {
+    int i, j;
+    for (i = 0; i < n; i++)
+    {
+        int count = 0;
+        for (j = 0; j < n; j++)
+            if (a[i] == a[j])
+                count++;
+        if (count%2 == 1)
+            return a[i];
+    }
+    return -1;
+}
+```
+O: Elementele pare din vector ;; Valoarea elementelor fără pereche ;; Ultimul element par din vector ;; Produsul dintre numerele pare și cele impare
+K: b
+N: răspuns calculat, fără grilă oficială
+S: count este numărul de apariții ale lui a[i] (inclusiv el însuși). Valorile cu pereche au un număr par de apariții, deci count impar apare doar la elementul fără pereche.
+
+@ 7 tablouri
+Q: Indicați ce se afișează pe ecran după execuția secvenței de program de mai jos.
+```cpp
+int mat[4][4] =
+  { { 1, 2, 3, 4},
+    { 5, 6, 7, 8},
+    { 9, 10, 11, 12},
+    {13, 14, 15, 16}};
+int col, i, j;
+for (col = 3; col >= 0; col--){
+    i = 0; j = col;
+    while (i < 4 && j < 4) {
+        printf("%d ", mat[i][j]);
+        i++;
+        j++;
+    }
+}
+```
+O: 9 2 9 2 9 2 13 10 7 4 ;; 1 3 9 14 5 10 15 1 6 11 16 ;; 8 5 8 5 13 10 7 4 ;; 4 3 8 2 7 12 1 6 11 16
+K: d
+N: răspuns calculat, fără grilă oficială
+S: Se parcurg diagonalele paralele cu cea principală, de la colțul din dreapta sus: (4), (3 8), (2 7 12), (1 6 11 16).
+
+@ 8 siruri
+Q: Indicați care este valoarea variabilei k după execuția secvenței de program de mai jos.
+```cpp
+char x[6] = "AEIOU";
+char sir[] = "ACADEMIA TEHNICA MILITARA";
+int i=0,j=0,k=0;
+while (i<strlen(sir))
+{
+    for (j = 0; j < 5; j++)
+    {
+        if (sir[i] == x[j])
+            k++;
+    }
+    i++;
+}
+```
+O: 3 ;; 26 ;; 12 ;; 0
+K: c
+N: răspuns calculat, fără grilă oficială
+S: k numără vocalele din șir: ACADEMIA (5), TEHNICA (3), MILITARA (4). Total 12.
+
+@ 9 siruri
+Q: Indicați câte cuvinte se afișează pe ecran după execuția secvenței de program de mai jos.
+```cpp
+char sir[] = "ACADEMIA TEHNICA MILITARA";
+char printSir[100] = { 0 };
+int i;
+for (i = 0; i < strlen(sir); i++) {
+    if (sir[i] == ' ') { //caracterul spatiu
+        sir[i] = 0;
+        strcpy(printSir, sir);
+        printf("%s\n", printSir);
+        sir[i] = ' '; //caracterul spatiu
+    }
+}
+```
+O: 0 ;; 3 ;; 28 ;; 10
+K: b
+N: răspuns calculat, fără grilă oficială
+S: La primul spațiu se afișează „ACADEMIA” (1 cuvânt), la al doilea „ACADEMIA TEHNICA” (2 cuvinte). Total 3 cuvinte.
+
+=== official simulare-2025 2025 | Admitere ATM, simulare 2025
+@ 1 expresii
+Q: Precizați care dintre următoarele afirmații este adevărată cu privire la valoarea următoarei expresii (x și y sunt numere naturale):
+```cpp
+((x || y) && (!x && y))
+```
+O: Expresia are valoarea 1 dacă și numai dacă x=1 și y=0 ;; Expresia are valoarea 1 dacă și numai dacă x=0 și y=1 ;; Expresia are valoarea 1 dacă și numai dacă x=1 și y=1 ;; Expresia are valoarea 1 dacă și numai dacă x=0 și y=0
+K: b
+N: răspuns calculat, fără grilă oficială
+S: (!x && y) cere x = 0 și y ≠ 0, iar atunci (x || y) este adevărat. Expresia e 1 doar pentru x = 0 și y = 1 (cu y valoare logică).
+
+@ 2 tablouri
+Q: Indicați ce afișează pe ecran programul de mai jos.
+```cpp
+void main() {
+    int mat[4][4] = {
+        { 1, 2, 3, 4 },
+        { 5, 6, 7, 8 },
+        { 9, 10, 11, 12 },
+        { 13, 14, 15, 16 }
+    };
+    int i, j, sum = 0;
+    for (i = 0; i < 4; i++) {
+        for (j = 0; j < 4; j++) {
+            if (i < j && mat[i][j] % 2 != 0)
+                sum += mat[i][j];
+            if (i + j > 3 && mat[i][j] % 2 != 0)
+                sum += mat[i][j];
+        }
+    }
+    printf("%d", sum);
+}
+```
+O: 24 ;; 36 ;; 40 ;; 48
+K: b
+N: răspuns calculat, fără grilă oficială
+S: Pentru i < j, elementele impare sunt 3 și 7 (suma 10). Pentru i + j > 3, cele impare sunt 11 și 15 (suma 26). Nu există element care să îndeplinească ambele condiții. Total 36.
+
+@ 3 siruri
+Q: Indicați ce afișează pe ecran secvența de program de mai jos.
+```cpp
+char sir[50] = "ADMITERE LA ACADEMIA TEHNICA MILITARA";
+int i,j=0;
+for (i = 0; i < strlen(sir); i++) {
+    if (sir[i] != ' ')
+        continue;
+    else {
+        sir[i] = 0;
+        printf("%c\n", sir[j]);
+        j = i + 1;
+    }
+}
+```
+O: primul cuvânt din șirul de caractere ;; toate caracterele, fiecare pe un rând diferit ;; primul caracter din fiecare cuvânt ;; primul caracter din șirul de caractere
+K: c
+N: răspuns calculat, fără grilă oficială
+S: La fiecare spațiu se afișează caracterul de la începutul cuvântului care tocmai s-a terminat (sir[j]), apoi j trece la începutul următorului. Ultimul cuvânt nu e urmat de spațiu, deci nu se afișează.
+
+@ 4 tablouri
+Q: Indicați ce afișează pe ecran secvența de program de mai jos.
+```cpp
+int i, j;
+int mat[4][4] = {
+1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 };
+for(i=0;i<4;i++)
+    for (j= 0; j < 4; j++) {
+        if (j == i + 1)
+            printf("%d ", mat[i][j]);
+    }
+```
+O: 2 7 12 ;; 1 8 15 ;; 6 12 15 ;; 2 12 15
+K: a
+N: răspuns calculat, fără grilă oficială
+S: Se afișează elementele de deasupra diagonalei principale: mat[0][1] = 2, mat[1][2] = 7, mat[2][3] = 12.
+
+@ 5 algoritmi
+Q: Indicați ce afișează pe ecran programul de mai jos.
+```cpp
+int f(int arr[], int size) {
+    int invCount = 0;
+    int i = 0, j;
+    while (i < size - 1)
+    {
+        j = i + 1;
+        while (j < size)
+        {
+            if (arr[i] > arr[j])
+                invCount++;
+            j++;
+        }
+        i++;
+    }
+    return invCount;
+}
+void main() {
+    int arr[] = { 12, 11, 13, 5, 7};
+    printf("%d", f(arr, 5));
+}
+```
+O: 5 ;; 6 ;; 7 ;; 8
+K: c
+N: răspuns calculat, fără grilă oficială
+S: Funcția numără inversiunile: 12 (față de 11, 5, 7) = 3, 11 (față de 5, 7) = 2, 13 (față de 5, 7) = 2, 5 (față de 7) = 0. Total 7.
+
+@ 6 grafuri-neorientate
+Q: Se consideră următorul graf neorientat, reprezentat prin matricea de adiacență:
+```cpp
+0 1 0 0 1 0
+1 0 1 1 0 0
+0 1 0 0 0 1
+0 1 0 0 1 1
+1 0 0 1 0 0
+0 0 1 1 0 0
+```
+Nodurile sunt numerotate de la 1 la 6. Care dintre următoarele variante reprezintă parcurgerea în lățime a grafului, pornind de la nodul 1?
+O: 1, 2, 3, 6, 4, 5 ;; 1, 2, 5, 3, 4, 6 ;; 1, 2, 5, 3, 6, 4 ;; 1, 5, 2, 3, 4, 6
+K: b
+N: răspuns calculat, fără grilă oficială
+S: Vecinii în ordine crescătoare: 1 → 2, 5; 2 → 3, 4; 5 → (4 deja văzut); 3 → 6. Ordinea de vizitare: 1, 2, 5, 3, 4, 6.
+
+@ 7 arbori
+Q: Se consideră un arbore cu 7 noduri, numerotate de la 1 la 7, reprezentat prin vectorul de tați: [−1, 1, 1, 2, 2, 3, 4]. Câte dintre următoarele afirmații sunt adevărate?
+I. Nodul 2 are exact 2 copii.
+II. Arborele are înălțimea 3.
+III. Există exact 3 noduri frunză.
+IV. Dacă eliminăm nodul 3, arborele rămâne conex.
+O: 1 ;; 2 ;; 3 ;; 4
+K: c
+N: răspuns calculat, fără grilă oficială
+S: Nodul 2 are copiii 4 și 5 (I adevărată). Cel mai lung drum de la rădăcină este 1-2-4-7, de 3 muchii (II adevărată). Frunzele sunt 5, 6, 7 (III adevărată). Fără nodul 3, nodul 6 rămâne izolat (IV falsă). Trei afirmații adevărate.
+
+@ 8 algoritmi
+Q: Indicați complexitatea temporală a subprogramului de mai jos.
+```cpp
+void functie(int n)
+{
+    for (int i = 1; i < n; i++) {
+        for (int j = n; j > 1; j /= 2) {
+            for (int k = 1; k * k <= n; k++) {
+                printf("%d", k);
+            }
+        }
+    }
+}
+```
+O: O(n·log(n)·√n) ;; O(n²·log(n)) ;; O(n·log(n)) ;; O(n·log²(n)·√n)
+K: a
+N: răspuns calculat, fără grilă oficială
+S: Bucla după i face n pași, cea după j face log n pași (j se înjumătățește), iar cea după k face √n pași. Complexitatea este O(n·log(n)·√n).
+
+@ 9 subprograme
+Q: Selectați perechea de valori corectă pentru variabilele a și b, astfel încât programul de mai jos să afișeze valoarea 2.
+```cpp
+int f1(int x){
+    if (x == 0)
+        return 0;
+    return x%10 + f1(x/10);
+}
+int f2(int x, int y){
+    if (x < y)
+        return 0;
+    if (x % 100 == y)
+        return 1 + f2(x / 10, y);
+    return f2(x / 10, y);
+}
+void main(){
+    int a = . . . ., b = . . . ;
+    printf("%d", f2(a, f1(b)));
+}
+```
+O: a = 1414, b = 14 ;; a = 88, b = 44 ;; a = 132313, b = 454 ;; a = 132313, b = 1
+K: c
+N: răspuns calculat, fără grilă oficială
+S: f1(b) este suma cifrelor lui b, iar f2 numără în a aparițiile numărului y ca ultime două cifre ale prefixelor lui a. Pentru b = 454, y = 13, iar în 132313 apare „13” de două ori (la început și la sfârșit). Rezultat 2.
+
+=== official simulare-2026 2026 | Admitere ATM, simulare 2026
+@ 1 algoritmi
+Q: Se consideră subprogramul f, de mai jos. Indicați ce se afișează în urma apelului acestuia, dacă v = {5, 1, 8, 4} și n = 4?
+```cpp
+void f(int v[], int n) {
+    int i, j;
+    int maxVal, poz;
+    for (i = 0; i < n; i++) {
+        maxVal = -1;
+        j = 0;
+        while (j < n) {
+            if (v[j] > maxVal) {
+                maxVal = v[j];
+                poz = j;
+            }
+            j++;
+        }
+        printf("%d ", maxVal);
+        v[poz] = -1;
+    }
+}
+```
+O: 1 4 5 8 ;; 8 5 4 1 ;; 8 4 5 1 ;; 5 8 4 1
+K: b
+N: răspuns calculat, fără grilă oficială
+S: La fiecare pas se afișează maximul rămas și se marchează cu −1. Ordinea: 8, 5, 4, 1.
+
+@ 2 algoritmi
+Q: Indicați ce se afișează pe ecran în urma execuției secvenței de program următoare.
+```cpp
+void count(int value) {
+    int res = 0;
+    while (value > 0) {
+        if ((value % 10) % 2)
+            res += value % 10;
+        value = value / 10;
+    }
+    printf("%d", res);
+}
+int main( ) {
+    count(4872319);
+    return 0;
+}
+```
+O: 16 ;; 18 ;; 20 ;; 19
+K: c
+N: răspuns calculat, fără grilă oficială
+S: Se adună cifrele impare ale lui 4872319: 7 + 3 + 1 + 9 = 20.
+
+@ 3 algoritmi
+Q: Fie un vector v de n elemente întregi distincte și sortate crescător. Se dorește determinarea numărului de elemente mai mici decât X, unde X este un element din vector. Care este complexitatea temporală pentru o implementare eficientă a algoritmului solicitat?
+O: O(2n) ;; O(1) ;; O(n) ;; O(log(n))
+K: d
+N: răspuns calculat, fără grilă oficială
+S: Numărul de elemente mai mici decât X este poziția lui X în vectorul sortat, aflată prin căutare binară în O(log n).
+
+@ 4 tablouri
+Q: Indicați valoarea variabilei sum, după execuția următoarei secvențe de cod.
+```cpp
+int matrix[9][9] = { 0 };
+int i, j, n = 9;
+int sum = 0;
+for (i = 0; i < n; i++) {
+    matrix[i][n - i - 1] = 1;
+    matrix[i][i] = -1;
+}
+for (i = 0; i < n; i++) {
+    for (j = 0; j < n; j++) {
+        sum += matrix[i][j];
+    }
+}
+```
+O: 1 ;; 0 ;; –1 ;; 18
+K: c
+N: răspuns calculat, fără grilă oficială
+S: Diagonala principală are 9 valori de −1. Pe diagonala secundară sunt 8 valori de 1, pentru că elementul central (4, 4) e suprascris cu −1. Suma: 8 − 9 = −1.
+
+@ 5 subprograme
+Q: Indicați ce se afișează pe ecran în urma execuției programului de mai jos.
+```cpp
+void fun(char s[], int index) {
+    if (s[index] == '\0')
+        return;
+    printf("%c", s[index]);
+    fun(s, index + 3);
+}
+int main( ) {
+    char str[20] = "Admitere ATM";
+    fun(str, 0);
+    return 0;
+}
+```
+O: AirA ;; AmrT ;; Admitere ATM ;; AmtrAM
+K: a
+N: răspuns calculat, fără grilă oficială
+S: Se afișează caracterele de pe pozițiile 0, 3, 6, 9: A, i, r, A. Pe poziția 12 este terminatorul.
+
+@ 6 tablouri
+Q: Indicați ce valoare returnează funcția fun, dacă este apelată pentru matricea de mai jos. (Variabilele m și n reprezintă numărul de linii și de coloane ale matricei, adică 4, respectiv 4)
+```cpp
+1 0 2 3
+4 5 2 5
+0 0 0 2
+1 0 0 5
+```
+```cpp
+int fun(int m, int n, int matrix[4][4])
+{
+    int i=0, j=0, c=0;
+    for (i = 0; i < m; i++)
+    {
+        for (j = 0; j <= i; j++)
+        {
+            if (matrix[i][j] - 1 == 0)
+                c++;
+        }
+    }
+    return c;
+}
+```
+O: 2 ;; 5 ;; 4 ;; 1
+K: a
+N: răspuns calculat, fără grilă oficială
+S: Se numără valorile 1 de pe și de sub diagonala principală: (0,0) și (3,0). Rezultat 2.
+
+@ 7 grafuri-neorientate
+Q: Fie graful neorientat complet G, cu noduri notate de la 1 la 10 inclusiv. Se dorește eliminarea succesivă a muchiilor, astfel încât graful G să fie conex și să conțină exact un ciclu elementar. Câte muchii trebuie să fie eliminate?
+O: 0 ;; 35 ;; 1 ;; 26
+K: b
+N: răspuns calculat, fără grilă oficială
+S: Graful complet cu 10 noduri are 45 de muchii. Un graf conex cu exact un ciclu are tot atâtea muchii câte noduri, adică 10. Se elimină 45 − 10 = 35.
+
+@ 8 arbori
+Q: Fie un arbore binar A cu n=2026 de noduri. Se numește arbore binar, un arbore în care fiecare nod are cel mult 2 fii. Se cunoaște faptul că arborele A conține același număr de noduri cu 1 fiu și cu 2 fii. Care este numărul de noduri frunză al arborelui A?
+O: 676 ;; 675 ;; 1013 ;; 1012
+K: a
+N: răspuns calculat, fără grilă oficială
+S: Fie k numărul de noduri cu 2 fii; atunci sunt k noduri cu 1 fiu și k + 1 frunze. Din 3k + 1 = 2026 rezultă k = 675, deci 676 frunze.
+
+@ 9 tablouri
+Q: Se consideră o matrice care reprezintă o hartă, în care valoarea 1 indică pământul, iar valoarea 0 indică apa. Se presupune că zona de pământ formează o singură insulă, complet înconjurată de apă. Nu există lacuri interioare. Perimetrul insulei se definește ca suma lungimilor tuturor muchiilor celulelor de pământ care sunt în contact direct cu apa. Muchia unei celule reprezintă o distanță de 100 m. Se dă funcția fun (harta este în subiectul oficial). Completați linia marcată cu ...... astfel încât funcția să returneze corect perimetrul insulei.
+```cpp
+int fun(int n, int m,int grid[8][8]) {
+    int perimetru = 0, i=0, j=0;
+    for (i = 0; i < n; i++) {
+        for (j = 0; j < m; j++) {
+            if (grid[i][j] == 1) {
+                if (i == 0 || grid[i - 1][j] == 0)
+                    perimetru++;
+                if (……………………………)
+                    perimetru++;
+                if (j == 0 || grid[i][j - 1] == 0)
+                    perimetru++;
+                if (j == m - 1 || grid[i][j + 1] == 0)
+                    perimetru++;
+            }
+        }
+    }
+    return perimetru*100;
+}
+```
+O: i == n - 1 || grid[i + 1][j] == 0 ;; i == n - 1 || grid[i + 1][j] == 1 ;; i == m - 1 || grid[i + 1][j] == 0 ;; i == n - 1 || grid[i + 1][0] == 0
+K: a
+N: răspuns calculat, fără grilă oficială
+S: Liniile cu i − 1, j − 1 și j + 1 verifică vecinul de sus, din stânga și din dreapta. Lipsește vecinul de jos: ultimul rând este i == n − 1, altfel se verifică grid[i + 1][j] == 0.
+
+=== official iulie-2026 2026 | Admitere ATM, iulie 2026
+@ 1 algoritmi
+Q: Indicați ce afișează funcția definită mai jos pentru n, un număr natural nenul.
+```cpp
+void fun(int n) {
+    int v[10] = { 0 };
+    while (n > 0) {
+        v[n % 10]++;
+        n /= 10;
+    }
+    int s = 0, i;
+    for (i = 0; i < 10; i++){
+        s += v[i];
+    }
+    printf("%d", s);
+}
+```
+O: produsul cifrelor lui n ;; cea mai mare cifră din componența lui n ;; numărul de cifre ale lui n ;; suma pătratelor cifrelor lui n
+K: c
+N: răspuns calculat, fără grilă oficială
+S: v[c] numără aparițiile cifrei c; suma tuturor contoarelor este numărul de cifre ale lui n.
+
+@ 2 algoritmi
+Q: Funcția de mai jos implementează un algoritm de căutare pentru a determina poziția unei valori target într-un vector de numere întregi distincte, sortat crescător. Dacă valoarea target nu există în vector, funcția returnează poziția unde valoarea target trebuie inserată pentru a menține ordinea crescătoare în vector.
+Completați instrucțiunea lipsă marcată cu /* ??? */ astfel încât funcția să fie corectă.
+```cpp
+int fun(int vec[], int L, int target) {
+    int x = 0;
+    int y = L - 1;
+    int m = 0;
+    while (x <= y) {
+        int m = x + (y - x) / 2;
+        if (vec[m] == target)
+            return m;
+        else if (vec[m] < target)
+            /* ??? */
+        else
+            y = m - 1;
+    }
+    return x;
+}
+```
+O: x = m; ;; x = m + 1; ;; x = 0; ;; m = x + 1;
+K: b
+N: răspuns calculat, fără grilă oficială
+S: E o căutare binară. Dacă vec[m] < target, căutarea continuă în dreapta lui m, deci x = m + 1. La final x este poziția de inserare. Cu x = m bucla poate să nu se termine.
+
+@ 3 tablouri
+Q: Indicați care sunt elementele matricei mat după execuția funcției func de mai jos.
+```cpp
+void func(char mat[3][3]) {
+    int i, j;
+    for (i = 0; i < 3; i++) {
+        for (j = 0; j < 3; j++) {
+            if ((i + j) % 2 && (i + j) < 3)
+                mat[i][j] = 'x';
+            else if (!((i + j) % 2) && (i + j) > 1)
+                mat[i][j] = 'y';
+            else
+                mat[i][j] = '1';
+        }
+    }
+}
+```
+O: x 1 y / 1 x y / y x 1 ;; 1 x y / x 1 y / y 1 x ;; 1 x y / x y 1 / y 1 y ;; 1 1 1 / y y y / x x y
+K: c
+N: răspuns calculat, fără grilă oficială
+S: Pentru i + j impar și mai mic decât 3 (adică 1) se pune x: pozițiile (0,1) și (1,0). Pentru i + j par și mai mare decât 1 (2 sau 4) se pune y: (0,2), (1,1), (2,0), (2,2). Restul primesc '1': (0,0), (1,2), (2,1). Rezultă matricea 1 x y / x y 1 / y 1 y.
+
+@ 4 subprograme
+Q: Se consideră funcția de mai jos. Indicați ce returnează apelul f(25).
+```cpp
+int f(int n) {
+    if (n == 0)
+        return 0;
+    return n%2 + f(n/2);
+}
+```
+O: 2 ;; 3 ;; 4 ;; 5
+K: b
+N: răspuns calculat, fără grilă oficială
+S: Funcția numără cifrele de 1 din scrierea binară: 25 = 11001(2), deci 3.
+
+@ 5 arbori
+Q: Fie un arbore cu 63 de noduri (rădăcina, nodurile intermediare și frunzele). Fiecare nod al arborelui are exact 0 sau 2 copii. Câte muchii trebuie adăugate pentru a obține din acest arbore un graf neorientat complet?
+O: 1891 ;; 1892 ;; 63 ;; 3969
+K: a
+N: răspuns calculat, fără grilă oficială
+S: Arborele are 62 de muchii, iar graful complet cu 63 de noduri are 63·62/2 = 1953. Se adaugă 1953 − 62 = 1891.
+
+@ 6 grafuri-neorientate
+Q: Se consideră o rețea socială modelată sub forma unui graf neorientat. Nodurile semnifică utilizatorii rețelei, iar muchiile relațiile de prietenie dintre aceștia.
+Notăm utilizatorii de la 1 la 8 inclusiv și considerăm următoarele relații de prietenie: [1,7], [2,3], [2,4], [2,5], [3,5], [6,7]. Se dau următoarele afirmații:
+A. Cel mai prietenos utilizator este 2.
+B. Rețeaua conține 3 grupuri de prieteni (numărul de componente conexe).
+C. Cel mai neprietenos utilizator este 8.
+Câte dintre afirmațiile de mai sus sunt adevărate?
+O: 0 ;; 1 ;; 2 ;; 3
+K: d
+N: răspuns calculat, fără grilă oficială
+S: Gradele sunt: 2 are 3 (maxim, unic), 8 are 0 (minim, unic). Componentele sunt {1, 6, 7}, {2, 3, 4, 5} și {8}, deci 3. Toate cele trei afirmații sunt adevărate.
+
+@ 7 tablouri
+Q: Indicați care este valoarea variabilei s după execuția secvenței de program de mai jos, dacă M este o matrice identitate cu 100 de linii și 100 de coloane.
+```cpp
+int s = 0, i=0, j=0;
+for (i = 0; i < 100; i++) {
+    for (j = 0; j < 100; j++) {
+        if ((i + j) % 2 == 0) {
+            s += M[i][j];
+        }
+        else {
+            s -= M[i][j];
+        }
+    }
+}
+```
+O: 0 ;; 1 ;; 200 ;; 100
+K: d
+N: răspuns calculat, fără grilă oficială
+S: Doar elementele de pe diagonală sunt nenule (1), iar acolo i + j = 2i este par, deci se adună. Cele 100 de elemente dau s = 100.
+
+@ 8 arbori
+Q: Fie un arbore cu n noduri. Din acest arbore se șterge un nod de grad k, împreună cu toate muchiile incidente lui. Câte componente conexe va avea graful neorientat rămas?
+O: 2 ;; n ;; n - 1 ;; k
+K: d
+N: răspuns calculat, fără grilă oficială
+S: Într-un arbore, fiecare dintre cei k vecini ai nodului șters ajunge într-o componentă diferită, pentru că nu există alt drum între ei. Rămân k componente.
+
+@ 9 algoritmi
+Q: Pentru funcția f definită mai jos și vectorul v={3,1,4,2,5}, indicați ce afișează apelul f(v,5).
+```cpp
+void f(int v[], int n) {
+    int i, j, min_idx, aux;
+    for (i = 0; i < n; i++) {
+        min_idx = i;
+        for (j = i + 1; j < n; j++)
+        {
+            if (v[j] < v[min_idx])
+                min_idx = j;
+        }
+        aux = v[i];
+        v[i] = v[min_idx];
+        v[min_idx] = aux;
+        printf("%d ", v[i]);
+    }
+}
+```
+O: 1 2 3 4 5 ;; 1 3 2 5 4 ;; 5 4 3 2 1 ;; 5 1 4 2 3
+K: a
+N: răspuns calculat, fără grilă oficială
+S: E sortarea prin selecție; după fiecare pas se afișează minimul rămas, în ordine: 1, 2, 3, 4, 5.
