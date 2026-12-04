@@ -69,6 +69,19 @@ Ce ai rezolvat, cât ai nimerit din prima, ce ai de recuperat și cum stai la fi
 ### Cât de sigure sunt
 Toate grilele sunt marcate **„draft”**: nu le-a verificat un profesor. Dacă vezi o greșeală, apasă „Semnalează o greșeală” sub grilă (sau deschide un *issue* aici). Cine administrează site-ul vede semnalările.
 
+## Disclaimer
+
+- **grileBAC nu are scop lucrativ.** Nu are reclame, plăți sau abonamente și nu aduce niciun venit. E o unealtă făcută ca elevii să poată învăța mai ușor.
+- **Nu e afiliat** cu Ministerul Educației, cu ATM, cu UPB sau cu autorii vreunui manual sau culegere.
+- **Materialele altora rămân ale lor.** Subiectele, baremele și orice alt material de pregătire aparțin titularilor lor și sunt folosite aici doar în scop educațional, necomercial. Dacă ești titular și vrei ca ceva să fie retras, deschide un *issue* și retragem imediat.
+- **Pot exista greșeli** (vezi mai sus, „Cât de sigure sunt”). Site-ul nu înlocuiește pregătirea cu un profesor și nu garantează nicio notă.
+
+## Licență
+
+Codul și textele scrise de noi (explicații, încadrarea pe capitole, scripturile) sunt sub licența **[Creative Commons Atribuire-Necomercial 4.0 (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.ro)**, © 2026 amcbn06. Le poți copia, modifica și distribui, cu menționarea sursei, **doar în scop necomercial**. Textul complet e în [LICENSE](LICENSE).
+
+Licența nu acoperă materialele altora: subiectele și baremele oficiale, ca și orice culegere, rămân sub drepturile titularilor lor.
+
 ## Cum funcționează, pe scurt
 
 ```mermaid
