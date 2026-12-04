@@ -9,23 +9,23 @@ export type Mode = "chapter" | "random" | "wrong";
 /** O grilă greșită iese din lista de recuperat după atâtea răspunsuri corecte la rând, în zile diferite. */
 export const RECOVER_AFTER = 2;
 
-export function questionStates(userId: number): Map<string, QState> {
+export function questionStates(userId: number, subject: string): Map<string, QState> {
   const d = db();
   const states = new Map<string, QState>();
   const rows = d
-    .prepare("SELECT question_id, MAX(correct) AS ok FROM attempts WHERE user_id = ? AND archived = 0 GROUP BY question_id")
-    .all(userId) as { question_id: string; ok: number }[];
+    .prepare("SELECT question_id, MAX(correct) AS ok FROM attempts WHERE user_id = ? AND subject = ? AND archived = 0 GROUP BY question_id")
+    .all(userId, subject) as { question_id: string; ok: number }[];
   for (const r of rows) states.set(r.question_id, r.ok ? "ok" : "wrong");
-  const wrong = d.prepare("SELECT question_id FROM wrong WHERE user_id = ?").all(userId) as { question_id: string }[];
+  const wrong = d.prepare("SELECT question_id FROM wrong WHERE user_id = ? AND subject = ?").all(userId, subject) as { question_id: string }[];
   for (const w of wrong) states.set(w.question_id, "wrong");
   return states;
 }
 
 export type ChapterProgress = { id: string; name: string; cls: number; total: number; ok: number; wrong: number; seen: number; cells: QState[] };
 
-export function chapterProgress(userId: number): ChapterProgress[] {
-  const { chapters, byChapter } = bank();
-  const states = questionStates(userId);
+export function chapterProgress(userId: number, subject: string): ChapterProgress[] {
+  const { chapters, byChapter } = bank(subject);
+  const states = questionStates(userId, subject);
   return chapters.map((c) => {
     const qs = byChapter.get(c.id) ?? [];
     const cells = qs.map((q) => states.get(q.id) ?? "unseen");
@@ -52,9 +52,9 @@ export type Next = { question: Question | null; /** câte grile are tura (capito
  * Alege următoarea întrebare. `recent` = id-urile deja arătate în tura curentă: nu se repetă niciodată în aceeași
  * tură, iar când s-au terminat întoarce `null`, ca exersarea să se oprească în loc să o ia în buclă.
  */
-export function nextQuestion(userId: number, mode: Mode, chapter: string | null, recent: string[]): Next {
-  const { questions, byChapter, byId } = bank();
-  const states = questionStates(userId);
+export function nextQuestion(userId: number, subject: string, mode: Mode, chapter: string | null, recent: string[]): Next {
+  const { questions, byChapter, byId } = bank(subject);
+  const states = questionStates(userId, subject);
   const shown = new Set(recent);
 
   let pool: Question[];
@@ -101,8 +101,8 @@ export function submitAnswer(userId: number, q: Question, choice: number | boole
   const today = dayKey();
   const prior = d.prepare("SELECT 1 FROM attempts WHERE user_id = ? AND question_id = ? LIMIT 1").get(userId, q.id);
   d.prepare(
-    "INSERT INTO attempts (user_id, question_id, chapter, correct, first_try, day, at) VALUES (?, ?, ?, ?, ?, ?, ?)",
-  ).run(userId, q.id, q.chapter, correct ? 1 : 0, prior ? 0 : 1, today, Date.now());
+    "INSERT INTO attempts (user_id, subject, question_id, chapter, correct, first_try, day, at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+  ).run(userId, q.subject, q.id, q.chapter, correct ? 1 : 0, prior ? 0 : 1, today, Date.now());
 
   const w = d.prepare("SELECT streak, last_day FROM wrong WHERE user_id = ? AND question_id = ?").get(userId, q.id) as
     | { streak: number; last_day: string | null }
@@ -110,9 +110,9 @@ export function submitAnswer(userId: number, q: Question, choice: number | boole
   let recovery: AnswerResult["recovery"] = null;
   if (!correct) {
     d.prepare(
-      `INSERT INTO wrong (user_id, question_id, chapter, streak, last_day) VALUES (?, ?, ?, 0, NULL)
+      `INSERT INTO wrong (user_id, subject, question_id, chapter, streak, last_day) VALUES (?, ?, ?, ?, 0, NULL)
        ON CONFLICT(user_id, question_id) DO UPDATE SET streak = 0, last_day = NULL`,
-    ).run(userId, q.id, q.chapter);
+    ).run(userId, q.subject, q.id, q.chapter);
     recovery = { streak: 0, needed: RECOVER_AFTER, done: false, sameDay: false };
   } else if (w) {
     const sameDay = w.last_day === today;
@@ -126,37 +126,40 @@ export function submitAnswer(userId: number, q: Question, choice: number | boole
 }
 
 /** Resetarea unui capitol: progresul se arhivează (clasamentul păstrează primele încercări), greșelile se șterg. */
-export function resetChapter(userId: number, chapter: string) {
+export function resetChapter(userId: number, subject: string, chapter: string) {
   const d = db();
-  d.prepare("UPDATE attempts SET archived = 1 WHERE user_id = ? AND chapter = ?").run(userId, chapter);
-  d.prepare("DELETE FROM wrong WHERE user_id = ? AND chapter = ?").run(userId, chapter);
+  d.prepare("UPDATE attempts SET archived = 1 WHERE user_id = ? AND subject = ? AND chapter = ?").run(userId, subject, chapter);
+  d.prepare("DELETE FROM wrong WHERE user_id = ? AND subject = ? AND chapter = ?").run(userId, subject, chapter);
 }
 
 export type Standing = { id: number; name: string; hue: number; ok: number; n: number };
 
 /** Clasament după răspunsurile corecte din prima încercare; reîncercările nu contează. */
-export function leaderboard(period: "week" | "all"): Standing[] {
+export function leaderboard(subject: string, period: "week" | "all"): Standing[] {
   const since = period === "week" ? weekStartKey() : "0000-00-00";
   return db()
     .prepare(
       `SELECT u.id, u.name, u.hue,
               COALESCE(SUM(a.correct), 0) AS ok, COUNT(a.id) AS n
        FROM users u
-       LEFT JOIN attempts a ON a.user_id = u.id AND a.first_try = 1 AND a.day >= ?
+       LEFT JOIN attempts a ON a.user_id = u.id AND a.subject = ? AND a.first_try = 1 AND a.day >= ?
        GROUP BY u.id
        ORDER BY ok DESC, n ASC, u.name`,
     )
-    .all(since) as Standing[];
+    .all(subject, since) as Standing[];
 }
 
 export type Summary = { answeredWeek: number; firstOk: number; firstN: number; streakDays: number };
 
-export function summary(userId: number): Summary {
+/** Totalurile sunt pe materie; seria de zile numără grilele de la orice materie. */
+export function summary(userId: number, subject: string): Summary {
   const d = db();
-  const week = d.prepare("SELECT COUNT(*) AS n FROM attempts WHERE user_id = ? AND day >= ?").get(userId, weekStartKey()) as { n: number };
+  const week = d
+    .prepare("SELECT COUNT(*) AS n FROM attempts WHERE user_id = ? AND subject = ? AND day >= ?")
+    .get(userId, subject, weekStartKey()) as { n: number };
   const first = d
-    .prepare("SELECT COALESCE(SUM(correct), 0) AS ok, COUNT(*) AS n FROM attempts WHERE user_id = ? AND first_try = 1")
-    .get(userId) as { ok: number; n: number };
+    .prepare("SELECT COALESCE(SUM(correct), 0) AS ok, COUNT(*) AS n FROM attempts WHERE user_id = ? AND subject = ? AND first_try = 1")
+    .get(userId, subject) as { ok: number; n: number };
   const days = new Set(
     (d.prepare("SELECT DISTINCT day FROM attempts WHERE user_id = ?").all(userId) as { day: string }[]).map((r) => r.day),
   );
@@ -171,6 +174,6 @@ export function summary(userId: number): Summary {
   return { answeredWeek: week.n, firstOk: first.ok, firstN: first.n, streakDays: streak };
 }
 
-export function addReport(userId: number, questionId: string, text: string) {
-  db().prepare("INSERT INTO reports (user_id, question_id, text, at) VALUES (?, ?, ?, ?)").run(userId, questionId, text, Date.now());
+export function addReport(userId: number, q: Question, text: string) {
+  db().prepare("INSERT INTO reports (user_id, subject, question_id, text, at) VALUES (?, ?, ?, ?, ?)").run(userId, q.subject, q.id, text, Date.now());
 }

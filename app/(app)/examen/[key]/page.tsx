@@ -5,7 +5,7 @@ import { Exam } from "./Exam";
 
 export default async function ExamPage({ params }: { params: Promise<{ key: string }> }) {
   await requireUser();
-  const p = paper((await params).key);
+  const p = paper("bio", (await params).key);
   if (!p) notFound();
   return <Exam key={p.key} paper={p} />;
 }

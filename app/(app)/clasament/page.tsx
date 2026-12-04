@@ -7,7 +7,7 @@ import { nr } from "@/lib/format";
 export default async function LeaderboardPage({ searchParams }: { searchParams: Promise<{ p?: string }> }) {
   const user = await requireUser();
   const period = (await searchParams).p === "tot" ? "all" : "week";
-  const rows = leaderboard(period);
+  const rows = leaderboard("bio", period);
   const leader = rows[0];
   return (
     <div className="column">

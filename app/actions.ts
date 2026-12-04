@@ -6,6 +6,7 @@ import { logIn, logOut, noteSignup, requireAdmin, requireUser, signupAllowed, st
 import { createUser, signupConfig } from "@/lib/users";
 import { timingSafeEqual } from "node:crypto";
 import { bank } from "@/lib/bank";
+import { subject } from "@/lib/subjects";
 import { db } from "@/lib/db";
 import { hashPassword, verifyPassword } from "@/lib/password";
 import { resetChapter } from "@/lib/practice";
@@ -28,11 +29,13 @@ export async function logoutAction() {
 
 export async function resetChapterAction(f: FormData) {
   const user = await requireUser();
+  const s = subject(str(f, "subject"));
+  if (!s) redirect("/");
   const chapter = str(f, "chapter");
-  if (!bank().chapterById.has(chapter)) redirect("/");
-  resetChapter(user.id, chapter);
+  if (!bank(s.id).chapterById.has(chapter)) redirect(`/${s.id}`);
+  resetChapter(user.id, s.id, chapter);
   revalidatePath("/", "layout");
-  redirect(`/capitol/${chapter}?resetat=1`);
+  redirect(`/${s.id}/capitol/${chapter}?resetat=1`);
 }
 
 export async function profileAction(_: FormState, f: FormData): Promise<FormState> {

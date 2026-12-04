@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { hashPassword } from "./password";
 import { bank } from "./bank";
+import { subjects } from "./subjects";
 import { dayKey } from "./time";
 
 const SCHEMA = `
@@ -63,7 +64,24 @@ CREATE TABLE IF NOT EXISTS reports (
   text TEXT NOT NULL,
   at INTEGER NOT NULL
 );
+CREATE TABLE IF NOT EXISTS card_progress (
+  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  subject TEXT NOT NULL, card_id TEXT NOT NULL, known INTEGER NOT NULL, seen_at INTEGER NOT NULL,
+  PRIMARY KEY (user_id, subject, card_id)
+);
 `;
+
+/** Bazele vechi (doar bio) primesc coloana `subject`, cu 'bio' pe rândurile existente. Idempotentă. */
+function migrate(d: DatabaseSync) {
+  for (const t of ["attempts", "wrong", "exams", "reports"]) {
+    const cols = d.prepare(`PRAGMA table_info(${t})`).all() as { name: string }[];
+    if (!cols.some((c) => c.name === "subject")) d.exec(`ALTER TABLE ${t} ADD COLUMN subject TEXT NOT NULL DEFAULT 'bio'`);
+  }
+  d.exec(`
+    CREATE INDEX IF NOT EXISTS attempts_user_subject ON attempts(user_id, subject, archived, question_id);
+    CREATE INDEX IF NOT EXISTS attempts_first_subject ON attempts(subject, first_try, day);
+  `);
+}
 
 // Nuanțe stabile pentru avataruri, la cel puțin 30° una de alta; fără violet/indigo.
 export const HUES = [15, 175, 75, 205, 135, 330, 45, 105, 350, 160];
@@ -76,6 +94,7 @@ export function db(): DatabaseSync {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   const d = new DatabaseSync(file);
   d.exec(SCHEMA);
+  migrate(d);
   seed(d);
   g.__db = d;
   return d;
@@ -95,24 +114,28 @@ function seed(d: DatabaseSync) {
   if (process.env.DEMO_SEED === "1") seedDemo(d);
 }
 
-/** Colegi de demonstrație cu activitate din ultimele 12 zile, ca să aibă clasamentul ce arăta. Nu se pot autentifica. */
+/** Colegi de demonstrație cu activitate din ultimele 12 zile, ca să aibă clasamentele ce arăta. Nu se pot autentifica. */
 function seedDemo(d: DatabaseSync) {
   const people = [
     { name: "Ioana", accuracy: 0.84, perDay: 26 },
     { name: "Matei", accuracy: 0.71, perDay: 18 },
     { name: "Sara", accuracy: 0.77, perDay: 9 },
   ];
-  const { questions } = bank();
+  // bio din plin, mate mai puțin
+  const plan = [
+    { subject: "bio", share: 1 },
+    { subject: "mate", share: 0.4 },
+  ].filter((p) => subjects().some((s) => s.id === p.subject && s.available));
   let seedN = 7;
   const rand = () => ((seedN = (seedN * 16807) % 2147483647) / 2147483647);
   const insUser = d.prepare(
     "INSERT INTO users (username, name, pass, is_admin, hue, is_demo, created_at) VALUES (?, ?, ?, 0, ?, 1, ?)",
   );
   const insAttempt = d.prepare(
-    "INSERT INTO attempts (user_id, question_id, chapter, correct, first_try, day, at) VALUES (?, ?, ?, ?, ?, ?, ?)",
+    "INSERT INTO attempts (user_id, subject, question_id, chapter, correct, first_try, day, at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
   );
   const insWrong = d.prepare(
-    "INSERT OR REPLACE INTO wrong (user_id, question_id, chapter, streak, last_day) VALUES (?, ?, ?, 0, NULL)",
+    "INSERT OR REPLACE INTO wrong (user_id, subject, question_id, chapter, streak, last_day) VALUES (?, ?, ?, ?, 0, NULL)",
   );
   const delWrong = d.prepare("DELETE FROM wrong WHERE user_id = ? AND question_id = ?");
   d.exec("BEGIN");
@@ -122,17 +145,20 @@ function seedDemo(d: DatabaseSync) {
       insUser.run(`demo-${p.name.toLowerCase()}`, p.name, hashPassword(crypto.randomUUID()), HUES[i + 1], Date.now())
         .lastInsertRowid,
     );
-    const seen = new Set<string>();
-    for (let day = 12; day >= 0; day--) {
-      const count = Math.round(p.perDay * (0.4 + rand() * 1.2));
-      for (let k = 0; k < count; k++) {
-        const q = questions[Math.floor(rand() * questions.length)];
-        const at = Date.now() - day * 86400000 - Math.floor(rand() * 8 * 3600000);
-        const ok = rand() < p.accuracy;
-        insAttempt.run(id, q.id, q.chapter, ok ? 1 : 0, seen.has(q.id) ? 0 : 1, dayKey(new Date(at)), at);
-        seen.add(q.id);
-        if (ok) delWrong.run(id, q.id);
-        else insWrong.run(id, q.id, q.chapter);
+    for (const { subject, share } of plan) {
+      const { questions } = bank(subject);
+      const seen = new Set<string>();
+      for (let day = 12; day >= 0; day--) {
+        const count = Math.round(p.perDay * share * (0.4 + rand() * 1.2));
+        for (let k = 0; k < count; k++) {
+          const q = questions[Math.floor(rand() * questions.length)];
+          const at = Date.now() - day * 86400000 - Math.floor(rand() * 8 * 3600000);
+          const ok = rand() < p.accuracy;
+          insAttempt.run(id, subject, q.id, q.chapter, ok ? 1 : 0, seen.has(q.id) ? 0 : 1, dayKey(new Date(at)), at);
+          seen.add(q.id);
+          if (ok) delWrong.run(id, q.id);
+          else insWrong.run(id, subject, q.id, q.chapter);
+        }
       }
     }
   });

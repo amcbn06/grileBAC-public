@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { currentUser, sameOrigin } from "@/lib/auth";
-import { bank } from "@/lib/bank";
+import { questionById } from "@/lib/bank";
 import { submitAnswer } from "@/lib/practice";
 
 export async function POST(req: NextRequest) {
@@ -8,7 +8,8 @@ export async function POST(req: NextRequest) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: "neautentificat" }, { status: 401 });
   const body = (await req.json().catch(() => null)) as { id?: unknown; choice?: unknown } | null;
-  const q = typeof body?.id === "string" ? bank().byId.get(body.id) : undefined;
+  // materia vine din întrebare (id-urile sunt unice între materii)
+  const q = typeof body?.id === "string" ? questionById(body.id) : undefined;
   if (!q) return NextResponse.json({ error: "întrebare necunoscută" }, { status: 400 });
   const choice = body!.choice;
   const valid =

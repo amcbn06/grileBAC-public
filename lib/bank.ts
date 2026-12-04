@@ -1,14 +1,26 @@
-// Banca de întrebări: data/taxonomy.json + data/questions/*.json, citite o dată la pornire.
+// Banca de întrebări pe materii: data/<materie>/taxonomy.json + questions/*.json, citite o dată la pornire.
 import fs from "node:fs";
 import path from "node:path";
+import { subject, subjects } from "./subjects";
 
-export type Chapter = { id: string; name: string; class: 11 | 12; group?: string; topics: string[] };
+export type Chapter = { id: string; name: string; class: number; group?: string; topics: string[] };
 
 export type Question = {
   id: string;
   subject: string;
+  /** „tex”: textele conțin formule între $...$ */
+  format?: "text" | "tex";
   chapter: string;
-  source: { kind: "official" | "generated"; label: string; year?: number; session?: string; item?: string; pdf?: string };
+  source: {
+    kind: "official" | "generated";
+    label: string;
+    year?: number;
+    session?: string;
+    item?: string;
+    pdf?: string;
+    /** ex. „răspuns calculat, fără barem oficial” */
+    note?: string;
+  };
   type: "single" | "truefalse";
   statement: string;
   options?: string[];
@@ -18,13 +30,16 @@ export type Question = {
 };
 
 /** Ce primește clientul înainte să răspundă: fără cheie și fără explicație. */
-export type PublicQuestion = Pick<Question, "id" | "chapter" | "type" | "statement" | "options"> & {
+export type PublicQuestion = Pick<Question, "id" | "subject" | "format" | "chapter" | "type" | "statement" | "options"> & {
   source: string;
+  sourceNote?: string;
   chapterName: string;
 };
 
-/** O variantă oficială completă: cei 5 itemi de la I.C și cei 3 de la I.D, în ordine. */
-export type Session = { key: string; year: number; session: string; label: string; pdf: string; items: string[] };
+/** O variantă oficială completă, cu itemii în ordine (bio: 5 de la I.C și 3 de la I.D; mate: cei 6 de la Subiectul I). */
+export type Session = { key: string; year: number; session: string; label: string; pdf?: string; items: string[] };
+
+export type Card = { id: string; group: string; front: string; back: string; prompt?: string };
 
 type Bank = {
   sessions: Session[];
@@ -35,11 +50,14 @@ type Bank = {
   byChapter: Map<string, Question[]>;
 };
 
-const g = globalThis as unknown as { __bank?: Bank };
+const g = globalThis as unknown as { __banks?: Map<string, Bank>; __index?: Map<string, Question> };
 
-export function bank(): Bank {
-  if (g.__bank) return g.__bank;
-  const dir = path.join(process.cwd(), "data", "bio");
+/** Banca unei materii (cu cache). Id-ul trebuie să fie al unei materii din registru. */
+export function bank(subjectId: string): Bank {
+  const cache = (g.__banks ??= new Map());
+  const hit = cache.get(subjectId);
+  if (hit) return hit;
+  const dir = path.join(process.cwd(), "data", subjectId);
   const chapters: Chapter[] = JSON.parse(fs.readFileSync(path.join(dir, "taxonomy.json"), "utf8")).chapters;
   const qdir = path.join(dir, "questions");
   const questions: Question[] = fs
@@ -50,7 +68,7 @@ export function bank(): Bank {
   const byChapter = new Map<string, Question[]>(chapters.map((c) => [c.id, []]));
   for (const q of questions) byChapter.get(q.chapter)?.push(q);
   const rawSessions: Record<string, Omit<Session, "key">> = JSON.parse(fs.readFileSync(path.join(qdir, "sessions.json"), "utf8"));
-  g.__bank = {
+  const b: Bank = {
     sessions: Object.entries(rawSessions).map(([key, s]) => ({ key, ...s })),
     chapters,
     chapterById: new Map(chapters.map((c) => [c.id, c])),
@@ -58,17 +76,36 @@ export function bank(): Bank {
     byId: new Map(questions.map((q) => [q.id, q])),
     byChapter,
   };
-  return g.__bank;
+  cache.set(subjectId, b);
+  return b;
+}
+
+/** Întrebarea cu acest id, din oricare materie disponibilă (id-urile sunt unice global). */
+export function questionById(id: string): Question | undefined {
+  if (!g.__index) {
+    g.__index = new Map();
+    for (const s of subjects().filter((x) => x.available)) for (const q of bank(s.id).questions) g.__index.set(q.id, q);
+  }
+  return g.__index.get(id);
 }
 
 export function toPublic(q: Question): PublicQuestion {
   return {
     id: q.id,
+    subject: q.subject,
+    format: q.format,
     chapter: q.chapter,
-    chapterName: bank().chapterById.get(q.chapter)?.name ?? q.chapter,
+    chapterName: bank(q.subject).chapterById.get(q.chapter)?.name ?? q.chapter,
     type: q.type,
     statement: q.statement,
     options: q.options,
     source: q.source.label,
+    sourceNote: q.source.note,
   };
+}
+
+/** Flashcardurile materiei, dacă are `cards: true`. */
+export function cards(subjectId: string): Card[] {
+  if (!subject(subjectId)?.cards) return [];
+  return JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", subjectId, "flashcards.json"), "utf8")).cards;
 }

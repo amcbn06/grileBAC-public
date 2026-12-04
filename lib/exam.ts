@@ -1,25 +1,30 @@
-// Modul examen: o variantă oficială întreagă de la Subiectul I.C + I.D, notată ca la BAC.
+// Modul examen: o variantă oficială întreagă, notată ca la BAC. Regulile (puncte pe item, corecturi) vin din data/subjects.json.
 import { bank, toPublic, type PublicQuestion, type Session } from "./bank";
 import { db } from "./db";
 import { submitAnswer } from "./practice";
+import { requireSubject } from "./subjects";
 
-/** Puncte pe item, ca în barem: 2p pe grilă, 2p pe A/F, 2p pe corectura fiecărei afirmații false. */
-export const POINTS = 2;
+/** Puncte pe item și dacă există corecturi. Bio: 2p pe grilă, 2p pe A/F, 2p pe corectura fiecărei afirmații false; mate: 5p pe item. */
+export function rules(subject: string) {
+  const e = requireSubject(subject).exam;
+  return { points: e?.pointsPerItem ?? 2, corrections: e?.corrections ?? false };
+}
 
-export type ExamPaper = { key: string; label: string; questions: PublicQuestion[] };
+export type ExamPaper = { key: string; label: string; subject: string; points: number; corrections: boolean; questions: PublicQuestion[] };
 
-export function paper(key: string): ExamPaper | null {
-  const { sessions, byId } = bank();
+export function paper(subject: string, key: string): ExamPaper | null {
+  const { sessions, byId } = bank(subject);
   const s = sessions.find((x) => x.key === key);
   if (!s) return null;
-  return { key: s.key, label: s.label, questions: s.items.map((id) => toPublic(byId.get(id)!)) };
+  const { points, corrections } = rules(subject);
+  return { key: s.key, label: s.label, subject, points, corrections, questions: s.items.map((id) => toPublic(byId.get(id)!)) };
 }
 
 /** Variantă aleatoare, de preferat una pe care utilizatorul n-a dat-o încă. */
-export function randomSessionKey(userId: number): string {
-  const { sessions } = bank();
+export function randomSessionKey(userId: number, subject: string): string {
+  const { sessions } = bank(subject);
   const done = new Set(
-    (db().prepare("SELECT DISTINCT session_key FROM exams WHERE user_id = ?").all(userId) as { session_key: string }[]).map(
+    (db().prepare("SELECT DISTINCT session_key FROM exams WHERE user_id = ? AND subject = ?").all(userId, subject) as { session_key: string }[]).map(
       (r) => r.session_key,
     ),
   );
@@ -32,14 +37,15 @@ export type ItemResult = { id: string; choice: number | boolean | null; correct:
 export type ExamResult = {
   examId: number;
   autoPoints: number;
-  /** puncte posibile pentru corecturi: câte afirmații sunt false × 2p (le notează elevul singur) */
+  /** puncte posibile pentru corecturi: câte afirmații sunt false × puncte pe item (le notează elevul singur); 0 la materiile fără corecturi */
   correctionPoints: number;
   maxPoints: number;
   items: ItemResult[];
 };
 
-export function grade(userId: number, s: Session, answers: Record<string, unknown>, seconds: number): ExamResult {
-  const { byId } = bank();
+export function grade(userId: number, subject: string, s: Session, answers: Record<string, unknown>, seconds: number): ExamResult {
+  const { byId } = bank(subject);
+  const { points, corrections } = rules(subject);
   const items: ItemResult[] = s.items.map((id) => {
     const q = byId.get(id)!;
     const raw = answers[id];
@@ -52,39 +58,42 @@ export function grade(userId: number, s: Session, answers: Record<string, unknow
     const r = submitAnswer(userId, q, raw as number | boolean);
     return { id, choice: raw as number | boolean, correct: r.correct, answer: q.answer, explanation: q.explanation };
   });
-  const autoPoints = items.filter((i) => i.correct).length * POINTS;
-  const correctionPoints = items.filter((i) => byId.get(i.id)!.type === "truefalse" && i.answer === false).length * POINTS;
-  const maxPoints = items.length * POINTS + correctionPoints;
+  const autoPoints = items.filter((i) => i.correct).length * points;
+  const correctionPoints = corrections
+    ? items.filter((i) => byId.get(i.id)!.type === "truefalse" && i.answer === false).length * points
+    : 0;
+  const maxPoints = items.length * points + correctionPoints;
   const examId = Number(
     db()
-      .prepare("INSERT INTO exams (user_id, session_key, auto_points, max_points, seconds, at) VALUES (?, ?, ?, ?, ?, ?)")
-      .run(userId, s.key, autoPoints, maxPoints, Math.max(0, Math.round(seconds)), Date.now()).lastInsertRowid,
+      .prepare("INSERT INTO exams (user_id, subject, session_key, auto_points, max_points, seconds, at) VALUES (?, ?, ?, ?, ?, ?, ?)")
+      .run(userId, subject, s.key, autoPoints, maxPoints, Math.max(0, Math.round(seconds)), Date.now()).lastInsertRowid,
   );
   return { examId, autoPoints, correctionPoints, maxPoints, items };
 }
 
-/** Elevul își notează singur corecturile: maximum 2p pe fiecare afirmație falsă. */
+/** Elevul își notează singur corecturile: maximum câte un item (2p la bio) pe fiecare afirmație falsă. */
 export function setSelfPoints(userId: number, examId: number, points: number): boolean {
-  const row = db().prepare("SELECT max_points, auto_points FROM exams WHERE id = ? AND user_id = ?").get(examId, userId) as
-    | { max_points: number; auto_points: number }
+  const row = db().prepare("SELECT subject, session_key FROM exams WHERE id = ? AND user_id = ?").get(examId, userId) as
+    | { subject: string; session_key: string }
     | undefined;
   if (!row) return false;
-  const exam = db().prepare("SELECT session_key FROM exams WHERE id = ?").get(examId) as { session_key: string };
-  const s = bank().sessions.find((x) => x.key === exam.session_key);
-  const falseCount = s ? s.items.filter((id) => bank().byId.get(id)!.answer === false).length : 0;
-  const capped = Math.max(0, Math.min(points, falseCount * POINTS));
+  const { corrections, points: perItem } = rules(row.subject);
+  const b = bank(row.subject);
+  const s = b.sessions.find((x) => x.key === row.session_key);
+  const falseCount = corrections && s ? s.items.filter((id) => b.byId.get(id)!.answer === false).length : 0;
+  const capped = Math.max(0, Math.min(points, falseCount * perItem));
   db().prepare("UPDATE exams SET self_points = ? WHERE id = ?").run(capped, examId);
   return true;
 }
 
 export type ExamRow = { id: number; session_key: string; label: string; points: number; max: number; seconds: number; at: number };
 
-export function history(userId: number, limit = 10): ExamRow[] {
-  const { sessions } = bank();
+export function history(userId: number, subject: string, limit = 10): ExamRow[] {
+  const { sessions } = bank(subject);
   return (
     db()
-      .prepare("SELECT id, session_key, auto_points, self_points, max_points, seconds, at FROM exams WHERE user_id = ? ORDER BY at DESC LIMIT ?")
-      .all(userId, limit) as { id: number; session_key: string; auto_points: number; self_points: number; max_points: number; seconds: number; at: number }[]
+      .prepare("SELECT id, session_key, auto_points, self_points, max_points, seconds, at FROM exams WHERE user_id = ? AND subject = ? ORDER BY at DESC LIMIT ?")
+      .all(userId, subject, limit) as { id: number; session_key: string; auto_points: number; self_points: number; max_points: number; seconds: number; at: number }[]
   ).map((r) => ({
     id: r.id,
     session_key: r.session_key,

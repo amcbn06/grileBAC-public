@@ -9,7 +9,7 @@ import { nr } from "@/lib/format";
 
 function sourceLine(chapter: string, total: number) {
   if (!total) return "Încă nu are grile.";
-  const official = (bank().byChapter.get(chapter) ?? []).filter((q) => q.source.kind === "official").length;
+  const official = (bank("bio").byChapter.get(chapter) ?? []).filter((q) => q.source.kind === "official").length;
   if (official === total) return `${nr(total, "grilă", "grile")} din subiectele oficiale.`;
   if (official === 0) return `${nr(total, "problemă generată", "probleme generate")}, în stilul Subiectului al II-lea.`;
   return `${nr(official, "grilă oficială", "grile oficiale")} și ${nr(total - official, "generată", "generate")}.`;
@@ -25,9 +25,9 @@ export default async function ChapterPage({
   const { id } = await params;
   const { resetat } = await searchParams;
   const user = await requireUser();
-  const chapter = bank().chapterById.get(id);
+  const chapter = bank("bio").chapterById.get(id);
   if (!chapter) notFound();
-  const p = chapterProgress(user.id).find((c) => c.id === id)!;
+  const p = chapterProgress(user.id, "bio").find((c) => c.id === id)!;
   const unseen = p.total - p.seen;
 
   return (
@@ -103,6 +103,7 @@ export default async function ChapterPage({
           <details className="danger">
             <summary>Resetează capitolul</summary>
             <form action={resetChapterAction}>
+              <input type="hidden" name="subject" value="bio" />
               <input type="hidden" name="chapter" value={id} />
               <button className="btn danger" type="submit" disabled={p.seen === 0}>
                 Da, resetează {chapter.name}

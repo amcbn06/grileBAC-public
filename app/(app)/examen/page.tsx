@@ -9,8 +9,8 @@ const mmss = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, 
 
 export default async function ExamListPage() {
   const user = await requireUser();
-  const { sessions } = bank();
-  const past = history(user.id, 50);
+  const { sessions } = bank("bio");
+  const past = history(user.id, "bio", 50);
   const best = new Map<string, { points: number; max: number }>();
   for (const e of past) {
     const b = best.get(e.session_key);

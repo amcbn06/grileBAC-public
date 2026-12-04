@@ -6,5 +6,5 @@ import { randomSessionKey } from "@/lib/exam";
 export async function GET(req: NextRequest) {
   const user = await currentUser();
   if (!user) return NextResponse.redirect(new URL("/login", req.url));
-  return NextResponse.redirect(new URL(`/examen/${randomSessionKey(user.id)}`, req.url));
+  return NextResponse.redirect(new URL(`/examen/${randomSessionKey(user.id, "bio")}`, req.url));
 }

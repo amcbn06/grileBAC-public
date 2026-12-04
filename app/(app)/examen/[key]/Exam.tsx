@@ -41,7 +41,7 @@ export function Exam({ paper }: { paper: ExamPaper }) {
       const r = await fetch("/api/exam", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ key: paper.key, answers, seconds: (Date.now() - started.current) / 1000 }),
+        body: JSON.stringify({ s: paper.subject, key: paper.key, answers, seconds: (Date.now() - started.current) / 1000 }),
       });
       if (!r.ok) throw new Error(String(r.status));
       setResult(await r.json());

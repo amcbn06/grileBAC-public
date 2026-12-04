@@ -1,6 +1,6 @@
 import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { bank } from "@/lib/bank";
+import { questionById } from "@/lib/bank";
 import { deleteUserAction, logoutAction, themeAction } from "@/app/actions";
 import { cookies } from "next/headers";
 import { Avatar } from "@/components/Avatar";
@@ -94,7 +94,7 @@ export default async function AccountPage() {
               <div className="form">
                 {reports.length === 0 && <p className="muted" style={{ margin: 0 }}>Nicio semnalare deocamdată.</p>}
                 {reports.map((r) => {
-                  const q = bank().byId.get(r.question_id);
+                  const q = questionById(r.question_id);
                   return (
                     <div key={r.id} className="user-row">
                       <span className="muted" style={{ fontSize: 13 }}>

@@ -8,7 +8,7 @@ import { LoginForm } from "./LoginForm";
 
 export default async function LoginPage() {
   if (await currentUser()) redirect("/");
-  const { questions, chapters } = bank();
+  const { questions, chapters } = bank("bio");
   const years = questions.flatMap((q) => (q.source.kind === "official" ? [Number(q.id.slice(0, 4))] : []));
   const filled = chapters.filter((c) => questions.some((q) => q.chapter === c.id)).length;
   return (

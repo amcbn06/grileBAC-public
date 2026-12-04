@@ -10,13 +10,13 @@ const dateFmt = new Intl.DateTimeFormat("ro-RO", { timeZone: "Europe/Bucharest",
 
 export default async function Home() {
   const user = await requireUser();
-  const progress = chapterProgress(user.id);
-  const s = summary(user.id);
-  const total = bank().questions.length;
+  const progress = chapterProgress(user.id, "bio");
+  const s = summary(user.id, "bio");
+  const total = bank("bio").questions.length;
   const seen = progress.reduce((a, c) => a + c.seen, 0);
   const wrong = progress.reduce((a, c) => a + c.wrong, 0);
   const byWrong = progress.filter((c) => c.wrong > 0).sort((a, b) => b.wrong - a.wrong);
-  const board = leaderboard("week").slice(0, 5);
+  const board = leaderboard("bio", "week").slice(0, 5);
   const firstName = user.name.split(" ")[0];
   const pct = s.firstN ? Math.round((100 * s.firstOk) / s.firstN) : null;
   const next = progress.find((c) => c.total > 0 && c.seen < c.total);

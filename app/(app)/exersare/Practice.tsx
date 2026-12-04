@@ -8,8 +8,8 @@ import { nr } from "@/lib/format";
 type Phase = "loading" | "ask" | "sending" | "answered" | "empty" | "done" | "error";
 const LETTERS = ["A", "B", "C", "D", "E"];
 
-export function Practice(props: { mode: Mode; chapter: string | null; title: string; back: { href: string; label: string } }) {
-  const { mode, chapter, title, back } = props;
+export function Practice(props: { subject: string; mode: Mode; chapter: string | null; title: string; back: { href: string; label: string } }) {
+  const { subject, mode, chapter, title, back } = props;
   const [phase, setPhase] = useState<Phase>("loading");
   const [q, setQ] = useState<PublicQuestion | null>(null);
   const [choice, setChoice] = useState<number | boolean | null>(null);
@@ -28,7 +28,7 @@ export function Practice(props: { mode: Mode; chapter: string | null; title: str
     setResult(null);
     setReporting("closed");
     setReportText("");
-    const params = new URLSearchParams({ mode });
+    const params = new URLSearchParams({ s: subject, mode });
     if (chapter) params.set("c", chapter);
     params.set("recent", recent.current.join(","));
     try {
@@ -45,7 +45,7 @@ export function Practice(props: { mode: Mode; chapter: string | null; title: str
     } catch {
       setPhase("error");
     }
-  }, [mode, chapter]);
+  }, [subject, mode, chapter]);
 
   useEffect(() => {
     load();
@@ -148,8 +148,8 @@ export function Practice(props: { mode: Mode; chapter: string | null; title: str
           <p className="verdict">{mode === "wrong" ? "Nicio grilă de recuperat aici." : "Nu sunt grile aici încă."}</p>
           <p className="muted">{mode === "wrong" ? "Grilele greșite apar aici până le recuperezi." : "Alege alt capitol."}</p>
           <div className="p-actions">
-            {chapter && mode === "wrong" && <Link className="btn primary" href={`/exersare?mode=chapter&c=${chapter}`}>Exersează capitolul</Link>}
-            <Link className="btn" href="/exersare?mode=random">Toată materia</Link>
+            {chapter && mode === "wrong" && <Link className="btn primary" href={`/${subject}/exersare?mode=chapter&c=${chapter}`}>Exersează capitolul</Link>}
+            <Link className="btn" href={`/${subject}/exersare?mode=random`}>Toată materia</Link>
           </div>
         </div>
       )}
@@ -167,7 +167,7 @@ export function Practice(props: { mode: Mode; chapter: string | null; title: str
           </p>
           <div className="p-actions">
             {missed.current.size > 0 && mode !== "wrong" && (
-              <Link className="btn primary" href={`/exersare?mode=wrong${chapter ? `&c=${chapter}` : ""}`}>
+              <Link className="btn primary" href={`/${subject}/exersare?mode=wrong${chapter ? `&c=${chapter}` : ""}`}>
                 Reia cele greșite ({missed.current.size})
               </Link>
             )}
