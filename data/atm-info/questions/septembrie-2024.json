@@ -1,0 +1,218 @@
+[
+ {
+  "id": "atm-septembrie-2024-1",
+  "subject": "atm-info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "septembrie-2024",
+   "item": "1",
+   "label": "Admitere ATM, septembrie 2024, problema 1"
+  },
+  "statement": "Indicați valoarea afișată pe ecran după execuția secvenței de cod de mai jos:\n```cpp\nvoid fun(char str1[], char str2[], int index){\n    str2[index] = str1[index];\n    if (index==10)\n        return;\n    fun(str1, str2, index + 1);\n}\nint main(){\n    char str1[20]=\"ANA ARE MERE\", str2[20]={0};\n    fun(str1, str2, 0);\n    printf(\"%s \", str2);\n    return 0;\n}\n```",
+  "options": [
+   "ANA ARE",
+   "nu se afișează nimic",
+   "ANA ARE MER",
+   "ANA ARE MERE"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-septembrie-2024-2",
+  "subject": "atm-info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "septembrie-2024",
+   "item": "2",
+   "label": "Admitere ATM, septembrie 2024, problema 2"
+  },
+  "statement": "Care este suma gradelor tuturor nodurilor grafului descris prin matricea de\nadiacență de mai jos?\n```cpp\n 0    1   1   1   0   0   0\n 1    0   1   0   0   0   0\n 1    1   0   0   0   0   1\n 1    0   0   0   1   1   0\n 0    0   0   1   0   1   0\n 0    0   0   1   1   0   0\n(0    0   1   0   0   0   0)\n```",
+  "options": [
+   "8",
+   "16",
+   "15",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-septembrie-2024-3",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "septembrie-2024",
+   "item": "3",
+   "label": "Admitere ATM, septembrie 2024, problema 3"
+  },
+  "statement": "Funcția de mai jos trebuie să inverseze poziția elementelor vectorului arr (primul\nelement devine ultimul, al doilea penultimul ș.a.m.d.).\n```cpp\nvoid invers (int arr[], int n){\n    int i, j;\n    for (...............; i < j; i++, j--) {\n         int ele = arr[i];\n         arr[i] = arr[j];\n         arr[j] = ele;\n    }\n}\n```\nCu ce trebuie înlocuită zona marcată prin ............. pentru ca funcția să îndeplinească\nîn mod corect sarcina?",
+  "options": [
+   "i = 0, j = n",
+   "i = 0, j = n - 1",
+   "i = 1, j = n – 1",
+   "i = n - 1, j = 1"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-septembrie-2024-4",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "septembrie-2024",
+   "item": "4",
+   "label": "Admitere ATM, septembrie 2024, problema 4"
+  },
+  "statement": "Fie secvența de cod de mai jos. Menționați cu ce trebuie înlocuită linia punctată,\nastfel încât pe ecran să se afișeze interclasarea vectorilor x și y, adică “1 2 3 4 5 6 7 8”.\n```cpp\nint x[10] = { 1,3,5,7,0,0,0,0,0,0 };\nint y[10] = { 2,4,6,8,0,0,0,0,0,0 };\nint z[10] = { 0,0,0,0,0,0,0,0,0,0 };\nint i = 0, j = 0, k=0;\nwhile (i < 4 && j < 4)\n{\n     if (x[i] < y[j])\n           z[k++] = x[i++];\n     else\n           z[k++] = y[j++];\n}\n.......................\nfor (i = 0; i < 8; i++)\n     printf(\"%d \", z[i]);\n```",
+  "options": [
+   "z[k]=y[ j ]",
+   "z[k]=x[ i+1 ]",
+   "z[k]=x[ i ]",
+   "z[k]=y[ j+1 ]"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-septembrie-2024-5",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "septembrie-2024",
+   "item": "5",
+   "label": "Admitere ATM, septembrie 2024, problema 5"
+  },
+  "statement": "Se consideră secvența de cod de mai jos. Selectați afirmația corectă referitoare la\nvectorul v rezultat.\n```cpp\nint v[100];\nint i;\nfor (i = 0; i < 100; i++)\n     v[i] = i;\nfor (i = 0; i < 100; i++)\n     v[i] *= 2;\n```",
+  "options": [
+   "conține doar elemente mai mici decât 100",
+   "conține toate valorile de la 0 la 100",
+   "conține doar elemente pare",
+   "conține doar valori de 2"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-septembrie-2024-6",
+  "subject": "atm-info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "septembrie-2024",
+   "item": "6",
+   "label": "Admitere ATM, septembrie 2024, problema 6"
+  },
+  "statement": "Menționați ce se afișează în urma execuției secvenței de cod de mai jos:\n```cpp\nint i;\nchar str[100] = \"Am zis:\";\nchar s1[] = \"Ha\";\nchar s2[] = \" ha\";\nstrcat(str, s1);\nfor (i = 0; i < 2; i++)\n     strcat(str, s2);\nprintf(\"%s\", str);\n```",
+  "options": [
+   "Am zis:Ha ha!",
+   "Am zis:ha ha ha",
+   "Am zis:Ha ha",
+   "Am zis:Ha ha ha"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-septembrie-2024-7",
+  "subject": "atm-info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "septembrie-2024",
+   "item": "7",
+   "label": "Admitere ATM, septembrie 2024, problema 7"
+  },
+  "statement": "Indicați ce se afișează pe ecran după execuția secvenței de cod de mai jos:\n```cpp\nint f (int x, int y) {\n     if (x == y) return x;\n\n       if (x > y) return f(x - y, y);\n       else return f(x, y - x);\n}\nvoid main() {\n     int x = 25, y = 10;\n     printf(\"%d\\n\", f(x, y));\n}\n```",
+  "options": [
+   "cel mai mare divizor comun al lui x si y",
+   "maximul dintre x si y",
+   "minimul dintre x si y",
+   "cel mai mic multiplu comun al lui x si y"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-septembrie-2024-8",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "septembrie-2024",
+   "item": "8",
+   "label": "Admitere ATM, septembrie 2024, problema 8"
+  },
+  "statement": "Precizaţi ce verifică funcţia de mai jos când este aplicată asupra unei matrice\npătratice oarecare A de dimensiune n cu n ≤ 100 :\n```cpp\nvoid check_matrix(int A[ ][100], int n)\n{\n     int i, j, s = 0;\n     for (i = 0; i < n; i++)\n          for (j = 0; j < i; j++)\n                if (A[i][j] == A[j][i])\n                   s += 1;\n\n      if (s     >= n * (n - 1)/2)\n              printf(\"verify: true\\n\");\n      else\n              printf(\"verify: false\\n\");\n}\n```",
+  "options": [
+   "matricea conţine valorile şirului 1, 2, 3, 4, ....., (n – 1)",
+   "matricea este identică cu transpusa ei",
+   "matricea conţine cel puţin n * (n – 1)/2 elemente diferite de 0",
+   "matricea conţine cel puţin n * (n – 1)/2 elemente identice"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-septembrie-2024-9",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "septembrie-2024",
+   "item": "9",
+   "label": "Admitere ATM, septembrie 2024, problema 9"
+  },
+  "statement": "Precizaţi ce afişează secvenţa următoare de cod:\n```cpp\nint x = 2024, y = 3, z;\nz = ((x-- / y) % ++y) * y;\nprintf(\"%d, %d , %d \", x, y, z);\n```",
+  "options": [
+   "2023, 4, 8",
+   "2023, 4, 7",
+   "2024, 3, 7",
+   "2023, 3, 8"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ }
+]

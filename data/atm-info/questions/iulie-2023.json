@@ -1,0 +1,218 @@
+[
+ {
+  "id": "atm-iulie-2023-1",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "iulie-2023",
+   "item": "1",
+   "label": "Admitere ATM, iulie 2023, problema 1"
+  },
+  "statement": "Indicați rezultatul execuției programului prezentat mai jos:\n```cpp\nint to_print(int n){\n      if (n%2==0 && n%3==0)\n            return 1;\n\n      return 0;\n}\nvoid main() {\n      int i;\n      for (i = 1; i <= 100; i++) {\n             if (to_print(i) == 1)\n                   printf(\"%d \", i);\n      }\n}\n```",
+  "options": [
+   "Afișarea tuturor numerelor divizibile cu 2 din intervalul (1,100)",
+   "Afișarea tuturor numerelor prime din intervalul (1,100)",
+   "Afișarea tuturor numerelor divizibile cu 6 din intervalul [1,100]",
+   "Afișarea tuturor numerelor divizibile cu 3 din intervalul [1,100]"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2023-2",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "iulie-2023",
+   "item": "2",
+   "label": "Admitere ATM, iulie 2023, problema 2"
+  },
+  "statement": "Fie dată matricea pătratică matrix, având n linii și n coloane, indexate între 0 și n-1.\nAlegeți varianta corectă pentru a înlocui linia punctată astfel încât secvența de\ninstrucțiuni obținută să afișeze toate elementele de pe diagonala secundară și de sub\ndiagonala secundară.\n```cpp\nfor (i=0; i<n; i++) {\n      ..............\n            printf(\"%d \", matrix[i][n-j-1]);\n}\n```",
+  "options": [
+   "for (j = i; j >= 0; j--)",
+   "for (j = i; j > 0; j--)",
+   "for (j = 0; j < i; j--)",
+   "for (j = 0; j < i; j++)"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2023-3",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "iulie-2023",
+   "item": "3",
+   "label": "Admitere ATM, iulie 2023, problema 3"
+  },
+  "statement": "Fie două variabile întregi a și b. Valorile stocate în aceste variabile sunt cuprinse în\nintervalul [0,999]. Secvența de cod de mai jos are ca scop interschimbarea valorilor\nvariabilelor a și b fără a utiliza o variabilă suplimentară.\n```cpp\na *= 1000;\n..........\nb = (a-b)/1000;\na -= (b*1000);\n```\nCu ce trebuie înlocuită linia marcată prin .......... pentru ca secvența de cod să\nîndeplinească în mod corect cerința propusă?",
+  "options": [
+   "a -= b",
+   "a += b",
+   "b += a",
+   "b -= a"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2023-4",
+  "subject": "atm-info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "iulie-2023",
+   "item": "4",
+   "label": "Admitere ATM, iulie 2023, problema 4"
+  },
+  "statement": "Ce va fi afișat în urma execuției programului definit mai jos?\n```cpp\nvoid f(char s[], int i, int n){\n      if (i >= n-1)\n             return;\n      if ((s[i]>='a' && s[i]<='z') || (s[i]>='A' && s[i]<='Z'))\n             s[i] = '*';\n      else\n             s[i] = '$';\n      f(s, ++i, n);\n}\nvoid main(){\n      char sir[] = \"paro22la\";\n      f(sir, 0, sizeof(sir));\n      f(sir, 0, sizeof(sir));\n      printf(\"sir:%s|\", sir);\n}\n```",
+  "options": [
+   "sir:****$$**|",
+   "sir:********|",
+   "sir:*$*|",
+   "sir:$$$$$$$$|"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2023-5",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "iulie-2023",
+   "item": "5",
+   "label": "Admitere ATM, iulie 2023, problema 5"
+  },
+  "statement": "Precizați ce se afișează în urma execuției programului de mai jos:\n```cpp\nint f(int x) {\n      return x/2023 - x%2023 + 2023;\n}\nvoid main() {\n      int k, val=f(0);\n      for (k=1; k<=9999; k++)\n            if (val<f(k)) val=f(k);\n      printf(\"%d\", val);\n}\n```",
+  "options": [
+   "2027",
+   "9999",
+   "2025",
+   "2023"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2023-6",
+  "subject": "atm-info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "iulie-2023",
+   "item": "6",
+   "label": "Admitere ATM, iulie 2023, problema 6"
+  },
+  "statement": "Se consideră funcția de mai jos, unde v reprezintă un vector cu elemente întregi\nsortate crescător. Funcția search își propune căutarea indexului la care se află\nelementul target în vector. Cu ce trebuie înlocuită secvența ................ pentru ca funcția\nsă își îndeplinească în mod corect obiectivul?\n```cpp\nint search(int v[], int left, int right, int target) {\n      int mid = left + (right - left) / 2;\n      if (right >= left) {\n            if (v[mid] == target)\n                  return mid;\n            if (v[mid] > target)\n                  return search(v, left, mid - 1, target);\n            else\n                  return ................... ;\n      }\n      else\n            return -1; /*nu este gasit elementul*/\n}\n```",
+  "options": [
+   "search(v, 0,     mid,   target)",
+   "search(v, right, mid, target)",
+   "search(v, mid+1, right, target)",
+   "search(v, left, right, target)"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2023-7",
+  "subject": "atm-info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "iulie-2023",
+   "item": "7",
+   "label": "Admitere ATM, iulie 2023, problema 7"
+  },
+  "statement": "Precizați prima valoare afișată la apelul f(51,51):\n```cpp\nint f(int n, int k) {\n      int i, start;\n      if (n==1) {\n            if (n==k) printf(\"(%d)\", 0);\n            return 0;\n      }\n      start = f(n-1, k) + 1;\n      for (i = start; i < (start+n); i++) {\n            if (n==k) printf(\"%d\", i);\n            if (i < start+n-1)\n                  if (n==k) printf(\",\");\n      }\n      return i-1;\n}\n```",
+  "options": [
+   "1539",
+   "1275",
+   "1326",
+   "1034"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2023-8",
+  "subject": "atm-info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "iulie-2023",
+   "item": "8",
+   "label": "Admitere ATM, iulie 2023, problema 8"
+  },
+  "statement": "Fie un graf neorientat dat prin matricea de adiacență de mai jos:\n```\n0 1 1 0 0 0\n1 0 0 1 1 0\n1 0 0 0 0 1\n0 1 0 0 0 0\n0 1 0 0 0 0\n0 0 1 0 0 0\n```\nCare dintre afirmațiile de mai jos este corectă?",
+  "options": [
+   "Graful poate fi un arbore cu 3 frunze",
+   "Graful este complet",
+   "Graful nu este conex",
+   "Graful este un arbore cu 6 frunze"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2023-9",
+  "subject": "atm-info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "iulie-2023",
+   "item": "9",
+   "label": "Admitere ATM, iulie 2023, problema 9"
+  },
+  "statement": "Câte grafuri neorientate, distincte, cu 6 vârfuri se pot construi?\nDouă grafuri se consideră distincte dacă matricele lor de adiacență sunt diferite.\nÎn matricea de adiacență a unui graf neorientat, elementele de pe diagonala principală\nsunt nule.",
+  "options": [
+   "2³⁶",
+   "2²¹",
+   "2¹⁰",
+   "2¹⁵"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "review_status": "draft"
+ }
+]

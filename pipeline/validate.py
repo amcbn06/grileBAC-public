@@ -42,7 +42,8 @@ def check_subject(sid, errors, ids, n_options):
                     errors.append(f"{where}: $ neechilibrați")
             if q["type"] == "single":
                 o = q["options"]
-                if len(o) != n_options or any(not x for x in o) or len(set(o)) != n_options:
+                ok_n = n_options if isinstance(n_options, list) else [n_options]
+                if len(o) not in ok_n or any(not x for x in o) or len(set(o)) != len(o):
                     errors.append(f"{where}: variante invalide {o}")
                 if not 0 <= q["answer"] < len(o):
                     errors.append(f"{where}: cheie invalidă")

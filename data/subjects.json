@@ -9,7 +9,7 @@
   { "id": "info", "name": "Informatică", "scope": "Mate-info · C/C++ · Subiectul I", "available": true, "cards": false, "group": "bac", "options": 4,
     "exam": { "title": "Subiectul I", "pointsPerItem": 4, "corrections": false,
               "label": "O variantă oficială întreagă de la Subiectul I, în C/C++: 5 itemi, 4 puncte fiecare, 20 de puncte în total." } },
-  { "id": "atm-info", "name": "Informatică · ATM", "scope": "Admitere ATM „Ferdinand I”", "available": false, "cards": false, "group": "admitere", "options": 4,
+  { "id": "atm-info", "name": "Informatică · ATM", "scope": "Admitere ATM „Ferdinand I”", "available": true, "cards": false, "group": "admitere", "options": [4, 5],
     "exam": { "title": "Informatică", "pointsPerItem": 1, "corrections": false,
               "label": "Doar partea de informatică dintr-un chestionar ATM, câte 1 punct pe problemă. La examenul real chestionarul are și matematică și fizică." } },
   { "id": "upb-info", "name": "Informatică · UPB", "scope": "Admitere UPB · C/C++", "available": false, "cards": false, "group": "admitere", "options": 6,

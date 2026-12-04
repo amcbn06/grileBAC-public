@@ -1,0 +1,98 @@
+{
+ "iulie-2021": {
+  "year": 2021,
+  "session": "iulie-2021",
+  "label": "Admitere ATM, iulie 2021",
+  "items": [
+   "atm-iulie-2021-1",
+   "atm-iulie-2021-2",
+   "atm-iulie-2021-3",
+   "atm-iulie-2021-4",
+   "atm-iulie-2021-5",
+   "atm-iulie-2021-6",
+   "atm-iulie-2021-7",
+   "atm-iulie-2021-8",
+   "atm-iulie-2021-9"
+  ]
+ },
+ "iulie-2022": {
+  "year": 2022,
+  "session": "iulie-2022",
+  "label": "Admitere ATM, iulie 2022",
+  "items": [
+   "atm-iulie-2022-1",
+   "atm-iulie-2022-2",
+   "atm-iulie-2022-3",
+   "atm-iulie-2022-4",
+   "atm-iulie-2022-5",
+   "atm-iulie-2022-6",
+   "atm-iulie-2022-7",
+   "atm-iulie-2022-8",
+   "atm-iulie-2022-9"
+  ]
+ },
+ "iulie-2023": {
+  "year": 2023,
+  "session": "iulie-2023",
+  "label": "Admitere ATM, iulie 2023",
+  "items": [
+   "atm-iulie-2023-1",
+   "atm-iulie-2023-2",
+   "atm-iulie-2023-3",
+   "atm-iulie-2023-4",
+   "atm-iulie-2023-5",
+   "atm-iulie-2023-6",
+   "atm-iulie-2023-7",
+   "atm-iulie-2023-8",
+   "atm-iulie-2023-9"
+  ]
+ },
+ "septembrie-2023": {
+  "year": 2023,
+  "session": "septembrie-2023",
+  "label": "Admitere ATM, septembrie 2023",
+  "items": [
+   "atm-septembrie-2023-1",
+   "atm-septembrie-2023-2",
+   "atm-septembrie-2023-3",
+   "atm-septembrie-2023-4",
+   "atm-septembrie-2023-5",
+   "atm-septembrie-2023-6",
+   "atm-septembrie-2023-7",
+   "atm-septembrie-2023-8",
+   "atm-septembrie-2023-9"
+  ]
+ },
+ "iulie-2024": {
+  "year": 2024,
+  "session": "iulie-2024",
+  "label": "Admitere ATM, iulie 2024",
+  "items": [
+   "atm-iulie-2024-1",
+   "atm-iulie-2024-2",
+   "atm-iulie-2024-3",
+   "atm-iulie-2024-4",
+   "atm-iulie-2024-5",
+   "atm-iulie-2024-6",
+   "atm-iulie-2024-7",
+   "atm-iulie-2024-8",
+   "atm-iulie-2024-9"
+  ]
+ },
+ "septembrie-2024": {
+  "year": 2024,
+  "session": "septembrie-2024",
+  "label": "Admitere ATM, septembrie 2024",
+  "items": [
+   "atm-septembrie-2024-1",
+   "atm-septembrie-2024-2",
+   "atm-septembrie-2024-3",
+   "atm-septembrie-2024-4",
+   "atm-septembrie-2024-5",
+   "atm-septembrie-2024-6",
+   "atm-septembrie-2024-7",
+   "atm-septembrie-2024-8",
+   "atm-septembrie-2024-9"
+  ]
+ }
+}

@@ -12,7 +12,10 @@ export default async function LoginPage() {
   const subs = subjects().filter((s) => s.available);
   const questions = subs.flatMap((s) => bank(s.id).questions);
   // anul vine din sursă, nu din id (la informatică id-ul începe cu „inf-”)
-  const years = questions.flatMap((q) => (q.source.kind === "official" && q.source.year ? [q.source.year] : []));
+  const years = subs
+    .filter((s) => s.group === "bac")
+    .flatMap((s) => bank(s.id).questions)
+    .flatMap((q) => (q.source.kind === "official" && q.source.year ? [q.source.year] : []));
   return (
     <div className="login">
       <section className="login-art">

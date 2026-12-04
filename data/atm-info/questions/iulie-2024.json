@@ -1,0 +1,218 @@
+[
+ {
+  "id": "atm-iulie-2024-1",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "iulie-2024",
+   "item": "1",
+   "label": "Admitere ATM, iulie 2024, problema 1"
+  },
+  "statement": "Indicați valoarea afișată pe ecran după execuția programului următor.\n```cpp\nvoid main(){\n      int i = 0, c = 23, d = 51;\n      d = i || c;\n      i = d && c;\n      c = !(d && i);\n      printf(\"%d\", c);\n}\n```",
+  "options": [
+   "1",
+   "0",
+   "89",
+   "23"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2024-2",
+  "subject": "atm-info",
+  "chapter": "algoritmi",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "iulie-2024",
+   "item": "2",
+   "label": "Admitere ATM, iulie 2024, problema 2"
+  },
+  "statement": "Fie n un număr întreg din intervalul [1, 10000]. Precizați ce returnează\nfuncția func.\n```cpp\nint func(int n){\n      int digit, c = 0;\n      while (n > 0)\n      {\n            digit = n % 10;\n            c += digit % 2;\n            n = n / 10;\n      }\n      return c;\n}\n```",
+  "options": [
+   "Litera “c”",
+   "Numărul de cifre impare al parametrului n",
+   "Numărul de cifre al parametrului n",
+   "Numărul de cifre pare al parametrului n"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2024-3",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "iulie-2024",
+   "item": "3",
+   "label": "Admitere ATM, iulie 2024, problema 3"
+  },
+  "statement": "Precizați ce se va afișa în urma execuției programului următor:\n```cpp\nvoid f(int A[], int n){\n      int i, x;\n      for (i = 0; i < n / 2; i++)\n      {\n             x = A[i];\n             A[i] = A[n - 1 - i];\n             A[n - 1 - i] = x;\n      }\n      for (i = 0; i < n; i++)\n             printf(\"%d \", A[i]);\n}\nvoid main(){\n      int A[] = { 1,2,3,4,5,6,7,8,9,10,11,12,13,14 };\n      f(A, 8);\n}\n```",
+  "options": [
+   "8 7 6 5 4 3 2 1",
+   "7 6 5 4 3 2 1 8",
+   "9 10 11 12 13 14 15 16",
+   "14 15 13 12 11 10 9 8"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2024-4",
+  "subject": "atm-info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "iulie-2024",
+   "item": "4",
+   "label": "Admitere ATM, iulie 2024, problema 4"
+  },
+  "statement": "Un erou poartă o armură și o cască. Materialele din care acestea pot fi\nconfecționate pot fi: bronz, argint, aur, platină. Purtarea concomitentă a unui\nobiect de bronz cu un obiect de platină este interzisă. Utilizând metoda\nbacktracking, este generată lista completă de combinații pentru materialele din\ncare pot fi fabricate cele două obiecte. Primele 5 combinații generate sunt:\ncască – bronz, armură - bronz\ncască – bronz, armură - argint\ncască – bronz, armură - aur\ncască – argint, armură - bronz\ncască – argint, armură – argint\nIndicați care este cea de-a opta combinație generată.",
+  "options": [
+   "cască – argint, armură - aur",
+   "cască – aur, armură - argint",
+   "cască – argint, armură - platină",
+   "cască – aur, armură - bronz"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2024-5",
+  "subject": "atm-info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "iulie-2024",
+   "item": "5",
+   "label": "Admitere ATM, iulie 2024, problema 5"
+  },
+  "statement": "Indicați valoarea afișată pe ecran după execuția programului următor.\n```cpp\nvoid main(){\n      int i = 0,c = 0;\n      char s[20] = \"ACESTA ESTE UN SIR\";\n      for (i = 0; i < 6; i++)\n             c = c + 1;\n      printf(\"%c\", s[c + 1] + 1);\n}\n```",
+  "options": [
+   "E",
+   "A",
+   "S",
+   "F"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2024-6",
+  "subject": "atm-info",
+  "chapter": "algoritmi",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "iulie-2024",
+   "item": "6",
+   "label": "Admitere ATM, iulie 2024, problema 6"
+  },
+  "statement": "Indicați valoarea afișată pe ecran după execuția programului următor.\n```cpp\nvoid main(){\n      int ans = 0, i = 0, b = 1, j = 0;\n      int N = 10050;\n      while (N != 0)\n      {\n             b = 1;\n             if (N % 10 == 0)\n             {\n                    for (j = 0; j < i; j++)\n                          b = b * 10;\n                    ans = ans + 1 * b;\n             }\n             else\n             {\n                    for (j = 0; j < i; j++)\n                          b = b * 10;\n                    ans = ans + (N % 10) * b;\n             }\n             N = N / 10;\n             i++;\n      }\n      printf(\"%d\\n\", ans);\n}\n```",
+  "options": [
+   "11151",
+   "10050",
+   "01151",
+   "11613"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2024-7",
+  "subject": "atm-info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "iulie-2024",
+   "item": "7",
+   "label": "Admitere ATM, iulie 2024, problema 7"
+  },
+  "statement": "Câte componente conexe conține graful descris prin matricea de adiacență\nde mai jos?\n```cpp\n 0    0   1   0   1   1   0\n 0    0   0   1   0   0   0\n 1    0   0   0   0   0   0\n 0    1   0   0   0   0   1\n 1    0   0   0   0   1   0\n 1    0   0   0   1   0   0\n(0    0   0   1   0   0   0)\n```",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2024-8",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "iulie-2024",
+   "item": "8",
+   "label": "Admitere ATM, iulie 2024, problema 8"
+  },
+  "statement": "Fie v, un vector de n elemente întregi, sortate crescător. Se dorește inserarea\nîn vector a unui nou element, x, păstrând proprietatea ca vectorul să fie sortat\ncrescător. Menționați cu ce trebuie înlocuită linia punctată pentru a îndeplini\ncerința.\n```cpp\nint i;\nfor (i = n; i > 0; i--)\n{\n       .......................\n             v[i] = v[i - 1];\n       else\n       {\n             v[i] = x;\n             break;\n       }\n}\nif (v[0] > x)\n       v[0] = x;\nn++;\n```",
+  "options": [
+   "if (v[i - 1] > x)",
+   "for(j=0;j<x;j++)",
+   "if (v[i] < x)",
+   "while(i>0)"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2024-9",
+  "subject": "atm-info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "iulie-2024",
+   "item": "9",
+   "label": "Admitere ATM, iulie 2024, problema 9"
+  },
+  "statement": "Precizați ce afișează programul următor.\n```cpp\nint f(int x)\n{\n      if (x == 0)\n             return 10;\n      else\n             if (x % 5 == 0)\n                   return f(x / 10) * 10 + x;\n             else\n                   return f(x / 10) * (x % 10);\n}\nvoid main()\n{\n      printf(\"%d\", f(2504));\n}\n```",
+  "options": [
+   "2500",
+   "4400",
+   "10000",
+   "2000"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "review_status": "draft"
+ }
+]

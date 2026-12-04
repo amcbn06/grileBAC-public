@@ -1,0 +1,891 @@
+=== official iulie-2021 2021 | Admitere ATM, iulie 2021
+@ 1 expresii
+Q: Indicați valorile variabilelor x și y obținute în urma execuției următoarelor
+instrucțiuni scrise în limbajul C:
+```cpp
+int x, y;
+x = 2; y = 4;
+y = y - 1;
+x = x + y;
+```
+O: x = 5, y = 3 ;; x = 5, y = 4 ;; x = 5, y = 6 ;; x = 6, y = 3 ;; x = 7, y = 3
+K: a
+S:
+@ 2 expresii
+Q: Care dintre următoarele opțiuni conține doar tipuri de date ce se găsesc în limbajul C?
+O: int, *char, float ;; int, char, double, triple ;; int, char, float, double, long int ;; int, char, NULL, float ;; char, float, int[5], blob
+K: c
+S:
+@ 3 expresii
+Q: Indicați valoarea variabilei x în urma execuției următoarelor două linii de cod C:
+```cpp
+int x = 14;
+x = x % 3 + x / 6 + 5;
+```
+O: 5 ;; 7 ;; 6 ;; 7.5 ;; 9
+K: e
+S:
+@ 4 expresii
+Q: Precizați valoarea constantei a pentru care următoarea secvență de cod C va afișa pe
+ecran exact mesajul Admitere_ATMFI:
+```cpp
+int x = 2021;
+while (x > a) {
+        x = x - 1;
+        if (x % 4 != 0) printf("ATMFI");
+        else printf("Admitere_");
+}
+```
+O: 2018 ;; 2019 ;; 2020 ;; 2021 ;; 2022
+K: b
+S:
+@ 5 expresii
+Q: Indicați valoarea variabilei x după execuția următoarei secvențe de instrucțiuni:
+```cpp
+int x = 3, i;
+if (x < 2)
+        for (i = x; i < 50 * x; i *= 2)
+                x += i;
+```
+O: –3 ;; 500 ;; 0 ;; 3 ;; 3503
+K: d
+S:
+@ 6 tablouri
+Q: Matricea pătratică B având n × n elemente de tip întreg (cu liniile și coloanele indexate de la 0 la n–1) se obține din matricea pătratică A prin rotirea matricei A spre stânga cu 90° (în sensul invers al acelor de ceasornic). De exemplu, dacă matricea A este
+```
+1  2  3  4
+5  6  7  8
+9  10 11 12
+13 14 15 16
+```
+atunci matricea B obținută în urma rotirii este:
+```
+4  8  12 16
+3  7  11 15
+2  6  10 14
+1  5  9  13
+```
+Menționați linia de program care trebuie să fie completată în locul liniei punctate din cadrul secvenței de cod precizată mai jos pentru a realiza în mod corect generarea matricei B:
+```cpp
+for (i = 0; i < n; i++)
+    for (j = 0; j < n; j++)
+        ........................ ;
+```
+O: B[i][j] = A[j][i] ;; B[i][j] = A[n - j - 1][n - i - 1] ;; B[i][j] = A[n - j - 1][i] ;; B[i][j] = A[n - i - 1][j] ;; B[i][j] = A[j][n - i - 1]
+K: e
+S:
+@ 7 grafuri-orientate
+Q: Se consideră un graf orientat cu 5 noduri, reprezentat prin listele de vecini
+prezentate în tabelul următor:
+Nod Listă de vecini
+1     2, 3
+2     1, 5
+3     2, 4
+4     3
+5     1, 4
+Câte muchii rămân în graf după eliminarea nodului cu gradul extern (de ieșire) minim?
+O: 9 ;; 4 ;; 6 ;; 5 ;; 7
+K: c
+S:
+@ 8 expresii
+Q: Indicați care este varianta corectă de utilizat în locul spațiului punctat, astfel încât
+secvența de cod de mai jos să afișeze toate numerele pare aflate în intervalul
+[100,1000].
+```cpp
+for (......................)
+        printf("%d ", i / 4);
+```
+O: i = 400; i <= 4000; i += 8 ;; i = 100; i <= 1000; i += 2 ;; i = 400; i < 1400; i++ ;; i = 100; i < 1000; i++ ;; i = 800; i <= 8000; i += 8
+K: a
+S:
+@ 9 subprograme
+Q: Pentru subprogramul f, definit mai jos, indicați valoarea obținută în urma apelului
+f(7,5).
+int f(int a, int b)
+{
+```cpp
+if (a <= 0)
+        return 0;
+return f(b - 1, a - 1) + a - b;
+```
+}
+O: 3 ;; 14 ;; –10 ;; 2 ;; 0
+K: d
+S:
+=== official iulie-2022 2022 | Admitere ATM, iulie 2022
+@ 1 algoritmi
+Q: Precizați ce complexitate are algoritmul implementat de funcția func. Parametrii cu
+care funcția este apelată sunt: v un vector de elemente întregi, N numărul de elemente
+ale vectorului v, iar i un număr întreg cu valoarea 0.
+```cpp
+int func(int v[ ], int N, int i)
+{
+       if (i >= N) return 200;
+       return v[N - i - 1] + func(v, N, i + 1);
+}
+```
+O: O(N) ;; O(log(N)) ;; O(N!) ;; O(N²) ;; O(√N)
+K: a
+S:
+@ 2 subprograme
+Q: Precizați ce se afișează la apelul funcției myprint definită mai jos, dacă este folosită
+într-un program C pentru un număr natural strict pozitiv X:
+```cpp
+void myprint(int X)
+{
+      if (X) {
+             myprint(X / 2);
+             printf("%d", X % 2);
+      }
+}
+```
+O: 1 dacă numărul X este par, respectiv 0 dacă numărul X este impar ;; 0 dacă numărul X este par, respectiv 1 dacă numărul X este impar ;; 1 dacă numărul X este o putere a lui 2 ;; Cifrele numărului X scris în baza 2 ;; Cifrele numărului X scris în baza 2, dar afișate în ordine inversă
+K: d
+S:
+@ 3 grafuri-neorientate
+Q: Se dă graful neorientat definit de nodurile V = { 2, 3, ... , 2022 } și setul de muchii
+E = {(x, x² ), astfel încât x ∈ V și x² ∈ V}. Care propoziție este adevărată?
+O: Graful este conex ;; Graful are un ciclu ;; Graful are 43 de muchii ;; Gradul cel mai mare al unui nod este 4 ;; Toate răspunsurile de mai sus sunt corecte
+K: c
+S:
+@ 4 arbori
+Q: Un arbore cu 6 noduri, numerotate de la 1 la 6, are drept rădăcină nodul numerotat
+cu 2 și muchiile: [1,3], [2,6], [2,1], [6,5], [5,4]. În acest arbore mai sunt adăugate
+ulterior două noduri: 7 și 8. Care este numărul maxim de noduri de tip frunză pe care
+le poate avea arborele obținut?
+O: 1 ;; 2 ;; 3 ;; 5 ;; 4
+K: e
+S:
+@ 5 tablouri
+Q: Precizați care este structura tabloului bidimensional A după execuția următoarei secvențe de program C:
+```cpp
+int A[3][3];
+int i, j;
+for (i = 0; i < 3; i++)
+    for (j = 0; j < 3; j++)
+        if ((i + j) % 3 == 0) A[i][j] = 1;
+        else A[i][j] = 0;
+```
+(Variantele sunt matrici 3×3, rândurile separate prin „/”.)
+O: 1 0 0 / 0 0 0 / 0 0 0 ;; 0 1 1 / 1 1 0 / 1 0 1 ;; 1 1 1 / 1 1 0 / 1 0 0 ;; 1 0 0 / 0 0 1 / 0 1 0 ;; 0 0 0 / 0 0 1 / 0 1 1
+K: d
+S:
+@ 6 tablouri
+Q: Se consideră funcția myprint definită mai jos. Parametrul v este un vector de
+elemente întregi, iar parametrul n reprezintă numărul de elemente din cadrul vectorului
+v.
+```cpp
+void myprint(int v[ ], int n)
+{
+       int i;
+       for (i = 0; i < n; i++)
+       {
+               if (i % 2)
+                      if (v[i] % 2 = = 1)
+                              printf("%d ", v[i]);
+       }
+}
+```
+Apelarea funcției myprint va afișa:
+O: Toate elementele pare din cadrul vectorului ;; Toate elementele impare din cadrul vectorului ;; Elementele impare din cadrul vectorului, aflate pe poziții impare ;; Elementele pare din cadrul vectorului, aflate pe poziții impare ;; Elementele impare din cadrul vectorului, aflate pe poziții pare
+K: c
+S:
+@ 7 expresii
+Q: Indicați valoarea variabilei x după execuția următoarei secvențe de instrucțiuni:
+```cpp
+int x = 3;
+/* x = x--; */
+x += 1;
+x = x / 2;
+```
+O: 2 ;; 1 ;; 3 ;; 0 ;; 5
+K: a
+S:
+@ 8 algoritmi
+Q: Precizați ce se afișează la execuția programului definit mai jos:
+```cpp
+void main() {
+       int n = 20021, val = 0;
+       int i, j, m, ok;
+       for (i = 1; i <= n; i++)
+       {
+                m = n; j = i; ok = 1;
+                while (j > 0 && ok = = 1)
+                {
+                       while (m > 0)
+                       {
+                               if (m % 10 = = j % 10) break;
+                               m = m / 10;
+                       }
+                       if (m = = 0) {
+                               ok = 0; break;
+                       }
+                       m = m / 10;
+                       j = j / 10;
+                }
+                if (ok = = 1) val++;
+       }
+       printf("%d", val);
+}
+```
+O: 0 ;; 5 ;; 13 ;; 17 ;; 2021
+K: c
+S:
+@ 9 subprograme
+Q: Precizați ce valoare returnează apelul funcției f(1239547632), unde funcția f este
+definită mai jos:
+```cpp
+long f(long n)
+{
+       long k, x;
+       if (n = = 0) return 0;
+       else
+       {
+               x = ((n / 10) % 10) * 10 + n % 10;
+               for (k = 2; k < x; k++)
+                      if (x % k >= 1) continue;
+                      else break;
+
+             if (k < x) return f (n / 10);
+             else return f (n / 10) * 10 + n % 10;
+      }
+}
+```
+O: 1239547632 ;; 12347 ;; 139573 ;; 1 ;; 137
+K: e
+S:
+=== official iulie-2023 2023 | Admitere ATM, iulie 2023
+@ 1 expresii
+Q: Indicați rezultatul execuției programului prezentat mai jos:
+```cpp
+int to_print(int n){
+      if (n%2==0 && n%3==0)
+            return 1;
+
+      return 0;
+}
+void main() {
+      int i;
+      for (i = 1; i <= 100; i++) {
+             if (to_print(i) == 1)
+                   printf("%d ", i);
+      }
+}
+```
+O: Afișarea tuturor numerelor divizibile cu 2 din intervalul (1,100) ;; Afișarea tuturor numerelor prime din intervalul (1,100) ;; Afișarea tuturor numerelor divizibile cu 6 din intervalul [1,100] ;; Afișarea tuturor numerelor divizibile cu 3 din intervalul [1,100]
+K: c
+S:
+@ 2 tablouri
+Q: Fie dată matricea pătratică matrix, având n linii și n coloane, indexate între 0 și n-1.
+Alegeți varianta corectă pentru a înlocui linia punctată astfel încât secvența de
+instrucțiuni obținută să afișeze toate elementele de pe diagonala secundară și de sub
+diagonala secundară.
+```cpp
+for (i=0; i<n; i++) {
+      ..............
+            printf("%d ", matrix[i][n-j-1]);
+}
+```
+O: for (j = i; j >= 0; j--) ;; for (j = i; j > 0; j--) ;; for (j = 0; j < i; j--) ;; for (j = 0; j < i; j++)
+K: a
+S:
+@ 3 expresii
+Q: Fie două variabile întregi a și b. Valorile stocate în aceste variabile sunt cuprinse în
+intervalul [0,999]. Secvența de cod de mai jos are ca scop interschimbarea valorilor
+variabilelor a și b fără a utiliza o variabilă suplimentară.
+```cpp
+a *= 1000;
+..........
+b = (a-b)/1000;
+a -= (b*1000);
+```
+Cu ce trebuie înlocuită linia marcată prin .......... pentru ca secvența de cod să
+îndeplinească în mod corect cerința propusă?
+O: a -= b ;; a += b ;; b += a ;; b -= a
+K: b
+S:
+@ 4 subprograme
+Q: Ce va fi afișat în urma execuției programului definit mai jos?
+```cpp
+void f(char s[], int i, int n){
+      if (i >= n-1)
+             return;
+      if ((s[i]>='a' && s[i]<='z') || (s[i]>='A' && s[i]<='Z'))
+             s[i] = '*';
+      else
+             s[i] = '$';
+      f(s, ++i, n);
+}
+void main(){
+      char sir[] = "paro22la";
+      f(sir, 0, sizeof(sir));
+      f(sir, 0, sizeof(sir));
+      printf("sir:%s|", sir);
+}
+```
+O: sir:****$$**| ;; sir:********| ;; sir:*$*| ;; sir:$$$$$$$$|
+K: d
+S:
+@ 5 expresii
+Q: Precizați ce se afișează în urma execuției programului de mai jos:
+```cpp
+int f(int x) {
+      return x/2023 - x%2023 + 2023;
+}
+void main() {
+      int k, val=f(0);
+      for (k=1; k<=9999; k++)
+            if (val<f(k)) val=f(k);
+      printf("%d", val);
+}
+```
+O: 2027 ;; 9999 ;; 2025 ;; 2023
+K: a
+S:
+@ 6 subprograme
+Q: Se consideră funcția de mai jos, unde v reprezintă un vector cu elemente întregi
+sortate crescător. Funcția search își propune căutarea indexului la care se află
+elementul target în vector. Cu ce trebuie înlocuită secvența ................ pentru ca funcția
+să își îndeplinească în mod corect obiectivul?
+```cpp
+int search(int v[], int left, int right, int target) {
+      int mid = left + (right - left) / 2;
+      if (right >= left) {
+            if (v[mid] == target)
+                  return mid;
+            if (v[mid] > target)
+                  return search(v, left, mid - 1, target);
+            else
+                  return ................... ;
+      }
+      else
+            return -1; /*nu este gasit elementul*/
+}
+```
+O: search(v, 0,     mid,   target) ;; search(v, right, mid, target) ;; search(v, mid+1, right, target) ;; search(v, left, right, target)
+K: c
+S:
+@ 7 subprograme
+Q: Precizați prima valoare afișată la apelul f(51,51):
+```cpp
+int f(int n, int k) {
+      int i, start;
+      if (n==1) {
+            if (n==k) printf("(%d)", 0);
+            return 0;
+      }
+      start = f(n-1, k) + 1;
+      for (i = start; i < (start+n); i++) {
+            if (n==k) printf("%d", i);
+            if (i < start+n-1)
+                  if (n==k) printf(",");
+      }
+      return i-1;
+}
+```
+O: 1539 ;; 1275 ;; 1326 ;; 1034
+K: b
+S:
+@ 8 grafuri-neorientate
+Q: Fie un graf neorientat dat prin matricea de adiacență de mai jos:
+```
+0 1 1 0 0 0
+1 0 0 1 1 0
+1 0 0 0 0 1
+0 1 0 0 0 0
+0 1 0 0 0 0
+0 0 1 0 0 0
+```
+Care dintre afirmațiile de mai jos este corectă?
+O: Graful poate fi un arbore cu 3 frunze ;; Graful este complet ;; Graful nu este conex ;; Graful este un arbore cu 6 frunze
+K: a
+S:
+@ 9 grafuri-neorientate
+Q: Câte grafuri neorientate, distincte, cu 6 vârfuri se pot construi?
+Două grafuri se consideră distincte dacă matricele lor de adiacență sunt diferite.
+În matricea de adiacență a unui graf neorientat, elementele de pe diagonala principală
+sunt nule.
+O: 2³⁶ ;; 2²¹ ;; 2¹⁰ ;; 2¹⁵
+K: d
+S:
+=== official septembrie-2023 2023 | Admitere ATM, septembrie 2023
+@ 1 subprograme
+Q: Funcția de mai jos trebuie să returneze maximul a 3 valori întregi, primite prin
+parametrii a, b respectiv c.
+```cpp
+  int maximum(int a, int b, int c){
+       if (a > b)
+       {
+            if (a > c)
+                  return a;
+       }
+       .............
+            return c;
+       return b;
+  }
+Cu ce trebuie înlocuită linia marcată prin ............. pentru ca funcţia să
+îndeplinească în mod corect sarcina propusă?
+```
+O: if (a > c) ;; if (b < ;; c. if (a < c) ;; if (c > a)
+K: b
+S:
+@ 2 arbori
+Q: Un arbore cu 7 noduri, numerotate de la 1 la 7, are vectorul de tați (3,3,0,1,1,5,6).
+Care este nodul de tip frunză cu numărul cel mai mic?
+O: 7 ;; 3 ;; 4 ;; 2
+K: d
+S:
+@ 3 expresii
+Q: Indicați valoarea variabilei c după execuția următoarei secvențe de instrucțiuni:
+char a, b, c;
+a = 'A';
+b = ++a;
+c = (a + b) % 2;
+printf("%d",c);
+O: 1 ;; 2 ;; 0 ;; 65
+K: c
+S:
+@ 4 backtracking
+Q: Un şir de caractere este „util” într-un program dacă are lungimea de 7 caractere şi
+conţine numai caractere din mulţimea {A, B}. Precizaţi care este al 90 –lea şir „util” de
+caractere, în ordine alfabetică?
+O: BABBAAB ;; BAABBBA ;; ABBBAAB ;; BABABAA
+K: a
+S:
+@ 5 tablouri
+Q: Variabila A memorează un tablou bidimensional cu 10 linii și 10 coloane, având
+inițial toate valorile elementelor egale cu 0. Precizați care este suma valorilor
+elementelor din tabloul A, după executarea funcției de mai jos.
+void f(int A[10][10]){
+```cpp
+int x, y;
+for (x = 1; x <= 8; x++)
+     for (y = 1; y <= 8; y++)
+          if (x % 2 == 0)
+               A[x][y] = (x - 1) % 4;
+          else
+               A[y][x] = y - 1; /*atentie la indexare*/
+```
+}
+O: 176 ;; 144 ;; 108 ;; 116
+K: d
+S:
+@ 6 tablouri
+Q: Funcția de mai jos trebuie să returneze primul index la care se află valoarea val în
+șirul sir, sau −1 dacă valoarea căutată nu este găsită.
+```cpp
+int linSearch(int sir[], int dim, int val){
+    int i;
+    for (i = 0; i < dim; i++)
+    {
+        if (sir[i] == val)
+              .............
+      }
+      return -1;
+}
+```
+Cu ce trebuie înlocuită linia marcată prin ............. pentru ca funcţia să
+îndeplinească în mod corect sarcina propusă?
+O: break ;; return val ;; return i ;; continue
+K: c
+S:
+@ 7 algoritmi
+Q: Pentru subprogramul definit mai jos, indicați valoarea returnată pentru apelul
+function(3,25).
+```cpp
+int function(int a, int b){
+      int x = 1, i;
+      for (i = a; i < b; i += x){
+            if (i % 3 == 2){
+                  x += a / 2;
+                  a++;
+            }
+            x++;
+            b = b + 2;
+      }
+      return x;
+}
+```
+O: 9 ;; -11 ;; 10 ;; 23
+K: c
+S:
+@ 8 tablouri
+Q: Indicați valorile afișate pe ecran după execuția secvenței de cod de mai jos:
+```cpp
+int i = 0, j = 0, a = 0;
+int M[4][4] = {0};
+
+for (i = 0; i < 16; ++i){
+    M[i / 4][i % 4] = i;
+}
+
+for (i = 0; i < 4; ++i) {
+    a = M[i][i];
+    M[i][i] = M[i][4 - i - 1];
+    M[i][4 - i - 1] = a;
+}
+
+for (i = 0; i < 4; ++i){
+    printf(" %d", M[i][i]);
+}
+```
+O: 3 6 9 12 ;; 0 5 10 15 ;; 4 5 6 7 ;; 0 4 8 12
+K: a
+S:
+@ 9 backtracking
+Q: Funcția definită mai jos implementează tehnica backtracking. Se presupune că
+vectorul v este format din elemente distincte, iar ambii vectori au suficient spațiu de
+memorie alocat. Funcția se apelează cu parametrii step = 0 și n dimensiunea
+vectorului v. Care este rezultatul obținut la apelul funcției backtrack?
+```cpp
+int backtrack(int v[], int vout[], int step, int n)
+{
+      int i, j, sw;
+      if (step == n)
+            return 1;
+      for (i = 0; i < n; i++)
+      {
+            vout[step] = v[i];
+            if (step > 0 && vout[step - 1] > vout[step])
+                   continue;
+            sw = 0;
+            for (j = 0; j < step; j++)
+                   if (vout[step] == vout[j])
+                         sw = 1;
+            if(sw)
+                   continue;
+            if (backtrack(v, vout, step + 1, n))
+                   return 1;
+      }
+      return 0;
+}
+```
+O: Generarea vectorului vout ca o copie a lui vout ;; Generarea vectorului vout din elementele lui v, sortate crescător ;; Generarea vectorului vout din elementele lui v, sortate descrescător ;; Generarea vectorului vout ca o copie a lui v
+K: b
+S:
+=== official iulie-2024 2024 | Admitere ATM, iulie 2024
+@ 1 expresii
+Q: Indicați valoarea afișată pe ecran după execuția programului următor.
+```cpp
+void main(){
+      int i = 0, c = 23, d = 51;
+      d = i || c;
+      i = d && c;
+      c = !(d && i);
+      printf("%d", c);
+}
+```
+O: 1 ;; 0 ;; 89 ;; 23
+K: b
+S:
+@ 2 algoritmi
+Q: Fie n un număr întreg din intervalul [1, 10000]. Precizați ce returnează
+funcția func.
+```cpp
+int func(int n){
+      int digit, c = 0;
+      while (n > 0)
+      {
+            digit = n % 10;
+            c += digit % 2;
+            n = n / 10;
+      }
+      return c;
+}
+```
+O: Litera “c” ;; Numărul de cifre impare al parametrului n ;; Numărul de cifre al parametrului n ;; Numărul de cifre pare al parametrului n
+K: b
+S:
+@ 3 tablouri
+Q: Precizați ce se va afișa în urma execuției programului următor:
+```cpp
+void f(int A[], int n){
+      int i, x;
+      for (i = 0; i < n / 2; i++)
+      {
+             x = A[i];
+             A[i] = A[n - 1 - i];
+             A[n - 1 - i] = x;
+      }
+      for (i = 0; i < n; i++)
+             printf("%d ", A[i]);
+}
+void main(){
+      int A[] = { 1,2,3,4,5,6,7,8,9,10,11,12,13,14 };
+      f(A, 8);
+}
+```
+O: 8 7 6 5 4 3 2 1 ;; 7 6 5 4 3 2 1 8 ;; 9 10 11 12 13 14 15 16 ;; 14 15 13 12 11 10 9 8
+K: a
+S:
+@ 4 backtracking
+Q: Un erou poartă o armură și o cască. Materialele din care acestea pot fi
+confecționate pot fi: bronz, argint, aur, platină. Purtarea concomitentă a unui
+obiect de bronz cu un obiect de platină este interzisă. Utilizând metoda
+backtracking, este generată lista completă de combinații pentru materialele din
+care pot fi fabricate cele două obiecte. Primele 5 combinații generate sunt:
+cască – bronz, armură - bronz
+cască – bronz, armură - argint
+cască – bronz, armură - aur
+cască – argint, armură - bronz
+cască – argint, armură – argint
+Indicați care este cea de-a opta combinație generată.
+O: cască – argint, armură - aur ;; cască – aur, armură - argint ;; cască – argint, armură - platină ;; cască – aur, armură - bronz
+K: d
+S:
+@ 5 siruri
+Q: Indicați valoarea afișată pe ecran după execuția programului următor.
+```cpp
+void main(){
+      int i = 0,c = 0;
+      char s[20] = "ACESTA ESTE UN SIR";
+      for (i = 0; i < 6; i++)
+             c = c + 1;
+      printf("%c", s[c + 1] + 1);
+}
+```
+O: E ;; A ;; S ;; F
+K: d
+S:
+@ 6 algoritmi
+Q: Indicați valoarea afișată pe ecran după execuția programului următor.
+```cpp
+void main(){
+      int ans = 0, i = 0, b = 1, j = 0;
+      int N = 10050;
+      while (N != 0)
+      {
+             b = 1;
+             if (N % 10 == 0)
+             {
+                    for (j = 0; j < i; j++)
+                          b = b * 10;
+                    ans = ans + 1 * b;
+             }
+             else
+             {
+                    for (j = 0; j < i; j++)
+                          b = b * 10;
+                    ans = ans + (N % 10) * b;
+             }
+             N = N / 10;
+             i++;
+      }
+      printf("%d\n", ans);
+}
+```
+O: 11151 ;; 10050 ;; 01151 ;; 11613
+K: a
+S:
+@ 7 grafuri-neorientate
+Q: Câte componente conexe conține graful descris prin matricea de adiacență
+de mai jos?
+```cpp
+ 0    0   1   0   1   1   0
+ 0    0   0   1   0   0   0
+ 1    0   0   0   0   0   0
+ 0    1   0   0   0   0   1
+ 1    0   0   0   0   1   0
+ 1    0   0   0   1   0   0
+(0    0   0   1   0   0   0)
+```
+O: 1 ;; 3 ;; 2 ;; 4
+K: c
+S:
+@ 8 tablouri
+Q: Fie v, un vector de n elemente întregi, sortate crescător. Se dorește inserarea
+în vector a unui nou element, x, păstrând proprietatea ca vectorul să fie sortat
+crescător. Menționați cu ce trebuie înlocuită linia punctată pentru a îndeplini
+cerința.
+```cpp
+int i;
+for (i = n; i > 0; i--)
+{
+       .......................
+             v[i] = v[i - 1];
+       else
+       {
+             v[i] = x;
+             break;
+       }
+}
+if (v[0] > x)
+       v[0] = x;
+n++;
+```
+O: if (v[i - 1] > x) ;; for(j=0;j<x;j++) ;; if (v[i] < x) ;; while(i>0)
+K: a
+S:
+@ 9 subprograme
+Q: Precizați ce afișează programul următor.
+```cpp
+int f(int x)
+{
+      if (x == 0)
+             return 10;
+      else
+             if (x % 5 == 0)
+                   return f(x / 10) * 10 + x;
+             else
+                   return f(x / 10) * (x % 10);
+}
+void main()
+{
+      printf("%d", f(2504));
+}
+```
+O: 2500 ;; 4400 ;; 10000 ;; 2000
+K: c
+S:
+=== official septembrie-2024 2024 | Admitere ATM, septembrie 2024
+@ 1 subprograme
+Q: Indicați valoarea afișată pe ecran după execuția secvenței de cod de mai jos:
+```cpp
+void fun(char str1[], char str2[], int index){
+    str2[index] = str1[index];
+    if (index==10)
+        return;
+    fun(str1, str2, index + 1);
+}
+int main(){
+    char str1[20]="ANA ARE MERE", str2[20]={0};
+    fun(str1, str2, 0);
+    printf("%s ", str2);
+    return 0;
+}
+```
+O: ANA ARE ;; nu se afișează nimic ;; ANA ARE MER ;; ANA ARE MERE
+K: c
+S:
+@ 2 grafuri-neorientate
+Q: Care este suma gradelor tuturor nodurilor grafului descris prin matricea de
+adiacență de mai jos?
+```cpp
+ 0    1   1   1   0   0   0
+ 1    0   1   0   0   0   0
+ 1    1   0   0   0   0   1
+ 1    0   0   0   1   1   0
+ 0    0   0   1   0   1   0
+ 0    0   0   1   1   0   0
+(0    0   1   0   0   0   0)
+```
+O: 8 ;; 16 ;; 15 ;; 14
+K: b
+S:
+@ 3 tablouri
+Q: Funcția de mai jos trebuie să inverseze poziția elementelor vectorului arr (primul
+element devine ultimul, al doilea penultimul ș.a.m.d.).
+```cpp
+void invers (int arr[], int n){
+    int i, j;
+    for (...............; i < j; i++, j--) {
+         int ele = arr[i];
+         arr[i] = arr[j];
+         arr[j] = ele;
+    }
+}
+```
+Cu ce trebuie înlocuită zona marcată prin ............. pentru ca funcția să îndeplinească
+în mod corect sarcina?
+O: i = 0, j = n ;; i = 0, j = n - 1 ;; i = 1, j = n – 1 ;; i = n - 1, j = 1
+K: b
+S:
+@ 4 tablouri
+Q: Fie secvența de cod de mai jos. Menționați cu ce trebuie înlocuită linia punctată,
+astfel încât pe ecran să se afișeze interclasarea vectorilor x și y, adică “1 2 3 4 5 6 7 8”.
+```cpp
+int x[10] = { 1,3,5,7,0,0,0,0,0,0 };
+int y[10] = { 2,4,6,8,0,0,0,0,0,0 };
+int z[10] = { 0,0,0,0,0,0,0,0,0,0 };
+int i = 0, j = 0, k=0;
+while (i < 4 && j < 4)
+{
+     if (x[i] < y[j])
+           z[k++] = x[i++];
+     else
+           z[k++] = y[j++];
+}
+.......................
+for (i = 0; i < 8; i++)
+     printf("%d ", z[i]);
+```
+O: z[k]=y[ j ] ;; z[k]=x[ i+1 ] ;; z[k]=x[ i ] ;; z[k]=y[ j+1 ]
+K: a
+S:
+@ 5 tablouri
+Q: Se consideră secvența de cod de mai jos. Selectați afirmația corectă referitoare la
+vectorul v rezultat.
+```cpp
+int v[100];
+int i;
+for (i = 0; i < 100; i++)
+     v[i] = i;
+for (i = 0; i < 100; i++)
+     v[i] *= 2;
+```
+O: conține doar elemente mai mici decât 100 ;; conține toate valorile de la 0 la 100 ;; conține doar elemente pare ;; conține doar valori de 2
+K: c
+S:
+@ 6 siruri
+Q: Menționați ce se afișează în urma execuției secvenței de cod de mai jos:
+```cpp
+int i;
+char str[100] = "Am zis:";
+char s1[] = "Ha";
+char s2[] = " ha";
+strcat(str, s1);
+for (i = 0; i < 2; i++)
+     strcat(str, s2);
+printf("%s", str);
+```
+O: Am zis:Ha ha! ;; Am zis:ha ha ha ;; Am zis:Ha ha ;; Am zis:Ha ha ha
+K: d
+S:
+@ 7 subprograme
+Q: Indicați ce se afișează pe ecran după execuția secvenței de cod de mai jos:
+```cpp
+int f (int x, int y) {
+     if (x == y) return x;
+
+       if (x > y) return f(x - y, y);
+       else return f(x, y - x);
+}
+void main() {
+     int x = 25, y = 10;
+     printf("%d\n", f(x, y));
+}
+```
+O: cel mai mare divizor comun al lui x si y ;; maximul dintre x si y ;; minimul dintre x si y ;; cel mai mic multiplu comun al lui x si y
+K: a
+S:
+@ 8 tablouri
+Q: Precizaţi ce verifică funcţia de mai jos când este aplicată asupra unei matrice
+pătratice oarecare A de dimensiune n cu n ≤ 100 :
+```cpp
+void check_matrix(int A[ ][100], int n)
+{
+     int i, j, s = 0;
+     for (i = 0; i < n; i++)
+          for (j = 0; j < i; j++)
+                if (A[i][j] == A[j][i])
+                   s += 1;
+
+      if (s     >= n * (n - 1)/2)
+              printf("verify: true\n");
+      else
+              printf("verify: false\n");
+}
+```
+O: matricea conţine valorile şirului 1, 2, 3, 4, ....., (n – 1) ;; matricea este identică cu transpusa ei ;; matricea conţine cel puţin n * (n – 1)/2 elemente diferite de 0 ;; matricea conţine cel puţin n * (n – 1)/2 elemente identice
+K: b
+S:
+@ 9 expresii
+Q: Precizaţi ce afişează secvenţa următoare de cod:
+```cpp
+int x = 2024, y = 3, z;
+z = ((x-- / y) % ++y) * y;
+printf("%d, %d , %d ", x, y, z);
+```
+O: 2023, 4, 8 ;; 2023, 4, 7 ;; 2024, 3, 7 ;; 2023, 3, 8
+K: a
+S:

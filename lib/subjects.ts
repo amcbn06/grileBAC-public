@@ -11,8 +11,8 @@ export type Subject = {
   cards: boolean;
   /** „bac” sau „admitere”: secțiunea din /materii */
   group: "bac" | "admitere";
-  /** câte variante are o grilă (4, sau 6 la UPB) */
-  options: number;
+  /** câte variante are o grilă (4, 6 la UPB, 4 sau 5 la ATM) */
+  options: number | number[];
   exam?: {
     title: string;
     pointsPerItem: number;

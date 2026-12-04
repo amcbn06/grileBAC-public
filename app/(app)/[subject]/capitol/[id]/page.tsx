@@ -10,7 +10,13 @@ import { requireSubject } from "@/lib/subjects";
 
 function sourceLine(subject: string, chapter: string, total: number) {
   if (!total) return "Încă nu are grile.";
-  const official = (bank(subject).byChapter.get(chapter) ?? []).filter((q) => q.source.kind === "official").length;
+  const qs = bank(subject).byChapter.get(chapter) ?? [];
+  const official = qs.filter((q) => q.source.kind === "official").length;
+  const book = qs.filter((q) => q.source.kind === "book").length;
+  if (book) {
+    const rest = total - book - official;
+    return `${nr(book, "problemă din culegere", "probleme din culegere")}${official ? ` și ${nr(official, "grilă din chestionarele oficiale", "grile din chestionarele oficiale")}` : ""}${rest ? ` și ${nr(rest, "generată", "generate")}` : ""}.`;
+  }
   if (official === total) return `${nr(total, "grilă", "grile")} din subiectele oficiale.`;
   if (official === 0) return `${nr(total, "problemă generată", "probleme generate")}, în stilul Subiectului al II-lea.`;
   return `${nr(official, "grilă oficială", "grile oficiale")} și ${nr(total - official, "generată", "generate")}.`;

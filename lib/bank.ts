@@ -12,7 +12,7 @@ export type Question = {
   format?: "text" | "tex";
   chapter: string;
   source: {
-    kind: "official" | "generated";
+    kind: "official" | "generated" | "book";
     label: string;
     year?: number;
     session?: string;

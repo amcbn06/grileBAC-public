@@ -1,0 +1,227 @@
+[
+ {
+  "id": "atm-iulie-2021-1",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "iulie-2021",
+   "item": "1",
+   "label": "Admitere ATM, iulie 2021, problema 1"
+  },
+  "statement": "Indicați valorile variabilelor x și y obținute în urma execuției următoarelor\ninstrucțiuni scrise în limbajul C:\n```cpp\nint x, y;\nx = 2; y = 4;\ny = y - 1;\nx = x + y;\n```",
+  "options": [
+   "x = 5, y = 3",
+   "x = 5, y = 4",
+   "x = 5, y = 6",
+   "x = 6, y = 3",
+   "x = 7, y = 3"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2021-2",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "iulie-2021",
+   "item": "2",
+   "label": "Admitere ATM, iulie 2021, problema 2"
+  },
+  "statement": "Care dintre următoarele opțiuni conține doar tipuri de date ce se găsesc în limbajul C?",
+  "options": [
+   "int, *char, float",
+   "int, char, double, triple",
+   "int, char, float, double, long int",
+   "int, char, NULL, float",
+   "char, float, int[5], blob"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2021-3",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "iulie-2021",
+   "item": "3",
+   "label": "Admitere ATM, iulie 2021, problema 3"
+  },
+  "statement": "Indicați valoarea variabilei x în urma execuției următoarelor două linii de cod C:\n```cpp\nint x = 14;\nx = x % 3 + x / 6 + 5;\n```",
+  "options": [
+   "5",
+   "7",
+   "6",
+   "7.5",
+   "9"
+  ],
+  "answer": 4,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2021-4",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "iulie-2021",
+   "item": "4",
+   "label": "Admitere ATM, iulie 2021, problema 4"
+  },
+  "statement": "Precizați valoarea constantei a pentru care următoarea secvență de cod C va afișa pe\necran exact mesajul Admitere_ATMFI:\n```cpp\nint x = 2021;\nwhile (x > a) {\n        x = x - 1;\n        if (x % 4 != 0) printf(\"ATMFI\");\n        else printf(\"Admitere_\");\n}\n```",
+  "options": [
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022"
+  ],
+  "answer": 1,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2021-5",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "iulie-2021",
+   "item": "5",
+   "label": "Admitere ATM, iulie 2021, problema 5"
+  },
+  "statement": "Indicați valoarea variabilei x după execuția următoarei secvențe de instrucțiuni:\n```cpp\nint x = 3, i;\nif (x < 2)\n        for (i = x; i < 50 * x; i *= 2)\n                x += i;\n```",
+  "options": [
+   "–3",
+   "500",
+   "0",
+   "3",
+   "3503"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2021-6",
+  "subject": "atm-info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "iulie-2021",
+   "item": "6",
+   "label": "Admitere ATM, iulie 2021, problema 6"
+  },
+  "statement": "Matricea pătratică B având n × n elemente de tip întreg (cu liniile și coloanele indexate de la 0 la n–1) se obține din matricea pătratică A prin rotirea matricei A spre stânga cu 90° (în sensul invers al acelor de ceasornic). De exemplu, dacă matricea A este\n```\n1  2  3  4\n5  6  7  8\n9  10 11 12\n13 14 15 16\n```\natunci matricea B obținută în urma rotirii este:\n```\n4  8  12 16\n3  7  11 15\n2  6  10 14\n1  5  9  13\n```\nMenționați linia de program care trebuie să fie completată în locul liniei punctate din cadrul secvenței de cod precizată mai jos pentru a realiza în mod corect generarea matricei B:\n```cpp\nfor (i = 0; i < n; i++)\n    for (j = 0; j < n; j++)\n        ........................ ;\n```",
+  "options": [
+   "B[i][j] = A[j][i]",
+   "B[i][j] = A[n - j - 1][n - i - 1]",
+   "B[i][j] = A[n - j - 1][i]",
+   "B[i][j] = A[n - i - 1][j]",
+   "B[i][j] = A[j][n - i - 1]"
+  ],
+  "answer": 4,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2021-7",
+  "subject": "atm-info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "iulie-2021",
+   "item": "7",
+   "label": "Admitere ATM, iulie 2021, problema 7"
+  },
+  "statement": "Se consideră un graf orientat cu 5 noduri, reprezentat prin listele de vecini\nprezentate în tabelul următor:\nNod Listă de vecini\n1     2, 3\n2     1, 5\n3     2, 4\n4     3\n5     1, 4\nCâte muchii rămân în graf după eliminarea nodului cu gradul extern (de ieșire) minim?",
+  "options": [
+   "9",
+   "4",
+   "6",
+   "5",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2021-8",
+  "subject": "atm-info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "iulie-2021",
+   "item": "8",
+   "label": "Admitere ATM, iulie 2021, problema 8"
+  },
+  "statement": "Indicați care este varianta corectă de utilizat în locul spațiului punctat, astfel încât\nsecvența de cod de mai jos să afișeze toate numerele pare aflate în intervalul\n[100,1000].\n```cpp\nfor (......................)\n        printf(\"%d \", i / 4);\n```",
+  "options": [
+   "i = 400; i <= 4000; i += 8",
+   "i = 100; i <= 1000; i += 2",
+   "i = 400; i < 1400; i++",
+   "i = 100; i < 1000; i++",
+   "i = 800; i <= 8000; i += 8"
+  ],
+  "answer": 0,
+  "explanation": "",
+  "review_status": "draft"
+ },
+ {
+  "id": "atm-iulie-2021-9",
+  "subject": "atm-info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "iulie-2021",
+   "item": "9",
+   "label": "Admitere ATM, iulie 2021, problema 9"
+  },
+  "statement": "Pentru subprogramul f, definit mai jos, indicați valoarea obținută în urma apelului\nf(7,5).\nint f(int a, int b)\n{\n```cpp\nif (a <= 0)\n        return 0;\nreturn f(b - 1, a - 1) + a - b;\n```\n}",
+  "options": [
+   "3",
+   "14",
+   "–10",
+   "2",
+   "0"
+  ],
+  "answer": 3,
+  "explanation": "",
+  "review_status": "draft"
+ }
+]
