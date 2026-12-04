@@ -11,7 +11,8 @@ export default async function LoginPage() {
   if (await currentUser()) redirect("/");
   const subs = subjects().filter((s) => s.available);
   const questions = subs.flatMap((s) => bank(s.id).questions);
-  const years = questions.flatMap((q) => (q.source.kind === "official" ? [Number(q.id.slice(0, 4))] : []));
+  // anul vine din sursă, nu din id (la informatică id-ul începe cu „inf-”)
+  const years = questions.flatMap((q) => (q.source.kind === "official" && q.source.year ? [q.source.year] : []));
   return (
     <div className="login">
       <section className="login-art">
@@ -22,8 +23,8 @@ export default async function LoginPage() {
         <p className="greeting">Grilă cu grilă, până la BAC.</p>
         <div>
           <p className="lede">
-            Grile din subiectele oficiale de BAC la biologie (anatomie și fiziologie umană, genetică, ecologie umană) și
-            la matematică, pe capitole, cu greșelile tale puse deoparte până le recuperezi.
+            Grile din subiectele oficiale de BAC la biologie (anatomie și fiziologie umană, genetică, ecologie umană),
+            matematică și informatică, pe capitole, cu greșelile tale puse deoparte până le recuperezi.
           </p>
           <div className="facts" style={{ marginTop: 28 }}>
             <div><b className="num">{questions.length}</b>grile</div>
