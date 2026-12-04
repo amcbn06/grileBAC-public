@@ -43,8 +43,9 @@ export function paper(subject: string, key: string): ExamPaper | null {
 }
 
 /** Variantă aleatoare, de preferat una pe care utilizatorul n-a dat-o încă. */
-export function randomSessionKey(userId: number, subject: string): string {
+export function randomSessionKey(userId: number, subject: string): string | null {
   const { sessions } = bank(subject);
+  if (!sessions.length) return null;
   const done = new Set(
     (db().prepare("SELECT DISTINCT session_key FROM exams WHERE user_id = ? AND subject = ?").all(userId, subject) as { session_key: string }[]).map(
       (r) => r.session_key,
