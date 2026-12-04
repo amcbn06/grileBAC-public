@@ -1,7 +1,18 @@
 [
-  { "id": "bio",  "name": "Biologie",    "scope": "Anatomie · XI–XII", "available": true,  "cards": false,
-    "exam": { "title": "Subiectul I", "pointsPerItem": 2, "corrections": true } },
-  { "id": "mate", "name": "Matematică",  "scope": "Mate-info · Subiectul I", "available": true, "cards": true,
-    "exam": { "title": "Subiectul I", "pointsPerItem": 5, "corrections": false } },
-  { "id": "info", "name": "Informatică", "scope": "în pregătire", "available": false, "cards": false }
+  { "id": "bio",  "name": "Biologie",    "scope": "Anatomie · XI–XII", "available": true,  "cards": false, "group": "bac", "options": 4,
+    "exam": { "title": "Subiectul I", "pointsPerItem": 2, "corrections": true,
+              "label": "O variantă oficială întreagă, cu itemii C (5 grile) și D (3 afirmații adevărat/fals), notată ca la BAC: 2p pe răspuns și 2p pe fiecare corectură. Itemii A și B nu sunt incluși, deci maximul e 20 de puncte, nu 30.",
+              "tfHeading": "D. Adevărat sau fals", "tfPoints": "10 puncte" } },
+  { "id": "mate", "name": "Matematică",  "scope": "Mate-info · Subiectul I", "available": true, "cards": true, "group": "bac", "options": 4,
+    "exam": { "title": "Subiectul I", "pointsPerItem": 5, "corrections": false,
+              "label": "O variantă oficială întreagă de la Subiectul I: 6 itemi, 5 puncte fiecare, 30 de puncte în total." } },
+  { "id": "info", "name": "Informatică", "scope": "Mate-info · C/C++ · Subiectul I", "available": false, "cards": false, "group": "bac", "options": 4,
+    "exam": { "title": "Subiectul I", "pointsPerItem": 4, "corrections": false,
+              "label": "O variantă oficială întreagă de la Subiectul I, în C/C++: 5 itemi, 4 puncte fiecare, 20 de puncte în total." } },
+  { "id": "atm-info", "name": "Informatică · ATM", "scope": "Admitere ATM „Ferdinand I”", "available": false, "cards": false, "group": "admitere", "options": 4,
+    "exam": { "title": "Informatică", "pointsPerItem": 1, "corrections": false,
+              "label": "Doar partea de informatică dintr-un chestionar ATM, câte 1 punct pe problemă. La examenul real chestionarul are și matematică și fizică." } },
+  { "id": "upb-info", "name": "Informatică · UPB", "scope": "Admitere UPB · C/C++", "available": false, "cards": false, "group": "admitere", "options": 6,
+    "exam": { "title": "Informatică", "pointsPerItem": 9, "corrections": false,
+              "label": "Doar proba de informatică (varianta C/C++) dintr-un subiect UPB, câte 9 puncte pe problemă." } }
 ]

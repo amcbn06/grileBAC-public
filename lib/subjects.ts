@@ -9,7 +9,20 @@ export type Subject = {
   scope: string;
   available: boolean;
   cards: boolean;
-  exam?: { title: string; pointsPerItem: number; corrections: boolean };
+  /** „bac” sau „admitere”: secțiunea din /materii */
+  group: "bac" | "admitere";
+  /** câte variante are o grilă (4, sau 6 la UPB) */
+  options: number;
+  exam?: {
+    title: string;
+    pointsPerItem: number;
+    corrections: boolean;
+    /** textul de deschidere de pe pagina de examen */
+    label: string;
+    /** antetul și punctajul secțiunii A/F (doar bio) */
+    tfHeading?: string;
+    tfPoints?: string;
+  };
 };
 
 const g = globalThis as unknown as { __subjects?: Subject[] };

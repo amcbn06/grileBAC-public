@@ -18,11 +18,6 @@ export const classLabel = (n: number) => `Clasa a ${roman(n)}-a`;
 
 /** Ce conține banca fiecărei materii, pentru mesajul de la început. */
 export function bankSource(subject: string): string {
-  return subject === "mate" ? "din subiectele oficiale de BAC" : "din subiectele de BAC și probleme de genetică";
-}
-
-/** Textul de deschidere de la Examen, pe materie. */
-export function examIntro(subject: string): string {
-  if (subject === "mate") return "O variantă oficială întreagă de la Subiectul I: 6 itemi, 5 puncte fiecare, 30 de puncte în total.";
-  return "O variantă oficială întreagă, cu itemii C (5 grile) și D (3 afirmații adevărat/fals), notată ca la BAC: 2p pe răspuns și 2p pe fiecare corectură. Itemii A și B nu sunt incluși, deci maximul e 20 de puncte, nu 30.";
+  if (subject === "bio") return "din subiectele de BAC și probleme de genetică";
+  return subject === "atm-info" || subject === "upb-info" ? "din subiectele oficiale de admitere" : "din subiectele oficiale de BAC";
 }

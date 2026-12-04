@@ -2,7 +2,7 @@ import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { bank } from "@/lib/bank";
 import { history } from "@/lib/exam";
-import { examIntro, nr } from "@/lib/format";
+import { nr } from "@/lib/format";
 import { requireSubject } from "@/lib/subjects";
 
 const when = new Intl.DateTimeFormat("ro-RO", { timeZone: "Europe/Bucharest", day: "numeric", month: "short" });
@@ -24,7 +24,7 @@ export default async function ExamListPage({ params }: { params: Promise<{ subje
     <div className="column">
       <h1 className="title">Examen: {s.exam?.title ?? "Subiectul I"}</h1>
       <p className="lede">
-        {examIntro(s.id)}
+        {s.exam?.label}
       </p>
       <div className="grid top">
         <section className="panel s8" aria-labelledby="h-var">
@@ -40,7 +40,7 @@ export default async function ExamListPage({ params }: { params: Promise<{ subje
                   const b = best.get(s.key);
                   return (
                     <Link key={s.key} href={`${base}/${s.key}`} className="row">
-                      <span className="grow">{s.label.replace(`BAC ${y}, `, "")}</span>
+                      <span className="grow">{s.label.replace(/^\D+ \d{4}, /, "")}</span>
                       <span className="right num muted">{b ? `${b.points}/${b.max}` : "—"}</span>
                     </Link>
                   );

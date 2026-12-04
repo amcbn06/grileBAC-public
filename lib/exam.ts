@@ -10,14 +10,36 @@ export function rules(subject: string) {
   return { points: e?.pointsPerItem ?? 2, corrections: e?.corrections ?? false };
 }
 
-export type ExamPaper = { key: string; label: string; subject: string; points: number; corrections: boolean; questions: PublicQuestion[] };
+export type ExamPaper = {
+  key: string;
+  label: string;
+  /** titlul probei, ex. „Subiectul I” */
+  title: string;
+  subject: string;
+  points: number;
+  corrections: boolean;
+  tfHeading: string;
+  tfPoints: string;
+  questions: PublicQuestion[];
+};
 
 export function paper(subject: string, key: string): ExamPaper | null {
   const { sessions, byId } = bank(subject);
   const s = sessions.find((x) => x.key === key);
   if (!s) return null;
   const { points, corrections } = rules(subject);
-  return { key: s.key, label: s.label, subject, points, corrections, questions: s.items.map((id) => toPublic(byId.get(id)!)) };
+  const e = requireSubject(subject).exam;
+  return {
+    key: s.key,
+    label: s.label,
+    title: e?.title ?? "Subiectul I",
+    subject,
+    points,
+    corrections,
+    tfHeading: e?.tfHeading ?? "Adevărat sau fals",
+    tfPoints: e?.tfPoints ?? "",
+    questions: s.items.map((id) => toPublic(byId.get(id)!)),
+  };
 }
 
 /** Variantă aleatoare, de preferat una pe care utilizatorul n-a dat-o încă. */

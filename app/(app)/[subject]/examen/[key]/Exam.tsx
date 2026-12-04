@@ -2,9 +2,9 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { ExamPaper, ExamResult } from "@/lib/exam";
-import { Rich } from "@/components/Rich";
+import { isCodeOption, Rich } from "@/components/Rich";
 
-const LETTERS = ["A", "B", "C", "D"];
+const LETTERS = ["A", "B", "C", "D", "E", "F"];
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
 export function Exam({ paper }: { paper: ExamPaper }) {
@@ -76,7 +76,7 @@ export function Exam({ paper }: { paper: ExamPaper }) {
         <Link href={base} className="back">← Examen</Link>
         <span className="score num" aria-label="Timp scurs">{mmss(seconds)}</span>
       </div>
-      <h1 className="p-title">{paper.label}, Subiectul I</h1>
+      <h1 className="p-title">{paper.label}, {paper.title}</h1>
 
       {graded && (
         <section className="exam-score" aria-live="polite">
@@ -100,7 +100,7 @@ export function Exam({ paper }: { paper: ExamPaper }) {
               <p className="exam-q"><span className="num">{n + 1}.</span> <Rich text={q.statement} format={q.format} /></p>
               <div className="options" role="radiogroup" aria-label={`Item ${n + 1}`}>
                 {q.options!.map((o, i) => {
-                  let cls = "opt";
+                  let cls = isCodeOption(o) ? "opt wide" : "opt";
                   if (graded) {
                     if (i === r!.answer) cls += " is-correct";
                     else if (i === r!.choice) cls += " is-wrong";
@@ -126,7 +126,7 @@ export function Exam({ paper }: { paper: ExamPaper }) {
       </section>
 
       {tf.length > 0 && <section className="exam-part" aria-labelledby="h-d">
-        <h2 id="h-d" className="exam-h">D. Adevărat sau fals <span className="muted">10 puncte</span></h2>
+        <h2 id="h-d" className="exam-h">{paper.tfHeading} <span className="muted">{paper.tfPoints}</span></h2>
         <p className="muted" style={{ marginTop: 0 }}>Dacă o afirmație e falsă, modific-o parțial ca să devină adevărată. Nu se acceptă negația.</p>
         {tf.map((q, n) => {
           const r = byId.get(q.id);

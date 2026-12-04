@@ -1,4 +1,4 @@
-/* grileBAC (bio, mate, mai târziu info). Stil: „editorial greeting” (taste-skill, seed 1478422354). Fața: suprafețe în tonul osului
+/* grileBAC (bio, mate, info). Stil: „editorial greeting” (taste-skill, seed 1478422354). Fața: suprafețe în tonul osului
    dintr-un atlas de anatomie în loc de gri; accentul teal doar pe date și pe acțiunea principală. */
 :root {
   --ground: #ffffff;
@@ -433,6 +433,7 @@ a.subject-card:hover { background: var(--surface-2); }
 a.subject-card:active { transform: scale(0.99); }
 .subject-card .value { font-family: var(--font-serif), Georgia, serif; font-size: 34px; }
 .subject-card.soon { opacity: 0.55; }
+.subject-group { font-size: var(--fs-small); font-weight: 600; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; margin: 8px 0 -4px; }
 .subj-pill { display: none; }
 
 /* ---------- formule matematice (KaTeX) ---------- */
@@ -442,6 +443,24 @@ a.subject-card:active { transform: scale(0.99); }
 .q-statement:has(.math), .exam-q:has(.math), .feedback p:has(.math), .exam-verdict:has(.math) { overflow-x: auto; overflow-y: hidden; padding-block: 0.15em; }
 .opt-text { min-width: 0; flex: 1; overflow-x: auto; overflow-y: hidden; padding-block: 0.1em; }
 .options.tf .opt-text { flex: none; }
+
+/* ---------- cod (informatică) ---------- */
+.rich-text { white-space: pre-line; }
+code { font-family: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 0.92em; }
+.rich-code > code:not(.code) { background: var(--surface-2); padding: 0.05em 0.35em; border-radius: 5px; }
+.rich-code > .code, .code {
+  display: block; max-width: 100%; box-sizing: border-box; margin: 0.5em 0; padding: 12px 14px; border-radius: 12px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  font-size: 14px; font-weight: 400; letter-spacing: 0; line-height: 1.5; text-align: left;
+  white-space: pre; overflow-x: auto; overflow-y: hidden; tab-size: 4;
+}
+.opt .code { background: var(--raised); }
+.opt.wide { align-items: flex-start; }
+.opt.wide .key { margin-top: 2px; }
+.opt.wide .opt-text .code:first-child { margin-top: 0; }
+.opt.wide .opt-text .code:last-child { margin-bottom: 0; }
+.q-statement:has(.rich-code), .exam-q:has(.rich-code) { overflow-wrap: normal; }
+@media (max-width: 560px) { .code { font-size: 13px; padding: 10px 12px; } }
 
 /* ---------- flashcarduri ---------- */
 .fc-filters { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 12px; scrollbar-width: none; }

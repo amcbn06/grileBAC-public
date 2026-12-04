@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 
-def check_subject(sid, errors, ids):
+def check_subject(sid, errors, ids, n_options):
     base = DATA / sid
     chapters = {c["id"] for c in json.loads((base / "taxonomy.json").read_text())["chapters"]}
     per, total = Counter(), 0
@@ -30,15 +30,19 @@ def check_subject(sid, errors, ids):
             if not q["statement"]:
                 errors.append(f"{where}: enunț gol")
             fmt = q.get("format", "text")
-            if fmt not in ("text", "tex"):
+            if fmt not in ("text", "tex", "code"):
                 errors.append(f"{where}: format necunoscut {fmt}")
+            if fmt == "code":
+                texts = [q["statement"], q.get("explanation", ""), *q.get("options", [])]
+                if any(t.count("```") % 2 for t in texts):
+                    errors.append(f"{where}: ``` neechilibrate")
             if fmt == "tex":
                 texts = [q["statement"], q.get("explanation", ""), *q.get("options", [])]
                 if any(t.count("$") % 2 for t in texts):
                     errors.append(f"{where}: $ neechilibrați")
             if q["type"] == "single":
                 o = q["options"]
-                if len(o) != 4 or any(not x for x in o) or len(set(o)) != 4:
+                if len(o) != n_options or any(not x for x in o) or len(set(o)) != n_options:
                     errors.append(f"{where}: variante invalide {o}")
                 if not 0 <= q["answer"] < len(o):
                     errors.append(f"{where}: cheie invalidă")
@@ -76,7 +80,7 @@ def main():
     for s in json.loads((DATA / "subjects.json").read_text()):
         if not s["available"]:
             continue
-        check_subject(s["id"], errors, ids)
+        check_subject(s["id"], errors, ids, s.get("options", 4))
         if s.get("cards"):
             check_cards(s["id"], errors)
     errors += [f"id duplicat: {i}" for i, c in ids.items() if c > 1]

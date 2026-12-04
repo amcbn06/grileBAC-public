@@ -4,10 +4,10 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { PublicQuestion } from "@/lib/bank";
 import type { AnswerResult, Mode } from "@/lib/practice";
 import { nr } from "@/lib/format";
-import { Rich } from "@/components/Rich";
+import { isCodeOption, Rich } from "@/components/Rich";
 
 type Phase = "loading" | "ask" | "sending" | "answered" | "empty" | "done" | "error";
-const LETTERS = ["A", "B", "C", "D", "E"];
+const LETTERS = ["A", "B", "C", "D", "E", "F"];
 
 export function Practice(props: { subject: string; mode: Mode; chapter: string | null; title: string; back: { href: string; label: string } }) {
   const { subject, mode, chapter, title, back } = props;
@@ -100,7 +100,7 @@ export function Practice(props: { subject: string; mode: Mode; chapter: string |
           if (k === "a" || k === "1") answer(true);
           if (k === "f" || k === "2") answer(false);
         } else {
-          const i = "1234".indexOf(k) >= 0 ? "1234".indexOf(k) : "abcd".indexOf(k);
+          const i = "123456".indexOf(k) >= 0 ? "123456".indexOf(k) : "abcdef".indexOf(k);
           if (i >= 0 && i < (q.options?.length ?? 0)) answer(i);
         }
       } else if (phase === "answered" && k === "enter" && t.tagName !== "BUTTON") {
@@ -188,7 +188,7 @@ export function Practice(props: { subject: string; mode: Mode; chapter: string |
               <h2 id="q-statement" className="q-statement"><Rich text={q.statement} format={q.format} /></h2>
               <div className="options" role="group" aria-label="Variante de răspuns">
                 {q.options!.map((o, i) => {
-                  let cls = "opt";
+                  let cls = isCodeOption(o) ? "opt wide" : "opt";
                   let mark = "";
                   if (answered) {
                     if (i === result.answer) { cls += " is-correct"; mark = "Corect"; }
@@ -285,7 +285,7 @@ export function Practice(props: { subject: string; mode: Mode; chapter: string |
           )}
           {phase === "ask" && (
             <p className="kbd" style={{ marginTop: 14 }}>
-              {q.type === "single" ? "Tastele 1–4 aleg varianta." : "Tasta A pentru adevărat, F pentru fals."}
+              {q.type === "single" ? `Tastele 1–${q.options!.length} aleg varianta.` : "Tasta A pentru adevărat, F pentru fals."}
             </p>
           )}
         </article>
