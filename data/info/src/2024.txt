@@ -1,0 +1,226 @@
+=== 2024 v03 | BAC 2024, varianta 3
+@ 1 expresii
+Q: Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă numerele memorate în variabilele întregi x și y sunt pare.
+O: `x%2==0 && (y+1)%2!=0` ;; `(x-y)%2==0` ;; `(x+y)%2==0` ;; `x%2==y%2`
+K: a
+S: x%2==0 spune că x e par, iar (y+1)%2!=0 spune că y+1 e impar, adică y e par. Celelalte expresii sunt 1 și când x și y sunt ambele impare.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(2020,0);`.
+```cpp
+void f(int x, int y)
+{ if (x<10) cout<<x;
+  else
+  { f(x/10,y+1);
+    cout<<x%10;
+  }
+  cout<<y;
+}
+```
+O: 23020 ;; 2022100 ;; 02023210 ;; 23022100
+K: d
+S: f(2,3) afișează 2 și 3. Apoi f(20,2) afișează 0 și 2, f(202,1) afișează 2 și 1, iar f(2020,0) afișează 0 și 0. Rezultat: 23 02 21 00.
+@ 3 backtracking
+Q: Utilizând metoda backtracking se generează toate permutările elementelor mulțimii ordonate {1, 2, 3, 4, 5, 6}; pentru fiecare permutare, pe primele trei poziții sunt doar valori pare, iar pe ultimele trei poziții sunt doar valori impare. Primele șase permutări generate sunt, în această ordine: (2,4,6,1,3,5), (2,4,6,1,5,3), (2,4,6,3,1,5), (2,4,6,3,5,1), (2,4,6,5,1,3), (2,4,6,5,3,1). Indicați a șaptea permutare generată.
+O: (4,2,6,1,5,3) ;; (4,2,6,1,3,5) ;; (2,6,4,1,3,5) ;; (2,4,6,5,3,2)
+K: c
+S: Cele șase permutări epuizează aranjamentele impare după (2,4,6). Se schimbă a doua poziție: urmează (2,6,4) cu cele impare în ordine crescătoare, deci (2,6,4,1,3,5).
+@ 4 structuri
+Q: Variabila x memorează, pentru fiecare dintre cele 20 de sortimente de ciocolată, următoarele date: tipul (litera N pentru ciocolată neagră și litera L pentru ciocolată cu lapte) și prețul produsului. Indicați o expresie a cărei valoare este egală cu tipul celui de al 11-lea sortiment de ciocolată.
+```cpp
+struct ciocolata
+{ char tip;
+  float pret;
+}x[20];
+```
+O: `x.ciocolata[10].tip` ;; `x.tip[10]` ;; `x[10].ciocolata.tip` ;; `x[10].tip`
+K: d
+S: x este tablou de structuri, iar al 11-lea element are indicele 10. Câmpul tip se accesează cu punct: x[10].tip.
+@ 5 grafuri-neorientate
+Q: Într-un graf neorientat, cu 10 muchii, două noduri au gradul 0, șase noduri au grade impare, iar celelalte noduri au grade pare, nenule. Indicați numărul maxim de noduri ale grafului.
+O: 17 ;; 15 ;; 12 ;; 10
+K: b
+S: Suma gradelor este 20. Cele 6 noduri impare au cel puțin gradul 1 (total 6), iar restul de 14 se împarte în noduri cu grad par nenul, cel puțin 2 fiecare: 7 noduri. Total 2+6+7 = 15.
+
+=== 2024 v04 | BAC 2024, varianta 4
+@ 1 expresii
+Q: Variabilele x și y sunt de tip real. Indicați o expresie C/C++ echivalentă cu cea de mai jos.
+```cpp
+!(x>25 || y<6)
+```
+O: `x<=25 && y>=6` ;; `x<=25 || y>=6` ;; `x<=25 && y<6` ;; `x<=25 || y<6`
+K: a
+S: Prin De Morgan, negația unui SAU devine ȘI între negații: !(x>25) este x<=25, iar !(y<6) este y>=6.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(9);`.
+```cpp
+void f(int x)
+{ if(x%5!=0)
+  { x=x*5/2; f(x);}
+  else x=x-1;
+  cout<<x;
+}
+```
+O: 225554 ;; 545522 ;; 55109 ;; 92255
+K: b
+S: f(9) face x=22, f(22) face x=55, f(55) intră pe else și afișează 54. La revenire se afișează x din f(22), adică 55, apoi cel din f(9), 22. Rezultat: 545522.
+@ 3 backtracking
+Q: Utilizând metoda backtracking, se generează, respectând ordinea enumerării elementelor din mulțimile precizate mai jos, toate numerele de mașină care cuprind câte trei elemente constitutive, separate prin cratimă: indicativul județului, din mulțimea {B, BR, HD, MM, SV, TL}; un număr, format din două cifre din mulțimea {2, 4, 6, 8}, în ordine strict crescătoare; trei litere mari distincte din mulțimea {A, B, C}, cea din mijloc fiind A. Primele șapte numere generate sunt, în această ordine: B-24-BAC, B-24-CAB, B-26-BAC, B-26-CAB, B-28-BAC, B-28-CAB, B-46-BAC. Indicați două soluții, prima generată imediat înainte de soluția SV-68-CAB, iar a doua generată imediat după soluția SV-68-CAB.
+O: MM-68-CAB, SV-86-BAC ;; SV-46-CAB, TL-24-BAC ;; SV-48-BAC, SV-68-BAC ;; SV-68-BAC, TL-24-BAC
+K: d
+S: Pentru fiecare număr se generează întâi BAC, apoi CAB. Deci înainte de SV-68-CAB e SV-68-BAC. Perechea 68 e ultimul număr posibil, așa că după SV-68-CAB urmează TL-24-BAC.
+@ 4 structuri
+Q: Variabila t, declarată mai jos, memorează, pentru un telefon, următoarele date: tipul sistemului de operare (litera A pentru Android și litera W pentru Windows), prețul produsului, precum și data achiziționării (ziua, luna și anul). Indicați o expresie C/C++ prin care se accesează anul achiziționării telefonului.
+```cpp
+struct data
+{ int zi,luna,an;
+};
+struct telefon
+{ char sistem;
+  float pret;
+  struct data achizitionare;
+} t;
+```
+O: `telefon.an` ;; `t.data.an` ;; `telefon.achizitionare.data.an` ;; `t.achizitionare.an`
+K: d
+S: Variabila este t, câmpul cu data se numește achizitionare, iar în el câmpul an. Numele tipurilor (data, telefon) nu apar în expresia de acces.
+@ 5 grafuri-orientate
+Q: Oricare dintre cele 5 vârfuri ale unui graf orientat are proprietatea că suma dintre gradul său extern și gradul său intern este 4. Indicați lungimea maximă a unui drum elementar în acest graf.
+O: 10 ;; 8 ;; 4 ;; 3
+K: c
+S: Un drum elementar nu repetă vârfuri, deci trece prin cel mult 5 vârfuri și are cel mult 4 arce. Lungimea 4 se poate atinge, de exemplu într-un turneu (între fiecare două vârfuri un singur arc) care are un drum hamiltonian.
+
+=== 2024 v08 | BAC 2024, varianta 8
+@ 1 expresii
+Q: Variabilele x și y memorează câte un număr natural (x≤y). Indicați expresia C/C++ cu valoarea 1 dacă și numai dacă intervalul [x,y] NU conține niciun număr de două cifre.
+O: `!(x>=10 || y>99)` ;; `!(x<=99 && y>=10)` ;; `x>=10 || y<=99` ;; `x>99 && y<10`
+K: b
+S: Intervalul [x,y] conține un număr de două cifre dacă x<=99 și y>=10. Negația acestei condiții este expresia din varianta b.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați un apel în urma căruia se afișează pe ecran secvența 13579.
+```cpp
+void f(int x,int y,int z)
+{ if(z<x)
+  { cout<<y;
+    f(x,y+2,z+1);
+  }
+}
+```
+O: `f(5,0,0);` ;; `f(5,1,1);` ;; `f(6,1,6);` ;; `f(6,1,1);`
+K: d
+S: Se afișează y de câte ori z<x, y crește cu 2. Cu f(6,1,1), z ia valorile 1, 2, 3, 4, 5, deci se afișează 1, 3, 5, 7, 9.
+@ 3 siruri
+Q: Variabilele s, x și y permit memorarea câte unui șir de cel mult 15 caractere. Indicați șirul accesat prin variabila s în urma executării secvenței de mai jos.
+```cpp
+strcpy(x,"soare");
+strcpy(y,"ploaie");
+if (strcmp(x,y)>0) strcpy(s,x+1);
+else strcpy(s,y+2);
+```
+O: oare ;; oaie ;; ploaie ;; soare
+K: a
+S: 's' este după 'p' în ordine lexicografică, deci strcmp(x,y)>0. Se execută strcpy(s,x+1), adică "soare" fără prima literă: "oare".
+@ 4 arbori
+Q: Un arbore cu 14 noduri, numerotate de la 1 la 14, este reprezentat prin vectorul de „tați” (13,3,0,6,13,3,3,7,6,2,13,2,6,13). Indicați nodul care este rădăcina arborelui.
+O: 1 ;; 3 ;; 7 ;; 13
+K: b
+S: Rădăcina este nodul care nu are tată, adică cel cu valoarea 0 în vector. Valoarea 0 este pe poziția 3, deci rădăcina este 3.
+@ 5 grafuri-orientate
+Q: Indicați numărul maxim de vârfuri izolate pe care le poate avea un graf orientat cu 24 de vârfuri și 24 de arce poziționate adecvat.
+O: 5 ;; 6 ;; 18 ;; 21
+K: c
+S: Cu k vârfuri neizolate se pot avea cel mult k(k-1) arce. Pentru k=5 sunt 20 (prea puține), pentru k=6 sunt 30 (suficiente). Maxim 24-6 = 18 vârfuri izolate.
+
+=== 2024 model | BAC 2024, model
+@ 1 expresii
+Q: Variabila x este de tip întreg și poate memora un număr natural din intervalul [0,10^9). Indicați valoarea maximă pe care o poate avea expresia C/C++ de mai jos.
+```cpp
+x%2024
+```
+O: 20.24 ;; 295 ;; 2023 ;; 494071
+K: c
+S: Restul împărțirii la 2024 ia valori între 0 și 2023, iar x poate fi ales mare ca să dea restul 2023 (de exemplu x=2023).
+@ 2 subprograme
+Q: Subprogramele f1, f2 și f3 sunt definite mai jos. Pentru n=24, se obține aceeași valoare la apelul subprogramelor:
+```cpp
+int f1(int n)
+{ return n*(n+1)/2; }
+
+int f2(int n)
+{ if(n!=0) return n+f2(n-1);
+  return 0;
+}
+
+int f3(int n)
+{ if(n==0) return 0;
+  if(n%2==1) return n+f3(n-1);
+  return n*n/4+2*f3(n/2);
+}
+```
+O: f1 și f2 ;; f1 și f3 ;; f2 și f3 ;; f1, f2 și f3
+K: d
+S: f1(24) = 24*25/2 = 300, iar f2(24) = 1+2+...+24 = 300. Pentru f3: f3(1)=1, f3(2)=3, f3(3)=6, f3(6)=21, f3(12)=78, f3(24)=144+156=300.
+@ 3 backtracking
+Q: Utilizând metoda backtracking, se generează toate modalitățile de a realiza preparate la cuptor, folosind într-o tavă patru ingrediente distincte din mulțimea {broccoli, cașcaval, conopidă, ou, pătrunjel, smântână}. Fiecare preparat respectă următoarele condiții: NU sunt folosite conopidă și broccoli în același preparat, iar dacă în acesta există una dintre cele două legume, ea este plasată prima în tavă; dacă se folosește pătrunjel într-un preparat, el este plasat ultimul în tavă; dacă se folosește smântână și cașcaval în același preparat, smântâna este plasată în tavă înainte de cașcaval. Două preparate sunt distincte dacă diferă prin cel puțin un ingredient sau prin ordinea plasării acestora în tavă. Primele cinci preparate generate sunt, în această ordine: (broccoli, cașcaval, ou, pătrunjel), (broccoli, ou, cașcaval, pătrunjel), (broccoli, ou, smântână, cașcaval), (broccoli, ou, smântână, pătrunjel), (broccoli, smântână, cașcaval, ou). Indicați al șaptelea preparat generat.
+O: (broccoli, smântână, ou, cașcaval) ;; (conopidă, cașcaval, ou, pătrunjel) ;; (ou, smântână, cașcaval, pătrunjel) ;; (smântână, cașcaval, ou, pătrunjel)
+K: a
+S: După al cincilea preparat (broccoli, smântână, cașcaval, ou) urmează (broccoli, smântână, cașcaval, pătrunjel) ca al șaselea, apoi (broccoli, smântână, ou, cașcaval) ca al șaptelea.
+@ 4 arbori
+Q: Un arbore cu 10 noduri, numerotate de la 1 la 10, este reprezentat prin vectorul de „tați” (7,4,6,7,4,7,0,9,6,5). Indicați numărul de noduri „frunză” ale acestui arbore.
+O: 6 ;; 5 ;; 4 ;; 2
+K: b
+S: Nodurile care apar ca tați sunt 7, 4, 6, 9 și 5, deci au copii. Restul de 10-5 = 5 noduri (1, 2, 3, 8, 10) sunt frunze.
+@ 5 grafuri-neorientate
+Q: Într-un oraș sunt 5 piețe, iar una dintre acestea este conectată direct cu fiecare dintre celelalte patru prin câte o bandă de transport bidirecțională. Indicați numărul minim de benzi de transport bidirecționale care trebuie adăugate, astfel încât graful neorientat obținut, în care nodurile reprezintă piețele, iar muchiile reprezintă benzile de transport, să fie eulerian.
+O: 0 ;; 2 ;; 4 ;; 6
+K: b
+S: Graful e o stea: centrul are gradul 4, celelalte patru noduri gradul 1. Pentru graf eulerian toate gradele trebuie pare, deci se unesc frunzele două câte două cu 2 muchii noi.
+
+=== 2024 sim | BAC 2024, simulare
+@ 1 expresii
+Q: Indicați valoarea expresiei C/C++ de mai jos.
+```cpp
+6.3/20+24
+```
+O: 0 ;; 24 ;; 24.315 ;; 24.9
+K: c
+S: 6.3 este real, deci împărțirea e reală: 6.3/20 = 0.315. Adunat cu 24 dă 24.315.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(2024);`.
+```cpp
+void f(int x)
+{ if(x>=24)
+    if(x%2==0)
+    { cout<<2;
+      f(x/2);
+    }
+    else
+    { f(x/2);
+      cout<<4;
+    }
+  else cout<<0;
+}
+```
+O: 04424222 ;; 22220444 ;; 22242440 ;; 44402222
+K: b
+S: 2024, 1012, 506 și 253 se divid: pentru primele trei (pare) se afișează 2 înainte de apel. 253 e impar, deci f(126) întâi: se afișează 2, apoi f(63), f(31), f(15) afișează 0, iar la revenire 4, 4, 4. Rezultat 22220444.
+@ 3 backtracking
+Q: Utilizând metoda backtracking se generează toate variantele prin care patru persoane pot plăti o consumație totală de 24 de lei în următoarele condiții: fiecare plătește o sumă nenulă, strict mai mică decât 10; primul plătește mai puțin decât al doilea, al doilea mai puțin decât al treilea, iar acesta mai puțin decât al patrulea. O soluție constă în patru valori, reprezentând, în ordine, sumele plătite de fiecare dintre cele patru persoane. Primele patru soluții generate sunt, în această ordine: (1, 6, 8, 9), (2, 5, 8, 9), (2, 6, 7, 9), (3, 4, 8, 9). Indicați soluția generată imediat după (3, 6, 7, 8).
+O: (3, 5, 7, 9) ;; (4, 5, 6, 9) ;; (4, 5, 7, 8) ;; (5, 5, 6, 8)
+K: b
+S: După (3,6,7,8) nu mai există soluții cu primul 3 (3,6,... atinge maximul). Cu primul 4: (4,5,6,9) are suma 24 și valori strict crescătoare; este prima soluție lexicografic.
+@ 4 structuri
+Q: În declararea de mai jos, câmpurile structurii memorează date referitoare la un joc video: categoria, numărul de niveluri de dificultate (maximum cinci) și numărul maxim de puncte care pot fi obținute la fiecare nivel. Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă numărul maxim de puncte care se pot obține pe nivelul notat cu 2 este strict mai mare decât 4.
+```cpp
+struct joc
+{ int categorie, nrNiveluri;
+  int puncte[5];
+}g;
+```
+O: `joc(puncte[2])>4` ;; `puncte.joc[2]>4` ;; `puncte[2].g>4` ;; `g.puncte[2]>4`
+K: d
+S: g este variabila de tip structură, puncte este un câmp de tip tablou, deci elementul se accesează cu g.puncte[2]. Comparația cu 4 dă 1 sau 0.
+@ 5 grafuri-orientate
+Q: Într-un oraș sunt 5 parcuri, notate cu A, B, C, D și E, care sunt conectate prin piste pentru biciclete, pe care se circulă într-un singur sens, astfel: o pistă de la parcul A către parcul B, o pistă de la parcul B către parcul E, o pistă de la parcul C către parcul D, o pistă de la parcul D către parcul C, o pistă de la parcul E către parcul A, o pistă de la parcul E către parcul C și o pistă de la parcul E către parcul D. Indicați numărul minim de piste pentru care trebuie schimbat sensul de circulație, astfel încât graful orientat obținut, în care parcurile reprezintă vârfurile, iar pistele reprezintă arcele, să fie tare conex.
+O: 1 ;; 2 ;; 4 ;; 6
+K: a
+S: A, B, E formează un circuit, C și D sunt legate în ambele sensuri, dar din {C,D} nu se mai iese. Inversând E→C în C→E, din C se ajunge la E, iar graful devine tare conex.

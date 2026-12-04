@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-v01-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v01",
+   "item": "1",
+   "label": "BAC 2021, sesiunea iunie-iulie, varianta 1, item 1"
+  },
+  "statement": "Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă valorile variabilelor întregi x și y sunt numere pare.",
+  "options": [
+   "`x%2==0 && (y+1)%2!=0`",
+   "`(x-y)/2==0`",
+   "`(x+y)%2==0 && (x-y)%2==0`",
+   "`x%2==y%2`"
+  ],
+  "answer": 0,
+  "explanation": "x%2==0 înseamnă x par, iar (y+1)%2!=0 înseamnă y+1 impar, deci y par. Celelalte variante sunt adevărate și pentru x, y ambele impare (sau diferența zero).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v01-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v01",
+   "item": "2",
+   "label": "BAC 2021, sesiunea iunie-iulie, varianta 1, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valorile pe care le pot avea parametrii n și c, astfel încât, în urma apelului, f(n,c) să aibă valoarea 2021.\n```cpp\nint f(int n,int c)\n{ if(n==0) return 0;\n  else\n    if(n%10==c) return f(n/10,c);\n    else return n%10+10*f(n/10,c);\n}\n```",
+  "options": [
+   "n=2021 și c=0",
+   "n=200211 și c=2",
+   "n=312032 și c=3",
+   "n=720721 și c=7"
+  ],
+  "answer": 3,
+  "explanation": "Funcția șterge din n toate cifrele egale cu c, păstrând ordinea celorlalte. Din 720721 fără cifra 7 rămân 2, 0, 2, 1, adică 2021.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v01-3",
+  "subject": "info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v01",
+   "item": "3",
+   "label": "BAC 2021, sesiunea iunie-iulie, varianta 1, item 3"
+  },
+  "statement": "Variabila m memorează elementele unui tablou bidimensional cu 100 de linii și 100 de coloane, numerotate de la 0 la 99. Indicați expresia C/C++ prin care poate fi accesat un element aflat pe diagonala secundară a tabloului.",
+  "options": [
+   "`m[42/42]`",
+   "`m[42|42]`",
+   "`m[42]:[57]`",
+   "`m[42][57]`"
+  ],
+  "answer": 3,
+  "explanation": "Pe diagonala secundară indicii liniei și coloanei au suma 99 (i+j=99). Doar m[42][57] are sintaxă corectă și 42+57=99; celelalte nu sunt accesări valide de element de matrice.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v01-4",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v01",
+   "item": "4",
+   "label": "BAC 2021, sesiunea iunie-iulie, varianta 1, item 4"
+  },
+  "statement": "Un graf neorientat are 6 noduri, numerotate de la 1 la 6, și muchiile [1,2], [1,3], [2,3], [3,4], [3,5], [4,5], [5,6]. Indicați un ciclu elementar al acestui graf.",
+  "options": [
+   "1,2,3",
+   "1,2,3,1",
+   "1,2,3,4,5,3,1",
+   "1,2,3,4,5,6,1"
+  ],
+  "answer": 1,
+  "explanation": "Ciclul elementar are primul și ultimul nod identice, iar celelalte distincte, cu muchii între nodurile consecutive: 1-2, 2-3, 3-1. Varianta c repetă nodul 3, iar d folosește muchia inexistentă [6,1].",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v01-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v01",
+   "item": "5",
+   "label": "BAC 2021, sesiunea iunie-iulie, varianta 1, item 5"
+  },
+  "statement": "Într-un arbore cu rădăcină un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina). Într-un arbore cu rădăcină toate nodurile de pe același nivel au un număr egal de „fii” și nu există două niveluri diferite cu același număr de noduri. Indicați numărul minim de noduri de pe nivelul 3.",
+  "options": [
+   "12",
+   "9",
+   "8",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Nivelul 1 nu poate avea 1 nod (ca rădăcina), deci rădăcina are cel puțin 2 fii; la fel fiecare nod de nivel 1 are cel puțin 2 fii. Minimul pe nivelurile 1, 2, 3 este 2, 4, 8.",
+  "review_status": "draft"
+ }
+]

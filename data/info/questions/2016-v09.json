@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2016-v09-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v09",
+   "item": "I.1",
+   "label": "BAC 2016, sesiunea august, varianta 9, item I.1"
+  },
+  "statement": "Variabilele x și y sunt de tip real. Expresia C/C++ de mai jos este echivalentă cu expresia:\n```cpp\n!(x>0 && y>0)\n```",
+  "options": [
+   "`x<=0 || y<=0`",
+   "`x<=0 && y<=0`",
+   "`x>0 || y>0`",
+   "`!(x>0) && !(y>0)`"
+  ],
+  "answer": 0,
+  "explanation": "Conform legii lui De Morgan, negația unei conjuncții este disjuncția negațiilor: !(x>0) devine x<=0 și !(y>0) devine y<=0, legate prin ||.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2016-v09-2",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v09",
+   "item": "II.1",
+   "label": "BAC 2016, sesiunea august, varianta 9, item II.1"
+  },
+  "statement": "În declararea de mai jos, câmpurile x și y ale înregistrării reprezintă numărătorul, respectiv numitorul unei fracții. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă fracția memorată în variabila f are valoarea 1.\n```cpp\nstruct fractie {\n  int x,y;\n} f;\n```",
+  "options": [
+   "`(int x).f==(int y).f`",
+   "`x.f.fractie==y.f.fractie`",
+   "`f.x==f.y`",
+   "`x.y==y.x`"
+  ],
+  "answer": 2,
+  "explanation": "Fracția are valoarea 1 când numărătorul este egal cu numitorul. Câmpurile variabilei f se accesează prin f.x și f.y.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2016-v09-3",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v09",
+   "item": "II.2",
+   "label": "BAC 2016, sesiunea august, varianta 9, item II.2"
+  },
+  "statement": "Matricea de adiacență a unui graf neorientat cu 7 noduri are 10 elemente nenule. Numărul maxim de componente conexe ale grafului este:",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Matricea e simetrică, deci graful are 5 muchii. Cele mai puține noduri pe care le pot folosi 5 muchii sunt 4 (K4 are 6 muchii). Restul de 3 noduri sunt izolate: 1+3=4 componente.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2016-v09-4",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v09",
+   "item": "III.1",
+   "label": "BAC 2016, sesiunea august, varianta 9, item III.1"
+  },
+  "statement": "Subprogramele f1 și f2 sunt definite mai jos. La apel, pentru parametrul n=5, returnează valoarea 120:\n```cpp\nint f1(int n)\n{ if(n==0) return 1;\n  else return n*f1(n-1);\n}\nint f2(int n)\n{ if(n!=1) return n*f2(n-1);\n  else return 0;\n}\n```",
+  "options": [
+   "atât f1, cât și f2",
+   "numai f1",
+   "numai f2",
+   "nici f1, nici f2"
+  ],
+  "answer": 1,
+  "explanation": "f1(5)=5! = 120. f2 se termină cu f2(1)=0, deci produsul 5*4*3*2*0 este 0.",
+  "review_status": "draft"
+ }
+]

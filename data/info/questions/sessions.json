@@ -59,6 +59,114 @@
    "inf-2019-sim-5"
   ]
  },
+ "2020-v02": {
+  "year": 2020,
+  "session": "v02",
+  "label": "BAC 2020, varianta 2",
+  "items": [
+   "inf-2020-v02-1",
+   "inf-2020-v02-2",
+   "inf-2020-v02-3",
+   "inf-2020-v02-4",
+   "inf-2020-v02-5"
+  ]
+ },
+ "2020-v05": {
+  "year": 2020,
+  "session": "v05",
+  "label": "BAC 2020, varianta 5",
+  "items": [
+   "inf-2020-v05-1",
+   "inf-2020-v05-2",
+   "inf-2020-v05-3",
+   "inf-2020-v05-4",
+   "inf-2020-v05-5"
+  ]
+ },
+ "2020-v06": {
+  "year": 2020,
+  "session": "v06",
+  "label": "BAC 2020, varianta 6",
+  "items": [
+   "inf-2020-v06-1",
+   "inf-2020-v06-2",
+   "inf-2020-v06-3",
+   "inf-2020-v06-4",
+   "inf-2020-v06-5"
+  ]
+ },
+ "2020-model": {
+  "year": 2020,
+  "session": "model",
+  "label": "BAC 2020, model",
+  "items": [
+   "inf-2020-model-1",
+   "inf-2020-model-2",
+   "inf-2020-model-3",
+   "inf-2020-model-4",
+   "inf-2020-model-5"
+  ]
+ },
+ "2021-v04": {
+  "year": 2021,
+  "session": "v04",
+  "label": "BAC 2021, sesiunea august, varianta 4",
+  "items": [
+   "inf-2021-v04-1",
+   "inf-2021-v04-2",
+   "inf-2021-v04-3",
+   "inf-2021-v04-4",
+   "inf-2021-v04-5"
+  ]
+ },
+ "2021-v01": {
+  "year": 2021,
+  "session": "v01",
+  "label": "BAC 2021, sesiunea iunie-iulie, varianta 1",
+  "items": [
+   "inf-2021-v01-1",
+   "inf-2021-v01-2",
+   "inf-2021-v01-3",
+   "inf-2021-v01-4",
+   "inf-2021-v01-5"
+  ]
+ },
+ "2021-v07": {
+  "year": 2021,
+  "session": "v07",
+  "label": "BAC 2021, sesiunea specială, varianta 7",
+  "items": [
+   "inf-2021-v07-1",
+   "inf-2021-v07-2",
+   "inf-2021-v07-3",
+   "inf-2021-v07-4",
+   "inf-2021-v07-5"
+  ]
+ },
+ "2021-sim": {
+  "year": 2021,
+  "session": "sim",
+  "label": "BAC 2021, simulare",
+  "items": [
+   "inf-2021-sim-1",
+   "inf-2021-sim-2",
+   "inf-2021-sim-3",
+   "inf-2021-sim-4",
+   "inf-2021-sim-5"
+  ]
+ },
+ "2021-model": {
+  "year": 2021,
+  "session": "model",
+  "label": "BAC 2021, model",
+  "items": [
+   "inf-2021-model-1",
+   "inf-2021-model-2",
+   "inf-2021-model-3",
+   "inf-2021-model-4",
+   "inf-2021-model-5"
+  ]
+ },
  "2021-t07": {
   "year": 2021,
   "session": "t07",
@@ -131,6 +239,126 @@
    "inf-2021-t12-5"
   ]
  },
+ "2021-t01": {
+  "year": 2021,
+  "session": "t01",
+  "label": "BAC 2021, test de antrenament 1",
+  "items": [
+   "inf-2021-t01-1",
+   "inf-2021-t01-2",
+   "inf-2021-t01-3",
+   "inf-2021-t01-4",
+   "inf-2021-t01-5"
+  ]
+ },
+ "2021-t02": {
+  "year": 2021,
+  "session": "t02",
+  "label": "BAC 2021, test de antrenament 2",
+  "items": [
+   "inf-2021-t02-1",
+   "inf-2021-t02-2",
+   "inf-2021-t02-3",
+   "inf-2021-t02-4",
+   "inf-2021-t02-5"
+  ]
+ },
+ "2021-t04": {
+  "year": 2021,
+  "session": "t04",
+  "label": "BAC 2021, test de antrenament 4",
+  "items": [
+   "inf-2021-t04-1",
+   "inf-2021-t04-2",
+   "inf-2021-t04-3",
+   "inf-2021-t04-4",
+   "inf-2021-t04-5"
+  ]
+ },
+ "2021-t05": {
+  "year": 2021,
+  "session": "t05",
+  "label": "BAC 2021, test de antrenament 5",
+  "items": [
+   "inf-2021-t05-1",
+   "inf-2021-t05-2",
+   "inf-2021-t05-3",
+   "inf-2021-t05-4",
+   "inf-2021-t05-5"
+  ]
+ },
+ "2021-t06": {
+  "year": 2021,
+  "session": "t06",
+  "label": "BAC 2021, test de antrenament 6",
+  "items": [
+   "inf-2021-t06-1",
+   "inf-2021-t06-2",
+   "inf-2021-t06-3",
+   "inf-2021-t06-4",
+   "inf-2021-t06-5"
+  ]
+ },
+ "2022-v01": {
+  "year": 2022,
+  "session": "v01",
+  "label": "BAC 2022, varianta 1",
+  "items": [
+   "inf-2022-v01-1",
+   "inf-2022-v01-2",
+   "inf-2022-v01-3",
+   "inf-2022-v01-4",
+   "inf-2022-v01-5"
+  ]
+ },
+ "2022-v04": {
+  "year": 2022,
+  "session": "v04",
+  "label": "BAC 2022, varianta 4",
+  "items": [
+   "inf-2022-v04-1",
+   "inf-2022-v04-2",
+   "inf-2022-v04-3",
+   "inf-2022-v04-4",
+   "inf-2022-v04-5"
+  ]
+ },
+ "2022-v05": {
+  "year": 2022,
+  "session": "v05",
+  "label": "BAC 2022, varianta 5",
+  "items": [
+   "inf-2022-v05-1",
+   "inf-2022-v05-2",
+   "inf-2022-v05-3",
+   "inf-2022-v05-4",
+   "inf-2022-v05-5"
+  ]
+ },
+ "2022-model": {
+  "year": 2022,
+  "session": "model",
+  "label": "BAC 2022, model",
+  "items": [
+   "inf-2022-model-1",
+   "inf-2022-model-2",
+   "inf-2022-model-3",
+   "inf-2022-model-4",
+   "inf-2022-model-5"
+  ]
+ },
+ "2022-sim": {
+  "year": 2022,
+  "session": "sim",
+  "label": "BAC 2022, simulare",
+  "items": [
+   "inf-2022-sim-1",
+   "inf-2022-sim-2",
+   "inf-2022-sim-3",
+   "inf-2022-sim-4",
+   "inf-2022-sim-5"
+  ]
+ },
  "2023-v05": {
   "year": 2023,
   "session": "v05",
@@ -189,6 +417,66 @@
    "inf-2023-sim-3",
    "inf-2023-sim-4",
    "inf-2023-sim-5"
+  ]
+ },
+ "2024-v03": {
+  "year": 2024,
+  "session": "v03",
+  "label": "BAC 2024, varianta 3",
+  "items": [
+   "inf-2024-v03-1",
+   "inf-2024-v03-2",
+   "inf-2024-v03-3",
+   "inf-2024-v03-4",
+   "inf-2024-v03-5"
+  ]
+ },
+ "2024-v04": {
+  "year": 2024,
+  "session": "v04",
+  "label": "BAC 2024, varianta 4",
+  "items": [
+   "inf-2024-v04-1",
+   "inf-2024-v04-2",
+   "inf-2024-v04-3",
+   "inf-2024-v04-4",
+   "inf-2024-v04-5"
+  ]
+ },
+ "2024-v08": {
+  "year": 2024,
+  "session": "v08",
+  "label": "BAC 2024, varianta 8",
+  "items": [
+   "inf-2024-v08-1",
+   "inf-2024-v08-2",
+   "inf-2024-v08-3",
+   "inf-2024-v08-4",
+   "inf-2024-v08-5"
+  ]
+ },
+ "2024-model": {
+  "year": 2024,
+  "session": "model",
+  "label": "BAC 2024, model",
+  "items": [
+   "inf-2024-model-1",
+   "inf-2024-model-2",
+   "inf-2024-model-3",
+   "inf-2024-model-4",
+   "inf-2024-model-5"
+  ]
+ },
+ "2024-sim": {
+  "year": 2024,
+  "session": "sim",
+  "label": "BAC 2024, simulare",
+  "items": [
+   "inf-2024-sim-1",
+   "inf-2024-sim-2",
+   "inf-2024-sim-3",
+   "inf-2024-sim-4",
+   "inf-2024-sim-5"
   ]
  },
  "2025-v01": {

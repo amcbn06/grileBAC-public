@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2016-v10-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v10",
+   "item": "I.1",
+   "label": "BAC 2016, sesiunea iunie, varianta 10, item I.1"
+  },
+  "statement": "Variabila x este de tip întreg. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă valoarea variabilei x are exact trei cifre.",
+  "options": [
+   "`x%1000==0 || x%100!=0`",
+   "`x/1000==0 || x/100!=0`",
+   "`x%1000==0 && x%100!=0`",
+   "`x/1000==0 && x/100!=0`"
+  ],
+  "answer": 3,
+  "explanation": "x/1000==0 înseamnă că x are cel mult trei cifre, iar x/100!=0 că are cel puțin trei. Ambele condiții împreună, cu &&, dau exact trei cifre.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2016-v10-2",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v10",
+   "item": "II.1",
+   "label": "BAC 2016, sesiunea iunie, varianta 10, item II.1"
+  },
+  "statement": "În declararea de mai jos, variabila m memorează anul fabricației și marca unei mașini. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă mașina a fost fabricată înainte de anul 1950.\n```cpp\nstruct masina\n{ int an_fabricatie;\n  char marca[20];\n} m;\n```",
+  "options": [
+   "`m.an_fabricatie<1950`",
+   "`m.masina.an_fabricatie.m<1950`",
+   "`m(an_fabricatie)<1950`",
+   "`masina(an_fabricatie)<1950`"
+  ],
+  "answer": 0,
+  "explanation": "Câmpul unei variabile de tip structură se accesează cu operatorul punct: m.an_fabricatie. Celelalte variante nu respectă sintaxa C/C++.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2016-v10-3",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v10",
+   "item": "II.2",
+   "label": "BAC 2016, sesiunea iunie, varianta 10, item II.2"
+  },
+  "statement": "Matricea de adiacență a unui graf neorientat cu 5 noduri are 6 elemente nenule. Numărul minim de componente conexe ale grafului este:",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Matricea e simetrică, deci graful are 3 muchii. Fiecare muchie poate uni cel mult două componente, deci 5-3=2 componente este minimul (3 muchii leagă cel mult 4 noduri).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2016-v10-4",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v10",
+   "item": "III.1",
+   "label": "BAC 2016, sesiunea iunie, varianta 10, item III.1"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului f(2016);\n```cpp\nvoid f(int n)\n{ if (n!=0)\n  { cout<<n;\n    f(n/10);\n  }\n}\n```",
+  "options": [
+   "`6102`",
+   "`2202012016`",
+   "`2016201202`",
+   "`20162012020`"
+  ],
+  "answer": 2,
+  "explanation": "Se afișează n, apoi f se reapelează cu n/10: 2016, 201, 20, 2. La n=0 apelurile se opresc. Rezultatul concatenat este 2016201202.",
+  "review_status": "draft"
+ }
+]

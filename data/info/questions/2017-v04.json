@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2017-v04-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v04",
+   "item": "I.1",
+   "label": "BAC 2017, sesiunea iunie, varianta 4, item I.1"
+  },
+  "statement": "Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul natural memorat în variabila întreagă x are exact o cifră.",
+  "options": [
+   "`x%10==x`",
+   "`x/10==x`",
+   "`x%10==x/10`",
+   "`(x%10)/10==x`"
+  ],
+  "answer": 0,
+  "explanation": "Pentru x între 0 și 9, x%10 este chiar x. Dacă x are mai multe cifre, x%10 este mai mic decât x, deci egalitatea nu se mai verifică.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v04-2",
+  "subject": "info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v04",
+   "item": "II.1",
+   "label": "BAC 2017, sesiunea iunie, varianta 4, item II.1"
+  },
+  "statement": "Indicați șirul afișat pe ecran în urma executării instrucțiunii următoare.\n```cpp\ncout<<strstr(\"veni,vidi,vici\",\"vi\");\n```",
+  "options": [
+   "vidi",
+   "vidi,vici",
+   "2",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "strstr returnează un pointer la prima apariție a lui \"vi\", în \"veni\", la începutul cuvântului vidi. Se afișează tot șirul de acolo până la final: vidi,vici.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v04-3",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v04",
+   "item": "II.2",
+   "label": "BAC 2017, sesiunea iunie, varianta 4, item II.2"
+  },
+  "statement": "Se consideră un graf neorientat cu 7 noduri și 21 de muchii. Indicați numărul minim de muchii care pot fi eliminate, astfel încât graful parțial obținut să aibă două componente conexe, cu cel puțin două noduri fiecare.",
+  "options": [
+   "6",
+   "8",
+   "10",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "Graful e complet. Pentru componente cu 2 și 5 noduri se elimină 2*5=10 muchii dintre ele. Pentru 3 și 4 noduri se elimină 12. Minimul este 10.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v04-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v04",
+   "item": "III.1",
+   "label": "BAC 2017, sesiunea iunie, varianta 4, item III.1"
+  },
+  "statement": "Utilizând metoda backtracking se generează, în ordine strict crescătoare, toate numerele de trei cifre din mulțimea {1, 2, 5, 7, 8}, numere cu proprietatea că au cel mult două cifre impare. Primele șapte numere generate sunt, în această ordine: 112, 118, 121, 122, 125, 127, 128. Al optulea număr generat este:",
+  "options": [
+   "151",
+   "152",
+   "157",
+   "158"
+  ],
+  "answer": 1,
+  "explanation": "După 128 urmează numerele care încep cu 15. 151 are trei cifre impare (1, 5, 1) și e respins. 152 are doar două cifre impare, deci este al optulea număr.",
+  "review_status": "draft"
+ }
+]

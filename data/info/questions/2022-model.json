@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2022-model-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "model",
+   "item": "1",
+   "label": "BAC 2022, model, item 1"
+  },
+  "statement": "Variabila x este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.\n```cpp\nx<=20 || x>22\n```",
+  "options": [
+   "`!(x>20) || !(x<=22)`",
+   "`!(x>=20) && !(x>=22)`",
+   "`!(x<20 || x<=22)`",
+   "`!(x<20 && x<22)`"
+  ],
+  "answer": 0,
+  "explanation": "Prin De Morgan, !(x>20) || !(x<=22) = x<=20 || x>22. Celelalte variante dau alte mulțimi de valori ale lui x.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-model-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "model",
+   "item": "2",
+   "label": "BAC 2022, model, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos, iar variabila întreagă r are valoarea 0 înainte de apel. Indicați apelul în urma căruia variabila r are valoarea 2.\n```cpp\nvoid f(int x, int y, int&z)\n{ if((x%2)*(y%2)!=0) z=1;\n  else { f(x/2,y/2,z); z=z+1; }\n}\n```",
+  "options": [
+   "`f(21,22,r);`",
+   "`f(20,21,r);`",
+   "`f(19,20,r);`",
+   "`f(18,19,r);`"
+  ],
+  "answer": 3,
+  "explanation": "f(18,19) apelează f(9,9), unde z=1, iar la revenire z=2. f(21,22) și f(20,21) ajung la f(5,5) după două apeluri și dau 3, iar f(19,20) dă 4.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-model-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "model",
+   "item": "3",
+   "label": "BAC 2022, model, item 3"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate posibilitățile de a forma cutii cu dulciuri de tipuri distincte din mulțimea {bomboane, drajeuri, jeleuri, praline}. Într-o cutie sunt cel puțin două tipuri de dulciuri, dar nu pot fi și jeleuri și praline simultan. Două cutii sunt distincte dacă ele conțin cel puțin un tip diferit de dulciuri. Primele patru soluţii generate sunt, în această ordine, (bomboane, drajeuri), (bomboane, drajeuri, jeleuri), (bomboane, drajeuri, praline), (bomboane, jeleuri). Indicați a șasea soluție, în ordinea generării acestora.",
+  "options": [
+   "(bomboane, praline)",
+   "(drajeuri, jeleuri)",
+   "(drajeuri, praline)",
+   "(jeleuri, praline)"
+  ],
+  "answer": 1,
+  "explanation": "Soluțiile sunt în ordine: (b,d), (b,d,j), (b,d,p), (b,j), apoi (b,j,p) este interzisă, deci a cincea e (bomboane, praline) și a șasea (drajeuri, jeleuri).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-model-4",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "model",
+   "item": "4",
+   "label": "BAC 2022, model, item 4"
+  },
+  "statement": "Indicați numărul de noduri ale unui graf neorientat fără cicluri, cu 22 de muchii și două componente conexe.",
+  "options": [
+   "11",
+   "23",
+   "24",
+   "44"
+  ],
+  "answer": 2,
+  "explanation": "Un graf fără cicluri cu c componente conexe are n-c muchii. Din 22 = n-2 rezultă n = 24.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-model-5",
+  "subject": "info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "model",
+   "item": "5",
+   "label": "BAC 2022, model, item 5"
+  },
+  "statement": "Variabila a memorează un tablou bidimensional cu n linii și n coloane, numerotate începând de la 0. Știind că elementul a[2021][2022] se află pe diagonala secundară a tabloului, indicați valoarea lui n.",
+  "options": [
+   "4040",
+   "4042",
+   "4044",
+   "4046"
+  ],
+  "answer": 2,
+  "explanation": "Pe diagonala secundară i+j = n-1. Aici 2021+2022 = 4043 = n-1, deci n = 4044.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,193 @@
+=== 2022 v01 | BAC 2022, varianta 1
+@ 1 expresii
+Q: Indicați valoarea expresiei C/C++ de mai jos.
+```cpp
+22/20*20/2
+```
+O: 0 ;; 0.55 ;; 10 ;; 55
+K: c
+S: Toate operanzii sunt întregi: 22/20 = 1, 1*20 = 20, 20/2 = 10.
+@ 2 structuri
+Q: Variabilele x și valoare sunt declarate mai jos. Indicați o instrucțiune de atribuire corectă din punctul de vedere sintactic.
+```cpp
+struct produs
+{ char denumire[50];
+  float cantitate, pret;
+}x;
+float valoare;
+```
+O: `x=("apa minerala",10,2.5);` ;; `x.produs.pret=2.5;` ;; `x.denumire[5]= "Borsec";` ;; `valoare=2*x.cantitate*x.pret;`
+K: d
+S: Câmpurile se accesează cu x.cantitate și x.pret, iar produsul lor e float. Celelalte variante nu sunt valide: produs este numele tipului, denumire[5] e un singur caracter, iar x nu se atribuie dintr-o listă cu paranteze.
+@ 3 backtracking
+Q: La o sală de sport se organizează antrenamente pentru sporturi din mulțimea {tenis, fotbal, volei, handbal, baschet}, astfel încât o persoană poate opta pentru un pachet de antrenamente pentru două sau trei sporturi, dar nu poate alege fotbal și baschet în același pachet. Utilizând metoda backtracking se generează toate posibilitățile unei persoane de a opta pentru un pachet de antrenamente în cadrul sălii de sport. Două pachete sunt distincte dacă diferă prin cel puțin un sport ales. Primele cinci soluții generate sunt, în această ordine: {tenis, fotbal}, {tenis, fotbal, volei}, {tenis, fotbal, handbal}, {tenis, volei}, {tenis, volei, handbal}. Indicați soluția generată imediat după {fotbal, handbal}.
+O: {volei, handbal} ;; {fotbal, handbal, baschet} ;; {handbal, baschet} ;; {volei, handbal, baschet}
+K: a
+S: După {fotbal, handbal} ar urma {fotbal, handbal, baschet}, dar fotbal și baschet nu pot fi împreună. La fel {fotbal, baschet}. Se trece la sportul de început volei: prima soluție e {volei, handbal}.
+@ 4 grafuri-neorientate
+Q: Un graf neorientat cu 6 noduri, numerotate de la 1 la 6, are muchiile [1,2], [1,3], [2,3], [4,6]. Indicați numărul de componente conexe ale acestuia.
+O: 1 ;; 3 ;; 5 ;; 6
+K: b
+S: Componentele sunt {1,2,3}, {4,6} și {5}, nodul 5 fiind izolat. Sunt 3 componente conexe.
+@ 5 arbori
+Q: Într-un arbore cu rădăcină un nod se află pe nivelul n dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea n. Pe nivelul 0 se află un singur nod (rădăcina). Un arbore cu rădăcină are 12 noduri, numerotate de la 1 la 12, și este reprezentat prin vectorul de „tați” (2,4,2,0,4,4,x,6,x,x,y,y). Indicați un set de valori pe care le pot avea x și y, știind că pe ultimul nivel există cinci noduri frunză și că un singur nod este numerotat cu o valoare egală cu numărul său de descendenți direcți („fii”) de tip „frunză”.
+O: x=11 y=12 ;; x=8 y=3 ;; x=3 y=8 ;; x=3 y=3
+K: c
+S: Cu x=3 și y=8, nodul 3 are fiii 7, 9, 10, iar nodul 8 are fiii 11, 12. Ultimul nivel (3) conține frunzele 7, 9, 10, 11, 12, iar doar nodul 3 are exact 3 fii frunze.
+
+=== 2022 v04 | BAC 2022, varianta 4
+@ 1 expresii
+Q: Indicați expresia C/C++ cu valoarea 2022.
+O: `4044/4/2` ;; `4044/(4*2)` ;; `1011*1+1` ;; `1011*(1+1)`
+K: d
+S: 4044/4/2 = 505, 4044/8 = 505, 1011*1+1 = 1012, iar 1011*(1+1) = 1011*2 = 2022.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea parametrului x pentru care f(x,3) are valoarea 2022.
+```cpp
+int f(int n,int p)
+{ if(n==0) return 0;
+  else if(p==0) return n*10+2;
+  else return f(n/10,p-1);
+}
+```
+O: 120234 ;; 122023 ;; 202345 ;; 220223
+K: c
+S: f(x,3) ajunge la f(x/1000,0), adică (x/1000)*10+2. Pentru 2022 trebuie x/1000 = 202, deci x = 202345.
+@ 3 backtracking
+Q: Utilizând metoda backtracking, se generează toate posibilitățile de a expune câte trei mașini produse în România, din gama Dacia, din mulţimea {Dokker (negru), Duster (negru), Lodgy (gri), Logan (alb), Sandero (roșu)}, astfel încât să nu fie expuse simultan două mașini de aceeași culoare, Sandero să NU apară pe prima poziție, iar Logan să NU fie înainte de Dokker sau Duster. Două soluții sunt distincte dacă au cel puțin o mașină diferită sau dacă ordinea mașinilor este diferită. Primele cinci soluţii generate sunt, în această ordine (Dokker, Lodgy, Logan), (Dokker, Lodgy, Sandero), (Dokker, Logan, Lodgy), (Dokker, Logan, Sandero), (Dokker, Sandero, Lodgy). Indicaţi penultima soluție, în ordinea generării acestora.
+O: Logan, Lodgy, Sandero ;; Logan, Sandero, Lodgy ;; Lodgy, Dokker, Logan ;; Lodgy, Logan, Dokker
+K: a
+S: Ultimele soluții încep cu Logan, singurul caz în care Dokker și Duster nu apar după el: (Logan, Lodgy, Sandero) și (Logan, Sandero, Lodgy). Penultima este prima dintre ele.
+@ 4 siruri
+Q: Variabilele s și d permit memorarea câte unui șir cu maximum 50 de caractere. Indicați șirul memorat prin intermediul variabilei d în urma executării secvenței de mai jos.
+```cpp
+strcpy(s,"info@rocnee.eu");
+s[strlen(s)-3]='\0';
+strcpy(d,strchr(s,'@')+1);
+```
+O: inf@r ;; info@ ;; rocnee ;; rocnu
+K: c
+S: Șirul are 14 caractere, deci s[11] ('.') devine '\0' și s rămâne "info@rocnee". strchr găsește '@', iar d primește ce urmează după el: "rocnee".
+@ 5 arbori
+Q: Într-un arbore cu 7 noduri, numerotate de la 1 la 7, nodul 1 este rădăcină și pentru orice nod numerotat cu i (i∈[1,7]), dacă se notează cu F(i) numărul de descendenți direcți („fii”) ai săi, atunci F(i)=0, dacă i este „frunză”, altfel F(i)=i+1. Indicați numărul maxim de „frați” ai nodului 7.
+O: 4 ;; 3 ;; 2 ;; 1
+K: b
+S: Rădăcina are 2 fii. Pentru 7 noduri, soluția cu cei mai mulți frați pentru 7: 1 are fiii 2, 3, iar 3 are 4 fii (4, 5, 6, 7), 2 fiind frunză. Nodul 7 are atunci 3 frați.
+
+=== 2022 v05 | BAC 2022, varianta 5
+@ 1 expresii
+Q: Variabila x este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.
+```cpp
+x>=3 && x<10
+```
+O: `!(x<3 && x>=10)` ;; `!(x<3 || x>=10)` ;; `x<3 && !(x>=10)` ;; `!(x<3) || x>=10`
+K: b
+S: Prin De Morgan, !(x<3 || x>=10) = !(x<3) && !(x>=10) = x>=3 && x<10. Celelalte variante nu sunt echivalente.
+@ 2 subprograme
+Q: Subprogramul f este definit incomplet, mai jos. Indicați o expresie cu care pot fi înlocuite punctele de suspensie pentru ca f(n,3) să aibă valoarea 1 pentru orice număr prim n (n∈[2,10^4]) și valoarea 0 în caz contrar.
+```cpp
+int f(int x, int y)
+{ if(x!=2 && x%2==0) return 0;
+  if(y*y>x) return 1;
+  if(x%y==0) return 0;
+  return f(x,.........);
+}
+```
+O: `y+2` ;; `y-2` ;; `y*2` ;; `y/2`
+K: a
+S: Numerele pare diferite de 2 sunt eliminate, apoi se testează divizorii impari 3, 5, 7, ... până când y*y>x. Pasul potrivit este y+2.
+@ 3 backtracking
+Q: Utilizând metoda backtracking, se generează toate posibilitățile de a forma platouri de câte trei fructe distincte din mulţimea {măr, gutuie, prună, caisă, piersică}, astfel încât pe același platou nu se află o gutuie și o piersică simultan. Două platouri sunt distincte dacă ele conțin cel puțin un fruct diferit. Primele patru soluţii generate sunt, în această ordine, (măr, gutuie, prună), (măr, gutuie, caisă), (măr, prună, caisă), (măr, prună, piersică). Indicați soluţia generată imediat după (gutuie, prună, caisă).
+O: (caisă, piersică, măr) ;; (gutuie, prună, piersică) ;; (măr, caisă, piersică) ;; (prună, caisă, piersică)
+K: d
+S: După (gutuie, prună, caisă) ar urma (gutuie, prună, piersică) și (gutuie, caisă, piersică), ambele interzise (gutuie cu piersică). Urmează combinațiile cu prună prima: (prună, caisă, piersică).
+@ 4 tablouri
+Q: Variabila j este de tip întreg, iar variabila A memorează un tablou bidimensional cu 100 de linii și 100 de coloane, numerotate de la 0 la 99. Indicați valoarea variabilei j, dacă elementul A[20][j] se află pe diagonala secundară a tabloului.
+O: 20 ;; 49 ;; 79 ;; 80
+K: c
+S: Pe diagonala secundară i+j = n-1 = 99. Pentru i = 20 rezultă j = 79.
+@ 5 grafuri-neorientate
+Q: Un graf neorientat are 7 noduri, numerotate de la 1 la 7, și 8 muchii, dintre care șase sunt: [1,2], [2,4], [2,7], [3,4], [4,5], [4,6]. Știind că unul dintre lanțurile elementare care au lungimea maximă este 1, 2, 7, 5, 4, 6, indicați care ar putea fi celelalte două muchii ale grafului.
+O: [1,4] și [4,7] ;; [1,4] și [5,7] ;; [2,5] și [4,7] ;; [3,6] și [5,7]
+K: b
+S: Lanțul dat cere muchia [5,7], ceea ce elimină variantele a și c. În d, muchia [3,6] ar permite lanțul 1,2,7,5,4,3,6, mai lung. Rămâne b.
+
+=== 2022 model | BAC 2022, model
+@ 1 expresii
+Q: Variabila x este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.
+```cpp
+x<=20 || x>22
+```
+O: `!(x>20) || !(x<=22)` ;; `!(x>=20) && !(x>=22)` ;; `!(x<20 || x<=22)` ;; `!(x<20 && x<22)`
+K: a
+S: Prin De Morgan, !(x>20) || !(x<=22) = x<=20 || x>22. Celelalte variante dau alte mulțimi de valori ale lui x.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos, iar variabila întreagă r are valoarea 0 înainte de apel. Indicați apelul în urma căruia variabila r are valoarea 2.
+```cpp
+void f(int x, int y, int&z)
+{ if((x%2)*(y%2)!=0) z=1;
+  else { f(x/2,y/2,z); z=z+1; }
+}
+```
+O: `f(21,22,r);` ;; `f(20,21,r);` ;; `f(19,20,r);` ;; `f(18,19,r);`
+K: d
+S: f(18,19) apelează f(9,9), unde z=1, iar la revenire z=2. f(21,22) și f(20,21) ajung la f(5,5) după două apeluri și dau 3, iar f(19,20) dă 4.
+@ 3 backtracking
+Q: Utilizând metoda backtracking, se generează toate posibilitățile de a forma cutii cu dulciuri de tipuri distincte din mulțimea {bomboane, drajeuri, jeleuri, praline}. Într-o cutie sunt cel puțin două tipuri de dulciuri, dar nu pot fi și jeleuri și praline simultan. Două cutii sunt distincte dacă ele conțin cel puțin un tip diferit de dulciuri. Primele patru soluţii generate sunt, în această ordine, (bomboane, drajeuri), (bomboane, drajeuri, jeleuri), (bomboane, drajeuri, praline), (bomboane, jeleuri). Indicați a șasea soluție, în ordinea generării acestora.
+O: (bomboane, praline) ;; (drajeuri, jeleuri) ;; (drajeuri, praline) ;; (jeleuri, praline)
+K: b
+S: Soluțiile sunt în ordine: (b,d), (b,d,j), (b,d,p), (b,j), apoi (b,j,p) este interzisă, deci a cincea e (bomboane, praline) și a șasea (drajeuri, jeleuri).
+@ 4 grafuri-neorientate
+Q: Indicați numărul de noduri ale unui graf neorientat fără cicluri, cu 22 de muchii și două componente conexe.
+O: 11 ;; 23 ;; 24 ;; 44
+K: c
+S: Un graf fără cicluri cu c componente conexe are n-c muchii. Din 22 = n-2 rezultă n = 24.
+@ 5 tablouri
+Q: Variabila a memorează un tablou bidimensional cu n linii și n coloane, numerotate începând de la 0. Știind că elementul a[2021][2022] se află pe diagonala secundară a tabloului, indicați valoarea lui n.
+O: 4040 ;; 4042 ;; 4044 ;; 4046
+K: c
+S: Pe diagonala secundară i+j = n-1. Aici 2021+2022 = 4043 = n-1, deci n = 4044.
+
+=== 2022 sim | BAC 2022, simulare
+@ 1 expresii
+Q: Variabila x este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.
+```cpp
+x<=3 || x>30
+```
+O: `!(x<3) && x<30` ;; `!(x>=3 && x<=30)` ;; `!(x<3 || x<=30)` ;; `!(x>3) || !(x<=30)`
+K: d
+S: !(x>3) este x<=3, iar !(x<=30) este x>30. Disjuncția lor este exact x<=3 || x>30.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Știind că variabila x memorează un tablou unidimensional cu elementele (7,1,2,5,4), în această ordine, numerotate de la 0 la 4, indicați valoarea f(0,4,x).
+```cpp
+int f(int st,int dr,int v[])
+{ if(st==dr) if(v[st]==st)return 1;
+             else return 0;
+  else return f(st,(st+dr)/2,v) + f(1+(st+dr)/2,dr,v);
+}
+```
+O: 2 ;; 3 ;; 4 ;; 5
+K: b
+S: Funcția numără pozițiile i cu v[i]==i. Cu v = (7,1,2,5,4): v[1]=1, v[2]=2, v[4]=4 se potrivesc, v[0]=7 și v[3]=5 nu. Rezultat 3.
+@ 3 backtracking
+Q: Un sport se desfășoară pe o pistă înghețată, cu o echipă alcătuită din 4 jucători, care sunt, în această ordine, lider, secund, vice-skip și skip. Lotul este format din jucătorii din mulțimea {Alin, Bogdan, Cristian, Răzvan, Ștefan, Valentin}; Cristian poate fi doar lider, Alin și Valentin pot fi doar lider sau secund, Bogdan poate fi doar secund, iar ceilalți doi jucători pot fi doar vice-skip sau skip. Două echipe sunt distincte dacă există cel puțin un rol care, în cele două echipe, este atribuit unor jucători diferiți. Pentru antrenamente, s-au format echipe în toate formulele posibile, primele șase soluții generate fiind, în această ordine: {Alin, Bogdan, Răzvan, Ștefan}, {Alin, Bogdan, Ștefan, Răzvan}, {Alin, Valentin, Răzvan, Ștefan}, {Alin, Valentin, Ștefan, Răzvan}, {Cristian, Alin, Răzvan, Ștefan}, {Cristian, Alin, Ștefan, Răzvan}. Indicați soluția generată imediat după {Cristian, Valentin, Ștefan, Răzvan}.
+O: {Cristian, Bogdan, Răzvan, Ștefan} ;; {Cristian, Bogdan, Ștefan, Răzvan} ;; {Valentin, Alin, Răzvan, Ștefan} ;; {Valentin, Bogdan, Ștefan, Răzvan}
+K: c
+S: Soluțiile cu Cristian lider se termină cu {Cristian, Valentin, Ștefan, Răzvan}. Urmează liderul Valentin, secundul Alin, cu Răzvan înaintea lui Ștefan.
+@ 4 structuri
+Q: Variabila oras, declarată mai jos, memorează unele date obținute în urma recensământului populației în 100 dintre orașele țării. Știind că densitatea unui oraș este egală cu raportul dintre numărul de locuitori și suprafața acestuia (exprimată în km²), indicați o expresie a cărei valoare este egală cu densitatea primului oraș.
+```cpp
+struct recensamant
+{ char nume[21];
+  int nrLocuitori;
+  float suprafata;
+}oras[100];
+```
+O: `oras[0].nrLocuitori/oras[0].suprafata` ;; `oras.nrLocuitori[0]/oras.suprafata[0]` ;; `nrLocuitori[0].oras/suprafata[0].oras` ;; `nrLocuitori.oras[0]/suprafata.oras[0]`
+K: a
+S: oras este un tablou de structuri, deci primul element este oras[0], iar câmpurile se accesează cu punct: oras[0].nrLocuitori și oras[0].suprafata.
+@ 5 grafuri-neorientate
+Q: Un graf neorientat complet are 4 noduri. Indicați o valoare care NU poate fi numărul de muchii ale unui subgraf al acestui graf.
+O: 0 ;; 1 ;; 2 ;; 3
+K: c
+S: Conform baremului, 2 nu poate fi numărul de muchii. Subgrafurile induse de 1, 2, 3 sau 4 noduri ale lui K4 au 0, 1, 3 sau 6 muchii, deci 2 nu apare.

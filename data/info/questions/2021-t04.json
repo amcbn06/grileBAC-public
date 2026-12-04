@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-t04-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t04",
+   "item": "1",
+   "label": "BAC 2021, test de antrenament 4, item 1"
+  },
+  "statement": "Variabilele x și y sunt de tip întreg, x memorând valoarea 8, iar y valoarea 6. Indicați expresia C/C++ care are valoarea 0.",
+  "options": [
+   "`3*x-4*y==0`",
+   "`(x+y)/2 > x%y+1`",
+   "`!(x/2+2==y)`",
+   "`x-y+3!=0`"
+  ],
+  "answer": 2,
+  "explanation": "În c, x/2+2 = 6 = y, deci egalitatea e adevărată și negația ei este 0. În a, 24-24 = 0 e adevărat; în b, 7>3 adevărat; în d, 5!=0 adevărat.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t04-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t04",
+   "item": "2",
+   "label": "BAC 2021, test de antrenament 4, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea f(38627).\n```cpp\nint f(int n)\n{ int c;\n  if (n==0) return 9;\n  c=f(n/10); if (n%10<c) return n%10;\n  return c;\n}\n```",
+  "options": [
+   "2",
+   "3",
+   "7",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "Pornind de la valoarea 9 pentru n=0, funcția păstrează minimul dintre rezultatul pentru n/10 și ultima cifră. Deci returnează cea mai mică cifră a lui 38627, adică 2.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t04-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t04",
+   "item": "3",
+   "label": "BAC 2021, test de antrenament 4, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează, în ordine crescătoare, toate numerele de câte 5 cifre, toate din mulțimea {1,2} cu proprietatea că nu există mai mult de două cifre 1 pe poziții consecutive. Primele 5 soluții generate sunt, în această ordine: 11211, 11212, 11221, 11222, 12112. Indicați cea de a 8-a soluție generată.",
+  "options": [
+   "12122",
+   "12211",
+   "12212",
+   "12221"
+  ],
+  "answer": 1,
+  "explanation": "După 12112 urmează 12121 (a 6-a) și 12122 (a 7-a). Apoi 1212x s-a terminat și începe 122xx, primul fiind 12211, a 8-a soluție.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t04-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t04",
+   "item": "4",
+   "label": "BAC 2021, test de antrenament 4, item 4"
+  },
+  "statement": "Un arbore are 10 noduri, numerotate de la 1 la 10, și muchiile [1,2], [1,3], [1,5], [1,6], [2,8], [2,9], [3,4], [3,10], [4,7]. Indicați lungimea unui lanț elementar care are ca extremități nodurile 6 și 7.",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Într-un arbore lanțul elementar dintre două noduri e unic: 6-1-3-4-7. Are 4 muchii, deci lungimea 4.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t04-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t04",
+   "item": "5",
+   "label": "BAC 2021, test de antrenament 4, item 5"
+  },
+  "statement": "Indicați numărul grafurilor neorientate, distincte, cu 5 noduri, care se pot construi. Două grafuri sunt distincte dacă matricele lor de adiacență sunt diferite.",
+  "options": [
+   "5⁴",
+   "5²",
+   "2¹⁰",
+   "4¹⁰"
+  ],
+  "answer": 2,
+  "explanation": "Matricea e simetrică, cu 0 pe diagonală, deci contează cele 5·4/2 = 10 perechi de noduri. Fiecare pereche are muchie sau nu, deci sunt 2¹⁰ grafuri.",
+  "review_status": "draft"
+ }
+]

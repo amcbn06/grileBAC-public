@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2017-v07-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v07",
+   "item": "I.1",
+   "label": "BAC 2017, sesiunea august, varianta 7, item I.1"
+  },
+  "statement": "Expresia C/C++ de mai jos are valoarea:\n```cpp\n3+7/4+3\n```",
+  "options": [
+   "1",
+   "5.5",
+   "7",
+   "7.75"
+  ],
+  "answer": 2,
+  "explanation": "Operanzii sunt întregi, deci 7/4 este 1. Rezultatul este 3+1+3=7.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v07-2",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v07",
+   "item": "II.1",
+   "label": "BAC 2017, sesiunea august, varianta 7, item II.1"
+  },
+  "statement": "În declararea de mai jos, în câmpurile s și d ale structurii sunt memorate extremitatea stângă, respectiv dreaptă ale fiecăruia dintre cele 20 de intervale închise. O expresie C/C++ a cărei valoare este extremitatea stângă a primului interval este:\n```cpp\nstruct interval { float s,d; } v[20];\n```",
+  "options": [
+   "`v[0].s`",
+   "`s.v[0]`",
+   "`v(0).s`",
+   "`s(0).v`"
+  ],
+  "answer": 0,
+  "explanation": "v este un tablou de structuri; primul interval este v[0], iar extremitatea stângă este câmpul s, deci v[0].s.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v07-3",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v07",
+   "item": "II.2",
+   "label": "BAC 2017, sesiunea august, varianta 7, item II.2"
+  },
+  "statement": "Într-un arbore cu 50 de noduri, numerotate de la 1 la 50, rădăcina este nodul 1, iar tatăl oricărui alt nod i al său este nodul numerotat cu [i/2]. Lungimea lanțului cu o extremitate în nodul 14 și cealaltă extremitate în nodul 47 este:",
+  "options": [
+   "5",
+   "8",
+   "16",
+   "33"
+  ],
+  "answer": 1,
+  "explanation": "Lanțul de la 14 la rădăcină: 14, 7, 3, 1. De la 47: 47, 23, 11, 5, 2, 1. Lanțul dintre ele trece prin 1: 14, 7, 3, 1, 2, 5, 11, 23, 47, adică 8 muchii.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v07-4",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v07",
+   "item": "III.1",
+   "label": "BAC 2017, sesiunea august, varianta 7, item III.1"
+  },
+  "statement": "Subprogramul f este definit mai jos. Valoarea lui f(1234) este:\n```cpp\nint f(int n)\n{ if (n!=0)\n     return (n%2)*(n%10)+f(n/10);\n  return 0;\n}\n```",
+  "options": [
+   "0",
+   "4",
+   "6",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Se adaugă ultima cifră a lui n doar dacă n însuși este impar. Pentru 1234: 0; 123: 3; 12: 0; 1: 1. Total 4.",
+  "review_status": "draft"
+ }
+]

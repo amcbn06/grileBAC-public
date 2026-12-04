@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2024-v04-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v04",
+   "item": "1",
+   "label": "BAC 2024, varianta 4, item 1"
+  },
+  "statement": "Variabilele x și y sunt de tip real. Indicați o expresie C/C++ echivalentă cu cea de mai jos.\n```cpp\n!(x>25 || y<6)\n```",
+  "options": [
+   "`x<=25 && y>=6`",
+   "`x<=25 || y>=6`",
+   "`x<=25 && y<6`",
+   "`x<=25 || y<6`"
+  ],
+  "answer": 0,
+  "explanation": "Prin De Morgan, negația unui SAU devine ȘI între negații: !(x>25) este x<=25, iar !(y<6) este y>=6.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v04-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v04",
+   "item": "2",
+   "label": "BAC 2024, varianta 4, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(9);`.\n```cpp\nvoid f(int x)\n{ if(x%5!=0)\n  { x=x*5/2; f(x);}\n  else x=x-1;\n  cout<<x;\n}\n```",
+  "options": [
+   "225554",
+   "545522",
+   "55109",
+   "92255"
+  ],
+  "answer": 1,
+  "explanation": "f(9) face x=22, f(22) face x=55, f(55) intră pe else și afișează 54. La revenire se afișează x din f(22), adică 55, apoi cel din f(9), 22. Rezultat: 545522.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v04-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v04",
+   "item": "3",
+   "label": "BAC 2024, varianta 4, item 3"
+  },
+  "statement": "Utilizând metoda backtracking, se generează, respectând ordinea enumerării elementelor din mulțimile precizate mai jos, toate numerele de mașină care cuprind câte trei elemente constitutive, separate prin cratimă: indicativul județului, din mulțimea {B, BR, HD, MM, SV, TL}; un număr, format din două cifre din mulțimea {2, 4, 6, 8}, în ordine strict crescătoare; trei litere mari distincte din mulțimea {A, B, C}, cea din mijloc fiind A. Primele șapte numere generate sunt, în această ordine: B-24-BAC, B-24-CAB, B-26-BAC, B-26-CAB, B-28-BAC, B-28-CAB, B-46-BAC. Indicați două soluții, prima generată imediat înainte de soluția SV-68-CAB, iar a doua generată imediat după soluția SV-68-CAB.",
+  "options": [
+   "MM-68-CAB, SV-86-BAC",
+   "SV-46-CAB, TL-24-BAC",
+   "SV-48-BAC, SV-68-BAC",
+   "SV-68-BAC, TL-24-BAC"
+  ],
+  "answer": 3,
+  "explanation": "Pentru fiecare număr se generează întâi BAC, apoi CAB. Deci înainte de SV-68-CAB e SV-68-BAC. Perechea 68 e ultimul număr posibil, așa că după SV-68-CAB urmează TL-24-BAC.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v04-4",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v04",
+   "item": "4",
+   "label": "BAC 2024, varianta 4, item 4"
+  },
+  "statement": "Variabila t, declarată mai jos, memorează, pentru un telefon, următoarele date: tipul sistemului de operare (litera A pentru Android și litera W pentru Windows), prețul produsului, precum și data achiziționării (ziua, luna și anul). Indicați o expresie C/C++ prin care se accesează anul achiziționării telefonului.\n```cpp\nstruct data\n{ int zi,luna,an;\n};\nstruct telefon\n{ char sistem;\n  float pret;\n  struct data achizitionare;\n} t;\n```",
+  "options": [
+   "`telefon.an`",
+   "`t.data.an`",
+   "`telefon.achizitionare.data.an`",
+   "`t.achizitionare.an`"
+  ],
+  "answer": 3,
+  "explanation": "Variabila este t, câmpul cu data se numește achizitionare, iar în el câmpul an. Numele tipurilor (data, telefon) nu apar în expresia de acces.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v04-5",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v04",
+   "item": "5",
+   "label": "BAC 2024, varianta 4, item 5"
+  },
+  "statement": "Oricare dintre cele 5 vârfuri ale unui graf orientat are proprietatea că suma dintre gradul său extern și gradul său intern este 4. Indicați lungimea maximă a unui drum elementar în acest graf.",
+  "options": [
+   "10",
+   "8",
+   "4",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Un drum elementar nu repetă vârfuri, deci trece prin cel mult 5 vârfuri și are cel mult 4 arce. Lungimea 4 se poate atinge, de exemplu într-un turneu (între fiecare două vârfuri un singur arc) care are un drum hamiltonian.",
+  "review_status": "draft"
+ }
+]

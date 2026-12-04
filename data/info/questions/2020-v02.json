@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2020-v02-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v02",
+   "item": "1",
+   "label": "BAC 2020, varianta 2, item 1"
+  },
+  "statement": "Variabila x este de tip întreg și poate memora un număr din intervalul [1000,2000]. Indicați valoarea minimă pe care o poate avea expresia C/C++ de mai jos.\n```cpp\n(x-999)%1000\n```",
+  "options": [
+   "0",
+   "2",
+   "999",
+   "1000"
+  ],
+  "answer": 0,
+  "explanation": "Pentru x=1999 se obține 1000%1000=0, iar restul nu poate fi negativ, deci 0 este minimul. Pentru x=1000 se obține 1, pentru x=2000 se obține 1001%1000=1.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v02-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v02",
+   "item": "2",
+   "label": "BAC 2020, varianta 2, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului f(9);\n```cpp\nvoid f(int x)\n{ if(x>=2)\n  { if(x%2==0) cout<<0;\n    f(x/2);\n  }\n  else cout<<7;\n  cout<<x;\n}\n```",
+  "options": [
+   "`91`",
+   "`942`",
+   "`0071`",
+   "`0071249`"
+  ],
+  "answer": 3,
+  "explanation": "f(9) apelează f(4), apoi f(2), apoi f(1). f(4) și f(2) scriu câte un 0 înainte de apelul recursiv, f(1) scrie 7 și 1. La revenire se scriu 2, 4, 9: 0 0 7 1 2 4 9.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v02-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v02",
+   "item": "3",
+   "label": "BAC 2020, varianta 2, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate meniurile care cuprind câte patru feluri distincte de mâncare din mulțimea {aperitiv, desert, legume, paste, salată, supă}, fiecare meniu respectând condițiile: dacă există aperitiv, este servit primul; dacă există desert, este servit ultimul; NU sunt servite legume și salată în același meniu; dacă există paste și supă în același meniu, pastele NU sunt servite înainte de supă. Două meniuri sunt distincte dacă diferă prin cel puțin un fel de mâncare sau prin ordinea servirii. Primele cinci meniuri generate sunt, în această ordine: (aperitiv, legume, paste, desert), (aperitiv, legume, supă, desert), (aperitiv, legume, supă, paste), (aperitiv, paste, legume, desert), (aperitiv, paste, salată, desert). Indicați al șaselea meniu generat.",
+  "options": [
+   "(aperitiv, salată, paste, desert)",
+   "(aperitiv, salată, supă, desert)",
+   "(aperitiv, salată, supă, paste)",
+   "(aperitiv, supă, legume, desert)"
+  ],
+  "answer": 0,
+  "explanation": "După meniurile cu paste pe poziția a doua urmează cele cu salată pe poziția a doua. Primul valid este (aperitiv, salată, paste, desert): fără supă, deci ordinea paste/supă nu contează.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v02-4",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v02",
+   "item": "4",
+   "label": "BAC 2020, varianta 2, item 4"
+  },
+  "statement": "Un graf orientat cu 5 vârfuri, numerotate de la 1 la 5, are arcele (1,2), (2,5), (5,1), (5,3), (5,4), (3,4), (4,3). Indicați numărul de componente tare conexe ale grafului.",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Vârfurile 1, 2, 5 formează un circuit, deci o componentă. Vârfurile 3 și 4 se ating reciproc, a doua componentă. Din {1,2,5} se ajunge în {3,4}, dar nu invers. (în subiect graful e dat printr-un desen; aici e descris prin arce)",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v02-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v02",
+   "item": "5",
+   "label": "BAC 2020, varianta 2, item 5"
+  },
+  "statement": "Un arbore cu rădăcină are 20 de noduri, dintre care 10 noduri de tip „frunză”. Indicați numărul maxim de noduri care au același „tată” în acest arbore.",
+  "options": [
+   "5",
+   "7",
+   "10",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "Sunt 10 noduri interne. Fiecare dintre cele 9 noduri interne în afara celui ales are cel puțin un fiu. Din 19 noduri fără rădăcină rămân cel mult 19-9=10 fii pentru nodul ales.",
+  "review_status": "draft"
+ }
+]

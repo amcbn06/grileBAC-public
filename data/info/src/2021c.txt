@@ -1,0 +1,220 @@
+=== 2021 t01 | BAC 2021, test de antrenament 1
+@ 1 expresii
+Q: Indicați o expresie C/C++ echivalentă cu cea de mai jos.
+```cpp
+(x>5) && (x<20) || (x!=y)
+```
+O: `(x>5 || x<20) && (x==y)` ;; `!(x<=5 || x>=20) || (x!=y)` ;; `(x>5 || x<20) && (x!=y)` ;; `!(x<5 || x>20) && (x!=y)`
+K: b
+S: Conform legilor lui De Morgan, !(x<=5 || x>=20) este x>5 && x<20, iar disjuncția cu (x!=y) rămâne neschimbată. Celelalte variante schimbă operatorii logici sau limitele.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea f(4770777,7).
+```cpp
+int f (int n, int k)
+{ if (n!=0)
+    if(n%10==k) return 1+f(n/10,k);
+  return 0;
+}
+```
+O: 2 ;; 3 ;; 4 ;; 5
+K: b
+S: Funcția numără cifrele k de la sfârșit, până la prima cifră diferită. Din 4770777 se iau ultimele trei cifre 7; la 4 se oprește (4≠7), deci rezultatul e 3.
+@ 3 structuri
+Q: Variabila x este declarată mai jos. Indicați secvența care, în urma executării, memorează în variabila x ziua, luna și anul corespunzătoare unei date calendaristice citite de la tastatură (în subiect, fiecare variantă are și echivalentul cu scanf; aici sunt date variantele cu cin).
+```cpp
+struct data
+{ int zi, luna, an;
+}x;
+```
+O: `cin>>x.zi>>x.luna>>x.an;` ;; `cin>>zi.x>>luna.x>>an.x;` ;; `cin>>x(zi,luna,an);` ;; `cin>>x(zi)>>x(luna)>>x(an);`
+K: a
+S: Câmpurile structurii x se accesează cu operatorul punct: x.zi, x.luna, x.an. Celelalte variante inversează ordinea sau folosesc o sintaxă de apel de funcție inexistentă.
+@ 4 arbori
+Q: Un arbore cu rădăcină are 8 noduri, numerotate de la 1 la 8, și muchiile [1,3], [1,7], [1,8], [2,4], [3,5], [3,6], [4,5]. Știind că rădăcina arborelui este nodul numerotat cu 6, indicați nodurile de tip frunză ale arborelui dat.
+O: 6,8 ;; 2,6 ;; 4,7,8 ;; 2,7,8
+K: d
+S: Cu rădăcina 6, lanțul este 6-3, iar 3 are fiii 1 și 5. Nodul 1 are fiii 7 și 8, iar 5 are fiul 4, care are fiul 2. Frunzele sunt 7, 8 și 2.
+@ 5 grafuri-neorientate
+Q: Un graf neorientat are 6 noduri și fiecare dintre acestea are gradul egal cu 1. Indicați numărul de componente conexe ale grafului.
+O: 1 ;; 2 ;; 3 ;; 4
+K: c
+S: Fiecare nod are exact o muchie, deci nodurile se împerechează. Cele 6 noduri formează 3 muchii disjuncte, adică 3 componente conexe.
+
+=== 2021 t02 | BAC 2021, test de antrenament 2
+@ 1 expresii
+Q: Variabilele x și y sunt de tip întreg și memorează numere naturale nenule. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul memorat în x are cifra zecilor egală cu 2 și este un multiplu al numărului memorat în y.
+O: `x/10%10==2 && x%y==0` ;; `x/10%10==2 || y%x==0` ;; `x/2%10==10 && x%y==0` ;; `x/2%10==10 || y%x==0`
+K: a
+S: x/10%10 dă cifra zecilor, iar x%y==0 spune că x este multiplu al lui y; cele două condiții se leagă cu &&. Variantele cu || sau cu x/2%10 nu corespund cerinței.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului f(4);
+```cpp
+void f(int x)
+{ while(x>1){ x=x-1; f(x-1);}
+  cout<<x;
+}
+```
+O: 11111 ;; 00000 ;; 01010 ;; 01101
+K: d
+S: f(0) și f(1) afișează 0, respectiv 1. f(2) apelează f(0) și afișează 1 (01). f(4) apelează f(2), apoi f(1) și f(0), la final afișează 1: 01 1 0 1 = 01101.
+@ 3 backtracking
+Q: Utilizând metoda backtracking se generează toate posibilitățile de a forma selecții de câte 4 piese ale soliștilor/formațiilor din mulțimea {„Bono”, „Bruce Springsteen”, „Bon Jovi”, „Leonard Cohen”, „Portugal.The Man”}, astfel încât pe oricare două poziții alăturate să nu se afle două piese ale soliștilor/formațiilor din submulțimea {„Bono”, „Bon Jovi”, „Portugal.The Man”}. Primele cinci selecții generate sunt, în această ordine, („Bono”, „Bruce Springsteen”, „Bono”, „Bruce Springsteen”), („Bono”, „Bruce Springsteen”, „Bono”, „Leonard Cohen”), („Bono”, „Bruce Springsteen”, „Bruce Springsteen”, „Bono”), („Bono”, „Bruce Springsteen”, „Bruce Springsteen”, „Bruce Springsteen”), („Bono”, „Bruce Springsteen”, „Bruce Springsteen”, „Bon Jovi”). Ultima selecție generată este:
+O: („Portugal.The Man”, „Leonard Cohen”, „Portugal.The Man”, „Portugal.The Man”) ;; („Portugal.The Man”, „Leonard Cohen”, „Portugal.The Man”, „Bruce Springsteen”) ;; („Portugal.The Man”, „Leonard Cohen”, „Portugal.The Man”, „Leonard Cohen”) ;; („Portugal.The Man”, „Leonard Cohen”, „Leonard Cohen”, „Portugal.The Man”)
+K: c
+S: Ordinea de încercare e cea din mulțime, ultimul fiind Portugal.The Man. Pe poziția 1 e el; după el nu poate urma el însuși, deci poziția 2 e cel mai mare permis, Leonard Cohen. Apoi Portugal, apoi Leonard Cohen.
+@ 4 arbori
+Q: Un arbore cu 10 noduri, numerotate de la 1 la 10, este reprezentat prin vectorul de „tați” (0,1,1,1,2,3,3,7,4,6). Indicați numărul de frunze ale arborelui.
+O: 3 ;; 4 ;; 5 ;; 6
+K: b
+S: Frunzele sunt nodurile care nu apar ca tată în vector. Tații sunt 0, 1, 2, 3, 4, 6, 7, deci nu apar nodurile 5, 8, 9 și 10: patru frunze.
+@ 5 grafuri-neorientate
+Q: Un graf neorientat are 10 noduri, numerotate de la 1 la 10, și muchiile [1,4], [1,10], [2,3], [2,6], [2,9], [3,6], [4,10], [5,7], [5,8], [5,10], [7,8]. Indicați numărul minim de muchii care trebuie adăugate pentru ca graful obținut să aibă cel puțin un ciclu care să traverseze toate muchiile sale.
+O: 1 ;; 2 ;; 3 ;; 4
+K: b
+S: Ciclul care parcurge toate muchiile cere graf conex și toate gradele pare. Nodurile 2, 5, 9 și 10 au grad impar (3, 3, 1, 3), iar graful are două componente. Adăugând de exemplu [2,10] și [5,9] se rezolvă ambele: 2 muchii.
+
+=== 2021 t03 | BAC 2021, test de antrenament 3
+@ 1 expresii
+Q: Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul memorat în variabila întreagă x aparține reuniunii de intervale [-21,-2] ∪ [2,21].
+O: `x>=-21 && x<=-2 && x>=2 && x<=21` ;; `!(x<-21 || x>-2) || !(x<2 || x>21)` ;; `x>=-21 || x<=-2 || x>=2 || x<=21` ;; `!(x<-21 && x>21 && x>-2 || x<2)`
+K: b
+S: !(x<-21 || x>-2) înseamnă x în [-21,-2], iar !(x<2 || x>21) înseamnă x în [2,21]; reuniunea se exprimă cu ||. Varianta a e mereu falsă, iar c mereu adevărată.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului f(54321);
+```cpp
+void f (int x)
+{ cout<<"*";
+  if(x>0)
+  { cout<<x;
+    f(x/100);
+  }
+  cout<<"/";
+}
+```
+O: `****554354321` ;; `****/5/543/54321/` ;; `*54321*543*5*////` ;; `/5/543/54321/`
+K: c
+S: Apelurile sunt f(54321), f(543), f(5), f(0). Fiecare afișează întâi * și numărul (f(0) doar *), apoi se apelează următorul; la întoarcere se afișează câte un /. Rezultat: *54321*543*5*////.
+@ 3 backtracking
+Q: Utilizând metoda backtracking, se generează toate modalitățile de a selecta un grup de patru muzee de vizitat în București, dintre cele aflate în mulțimea {Muzeul de Artă Veche Apuseană (MAVA), Muzeul Colecțiilor de Artă (MCA), Muzeul Căilor Ferate Române (MCFR), Muzeul Național al Hărților și Cărții Vechi (MNHCV), Muzeul Național al Literaturii Române (MNLR), Muzeul Național Tehnic (MNT)}. Două grupuri diferă prin cel puțin un muzeu. Primele cinci soluții generate sunt, în această ordine: (MAVA, MCA, MCFR, MNHCV), (MAVA, MCA, MCFR, MNLR), (MAVA, MCA, MCFR, MNT), (MAVA, MCA, MNHCV, MNLR), (MAVA, MCA, MNHCV, MNT). Indicați o enumerare care este generată ca soluție, în această ordine.
+O: (MNHCV, MNLR, MCFR, MNT) ;; (MCA, MNHCV, MNLR, MNT) ;; (MCA, MCFR, MNHCV, MNLR, MNT) ;; (MAVA, MCA, MNHCV, MCFR)
+K: b
+S: Soluțiile sunt combinări generate în ordinea mulțimii, cu elementele în ordine strict crescătoare. Doar (MCA, MNHCV, MNLR, MNT) are 4 muzee în ordine; a și d sunt în ordine greșită, iar c are 5 muzee.
+@ 4 grafuri-neorientate
+Q: Un graf neorientat cu 5 noduri este reprezentat prin matricea de adiacență de mai jos. Indicați numărul de muchii care pot fi eliminate, astfel încât graful parțial obținut să fie arbore.
+```
+0 1 1 0 1
+1 0 1 0 0
+1 1 0 1 1
+0 0 1 0 1
+1 0 1 1 0
+```
+O: 3 ;; 4 ;; 5 ;; 6
+K: a
+S: Matricea are 14 de valori 1, deci 7 muchii. Un arbore cu 5 noduri are 4 muchii, deci se elimină 7-4 = 3 muchii (graful e conex, deci se poate).
+
+=== 2021 t04 | BAC 2021, test de antrenament 4
+@ 1 expresii
+Q: Variabilele x și y sunt de tip întreg, x memorând valoarea 8, iar y valoarea 6. Indicați expresia C/C++ care are valoarea 0.
+O: `3*x-4*y==0` ;; `(x+y)/2 > x%y+1` ;; `!(x/2+2==y)` ;; `x-y+3!=0`
+K: c
+S: În c, x/2+2 = 6 = y, deci egalitatea e adevărată și negația ei este 0. În a, 24-24 = 0 e adevărat; în b, 7>3 adevărat; în d, 5!=0 adevărat.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea f(38627).
+```cpp
+int f(int n)
+{ int c;
+  if (n==0) return 9;
+  c=f(n/10); if (n%10<c) return n%10;
+  return c;
+}
+```
+O: 2 ;; 3 ;; 7 ;; 8
+K: a
+S: Pornind de la valoarea 9 pentru n=0, funcția păstrează minimul dintre rezultatul pentru n/10 și ultima cifră. Deci returnează cea mai mică cifră a lui 38627, adică 2.
+@ 3 backtracking
+Q: Utilizând metoda backtracking se generează, în ordine crescătoare, toate numerele de câte 5 cifre, toate din mulțimea {1,2} cu proprietatea că nu există mai mult de două cifre 1 pe poziții consecutive. Primele 5 soluții generate sunt, în această ordine: 11211, 11212, 11221, 11222, 12112. Indicați cea de a 8-a soluție generată.
+O: 12122 ;; 12211 ;; 12212 ;; 12221
+K: b
+S: După 12112 urmează 12121 (a 6-a) și 12122 (a 7-a). Apoi 1212x s-a terminat și începe 122xx, primul fiind 12211, a 8-a soluție.
+@ 4 arbori
+Q: Un arbore are 10 noduri, numerotate de la 1 la 10, și muchiile [1,2], [1,3], [1,5], [1,6], [2,8], [2,9], [3,4], [3,10], [4,7]. Indicați lungimea unui lanț elementar care are ca extremități nodurile 6 și 7.
+O: 1 ;; 2 ;; 3 ;; 4
+K: d
+S: Într-un arbore lanțul elementar dintre două noduri e unic: 6-1-3-4-7. Are 4 muchii, deci lungimea 4.
+@ 5 grafuri-neorientate
+Q: Indicați numărul grafurilor neorientate, distincte, cu 5 noduri, care se pot construi. Două grafuri sunt distincte dacă matricele lor de adiacență sunt diferite.
+O: 5⁴ ;; 5² ;; 2¹⁰ ;; 4¹⁰
+K: c
+S: Matricea e simetrică, cu 0 pe diagonală, deci contează cele 5·4/2 = 10 perechi de noduri. Fiecare pereche are muchie sau nu, deci sunt 2¹⁰ grafuri.
+
+=== 2021 t05 | BAC 2021, test de antrenament 5
+@ 1 expresii
+Q: Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numerele naturale memorate în variabilele întregi x și y sunt pare, consecutive.
+O: `(x-y==2) && (y-x==2)` ;; `(x==2) && (y==4)` ;; `x-y==2` ;; `((x-y==2) || (y-x==2)) && (x%2==0)`
+K: d
+S: Numerele pare consecutive diferă cu 2, în orice ordine, iar x%2==0 asigură că x e par (deci și y). Varianta a nu poate fi adevărată, b și c nu acoperă toate cazurile sau paritatea.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului f(7552021,1);
+```cpp
+void f (int n, int k)
+{ if (n!=0)
+  { f(n/10,k+1);
+    if(n%10==k) cout<<k;
+  }
+}
+```
+O: 7521 ;; 1257 ;; 21 ;; 1
+K: a
+S: Afișarea se face după apelul recursiv, deci de la capătul adânc spre început. Ultima cifră 1 are k=1 (se afișează), apoi 2 cu k=2, 5 cu k=5 și 7 cu k=7, în ordine inversă: 7521.
+@ 3 backtracking
+Q: Utilizând metoda backtracking se generează toate posibilitățile de a scrie numărul 10 ca sumă de numere prime. Soluțiile generate sunt, în această ordine: 2+2+2+2+2, 2+2+3+3, 2+3+5, 3+7, 5+5. Folosind aceeași metodă se generează toate posibilitățile de a scrie numărul 9 ca sumă de numere prime. Indicați a treia soluție generată.
+O: 2+2+2+3 ;; 2+2+5 ;; 2+7 ;; 3+3+3
+K: c
+S: Termenii sunt în ordine crescătoare. Soluțiile pentru 9 sunt, în ordine, 2+2+2+3, 2+2+5, 2+7, 3+3+3, deci a treia este 2+7.
+@ 4 arbori
+Q: Un arbore cu rădăcină, cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (8,7,6,5,7,7,8,0,8). Indicați toți descendenții nodului 7.
+O: 2,5,6 ;; 2,3,5,6 ;; 2,4,5,6 ;; 2,3,4,5,6
+K: d
+S: Fiii lui 7 sunt 2, 5 și 6. Nodul 6 are fiul 3, iar 5 are fiul 4. Descendenții sunt deci 2, 3, 4, 5 și 6.
+@ 5 grafuri-neorientate
+Q: Un graf neorientat are 6 noduri, numerotate de la 1 la 6, și muchiile [1,2], [1,3], [2,3], [2,4], [2,5], [2,6], [3,4], [4,5]. Indicați numărul nodurilor care au gradul un număr impar.
+O: 5 ;; 4 ;; 3 ;; 2
+K: b
+S: Gradele sunt: 1 are 2, 2 are 5, 3 are 3, 4 are 3, 5 are 2, 6 are 1. Grade impare au nodurile 2, 3, 4 și 6, adică 4 noduri.
+
+=== 2021 t06 | BAC 2021, test de antrenament 6
+@ 1 expresii
+Q: Variabilele x și y sunt de tip întreg. Indicați o expresie C/C++ echivalentă cu expresia de mai jos.
+```cpp
+!(x<3 && y>5)
+```
+O: `x>=3 && y<=5` ;; `!(x<3) && y>5` ;; `x<3 || y>5` ;; `x>=3 || !(y>5)`
+K: d
+S: Prin legile lui De Morgan, negația unei conjuncții devine disjuncția negațiilor: !(x<3) || !(y>5), adică x>=3 || !(y>5).
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea lui f(2121,19).
+```cpp
+int f(int x, int y)
+{ if(x==0) return 0;
+  if(y==0) return 1;
+  return x%2+y%2+f(x/10, y/10);
+}
+```
+O: 4 ;; 5 ;; 14 ;; 17
+K: a
+S: f(2121,19) = 1+1+f(212,1); f(212,1) = 0+1+f(21,0); f(21,0) = 1 (y==0). Atunci f(212,1) = 2 și f(2121,19) = 2+2 = 4.
+@ 3 backtracking
+Q: Pe parcursul vacanței au loc mai multe reprezentații online ale unei piese de teatru; pentru o reprezentație sunt necesari trei copii, unul pentru rolul principal, iar fiecare dintre ceilalți doi pentru câte un rol secundar. Pentru oricare două reprezentații distincte cel puțin un rol este atribuit, în cele două distribuții, unor copii diferiți. În urma audițiilor au fost selectați șase copii, Alex, Cezar, Tudor, Daria, Ela și Maria: doar Alex poate primi rolul principal, iar fiecare dintre ceilalți cinci copii poate interpreta oricare dintre cele două roluri secundare. De exemplu, pentru patru reprezentații sunt distribuiți, în ordinea rolurilor, copiii: (Alex, Ela, Maria), (Alex, Maria, Ela), (Alex, Maria, Cezar), (Alex, Cezar, Tudor). Indicați numărul maxim de reprezentații distincte în care poate fi distribuită Daria.
+O: 5 ;; 8 ;; 16 ;; 24
+K: b
+S: Alex are rolul principal. Daria poate fi pe unul dintre cele două roluri secundare (2 variante), iar celălalt rol poate fi dat oricăruia dintre ceilalți 4 copii: 2·4 = 8 distribuții distincte.
+@ 4 arbori
+Q: Un arbore cu 7 noduri, numerotate de la 1 la 7, are drept rădăcină nodul numerotat cu 4 și este reprezentat printr-un desen. Muchiile sunt [4,5], [4,7], [4,2], [5,3], [5,6], [7,1]. Indicați vectorul de „tați” al arborelui. (în subiect arborele e dat printr-un desen; aici e descris prin muchii)
+O: (0,0,0,3,2,0,1) ;; (0,5,7,2,3,6,1) ;; (2,1,2,0,1,2,1) ;; (7,4,5,0,4,5,4)
+K: d
+S: Vectorul conține tatăl fiecărui nod, cu 0 la rădăcină: 1 are tatăl 7, 2 are 4, 3 are 5, 4 este rădăcina, 5 are 4, 6 are 5, 7 are 4. Rezultă (7,4,5,0,4,5,4).
+@ 5 grafuri-neorientate
+Q: Un graf neorientat are 10 noduri, numerotate de la 1 la 10, și muchiile [1,2], [2,3], [2,10], [3,10], [4,5], [4,6], [5,6], [6,9], [7,8], [7,9], [8,9]. Indicați numărul minim de muchii care trebuie adăugate pentru ca în graful obținut toate nodurile să aibă drept grade numere pare.
+O: 4 ;; 3 ;; 2 ;; 1
+K: c
+S: Nodurile cu grad impar sunt 1, 2, 6 și 9 (grade 1, 3, 3, 3). Fiecare muchie nouă corectează două noduri, deci sunt necesare cel puțin 2 muchii, de exemplu [1,6] și [2,9].

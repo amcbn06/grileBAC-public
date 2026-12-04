@@ -1,0 +1,190 @@
+=== 2021 v04 | BAC 2021, sesiunea august, varianta 4
+@ 1 expresii
+Q: Variabilele x și y sunt de tip real (x≠-2). Indicați o expresie C/C++ corespunzătoare expresiei aritmetice ((x+y)/5 + (x-y)/2) / (x+2), scrisă în subiect cu fracții suprapuse (numărătorul mare conține cele două fracții, numitorul mare e x+2).
+O: `(x+y/5+x-y/2)/x+2` ;; `(x+y)/5+(x-y)/2/(x+2)` ;; `((x+y)/5+(x-y)/2)/x+2` ;; `((x+y)/5+(x-y)/2)/(x+2)`
+K: d
+S: Numărătorul e suma celor două fracții, deci trebuie pusă între paranteze, la fel numitorul x+2. Doar varianta d împarte corect toată suma la (x+2); celelalte lasă x+2 fără paranteze sau grupează greșit termenii.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea lui f(1234).
+```cpp
+int f(int n)
+{ if (n!=0)
+    return (n%2)*(n%10)+f(n/10);
+  return 0;
+}
+```
+O: 0 ;; 4 ;; 6 ;; 10
+K: b
+S: Funcția adună cifrele impare (cifra pară dă 0). Pentru 1234: 4%2*4=0, 3 se adaugă, 2 dă 0, 1 se adaugă, deci 0+3+0+1 = 4.
+@ 3 backtracking
+Q: Utilizând metoda backtracking se generează toate numerele formate din cifre distincte, cifre a căror sumă să fie 6. Primele patru soluții generate sunt, în această ordine: 1023, 1032, 105 și 1203. Indicați cea de a șasea soluție generată.
+O: 1230 ;; 132 ;; 123 ;; 15
+K: a
+S: După 1203 urmează 123 (suma 1+2+3=6, generat înaintea extinderii sale), apoi 1230. Deci a cincea soluție e 123, iar a șasea 1230.
+@ 4 grafuri-neorientate
+Q: Unui arbore cu 10 noduri i se adaugă o muchie, cu extremitățile în două dintre nodurile sale. Indicați numărul ciclurilor elementare pe care le conține graful obținut.
+O: 0 ;; 1 ;; 9 ;; 10
+K: b
+S: Într-un arbore există un singur lanț elementar între oricare două noduri. Muchia nouă închide acest lanț într-un ciclu, iar orice ciclu trebuie să o conțină, deci graful are exact un ciclu elementar.
+@ 5 grafuri-neorientate
+Q: Un graf neorientat are 21 de noduri, numerotate de la 1 la 21; pentru oricare două noduri distincte ale sale, numerotate cu i, respectiv cu j, există muchia [i,j] dacă și numai dacă ultima cifră a lui i este egală cu ultima cifră a lui j. Indicați numărul valorilor nule din matricea de adiacență a grafului.
+O: 2·21-10² ;; 21²-11 ;; 21²-2·12 ;; 2·21²-13
+K: c
+S: Ultima cifră 1 apare la 3 noduri (1, 11, 21), celelalte nouă cifre la câte 2. Valorile 1 sunt 3·2 + 9·2 = 24, deci zerourile sunt 21² - 24 = 21² - 2·12.
+
+=== 2021 v01 | BAC 2021, sesiunea iunie-iulie, varianta 1
+@ 1 expresii
+Q: Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă valorile variabilelor întregi x și y sunt numere pare.
+O: `x%2==0 && (y+1)%2!=0` ;; `(x-y)/2==0` ;; `(x+y)%2==0 && (x-y)%2==0` ;; `x%2==y%2`
+K: a
+S: x%2==0 înseamnă x par, iar (y+1)%2!=0 înseamnă y+1 impar, deci y par. Celelalte variante sunt adevărate și pentru x, y ambele impare (sau diferența zero).
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valorile pe care le pot avea parametrii n și c, astfel încât, în urma apelului, f(n,c) să aibă valoarea 2021.
+```cpp
+int f(int n,int c)
+{ if(n==0) return 0;
+  else
+    if(n%10==c) return f(n/10,c);
+    else return n%10+10*f(n/10,c);
+}
+```
+O: n=2021 și c=0 ;; n=200211 și c=2 ;; n=312032 și c=3 ;; n=720721 și c=7
+K: d
+S: Funcția șterge din n toate cifrele egale cu c, păstrând ordinea celorlalte. Din 720721 fără cifra 7 rămân 2, 0, 2, 1, adică 2021.
+@ 3 tablouri
+Q: Variabila m memorează elementele unui tablou bidimensional cu 100 de linii și 100 de coloane, numerotate de la 0 la 99. Indicați expresia C/C++ prin care poate fi accesat un element aflat pe diagonala secundară a tabloului.
+O: `m[42/42]` ;; `m[42|42]` ;; `m[42]:[57]` ;; `m[42][57]`
+K: d
+S: Pe diagonala secundară indicii liniei și coloanei au suma 99 (i+j=99). Doar m[42][57] are sintaxă corectă și 42+57=99; celelalte nu sunt accesări valide de element de matrice.
+@ 4 grafuri-neorientate
+Q: Un graf neorientat are 6 noduri, numerotate de la 1 la 6, și muchiile [1,2], [1,3], [2,3], [3,4], [3,5], [4,5], [5,6]. Indicați un ciclu elementar al acestui graf.
+O: 1,2,3 ;; 1,2,3,1 ;; 1,2,3,4,5,3,1 ;; 1,2,3,4,5,6,1
+K: b
+S: Ciclul elementar are primul și ultimul nod identice, iar celelalte distincte, cu muchii între nodurile consecutive: 1-2, 2-3, 3-1. Varianta c repetă nodul 3, iar d folosește muchia inexistentă [6,1].
+@ 5 arbori
+Q: Într-un arbore cu rădăcină un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina). Într-un arbore cu rădăcină toate nodurile de pe același nivel au un număr egal de „fii” și nu există două niveluri diferite cu același număr de noduri. Indicați numărul minim de noduri de pe nivelul 3.
+O: 12 ;; 9 ;; 8 ;; 5
+K: c
+S: Nivelul 1 nu poate avea 1 nod (ca rădăcina), deci rădăcina are cel puțin 2 fii; la fel fiecare nod de nivel 1 are cel puțin 2 fii. Minimul pe nivelurile 1, 2, 3 este 2, 4, 8.
+
+=== 2021 v07 | BAC 2021, sesiunea specială, varianta 7
+@ 1 expresii
+Q: Variabila x este de tip întreg și memorează un număr nenul. Indicați expresia C/C++ cu valoarea 1 dacă 2021 este divizor al lui x.
+O: `x/(x/2021)==0` ;; `x/(x%2021)==0` ;; `x%(x/2021)==0` ;; `x%(x%2021)==0`
+K: c
+S: Dacă x=2021·k, atunci x/2021=k și x%k=0, deci expresia are valoarea 1. În a, valoarea e 2021, nenulă; în b și d, x%2021 este 0, deci apare împărțire la zero.
+@ 2 backtracking
+Q: Utilizând metoda backtracking se generează toate valorile naturale formate cu cifre ale numărului 2021 și care sunt strict mai mici decât acesta. Primele 12 soluții generate sunt, în această ordine, 0, 1, 10, 100, 1000, 1001, 1002, 101, 1010, 1011, 1012, 102. Indicați două soluții care se generează pe poziții consecutive, în această ordine.
+O: 2002, 2020 ;; 2020, 21 ;; 122, 1221 ;; 21, 22
+K: b
+S: Cifrele se încearcă în ordinea 0, 1, 2. Ultima soluție care începe cu 20 este 2020; 2021 nu e strict mai mic și 2022 nu se generează, deci urmează 21. Celelalte perechi nu sunt consecutive.
+@ 3 structuri
+Q: Variabilele x și y sunt declarate mai jos. Indicați o instrucțiune de atribuire corectă din punctul de vedere sintactic.
+```cpp
+struct masina
+{ char model[51];
+  int an;
+}x[10],y;
+```
+O: `x[1]=y;` ;; `x.an[1]=y.an;` ;; `x[1].an.masina=y.an.masina;` ;; `model.x[1]=model.y;`
+K: a
+S: x este un tablou de structuri, iar y o structură de același tip, deci x[1]=y; copiază întreaga structură. În celelalte variante accesul la câmpuri e inversat sau folosește nume inexistente.
+@ 4 arbori
+Q: Un arbore cu 11 noduri, numerotate de la 1 la 11, este reprezentat prin vectorul de „tați” (9,3,4,6,4,8,6,0,4,4,4). Indicați numărul de descendenți direcți („fii”) ai nodului 4.
+O: 2 ;; 3 ;; 5 ;; 6
+K: c
+S: Fiii nodului 4 sunt nodurile al căror tată este 4. Valoarea 4 apare în vector pe pozițiile 3, 5, 9, 10 și 11, deci sunt 5 fii.
+@ 5 grafuri-neorientate
+Q: Indicați numărul de noduri ale unui graf neorientat, complet, cu 210 muchii.
+O: 14 ;; 15 ;; 20 ;; 21
+K: d
+S: Un graf complet cu n noduri are n(n-1)/2 muchii. Din n(n-1)=420 rezultă n=21, deoarece 21·20=420.
+
+=== 2021 sim | BAC 2021, simulare
+@ 1 expresii
+Q: Expresia C/C++ de mai jos are valoarea 1 dacă și numai dacă valoarea memorată de variabila reală x aparține intervalului:
+```cpp
+!(x<2001) && !(x<2002 || x>2020) && !(x>2021)
+```
+O: [2001,2002] ;; [2001,2020] ;; [2002,2020] ;; [2002,2021]
+K: c
+S: Condițiile sunt x≥2001, 2002≤x≤2020 și x≤2021. Intersecția lor este intervalul [2002,2020].
+@ 2 backtracking
+Q: Utilizând metoda backtracking se generează toate valorile naturale formate cu cifre ale numărului 289 și care sunt strict mai mici decât acesta. Primele șase numere generate sunt, în această ordine, 2, 22, 222, 228, 229, 28. Indicați al câtelea număr generat este 8.
+O: al 10-lea ;; al 9-lea ;; al 8-lea ;; al 7-lea
+K: a
+S: După 28 urmează 282 și 288 (289 nu e strict mai mic), apoi 29 (extinderile lui, ca 292, depășesc 289). Deci 282 e al 7-lea, 288 al 8-lea, 29 al 9-lea, iar 8 al 10-lea.
+@ 3 structuri
+Q: Variabila s este declarată mai jos. Indicați o instrucțiune de atribuire corectă din punctul de vedere sintactic.
+```cpp
+struct site
+{ char cod;
+  struct
+  { int nrAccesari,nrAprecieri;
+  }vizite;
+}s;
+```
+O: `s(cod,nrAccesari,nrAprecieri)=(1,10,2);` ;; `s=(1,(10,2));` ;; `s.vizite.nrAccesari=2*s.vizite.nrAprecieri;` ;; `s.site.cod=2021;`
+K: c
+S: Câmpurile unei structuri imbricate se accesează în lanț, cu operatorul punct: s.vizite.nrAccesari. Celelalte variante nu sunt atribuiri valide în C/C++ (liste în paranteze sau numele tipului folosit ca membru).
+@ 4 subprograme
+Q: Subprogramul f este definit mai jos. Indicați o expresie care poate înlocui punctele de suspensie, astfel încât valoarea f(50,2020) să fie egală cu cel mai mare divizor comun al numerelor 50 și 2020.
+```cpp
+int f(int x, int y)
+{ if(x==y) return x;
+  else if(..........) return f(x-y,y);
+       else return f(x,y-x);
+}
+```
+O: `x/10!=0` ;; `x%10!=0` ;; `x+y>0` ;; `x-y>0`
+K: d
+S: Este algoritmul lui Euclid prin scăderi: dacă x>y se înlocuiește x cu x-y, altfel y cu y-x. Condiția potrivită este x-y>0; x+y>0 ar scădea mereu din x și ar da valori negative.
+@ 5 arbori
+Q: Un graf neorientat are 40 de noduri și 5 componente conexe, fiecare dintre acestea fiind arbore. Indicați numărul de muchii ale grafului.
+O: 33 ;; 35 ;; 39 ;; 41
+K: b
+S: Un arbore cu k noduri are k-1 muchii. Însumând pe cele 5 componente, numărul de muchii este 40-5 = 35.
+
+=== 2021 model | BAC 2021, model
+@ 1 expresii
+Q: Indicați valoarea expresiei C/C++ de mai jos.
+```cpp
+21/2*2-5
+```
+O: 0 ;; 0.25 ;; 15 ;; 16
+K: c
+S: Operanzii sunt întregi, deci 21/2 = 10 (împărțire întreagă), apoi 10*2 = 20 și 20-5 = 15.
+@ 2 structuri
+Q: Variabila x este declarată mai jos. Indicați secvența care, în urma executării, afișează pe ecran ziua, luna și anul corespunzătoare unei date calendaristice memorate în variabila x (în subiect, fiecare variantă are și echivalentul cu printf; aici sunt date variantele cu cout).
+```cpp
+struct data
+{ int zi, luna, an;
+}x;
+```
+O: `cout<<x.zi<<" "<<x.luna<<" "<<x.an;` ;; `cout<<zi.x<<" "<<luna.x<<" "<<an.x;` ;; `cout<<x(zi," ",luna," ",an);` ;; `cout<<data.x.zi<<" "<<data.x.luna<<" "<<data.x.an;`
+K: a
+S: Câmpurile unei variabile de tip structură se accesează cu operatorul punct în forma variabilă.câmp, deci x.zi, x.luna, x.an. Celelalte variante inversează ordinea sau folosesc o sintaxă inexistentă.
+@ 3 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea f(3,1).
+```cpp
+int f(int n,int x)
+{ if(n!=0)
+  { x=x+1;
+    return f(n-1,x)-x;
+  }
+  return 0;
+}
+```
+O: 0 ;; -3 ;; -6 ;; -9
+K: d
+S: f(3,1): x=2, f(2,2)-2; f(2,2): x=3, f(1,3)-3; f(1,3): x=4, f(0,4)-4 = -4. Atunci f(2,2) = -7 și f(3,1) = -9.
+@ 4 arbori
+Q: Un arbore cu rădăcină are 8 noduri, numerotate de la 1 la 8, și muchiile [1,3], [1,7], [1,8], [2,4], [3,5], [3,6], [4,5]. Indicați numărul maxim de frunze ale arborelui, în funcție de rădăcina aleasă.
+O: 5 ;; 4 ;; 3 ;; 2
+K: b
+S: Nodurile de grad 1 sunt 2, 6, 7 și 8. Dacă rădăcina e un nod de grad cel puțin 2, toate cele 4 sunt frunze; dacă rădăcina e unul dintre ele, rămân 3. Maximul este 4.
+@ 5 arbori
+Q: Un graf neorientat complet are 21 de noduri. Indicați numărul de muchii ce pot fi eliminate, astfel încât graful parțial obținut să fie conex și fără cicluri.
+O: 211 ;; 209 ;; 190 ;; 188
+K: c
+S: Graful complet are 21·20/2 = 210 muchii, iar un arbore parțial are 20. Se pot elimina 210-20 = 190 de muchii.

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2024-v08-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v08",
+   "item": "1",
+   "label": "BAC 2024, varianta 8, item 1"
+  },
+  "statement": "Variabilele x și y memorează câte un număr natural (x≤y). Indicați expresia C/C++ cu valoarea 1 dacă și numai dacă intervalul [x,y] NU conține niciun număr de două cifre.",
+  "options": [
+   "`!(x>=10 || y>99)`",
+   "`!(x<=99 && y>=10)`",
+   "`x>=10 || y<=99`",
+   "`x>99 && y<10`"
+  ],
+  "answer": 1,
+  "explanation": "Intervalul [x,y] conține un număr de două cifre dacă x<=99 și y>=10. Negația acestei condiții este expresia din varianta b.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v08-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v08",
+   "item": "2",
+   "label": "BAC 2024, varianta 8, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați un apel în urma căruia se afișează pe ecran secvența 13579.\n```cpp\nvoid f(int x,int y,int z)\n{ if(z<x)\n  { cout<<y;\n    f(x,y+2,z+1);\n  }\n}\n```",
+  "options": [
+   "`f(5,0,0);`",
+   "`f(5,1,1);`",
+   "`f(6,1,6);`",
+   "`f(6,1,1);`"
+  ],
+  "answer": 3,
+  "explanation": "Se afișează y de câte ori z<x, y crește cu 2. Cu f(6,1,1), z ia valorile 1, 2, 3, 4, 5, deci se afișează 1, 3, 5, 7, 9.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v08-3",
+  "subject": "info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v08",
+   "item": "3",
+   "label": "BAC 2024, varianta 8, item 3"
+  },
+  "statement": "Variabilele s, x și y permit memorarea câte unui șir de cel mult 15 caractere. Indicați șirul accesat prin variabila s în urma executării secvenței de mai jos.\n```cpp\nstrcpy(x,\"soare\");\nstrcpy(y,\"ploaie\");\nif (strcmp(x,y)>0) strcpy(s,x+1);\nelse strcpy(s,y+2);\n```",
+  "options": [
+   "oare",
+   "oaie",
+   "ploaie",
+   "soare"
+  ],
+  "answer": 0,
+  "explanation": "'s' este după 'p' în ordine lexicografică, deci strcmp(x,y)>0. Se execută strcpy(s,x+1), adică \"soare\" fără prima literă: \"oare\".",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v08-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v08",
+   "item": "4",
+   "label": "BAC 2024, varianta 8, item 4"
+  },
+  "statement": "Un arbore cu 14 noduri, numerotate de la 1 la 14, este reprezentat prin vectorul de „tați” (13,3,0,6,13,3,3,7,6,2,13,2,6,13). Indicați nodul care este rădăcina arborelui.",
+  "options": [
+   "1",
+   "3",
+   "7",
+   "13"
+  ],
+  "answer": 1,
+  "explanation": "Rădăcina este nodul care nu are tată, adică cel cu valoarea 0 în vector. Valoarea 0 este pe poziția 3, deci rădăcina este 3.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v08-5",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v08",
+   "item": "5",
+   "label": "BAC 2024, varianta 8, item 5"
+  },
+  "statement": "Indicați numărul maxim de vârfuri izolate pe care le poate avea un graf orientat cu 24 de vârfuri și 24 de arce poziționate adecvat.",
+  "options": [
+   "5",
+   "6",
+   "18",
+   "21"
+  ],
+  "answer": 2,
+  "explanation": "Cu k vârfuri neizolate se pot avea cel mult k(k-1) arce. Pentru k=5 sunt 20 (prea puține), pentru k=6 sunt 30 (suficiente). Maxim 24-6 = 18 vârfuri izolate.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-t06-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t06",
+   "item": "1",
+   "label": "BAC 2021, test de antrenament 6, item 1"
+  },
+  "statement": "Variabilele x și y sunt de tip întreg. Indicați o expresie C/C++ echivalentă cu expresia de mai jos.\n```cpp\n!(x<3 && y>5)\n```",
+  "options": [
+   "`x>=3 && y<=5`",
+   "`!(x<3) && y>5`",
+   "`x<3 || y>5`",
+   "`x>=3 || !(y>5)`"
+  ],
+  "answer": 3,
+  "explanation": "Prin legile lui De Morgan, negația unei conjuncții devine disjuncția negațiilor: !(x<3) || !(y>5), adică x>=3 || !(y>5).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t06-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t06",
+   "item": "2",
+   "label": "BAC 2021, test de antrenament 6, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea lui f(2121,19).\n```cpp\nint f(int x, int y)\n{ if(x==0) return 0;\n  if(y==0) return 1;\n  return x%2+y%2+f(x/10, y/10);\n}\n```",
+  "options": [
+   "4",
+   "5",
+   "14",
+   "17"
+  ],
+  "answer": 0,
+  "explanation": "f(2121,19) = 1+1+f(212,1); f(212,1) = 0+1+f(21,0); f(21,0) = 1 (y==0). Atunci f(212,1) = 2 și f(2121,19) = 2+2 = 4.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t06-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t06",
+   "item": "3",
+   "label": "BAC 2021, test de antrenament 6, item 3"
+  },
+  "statement": "Pe parcursul vacanței au loc mai multe reprezentații online ale unei piese de teatru; pentru o reprezentație sunt necesari trei copii, unul pentru rolul principal, iar fiecare dintre ceilalți doi pentru câte un rol secundar. Pentru oricare două reprezentații distincte cel puțin un rol este atribuit, în cele două distribuții, unor copii diferiți. În urma audițiilor au fost selectați șase copii, Alex, Cezar, Tudor, Daria, Ela și Maria: doar Alex poate primi rolul principal, iar fiecare dintre ceilalți cinci copii poate interpreta oricare dintre cele două roluri secundare. De exemplu, pentru patru reprezentații sunt distribuiți, în ordinea rolurilor, copiii: (Alex, Ela, Maria), (Alex, Maria, Ela), (Alex, Maria, Cezar), (Alex, Cezar, Tudor). Indicați numărul maxim de reprezentații distincte în care poate fi distribuită Daria.",
+  "options": [
+   "5",
+   "8",
+   "16",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "Alex are rolul principal. Daria poate fi pe unul dintre cele două roluri secundare (2 variante), iar celălalt rol poate fi dat oricăruia dintre ceilalți 4 copii: 2·4 = 8 distribuții distincte.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t06-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t06",
+   "item": "4",
+   "label": "BAC 2021, test de antrenament 6, item 4"
+  },
+  "statement": "Un arbore cu 7 noduri, numerotate de la 1 la 7, are drept rădăcină nodul numerotat cu 4 și este reprezentat printr-un desen. Muchiile sunt [4,5], [4,7], [4,2], [5,3], [5,6], [7,1]. Indicați vectorul de „tați” al arborelui. (în subiect arborele e dat printr-un desen; aici e descris prin muchii)",
+  "options": [
+   "(0,0,0,3,2,0,1)",
+   "(0,5,7,2,3,6,1)",
+   "(2,1,2,0,1,2,1)",
+   "(7,4,5,0,4,5,4)"
+  ],
+  "answer": 3,
+  "explanation": "Vectorul conține tatăl fiecărui nod, cu 0 la rădăcină: 1 are tatăl 7, 2 are 4, 3 are 5, 4 este rădăcina, 5 are 4, 6 are 5, 7 are 4. Rezultă (7,4,5,0,4,5,4).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t06-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t06",
+   "item": "5",
+   "label": "BAC 2021, test de antrenament 6, item 5"
+  },
+  "statement": "Un graf neorientat are 10 noduri, numerotate de la 1 la 10, și muchiile [1,2], [2,3], [2,10], [3,10], [4,5], [4,6], [5,6], [6,9], [7,8], [7,9], [8,9]. Indicați numărul minim de muchii care trebuie adăugate pentru ca în graful obținut toate nodurile să aibă drept grade numere pare.",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "Nodurile cu grad impar sunt 1, 2, 6 și 9 (grade 1, 3, 3, 3). Fiecare muchie nouă corectează două noduri, deci sunt necesare cel puțin 2 muchii, de exemplu [1,6] și [2,9].",
+  "review_status": "draft"
+ }
+]

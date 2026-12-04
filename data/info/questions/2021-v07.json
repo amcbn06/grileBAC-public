@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-v07-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v07",
+   "item": "1",
+   "label": "BAC 2021, sesiunea specială, varianta 7, item 1"
+  },
+  "statement": "Variabila x este de tip întreg și memorează un număr nenul. Indicați expresia C/C++ cu valoarea 1 dacă 2021 este divizor al lui x.",
+  "options": [
+   "`x/(x/2021)==0`",
+   "`x/(x%2021)==0`",
+   "`x%(x/2021)==0`",
+   "`x%(x%2021)==0`"
+  ],
+  "answer": 2,
+  "explanation": "Dacă x=2021·k, atunci x/2021=k și x%k=0, deci expresia are valoarea 1. În a, valoarea e 2021, nenulă; în b și d, x%2021 este 0, deci apare împărțire la zero.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v07-2",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v07",
+   "item": "2",
+   "label": "BAC 2021, sesiunea specială, varianta 7, item 2"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate valorile naturale formate cu cifre ale numărului 2021 și care sunt strict mai mici decât acesta. Primele 12 soluții generate sunt, în această ordine, 0, 1, 10, 100, 1000, 1001, 1002, 101, 1010, 1011, 1012, 102. Indicați două soluții care se generează pe poziții consecutive, în această ordine.",
+  "options": [
+   "2002, 2020",
+   "2020, 21",
+   "122, 1221",
+   "21, 22"
+  ],
+  "answer": 1,
+  "explanation": "Cifrele se încearcă în ordinea 0, 1, 2. Ultima soluție care începe cu 20 este 2020; 2021 nu e strict mai mic și 2022 nu se generează, deci urmează 21. Celelalte perechi nu sunt consecutive.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v07-3",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v07",
+   "item": "3",
+   "label": "BAC 2021, sesiunea specială, varianta 7, item 3"
+  },
+  "statement": "Variabilele x și y sunt declarate mai jos. Indicați o instrucțiune de atribuire corectă din punctul de vedere sintactic.\n```cpp\nstruct masina\n{ char model[51];\n  int an;\n}x[10],y;\n```",
+  "options": [
+   "`x[1]=y;`",
+   "`x.an[1]=y.an;`",
+   "`x[1].an.masina=y.an.masina;`",
+   "`model.x[1]=model.y;`"
+  ],
+  "answer": 0,
+  "explanation": "x este un tablou de structuri, iar y o structură de același tip, deci x[1]=y; copiază întreaga structură. În celelalte variante accesul la câmpuri e inversat sau folosește nume inexistente.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v07-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v07",
+   "item": "4",
+   "label": "BAC 2021, sesiunea specială, varianta 7, item 4"
+  },
+  "statement": "Un arbore cu 11 noduri, numerotate de la 1 la 11, este reprezentat prin vectorul de „tați” (9,3,4,6,4,8,6,0,4,4,4). Indicați numărul de descendenți direcți („fii”) ai nodului 4.",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Fiii nodului 4 sunt nodurile al căror tată este 4. Valoarea 4 apare în vector pe pozițiile 3, 5, 9, 10 și 11, deci sunt 5 fii.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v07-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v07",
+   "item": "5",
+   "label": "BAC 2021, sesiunea specială, varianta 7, item 5"
+  },
+  "statement": "Indicați numărul de noduri ale unui graf neorientat, complet, cu 210 muchii.",
+  "options": [
+   "14",
+   "15",
+   "20",
+   "21"
+  ],
+  "answer": 3,
+  "explanation": "Un graf complet cu n noduri are n(n-1)/2 muchii. Din n(n-1)=420 rezultă n=21, deoarece 21·20=420.",
+  "review_status": "draft"
+ }
+]

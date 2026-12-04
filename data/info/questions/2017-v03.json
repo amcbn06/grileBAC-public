@@ -1,0 +1,74 @@
+[
+ {
+  "id": "inf-2017-v03-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v03",
+   "item": "I.1",
+   "label": "BAC 2017, sesiunea specială, varianta 3, item I.1"
+  },
+  "statement": "Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă numărul natural memorat în variabila întreagă x are exact trei cifre.",
+  "options": [
+   "`x/1000==0 && x/100!=0`",
+   "`x/1000==0 || x/100!=0`",
+   "`x%1000==0 && x%100!=0`",
+   "`x%1000==0 || x%100!=0`"
+  ],
+  "answer": 0,
+  "explanation": "x/1000==0 spune că x are cel mult trei cifre, iar x/100!=0 că are cel puțin trei. Cu && obținem exact trei cifre.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v03-2",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v03",
+   "item": "II.1",
+   "label": "BAC 2017, sesiunea specială, varianta 3, item II.1"
+  },
+  "statement": "Un arbore cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (5,4,6,0,3,2,6,9,7). Rădăcina arborelui este:",
+  "options": [
+   "1",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "Rădăcina este nodul care nu are tată, adică cel pentru care vectorul conține 0. Valoarea 0 se află pe poziția 4, deci rădăcina este nodul 4.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v03-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v03",
+   "item": "III.1",
+   "label": "BAC 2017, sesiunea specială, varianta 3, item III.1"
+  },
+  "statement": "Utilizând metoda backtracking se generează, în ordine crescătoare, toate numerele naturale pare cu trei cifre, cu proprietatea că nu există două cifre egale alăturate și suma cifrelor este 10. Primele cinci numere generate sunt, în această ordine: 136, 154, 172, 190, 208. Al șaselea număr generat este:",
+  "options": [
+   "217",
+   "226",
+   "262",
+   "280"
+  ],
+  "answer": 2,
+  "explanation": "După 208 urmează numerele cu prima cifră 2. 217 este impar, 226 are cifrele egale alăturate. Următorul număr par cu suma 10 și fără cifre egale alăturate este 262.",
+  "review_status": "draft"
+ }
+]

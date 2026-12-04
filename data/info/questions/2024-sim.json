@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2024-sim-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "sim",
+   "item": "1",
+   "label": "BAC 2024, simulare, item 1"
+  },
+  "statement": "Indicați valoarea expresiei C/C++ de mai jos.\n```cpp\n6.3/20+24\n```",
+  "options": [
+   "0",
+   "24",
+   "24.315",
+   "24.9"
+  ],
+  "answer": 2,
+  "explanation": "6.3 este real, deci împărțirea e reală: 6.3/20 = 0.315. Adunat cu 24 dă 24.315.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-sim-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "sim",
+   "item": "2",
+   "label": "BAC 2024, simulare, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(2024);`.\n```cpp\nvoid f(int x)\n{ if(x>=24)\n    if(x%2==0)\n    { cout<<2;\n      f(x/2);\n    }\n    else\n    { f(x/2);\n      cout<<4;\n    }\n  else cout<<0;\n}\n```",
+  "options": [
+   "04424222",
+   "22220444",
+   "22242440",
+   "44402222"
+  ],
+  "answer": 1,
+  "explanation": "2024, 1012, 506 și 253 se divid: pentru primele trei (pare) se afișează 2 înainte de apel. 253 e impar, deci f(126) întâi: se afișează 2, apoi f(63), f(31), f(15) afișează 0, iar la revenire 4, 4, 4. Rezultat 22220444.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-sim-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "sim",
+   "item": "3",
+   "label": "BAC 2024, simulare, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate variantele prin care patru persoane pot plăti o consumație totală de 24 de lei în următoarele condiții: fiecare plătește o sumă nenulă, strict mai mică decât 10; primul plătește mai puțin decât al doilea, al doilea mai puțin decât al treilea, iar acesta mai puțin decât al patrulea. O soluție constă în patru valori, reprezentând, în ordine, sumele plătite de fiecare dintre cele patru persoane. Primele patru soluții generate sunt, în această ordine: (1, 6, 8, 9), (2, 5, 8, 9), (2, 6, 7, 9), (3, 4, 8, 9). Indicați soluția generată imediat după (3, 6, 7, 8).",
+  "options": [
+   "(3, 5, 7, 9)",
+   "(4, 5, 6, 9)",
+   "(4, 5, 7, 8)",
+   "(5, 5, 6, 8)"
+  ],
+  "answer": 1,
+  "explanation": "După (3,6,7,8) nu mai există soluții cu primul 3 (3,6,... atinge maximul). Cu primul 4: (4,5,6,9) are suma 24 și valori strict crescătoare; este prima soluție lexicografic.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-sim-4",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "sim",
+   "item": "4",
+   "label": "BAC 2024, simulare, item 4"
+  },
+  "statement": "În declararea de mai jos, câmpurile structurii memorează date referitoare la un joc video: categoria, numărul de niveluri de dificultate (maximum cinci) și numărul maxim de puncte care pot fi obținute la fiecare nivel. Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă numărul maxim de puncte care se pot obține pe nivelul notat cu 2 este strict mai mare decât 4.\n```cpp\nstruct joc\n{ int categorie, nrNiveluri;\n  int puncte[5];\n}g;\n```",
+  "options": [
+   "`joc(puncte[2])>4`",
+   "`puncte.joc[2]>4`",
+   "`puncte[2].g>4`",
+   "`g.puncte[2]>4`"
+  ],
+  "answer": 3,
+  "explanation": "g este variabila de tip structură, puncte este un câmp de tip tablou, deci elementul se accesează cu g.puncte[2]. Comparația cu 4 dă 1 sau 0.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-sim-5",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "sim",
+   "item": "5",
+   "label": "BAC 2024, simulare, item 5"
+  },
+  "statement": "Într-un oraș sunt 5 parcuri, notate cu A, B, C, D și E, care sunt conectate prin piste pentru biciclete, pe care se circulă într-un singur sens, astfel: o pistă de la parcul A către parcul B, o pistă de la parcul B către parcul E, o pistă de la parcul C către parcul D, o pistă de la parcul D către parcul C, o pistă de la parcul E către parcul A, o pistă de la parcul E către parcul C și o pistă de la parcul E către parcul D. Indicați numărul minim de piste pentru care trebuie schimbat sensul de circulație, astfel încât graful orientat obținut, în care parcurile reprezintă vârfurile, iar pistele reprezintă arcele, să fie tare conex.",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "A, B, E formează un circuit, C și D sunt legate în ambele sensuri, dar din {C,D} nu se mai iese. Inversând E→C în C→E, din C se ajunge la E, iar graful devine tare conex.",
+  "review_status": "draft"
+ }
+]

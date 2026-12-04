@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2020-v06-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v06",
+   "item": "1",
+   "label": "BAC 2020, varianta 6, item 1"
+  },
+  "statement": "Indicați valoarea expresiei C/C++ de mai jos.\n```cpp\n3+5.0/2+2\n```",
+  "options": [
+   "2",
+   "5",
+   "6",
+   "7.5"
+  ],
+  "answer": 3,
+  "explanation": "Împărțirea 5.0/2 este reală și dă 2.5. Apoi 3+2.5=5.5 și 5.5+2=7.5.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v06-2",
+  "subject": "info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v06",
+   "item": "2",
+   "label": "BAC 2020, varianta 6, item 2"
+  },
+  "statement": "Variabila v memorează un tablou unidimensional cu 4 elemente, numerotate începând de la 0. Subprogramul f este definit mai jos. Indicați setul de elemente pe care le poate avea tabloul memorat în v, în ordinea în care apar în acesta, astfel încât, în urma apelului f(0,v); să se afișeze pe ecran 2020.\n```cpp\nvoid f(int i, int v[4])\n{ if(i>=3) v[i]=v[i]+1;\n  else f(i+1,v);\n  cout<<v[i];\n}\n```",
+  "options": [
+   "`-1,1,0,2`",
+   "`0,2,0,1`",
+   "`1,-1,0,1`",
+   "`2,0,1,0`"
+  ],
+  "answer": 1,
+  "explanation": "Mai întâi se mărește v[3] cu 1 și se afișează, apoi se afișează v[2], v[1], v[0]. Pentru 2,0,2,0 trebuie v[3]+1=2, v[2]=0, v[1]=2, v[0]=0, adică 0,2,0,1.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v06-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v06",
+   "item": "3",
+   "label": "BAC 2020, varianta 6, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate variantele prin care patru persoane pot plăti o consumație totală de 200 de lei, astfel: fiecare plătește o sumă nenulă, divizibilă cu 10; primul plătește mai mult decât al doilea, al doilea mai mult decât al treilea, iar acesta mai mult decât al patrulea. O soluție constă în patru valori, reprezentând, în ordine, sumele plătite de fiecare dintre cele patru persoane. Primele patru soluții generate sunt, în această ordine: (70, 60, 40, 30), (70, 60, 50, 20), (80, 50, 40, 30), (80, 60, 40, 20). Indicați cea de a șasea soluție, în ordinea generării acestora.",
+  "options": [
+   "(80,60,45,15)",
+   "(80,60,50,10)",
+   "(80,70,30,20)",
+   "(80,70,40,10)"
+  ],
+  "answer": 2,
+  "explanation": "După (80,60,40,20) urmează (80,60,50,10), a cincea. Apoi primul termen rămâne 80, al doilea devine 70 și se caută suma 50 strict descrescătoare: prima este (80,70,30,20), a șasea.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v06-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v06",
+   "item": "4",
+   "label": "BAC 2020, varianta 6, item 4"
+  },
+  "statement": "Un arbore cu 10 noduri, numerotate de la 1 la 10, este reprezentat prin vectorul de „tați” (7,5,6,5,7,0,6,3,3,8). Indicați numărul de noduri „frunză” ale acestui arbore.",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Nodurile care apar în vector ca tați sunt 7, 5, 6, 3, 8, deci 5 noduri interne. Frunzele sunt restul: 1, 2, 4, 9, 10, adică 5.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v06-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v06",
+   "item": "5",
+   "label": "BAC 2020, varianta 6, item 5"
+  },
+  "statement": "Un graf neorientat cu 5 noduri este reprezentat prin matricea de adiacență cu liniile `0 1 0 1 1`, `1 0 1 0 0`, `0 1 0 1 0`, `1 0 1 0 0`, `1 0 0 0 0`. Indicați numărul grafurilor parțiale conexe ale acestuia care sunt diferite de graful dat.",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "Muchiile sunt 1-2, 2-3, 3-4, 1-4, 1-5. Muchia 1-5 este obligatorie. Ciclul 1-2-3-4 poate pierde cel mult o muchie: 1+4=5 grafuri parțiale conexe, dintre care unul este graful dat, rămân 4.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-v04-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v04",
+   "item": "1",
+   "label": "BAC 2021, sesiunea august, varianta 4, item 1"
+  },
+  "statement": "Variabilele x și y sunt de tip real (x≠-2). Indicați o expresie C/C++ corespunzătoare expresiei aritmetice ((x+y)/5 + (x-y)/2) / (x+2), scrisă în subiect cu fracții suprapuse (numărătorul mare conține cele două fracții, numitorul mare e x+2).",
+  "options": [
+   "`(x+y/5+x-y/2)/x+2`",
+   "`(x+y)/5+(x-y)/2/(x+2)`",
+   "`((x+y)/5+(x-y)/2)/x+2`",
+   "`((x+y)/5+(x-y)/2)/(x+2)`"
+  ],
+  "answer": 3,
+  "explanation": "Numărătorul e suma celor două fracții, deci trebuie pusă între paranteze, la fel numitorul x+2. Doar varianta d împarte corect toată suma la (x+2); celelalte lasă x+2 fără paranteze sau grupează greșit termenii.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v04-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v04",
+   "item": "2",
+   "label": "BAC 2021, sesiunea august, varianta 4, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea lui f(1234).\n```cpp\nint f(int n)\n{ if (n!=0)\n    return (n%2)*(n%10)+f(n/10);\n  return 0;\n}\n```",
+  "options": [
+   "0",
+   "4",
+   "6",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Funcția adună cifrele impare (cifra pară dă 0). Pentru 1234: 4%2*4=0, 3 se adaugă, 2 dă 0, 1 se adaugă, deci 0+3+0+1 = 4.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v04-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v04",
+   "item": "3",
+   "label": "BAC 2021, sesiunea august, varianta 4, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate numerele formate din cifre distincte, cifre a căror sumă să fie 6. Primele patru soluții generate sunt, în această ordine: 1023, 1032, 105 și 1203. Indicați cea de a șasea soluție generată.",
+  "options": [
+   "1230",
+   "132",
+   "123",
+   "15"
+  ],
+  "answer": 0,
+  "explanation": "După 1203 urmează 123 (suma 1+2+3=6, generat înaintea extinderii sale), apoi 1230. Deci a cincea soluție e 123, iar a șasea 1230.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v04-4",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v04",
+   "item": "4",
+   "label": "BAC 2021, sesiunea august, varianta 4, item 4"
+  },
+  "statement": "Unui arbore cu 10 noduri i se adaugă o muchie, cu extremitățile în două dintre nodurile sale. Indicați numărul ciclurilor elementare pe care le conține graful obținut.",
+  "options": [
+   "0",
+   "1",
+   "9",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Într-un arbore există un singur lanț elementar între oricare două noduri. Muchia nouă închide acest lanț într-un ciclu, iar orice ciclu trebuie să o conțină, deci graful are exact un ciclu elementar.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-v04-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "v04",
+   "item": "5",
+   "label": "BAC 2021, sesiunea august, varianta 4, item 5"
+  },
+  "statement": "Un graf neorientat are 21 de noduri, numerotate de la 1 la 21; pentru oricare două noduri distincte ale sale, numerotate cu i, respectiv cu j, există muchia [i,j] dacă și numai dacă ultima cifră a lui i este egală cu ultima cifră a lui j. Indicați numărul valorilor nule din matricea de adiacență a grafului.",
+  "options": [
+   "2·21-10²",
+   "21²-11",
+   "21²-2·12",
+   "2·21²-13"
+  ],
+  "answer": 2,
+  "explanation": "Ultima cifră 1 apare la 3 noduri (1, 11, 21), celelalte nouă cifre la câte 2. Valorile 1 sunt 3·2 + 9·2 = 24, deci zerourile sunt 21² - 24 = 21² - 2·12.",
+  "review_status": "draft"
+ }
+]

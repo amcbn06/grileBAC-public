@@ -1,0 +1,175 @@
+=== 2020 v02 | BAC 2020, varianta 2
+@ 1 expresii
+Q: Variabila x este de tip întreg și poate memora un număr din intervalul [1000,2000]. Indicați valoarea minimă pe care o poate avea expresia C/C++ de mai jos.
+```cpp
+(x-999)%1000
+```
+O: 0 ;; 2 ;; 999 ;; 1000
+K: a
+S: Pentru x=1999 se obține 1000%1000=0, iar restul nu poate fi negativ, deci 0 este minimul. Pentru x=1000 se obține 1, pentru x=2000 se obține 1001%1000=1.
+
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului f(9);
+```cpp
+void f(int x)
+{ if(x>=2)
+  { if(x%2==0) cout<<0;
+    f(x/2);
+  }
+  else cout<<7;
+  cout<<x;
+}
+```
+O: `91` ;; `942` ;; `0071` ;; `0071249`
+K: d
+S: f(9) apelează f(4), apoi f(2), apoi f(1). f(4) și f(2) scriu câte un 0 înainte de apelul recursiv, f(1) scrie 7 și 1. La revenire se scriu 2, 4, 9: 0 0 7 1 2 4 9.
+
+@ 3 backtracking
+Q: Utilizând metoda backtracking se generează toate meniurile care cuprind câte patru feluri distincte de mâncare din mulțimea {aperitiv, desert, legume, paste, salată, supă}, fiecare meniu respectând condițiile: dacă există aperitiv, este servit primul; dacă există desert, este servit ultimul; NU sunt servite legume și salată în același meniu; dacă există paste și supă în același meniu, pastele NU sunt servite înainte de supă. Două meniuri sunt distincte dacă diferă prin cel puțin un fel de mâncare sau prin ordinea servirii. Primele cinci meniuri generate sunt, în această ordine: (aperitiv, legume, paste, desert), (aperitiv, legume, supă, desert), (aperitiv, legume, supă, paste), (aperitiv, paste, legume, desert), (aperitiv, paste, salată, desert). Indicați al șaselea meniu generat.
+O: (aperitiv, salată, paste, desert) ;; (aperitiv, salată, supă, desert) ;; (aperitiv, salată, supă, paste) ;; (aperitiv, supă, legume, desert)
+K: a
+S: După meniurile cu paste pe poziția a doua urmează cele cu salată pe poziția a doua. Primul valid este (aperitiv, salată, paste, desert): fără supă, deci ordinea paste/supă nu contează.
+
+@ 4 grafuri-orientate
+Q: Un graf orientat cu 5 vârfuri, numerotate de la 1 la 5, are arcele (1,2), (2,5), (5,1), (5,3), (5,4), (3,4), (4,3). Indicați numărul de componente tare conexe ale grafului.
+O: 1 ;; 2 ;; 3 ;; 4
+K: b
+S: Vârfurile 1, 2, 5 formează un circuit, deci o componentă. Vârfurile 3 și 4 se ating reciproc, a doua componentă. Din {1,2,5} se ajunge în {3,4}, dar nu invers. (în subiect graful e dat printr-un desen; aici e descris prin arce)
+
+@ 5 arbori
+Q: Un arbore cu rădăcină are 20 de noduri, dintre care 10 noduri de tip „frunză”. Indicați numărul maxim de noduri care au același „tată” în acest arbore.
+O: 5 ;; 7 ;; 10 ;; 15
+K: c
+S: Sunt 10 noduri interne. Fiecare dintre cele 9 noduri interne în afara celui ales are cel puțin un fiu. Din 19 noduri fără rădăcină rămân cel mult 19-9=10 fii pentru nodul ales.
+
+=== 2020 v05 | BAC 2020, varianta 5
+@ 1 expresii
+Q: Variabila x este de tip întreg și poate memora un număr natural din intervalul [0,10^9). Indicați valoarea maximă pe care o poate avea expresia C/C++ de mai jos.
+```cpp
+x%2020
+```
+O: 20.2 ;; 2019 ;; 2020 ;; 495049
+K: b
+S: Restul împărțirii la 2020 este cel mult 2019, iar valoarea se atinge, de exemplu, pentru x=2019. Rezultatul nu poate fi 2020 și nu poate fi zecimal, fiindcă operanzii sunt întregi.
+
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați apelul în urma căruia simbolul * se afișează de trei ori.
+```cpp
+void f(int x)
+{
+  cout<<"*";
+  if(x>5) f((x+1)/2);
+}
+```
+O: `f(30);` ;; `f(21);` ;; `f(17);` ;; `f(8);`
+K: c
+S: f(17) afișează *, apelează f(9), apoi f(5), care afișează * și se oprește (5 nu e mai mare ca 5): 3 stele. f(30): 30, 15, 8, 4 dă 4 stele. f(21): 21, 11, 6, 3 dă 4. f(8): 8, 4 dă 2.
+
+@ 3 backtracking
+Q: Utilizând metoda backtracking se generează toate modalitățile de a prepara o băutură din câte 3 sau 4 tipuri de fructe distincte din mulțimea {căpșune, mere, pepene, pere, portocale}. Primele patru soluții generate sunt, în această ordine: (căpșune, mere, pepene), (căpșune, mere, pepene, pere), (căpșune, mere, pepene, portocale), (căpșune, mere, pere). Indicați cea de a șasea soluție generată.
+O: (pepene, pere, portocale) ;; (mere, pepene, pere, portocale) ;; (căpșune, mere, portocale) ;; (căpșune, mere, pere, pepene)
+K: c
+S: Continuarea după a patra soluție este (căpșune, mere, pere, portocale), a cincea, apoi (căpșune, mere, portocale), a șasea. Fructele apar în ordinea din mulțime.
+
+@ 4 arbori
+Q: Un arbore cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (8,6,4,2,3,0,4,2,7). Indicați un „frate” al nodului 4.
+O: 1 ;; 2 ;; 7 ;; 8
+K: d
+S: Nodul 4 are tatăl 2 (al patrulea element al vectorului). Frații au același tată; singurul alt nod cu tatăl 2 este nodul 8, al optulea element.
+
+@ 5 grafuri-neorientate
+Q: Un graf neorientat eulerian cu 5 noduri are un nod cu gradul 4. Indicați numărul minim de muchii ale grafului.
+O: 4 ;; 6 ;; 8 ;; 10
+K: b
+S: Nodul de grad 4 e adiacent cu toate celelalte. Fiecare dintre ele are acum grad 1 și trebuie să aibă grad par, deci mai are cel puțin o muchie. Cele 4 noduri se leagă în perechi cu 2 muchii: 4+2=6.
+
+=== 2020 v06 | BAC 2020, varianta 6
+@ 1 expresii
+Q: Indicați valoarea expresiei C/C++ de mai jos.
+```cpp
+3+5.0/2+2
+```
+O: 2 ;; 5 ;; 6 ;; 7.5
+K: d
+S: Împărțirea 5.0/2 este reală și dă 2.5. Apoi 3+2.5=5.5 și 5.5+2=7.5.
+
+@ 2 tablouri
+Q: Variabila v memorează un tablou unidimensional cu 4 elemente, numerotate începând de la 0. Subprogramul f este definit mai jos. Indicați setul de elemente pe care le poate avea tabloul memorat în v, în ordinea în care apar în acesta, astfel încât, în urma apelului f(0,v); să se afișeze pe ecran 2020.
+```cpp
+void f(int i, int v[4])
+{ if(i>=3) v[i]=v[i]+1;
+  else f(i+1,v);
+  cout<<v[i];
+}
+```
+O: `-1,1,0,2` ;; `0,2,0,1` ;; `1,-1,0,1` ;; `2,0,1,0`
+K: b
+S: Mai întâi se mărește v[3] cu 1 și se afișează, apoi se afișează v[2], v[1], v[0]. Pentru 2,0,2,0 trebuie v[3]+1=2, v[2]=0, v[1]=2, v[0]=0, adică 0,2,0,1.
+
+@ 3 backtracking
+Q: Utilizând metoda backtracking se generează toate variantele prin care patru persoane pot plăti o consumație totală de 200 de lei, astfel: fiecare plătește o sumă nenulă, divizibilă cu 10; primul plătește mai mult decât al doilea, al doilea mai mult decât al treilea, iar acesta mai mult decât al patrulea. O soluție constă în patru valori, reprezentând, în ordine, sumele plătite de fiecare dintre cele patru persoane. Primele patru soluții generate sunt, în această ordine: (70, 60, 40, 30), (70, 60, 50, 20), (80, 50, 40, 30), (80, 60, 40, 20). Indicați cea de a șasea soluție, în ordinea generării acestora.
+O: (80,60,45,15) ;; (80,60,50,10) ;; (80,70,30,20) ;; (80,70,40,10)
+K: c
+S: După (80,60,40,20) urmează (80,60,50,10), a cincea. Apoi primul termen rămâne 80, al doilea devine 70 și se caută suma 50 strict descrescătoare: prima este (80,70,30,20), a șasea.
+
+@ 4 arbori
+Q: Un arbore cu 10 noduri, numerotate de la 1 la 10, este reprezentat prin vectorul de „tați” (7,5,6,5,7,0,6,3,3,8). Indicați numărul de noduri „frunză” ale acestui arbore.
+O: 2 ;; 3 ;; 5 ;; 6
+K: c
+S: Nodurile care apar în vector ca tați sunt 7, 5, 6, 3, 8, deci 5 noduri interne. Frunzele sunt restul: 1, 2, 4, 9, 10, adică 5.
+
+@ 5 grafuri-neorientate
+Q: Un graf neorientat cu 5 noduri este reprezentat prin matricea de adiacență cu liniile `0 1 0 1 1`, `1 0 1 0 0`, `0 1 0 1 0`, `1 0 1 0 0`, `1 0 0 0 0`. Indicați numărul grafurilor parțiale conexe ale acestuia care sunt diferite de graful dat.
+O: 4 ;; 6 ;; 8 ;; 30
+K: a
+S: Muchiile sunt 1-2, 2-3, 3-4, 1-4, 1-5. Muchia 1-5 este obligatorie. Ciclul 1-2-3-4 poate pierde cel mult o muchie: 1+4=5 grafuri parțiale conexe, dintre care unul este graful dat, rămân 4.
+
+=== 2020 model | BAC 2020, model
+@ 1 expresii
+Q: Variabilele x, y și z sunt de tip întreg și memorează numere naturale din intervalul [1,10^3]. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă valoarea variabilei x este strict mai mică decât valoarea oricăreia dintre variabilele y și z.
+O: `z+x<x+y && x+z>z+y` ;; `z+x<x+y && z+y>y+x` ;; `x+z<z+y && z+y>y+x` ;; `x+y<y+z && x+z>z+y`
+K: c
+S: x+z<z+y se reduce la x<y, iar z+y>y+x se reduce la z>x. Împreună: x este strict mai mic decât y și decât z. Celelalte variante conțin și comparația y<x sau z<y.
+
+@ 2 subprograme
+Q: Subprogramele f1, f2 și f3 sunt definite mai jos. Pentru n=12, se obține aceeași valoare la apelul subprogramelor:
+```cpp
+int f1(int n)
+{ if(n==0) return 1;
+  return n*f1(n-1);
+}
+int f2(int n)
+{ if(n>1)
+    return n*(n-1)*f2(n-2);
+  return 1;
+}
+int f3(int n)
+{ int f=1;
+  while(n!=0)
+  { f=f*n;
+    n=n-1;
+  }
+  return f;
+}
+```
+O: f1 și f2 ;; f1 și f3 ;; f2 și f3 ;; f1, f2 și f3
+K: d
+S: f1 și f3 calculează 12!. f2(12)=12*11*f2(10)=12*11*10*9*...*2*1, tot 12!, deoarece perechile n*(n-1) acoperă toți factorii. Toate trei dau aceeași valoare.
+
+@ 3 backtracking
+Q: Având la dispoziție cinci tipuri de prăjituri, cu caise, cu căpșune, cu prune, cu piersici, respectiv cu cireșe (în această ordine), se utilizează metoda backtracking pentru a obține toate posibilitățile de a forma platouri cu câte trei tipuri de prăjituri diferite, știind că într-un platou nu contează ordinea de așezare și că prăjiturile cu căpșune nu vor fi plasate pe același platou cu cele cu piersici. Primele patru soluții obținute sunt, în această ordine: (caise, căpșune, prune), (caise, căpșune, cireșe), (caise, prune, piersici), (caise, prune, cireșe). A șasea soluție generată este:
+O: {caise, prune, căpșune} ;; {caise, piersici, cireșe} ;; {căpșune, prune, cireșe} ;; {prune, piersici, cireșe}
+K: c
+S: A cincea soluție este (caise, piersici, cireșe). Apoi sunt epuizate platourile cu caise. Urmează (căpșune, prune, piersici), exclusă, apoi (căpșune, prune, cireșe), a șasea.
+
+@ 4 arbori
+Q: Un arbore cu 8 noduri, numerotate de la 1 la 8, are drept rădăcină nodul 5 și muchiile [1,5], [2,7], [3,7], [3,6], [4,5], [5,7], [7,8]. Indicați numărul de noduri care sunt descendenți direcți („fii”) ai nodului 7.
+O: 2 ;; 3 ;; 4 ;; 5
+K: b
+S: Nodul 7 este fiul rădăcinii 5 (muchia [5,7]). Vecinii săi sunt 2, 3, 5, 8, iar 5 este tatăl, deci fiii sunt 2, 3 și 8: trei.
+
+@ 5 grafuri-orientate
+Q: Un graf orientat are 10 arce, 3 componente tare conexe, iar fiecare vârf al său are atât gradul interior, cât și gradul exterior nenule. Numărul minim de noduri pe care le poate avea graful este:
+O: 4 ;; 5 ;; 6 ;; 7
+K: b
+S: Componentele formează un graf fără circuite. Prima componentă nu primește arce din afară, deci are cel puțin 2 noduri, la fel ultima. Componenta din mijloc poate avea un nod: 2+1+2=5.

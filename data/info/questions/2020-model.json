@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2020-model-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "model",
+   "item": "1",
+   "label": "BAC 2020, model, item 1"
+  },
+  "statement": "Variabilele x, y și z sunt de tip întreg și memorează numere naturale din intervalul [1,10^3]. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă valoarea variabilei x este strict mai mică decât valoarea oricăreia dintre variabilele y și z.",
+  "options": [
+   "`z+x<x+y && x+z>z+y`",
+   "`z+x<x+y && z+y>y+x`",
+   "`x+z<z+y && z+y>y+x`",
+   "`x+y<y+z && x+z>z+y`"
+  ],
+  "answer": 2,
+  "explanation": "x+z<z+y se reduce la x<y, iar z+y>y+x se reduce la z>x. Împreună: x este strict mai mic decât y și decât z. Celelalte variante conțin și comparația y<x sau z<y.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-model-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "model",
+   "item": "2",
+   "label": "BAC 2020, model, item 2"
+  },
+  "statement": "Subprogramele f1, f2 și f3 sunt definite mai jos. Pentru n=12, se obține aceeași valoare la apelul subprogramelor:\n```cpp\nint f1(int n)\n{ if(n==0) return 1;\n  return n*f1(n-1);\n}\nint f2(int n)\n{ if(n>1)\n    return n*(n-1)*f2(n-2);\n  return 1;\n}\nint f3(int n)\n{ int f=1;\n  while(n!=0)\n  { f=f*n;\n    n=n-1;\n  }\n  return f;\n}\n```",
+  "options": [
+   "f1 și f2",
+   "f1 și f3",
+   "f2 și f3",
+   "f1, f2 și f3"
+  ],
+  "answer": 3,
+  "explanation": "f1 și f3 calculează 12!. f2(12)=12*11*f2(10)=12*11*10*9*...*2*1, tot 12!, deoarece perechile n*(n-1) acoperă toți factorii. Toate trei dau aceeași valoare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-model-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "model",
+   "item": "3",
+   "label": "BAC 2020, model, item 3"
+  },
+  "statement": "Având la dispoziție cinci tipuri de prăjituri, cu caise, cu căpșune, cu prune, cu piersici, respectiv cu cireșe (în această ordine), se utilizează metoda backtracking pentru a obține toate posibilitățile de a forma platouri cu câte trei tipuri de prăjituri diferite, știind că într-un platou nu contează ordinea de așezare și că prăjiturile cu căpșune nu vor fi plasate pe același platou cu cele cu piersici. Primele patru soluții obținute sunt, în această ordine: (caise, căpșune, prune), (caise, căpșune, cireșe), (caise, prune, piersici), (caise, prune, cireșe). A șasea soluție generată este:",
+  "options": [
+   "{caise, prune, căpșune}",
+   "{caise, piersici, cireșe}",
+   "{căpșune, prune, cireșe}",
+   "{prune, piersici, cireșe}"
+  ],
+  "answer": 2,
+  "explanation": "A cincea soluție este (caise, piersici, cireșe). Apoi sunt epuizate platourile cu caise. Urmează (căpșune, prune, piersici), exclusă, apoi (căpșune, prune, cireșe), a șasea.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-model-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "model",
+   "item": "4",
+   "label": "BAC 2020, model, item 4"
+  },
+  "statement": "Un arbore cu 8 noduri, numerotate de la 1 la 8, are drept rădăcină nodul 5 și muchiile [1,5], [2,7], [3,7], [3,6], [4,5], [5,7], [7,8]. Indicați numărul de noduri care sunt descendenți direcți („fii”) ai nodului 7.",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Nodul 7 este fiul rădăcinii 5 (muchia [5,7]). Vecinii săi sunt 2, 3, 5, 8, iar 5 este tatăl, deci fiii sunt 2, 3 și 8: trei.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-model-5",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "model",
+   "item": "5",
+   "label": "BAC 2020, model, item 5"
+  },
+  "statement": "Un graf orientat are 10 arce, 3 componente tare conexe, iar fiecare vârf al său are atât gradul interior, cât și gradul exterior nenule. Numărul minim de noduri pe care le poate avea graful este:",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "Componentele formează un graf fără circuite. Prima componentă nu primește arce din afară, deci are cel puțin 2 noduri, la fel ultima. Componenta din mijloc poate avea un nod: 2+1+2=5.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2016-v04-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v04",
+   "item": "I.1",
+   "label": "BAC 2016, sesiunea specială, varianta 4, item I.1"
+  },
+  "statement": "Variabilele x, y și z sunt de tip întreg și memorează numere naturale din intervalul [1,10^3]. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă valoarea variabilei x este strict mai mare decât valoarea oricăreia dintre variabilele y și z.",
+  "options": [
+   "`x*y>y*z && x*z>y*z`",
+   "`x*z>x*y && y*z>y*x`",
+   "`y*z>x*z && y*x>z*x`",
+   "`y*z>y*x && y*z>z*x`"
+  ],
+  "answer": 0,
+  "explanation": "Cum toate valorile sunt pozitive, x*y>y*z se reduce la x>z, iar x*z>y*z la x>y. Deci prima expresie spune că x e mai mare decât z și decât y.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2016-v04-2",
+  "subject": "info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v04",
+   "item": "II.1",
+   "label": "BAC 2016, sesiunea specială, varianta 4, item II.1"
+  },
+  "statement": "Variabilele i și j sunt de tip întreg, iar variabila m memorează un tablou bidimensional cu 5 linii și 5 coloane, numerotate de la 0 la 4, cu elemente numere întregi. O expresie C/C++ a cărei valoare este egală cu produsul dintre primul element de pe linia i și ultimul element de pe coloana j este:",
+  "options": [
+   "`m[0,i]*m[j,4]`",
+   "`m(0,i)*m(j,4)`",
+   "`m(i)(0)*m(4)(j)`",
+   "`m[i][0]*m[4][j]`"
+  ],
+  "answer": 3,
+  "explanation": "Primul element de pe linia i este m[i][0], iar ultimul de pe coloana j este m[4][j]. În C/C++ indicii se scriu în paranteze drepte separate.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2016-v04-3",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v04",
+   "item": "II.2",
+   "label": "BAC 2016, sesiunea specială, varianta 4, item II.2"
+  },
+  "statement": "Un graf orientat are 12 arce, 3 componente tare conexe, iar fiecare vârf al său are gradul interior nenul. Numărul maxim de noduri pe care le poate avea graful este:",
+  "options": [
+   "12",
+   "11",
+   "9",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "Fiecare vârf primește cel puțin un arc, deci nodurile sunt cel mult 12. Se atinge cu trei circuite disjuncte (de exemplu 4+4+4 noduri, 12 arce), fiecare circuit fiind o componentă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2016-v04-4",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "v04",
+   "item": "III.1",
+   "label": "BAC 2016, sesiunea specială, varianta 4, item III.1"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați cea mai mare valoare din intervalul [20,25] pe care o poate avea variabila întreagă x, astfel încât, în urma apelului f(x,1); să se afișeze numerele 2 4 16.\n```cpp\nvoid f(int n, int p)\n{ if(n>0)\n  { if(n%2==1)\n      cout<<p<<\" \";\n    f(n/2, p*2);\n  }\n}\n```",
+  "options": [
+   "21",
+   "22",
+   "23",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "Se afișează p=2^k pentru fiecare bit k egal cu 1 din x. Trebuie biții 1, 2 și 4 setați, restul nuli: 10110 în binar, adică 22.",
+  "review_status": "draft"
+ }
+]

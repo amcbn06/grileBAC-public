@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-t05-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t05",
+   "item": "1",
+   "label": "BAC 2021, test de antrenament 5, item 1"
+  },
+  "statement": "Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numerele naturale memorate în variabilele întregi x și y sunt pare, consecutive.",
+  "options": [
+   "`(x-y==2) && (y-x==2)`",
+   "`(x==2) && (y==4)`",
+   "`x-y==2`",
+   "`((x-y==2) || (y-x==2)) && (x%2==0)`"
+  ],
+  "answer": 3,
+  "explanation": "Numerele pare consecutive diferă cu 2, în orice ordine, iar x%2==0 asigură că x e par (deci și y). Varianta a nu poate fi adevărată, b și c nu acoperă toate cazurile sau paritatea.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t05-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t05",
+   "item": "2",
+   "label": "BAC 2021, test de antrenament 5, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului f(7552021,1);\n```cpp\nvoid f (int n, int k)\n{ if (n!=0)\n  { f(n/10,k+1);\n    if(n%10==k) cout<<k;\n  }\n}\n```",
+  "options": [
+   "7521",
+   "1257",
+   "21",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "Afișarea se face după apelul recursiv, deci de la capătul adânc spre început. Ultima cifră 1 are k=1 (se afișează), apoi 2 cu k=2, 5 cu k=5 și 7 cu k=7, în ordine inversă: 7521.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t05-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t05",
+   "item": "3",
+   "label": "BAC 2021, test de antrenament 5, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate posibilitățile de a scrie numărul 10 ca sumă de numere prime. Soluțiile generate sunt, în această ordine: 2+2+2+2+2, 2+2+3+3, 2+3+5, 3+7, 5+5. Folosind aceeași metodă se generează toate posibilitățile de a scrie numărul 9 ca sumă de numere prime. Indicați a treia soluție generată.",
+  "options": [
+   "2+2+2+3",
+   "2+2+5",
+   "2+7",
+   "3+3+3"
+  ],
+  "answer": 2,
+  "explanation": "Termenii sunt în ordine crescătoare. Soluțiile pentru 9 sunt, în ordine, 2+2+2+3, 2+2+5, 2+7, 3+3+3, deci a treia este 2+7.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t05-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t05",
+   "item": "4",
+   "label": "BAC 2021, test de antrenament 5, item 4"
+  },
+  "statement": "Un arbore cu rădăcină, cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (8,7,6,5,7,7,8,0,8). Indicați toți descendenții nodului 7.",
+  "options": [
+   "2,5,6",
+   "2,3,5,6",
+   "2,4,5,6",
+   "2,3,4,5,6"
+  ],
+  "answer": 3,
+  "explanation": "Fiii lui 7 sunt 2, 5 și 6. Nodul 6 are fiul 3, iar 5 are fiul 4. Descendenții sunt deci 2, 3, 4, 5 și 6.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t05-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t05",
+   "item": "5",
+   "label": "BAC 2021, test de antrenament 5, item 5"
+  },
+  "statement": "Un graf neorientat are 6 noduri, numerotate de la 1 la 6, și muchiile [1,2], [1,3], [2,3], [2,4], [2,5], [2,6], [3,4], [4,5]. Indicați numărul nodurilor care au gradul un număr impar.",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "Gradele sunt: 1 are 2, 2 are 5, 3 are 3, 4 are 3, 5 are 2, 6 are 1. Grade impare au nodurile 2, 3, 4 și 6, adică 4 noduri.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2022-sim-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "sim",
+   "item": "1",
+   "label": "BAC 2022, simulare, item 1"
+  },
+  "statement": "Variabila x este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.\n```cpp\nx<=3 || x>30\n```",
+  "options": [
+   "`!(x<3) && x<30`",
+   "`!(x>=3 && x<=30)`",
+   "`!(x<3 || x<=30)`",
+   "`!(x>3) || !(x<=30)`"
+  ],
+  "answer": 3,
+  "explanation": "!(x>3) este x<=3, iar !(x<=30) este x>30. Disjuncția lor este exact x<=3 || x>30.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-sim-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "sim",
+   "item": "2",
+   "label": "BAC 2022, simulare, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Știind că variabila x memorează un tablou unidimensional cu elementele (7,1,2,5,4), în această ordine, numerotate de la 0 la 4, indicați valoarea f(0,4,x).\n```cpp\nint f(int st,int dr,int v[])\n{ if(st==dr) if(v[st]==st)return 1;\n             else return 0;\n  else return f(st,(st+dr)/2,v) + f(1+(st+dr)/2,dr,v);\n}\n```",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Funcția numără pozițiile i cu v[i]==i. Cu v = (7,1,2,5,4): v[1]=1, v[2]=2, v[4]=4 se potrivesc, v[0]=7 și v[3]=5 nu. Rezultat 3.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-sim-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "sim",
+   "item": "3",
+   "label": "BAC 2022, simulare, item 3"
+  },
+  "statement": "Un sport se desfășoară pe o pistă înghețată, cu o echipă alcătuită din 4 jucători, care sunt, în această ordine, lider, secund, vice-skip și skip. Lotul este format din jucătorii din mulțimea {Alin, Bogdan, Cristian, Răzvan, Ștefan, Valentin}; Cristian poate fi doar lider, Alin și Valentin pot fi doar lider sau secund, Bogdan poate fi doar secund, iar ceilalți doi jucători pot fi doar vice-skip sau skip. Două echipe sunt distincte dacă există cel puțin un rol care, în cele două echipe, este atribuit unor jucători diferiți. Pentru antrenamente, s-au format echipe în toate formulele posibile, primele șase soluții generate fiind, în această ordine: {Alin, Bogdan, Răzvan, Ștefan}, {Alin, Bogdan, Ștefan, Răzvan}, {Alin, Valentin, Răzvan, Ștefan}, {Alin, Valentin, Ștefan, Răzvan}, {Cristian, Alin, Răzvan, Ștefan}, {Cristian, Alin, Ștefan, Răzvan}. Indicați soluția generată imediat după {Cristian, Valentin, Ștefan, Răzvan}.",
+  "options": [
+   "{Cristian, Bogdan, Răzvan, Ștefan}",
+   "{Cristian, Bogdan, Ștefan, Răzvan}",
+   "{Valentin, Alin, Răzvan, Ștefan}",
+   "{Valentin, Bogdan, Ștefan, Răzvan}"
+  ],
+  "answer": 2,
+  "explanation": "Soluțiile cu Cristian lider se termină cu {Cristian, Valentin, Ștefan, Răzvan}. Urmează liderul Valentin, secundul Alin, cu Răzvan înaintea lui Ștefan.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-sim-4",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "sim",
+   "item": "4",
+   "label": "BAC 2022, simulare, item 4"
+  },
+  "statement": "Variabila oras, declarată mai jos, memorează unele date obținute în urma recensământului populației în 100 dintre orașele țării. Știind că densitatea unui oraș este egală cu raportul dintre numărul de locuitori și suprafața acestuia (exprimată în km²), indicați o expresie a cărei valoare este egală cu densitatea primului oraș.\n```cpp\nstruct recensamant\n{ char nume[21];\n  int nrLocuitori;\n  float suprafata;\n}oras[100];\n```",
+  "options": [
+   "`oras[0].nrLocuitori/oras[0].suprafata`",
+   "`oras.nrLocuitori[0]/oras.suprafata[0]`",
+   "`nrLocuitori[0].oras/suprafata[0].oras`",
+   "`nrLocuitori.oras[0]/suprafata.oras[0]`"
+  ],
+  "answer": 0,
+  "explanation": "oras este un tablou de structuri, deci primul element este oras[0], iar câmpurile se accesează cu punct: oras[0].nrLocuitori și oras[0].suprafata.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-sim-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "sim",
+   "item": "5",
+   "label": "BAC 2022, simulare, item 5"
+  },
+  "statement": "Un graf neorientat complet are 4 noduri. Indicați o valoare care NU poate fi numărul de muchii ale unui subgraf al acestui graf.",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Conform baremului, 2 nu poate fi numărul de muchii. Subgrafurile induse de 1, 2, 3 sau 4 noduri ale lui K4 au 0, 1, 3 sau 6 muchii, deci 2 nu apare.",
+  "review_status": "draft"
+ }
+]

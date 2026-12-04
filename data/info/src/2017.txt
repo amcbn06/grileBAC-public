@@ -1,0 +1,112 @@
+=== 2017 v03 | BAC 2017, sesiunea specială, varianta 3
+@ 1 expresii | I.1
+Q: Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă numărul natural memorat în variabila întreagă x are exact trei cifre.
+O: `x/1000==0 && x/100!=0` ;; `x/1000==0 || x/100!=0` ;; `x%1000==0 && x%100!=0` ;; `x%1000==0 || x%100!=0`
+K: a
+S: x/1000==0 spune că x are cel mult trei cifre, iar x/100!=0 că are cel puțin trei. Cu && obținem exact trei cifre.
+
+@ 2 arbori | II.1
+Q: Un arbore cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (5,4,6,0,3,2,6,9,7). Rădăcina arborelui este:
+O: 1 ;; 4 ;; 6 ;; 8
+K: b
+S: Rădăcina este nodul care nu are tată, adică cel pentru care vectorul conține 0. Valoarea 0 se află pe poziția 4, deci rădăcina este nodul 4.
+
+@ 3 backtracking | III.1
+Q: Utilizând metoda backtracking se generează, în ordine crescătoare, toate numerele naturale pare cu trei cifre, cu proprietatea că nu există două cifre egale alăturate și suma cifrelor este 10. Primele cinci numere generate sunt, în această ordine: 136, 154, 172, 190, 208. Al șaselea număr generat este:
+O: 217 ;; 226 ;; 262 ;; 280
+K: c
+S: După 208 urmează numerele cu prima cifră 2. 217 este impar, 226 are cifrele egale alăturate. Următorul număr par cu suma 10 și fără cifre egale alăturate este 262.
+
+=== 2017 v04 | BAC 2017, sesiunea iunie, varianta 4
+@ 1 expresii | I.1
+Q: Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul natural memorat în variabila întreagă x are exact o cifră.
+O: `x%10==x` ;; `x/10==x` ;; `x%10==x/10` ;; `(x%10)/10==x`
+K: a
+S: Pentru x între 0 și 9, x%10 este chiar x. Dacă x are mai multe cifre, x%10 este mai mic decât x, deci egalitatea nu se mai verifică.
+
+@ 2 siruri | II.1
+Q: Indicați șirul afișat pe ecran în urma executării instrucțiunii următoare.
+```cpp
+cout<<strstr("veni,vidi,vici","vi");
+```
+O: vidi ;; vidi,vici ;; 2 ;; 6
+K: b
+S: strstr returnează un pointer la prima apariție a lui "vi", în "veni", la începutul cuvântului vidi. Se afișează tot șirul de acolo până la final: vidi,vici.
+
+@ 3 grafuri-neorientate | II.2
+Q: Se consideră un graf neorientat cu 7 noduri și 21 de muchii. Indicați numărul minim de muchii care pot fi eliminate, astfel încât graful parțial obținut să aibă două componente conexe, cu cel puțin două noduri fiecare.
+O: 6 ;; 8 ;; 10 ;; 12
+K: c
+S: Graful e complet. Pentru componente cu 2 și 5 noduri se elimină 2*5=10 muchii dintre ele. Pentru 3 și 4 noduri se elimină 12. Minimul este 10.
+
+@ 4 backtracking | III.1
+Q: Utilizând metoda backtracking se generează, în ordine strict crescătoare, toate numerele de trei cifre din mulțimea {1, 2, 5, 7, 8}, numere cu proprietatea că au cel mult două cifre impare. Primele șapte numere generate sunt, în această ordine: 112, 118, 121, 122, 125, 127, 128. Al optulea număr generat este:
+O: 151 ;; 152 ;; 157 ;; 158
+K: b
+S: După 128 urmează numerele care încep cu 15. 151 are trei cifre impare (1, 5, 1) și e respins. 152 are doar două cifre impare, deci este al optulea număr.
+
+=== 2017 v05 | BAC 2017, sesiunea iunie, varianta 5
+@ 1 expresii | I.1
+Q: Variabila x este de tip întreg. Numărul de valori întregi distincte ale lui x pentru care expresia C/C++ de mai jos are valoarea 0 este:
+```cpp
+x/2017
+```
+O: 2016 ;; 2017 ;; 2·2016+1 ;; 2·2017+1
+K: c
+S: Împărțirea întreagă dă 0 pentru x de la -2016 la 2016, deoarece rezultatul se rotunjește spre zero. Sunt 2016 valori negative, 2016 pozitive și 0: 2·2016+1.
+
+@ 2 siruri | II.1
+Q: Variabila s permite accesarea unui șir de maximum 49 de caractere. Indicați expresia egală cu 1 dacă și numai dacă șirul 2017 coincide cu subșirul format din primele patru caractere ale șirului accesat prin variabila s și NU mai apare pe alte poziții în acesta.
+O: `strstr(s,"2017")==0 && strstr(s+4,"2017")==s+4` ;; `strstr(s,"2017")!=s || strstr(s+4,"2017")!=s+4` ;; `strstr(s,"2017")!=0 || strstr(s+4,"2017")!=0` ;; `strstr(s,"2017")==s && strstr(s+4,"2017")==0`
+K: d
+S: Prima apariție trebuie să fie chiar la începutul șirului: strstr(s,"2017")==s. Căutarea de la s+4 nu trebuie să găsească nimic (NULL, adică 0): strstr(s+4,"2017")==0.
+
+@ 3 arbori | II.2
+Q: Într-un arbore cu rădăcină considerăm că un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă în rădăcină are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina). Pe fiecare nivel nenul al unui arbore cu rădăcină există cel puțin o frunză. Dacă ultimul nivel este 3, atunci numărul minim de noduri din arbore este:
+O: 5 ;; 6 ;; 7 ;; 8
+K: b
+S: Ultimul nivel are cel puțin un nod, iar nivelurile 1 și 2 au câte o frunză în plus. Un lanț rădăcină–nivel 3 are 4 noduri, la care se adaugă câte o frunză pe nivelurile 1 și 2: 6 noduri.
+
+@ 4 backtracking | III.1
+Q: Utilizând metoda backtracking se generează toate modalitățile de a scrie numărul 6 ca sumă de numere naturale impare. Termenii fiecărei sume sunt în ordine crescătoare. Cele patru soluții sunt obținute în această ordine: 1+1+1+1+1+1; 1+1+1+3; 1+5; 3+3. Aplicând același algoritm, numărul soluțiilor obținute pentru scrierea lui 8 este:
+O: 5 ;; 6 ;; 8 ;; 9
+K: b
+S: Partițiile lui 8 în termeni impari crescători: 1·8; 1·5+3; 1·2+3+3; 1·3+5; 1+7; 3+5. Sunt 6.
+
+=== 2017 v07 | BAC 2017, sesiunea august, varianta 7
+@ 1 expresii | I.1
+Q: Expresia C/C++ de mai jos are valoarea:
+```cpp
+3+7/4+3
+```
+O: 1 ;; 5.5 ;; 7 ;; 7.75
+K: c
+S: Operanzii sunt întregi, deci 7/4 este 1. Rezultatul este 3+1+3=7.
+
+@ 2 structuri | II.1
+Q: În declararea de mai jos, în câmpurile s și d ale structurii sunt memorate extremitatea stângă, respectiv dreaptă ale fiecăruia dintre cele 20 de intervale închise. O expresie C/C++ a cărei valoare este extremitatea stângă a primului interval este:
+```cpp
+struct interval { float s,d; } v[20];
+```
+O: `v[0].s` ;; `s.v[0]` ;; `v(0).s` ;; `s(0).v`
+K: a
+S: v este un tablou de structuri; primul interval este v[0], iar extremitatea stângă este câmpul s, deci v[0].s.
+
+@ 3 arbori | II.2
+Q: Într-un arbore cu 50 de noduri, numerotate de la 1 la 50, rădăcina este nodul 1, iar tatăl oricărui alt nod i al său este nodul numerotat cu [i/2]. Lungimea lanțului cu o extremitate în nodul 14 și cealaltă extremitate în nodul 47 este:
+O: 5 ;; 8 ;; 16 ;; 33
+K: b
+S: Lanțul de la 14 la rădăcină: 14, 7, 3, 1. De la 47: 47, 23, 11, 5, 2, 1. Lanțul dintre ele trece prin 1: 14, 7, 3, 1, 2, 5, 11, 23, 47, adică 8 muchii.
+
+@ 4 subprograme | III.1
+Q: Subprogramul f este definit mai jos. Valoarea lui f(1234) este:
+```cpp
+int f(int n)
+{ if (n!=0)
+     return (n%2)*(n%10)+f(n/10);
+  return 0;
+}
+```
+O: 0 ;; 4 ;; 6 ;; 10
+K: b
+S: Se adaugă ultima cifră a lui n doar dacă n însuși este impar. Pentru 1234: 0; 123: 3; 12: 0; 1: 1. Total 4.

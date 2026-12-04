@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2017-v05-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v05",
+   "item": "I.1",
+   "label": "BAC 2017, sesiunea iunie, varianta 5, item I.1"
+  },
+  "statement": "Variabila x este de tip întreg. Numărul de valori întregi distincte ale lui x pentru care expresia C/C++ de mai jos are valoarea 0 este:\n```cpp\nx/2017\n```",
+  "options": [
+   "2016",
+   "2017",
+   "2·2016+1",
+   "2·2017+1"
+  ],
+  "answer": 2,
+  "explanation": "Împărțirea întreagă dă 0 pentru x de la -2016 la 2016, deoarece rezultatul se rotunjește spre zero. Sunt 2016 valori negative, 2016 pozitive și 0: 2·2016+1.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v05-2",
+  "subject": "info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v05",
+   "item": "II.1",
+   "label": "BAC 2017, sesiunea iunie, varianta 5, item II.1"
+  },
+  "statement": "Variabila s permite accesarea unui șir de maximum 49 de caractere. Indicați expresia egală cu 1 dacă și numai dacă șirul 2017 coincide cu subșirul format din primele patru caractere ale șirului accesat prin variabila s și NU mai apare pe alte poziții în acesta.",
+  "options": [
+   "`strstr(s,\"2017\")==0 && strstr(s+4,\"2017\")==s+4`",
+   "`strstr(s,\"2017\")!=s || strstr(s+4,\"2017\")!=s+4`",
+   "`strstr(s,\"2017\")!=0 || strstr(s+4,\"2017\")!=0`",
+   "`strstr(s,\"2017\")==s && strstr(s+4,\"2017\")==0`"
+  ],
+  "answer": 3,
+  "explanation": "Prima apariție trebuie să fie chiar la începutul șirului: strstr(s,\"2017\")==s. Căutarea de la s+4 nu trebuie să găsească nimic (NULL, adică 0): strstr(s+4,\"2017\")==0.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v05-3",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v05",
+   "item": "II.2",
+   "label": "BAC 2017, sesiunea iunie, varianta 5, item II.2"
+  },
+  "statement": "Într-un arbore cu rădăcină considerăm că un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă în rădăcină are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina). Pe fiecare nivel nenul al unui arbore cu rădăcină există cel puțin o frunză. Dacă ultimul nivel este 3, atunci numărul minim de noduri din arbore este:",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "Ultimul nivel are cel puțin un nod, iar nivelurile 1 și 2 au câte o frunză în plus. Un lanț rădăcină–nivel 3 are 4 noduri, la care se adaugă câte o frunză pe nivelurile 1 și 2: 6 noduri.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2017-v05-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "v05",
+   "item": "III.1",
+   "label": "BAC 2017, sesiunea iunie, varianta 5, item III.1"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate modalitățile de a scrie numărul 6 ca sumă de numere naturale impare. Termenii fiecărei sume sunt în ordine crescătoare. Cele patru soluții sunt obținute în această ordine: 1+1+1+1+1+1; 1+1+1+3; 1+5; 3+3. Aplicând același algoritm, numărul soluțiilor obținute pentru scrierea lui 8 este:",
+  "options": [
+   "5",
+   "6",
+   "8",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "Partițiile lui 8 în termeni impari crescători: 1·8; 1·5+3; 1·2+3+3; 1·3+5; 1+7; 3+5. Sunt 6.",
+  "review_status": "draft"
+ }
+]

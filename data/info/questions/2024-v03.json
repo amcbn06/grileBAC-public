@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2024-v03-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v03",
+   "item": "1",
+   "label": "BAC 2024, varianta 3, item 1"
+  },
+  "statement": "Indicați expresia C/C++ care are valoarea 1 dacă și numai dacă numerele memorate în variabilele întregi x și y sunt pare.",
+  "options": [
+   "`x%2==0 && (y+1)%2!=0`",
+   "`(x-y)%2==0`",
+   "`(x+y)%2==0`",
+   "`x%2==y%2`"
+  ],
+  "answer": 0,
+  "explanation": "x%2==0 spune că x e par, iar (y+1)%2!=0 spune că y+1 e impar, adică y e par. Celelalte expresii sunt 1 și când x și y sunt ambele impare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v03-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v03",
+   "item": "2",
+   "label": "BAC 2024, varianta 3, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(2020,0);`.\n```cpp\nvoid f(int x, int y)\n{ if (x<10) cout<<x;\n  else\n  { f(x/10,y+1);\n    cout<<x%10;\n  }\n  cout<<y;\n}\n```",
+  "options": [
+   "23020",
+   "2022100",
+   "02023210",
+   "23022100"
+  ],
+  "answer": 3,
+  "explanation": "f(2,3) afișează 2 și 3. Apoi f(20,2) afișează 0 și 2, f(202,1) afișează 2 și 1, iar f(2020,0) afișează 0 și 0. Rezultat: 23 02 21 00.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v03-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v03",
+   "item": "3",
+   "label": "BAC 2024, varianta 3, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate permutările elementelor mulțimii ordonate {1, 2, 3, 4, 5, 6}; pentru fiecare permutare, pe primele trei poziții sunt doar valori pare, iar pe ultimele trei poziții sunt doar valori impare. Primele șase permutări generate sunt, în această ordine: (2,4,6,1,3,5), (2,4,6,1,5,3), (2,4,6,3,1,5), (2,4,6,3,5,1), (2,4,6,5,1,3), (2,4,6,5,3,1). Indicați a șaptea permutare generată.",
+  "options": [
+   "(4,2,6,1,5,3)",
+   "(4,2,6,1,3,5)",
+   "(2,6,4,1,3,5)",
+   "(2,4,6,5,3,2)"
+  ],
+  "answer": 2,
+  "explanation": "Cele șase permutări epuizează aranjamentele impare după (2,4,6). Se schimbă a doua poziție: urmează (2,6,4) cu cele impare în ordine crescătoare, deci (2,6,4,1,3,5).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v03-4",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v03",
+   "item": "4",
+   "label": "BAC 2024, varianta 3, item 4"
+  },
+  "statement": "Variabila x memorează, pentru fiecare dintre cele 20 de sortimente de ciocolată, următoarele date: tipul (litera N pentru ciocolată neagră și litera L pentru ciocolată cu lapte) și prețul produsului. Indicați o expresie a cărei valoare este egală cu tipul celui de al 11-lea sortiment de ciocolată.\n```cpp\nstruct ciocolata\n{ char tip;\n  float pret;\n}x[20];\n```",
+  "options": [
+   "`x.ciocolata[10].tip`",
+   "`x.tip[10]`",
+   "`x[10].ciocolata.tip`",
+   "`x[10].tip`"
+  ],
+  "answer": 3,
+  "explanation": "x este tablou de structuri, iar al 11-lea element are indicele 10. Câmpul tip se accesează cu punct: x[10].tip.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2024-v03-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "v03",
+   "item": "5",
+   "label": "BAC 2024, varianta 3, item 5"
+  },
+  "statement": "Într-un graf neorientat, cu 10 muchii, două noduri au gradul 0, șase noduri au grade impare, iar celelalte noduri au grade pare, nenule. Indicați numărul maxim de noduri ale grafului.",
+  "options": [
+   "17",
+   "15",
+   "12",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Suma gradelor este 20. Cele 6 noduri impare au cel puțin gradul 1 (total 6), iar restul de 14 se împarte în noduri cu grad par nenul, cel puțin 2 fiecare: 7 noduri. Total 2+6+7 = 15.",
+  "review_status": "draft"
+ }
+]

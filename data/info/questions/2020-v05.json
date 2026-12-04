@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2020-v05-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v05",
+   "item": "1",
+   "label": "BAC 2020, varianta 5, item 1"
+  },
+  "statement": "Variabila x este de tip întreg și poate memora un număr natural din intervalul [0,10^9). Indicați valoarea maximă pe care o poate avea expresia C/C++ de mai jos.\n```cpp\nx%2020\n```",
+  "options": [
+   "20.2",
+   "2019",
+   "2020",
+   "495049"
+  ],
+  "answer": 1,
+  "explanation": "Restul împărțirii la 2020 este cel mult 2019, iar valoarea se atinge, de exemplu, pentru x=2019. Rezultatul nu poate fi 2020 și nu poate fi zecimal, fiindcă operanzii sunt întregi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v05-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v05",
+   "item": "2",
+   "label": "BAC 2020, varianta 5, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați apelul în urma căruia simbolul * se afișează de trei ori.\n```cpp\nvoid f(int x)\n{\n  cout<<\"*\";\n  if(x>5) f((x+1)/2);\n}\n```",
+  "options": [
+   "`f(30);`",
+   "`f(21);`",
+   "`f(17);`",
+   "`f(8);`"
+  ],
+  "answer": 2,
+  "explanation": "f(17) afișează *, apelează f(9), apoi f(5), care afișează * și se oprește (5 nu e mai mare ca 5): 3 stele. f(30): 30, 15, 8, 4 dă 4 stele. f(21): 21, 11, 6, 3 dă 4. f(8): 8, 4 dă 2.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v05-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v05",
+   "item": "3",
+   "label": "BAC 2020, varianta 5, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate modalitățile de a prepara o băutură din câte 3 sau 4 tipuri de fructe distincte din mulțimea {căpșune, mere, pepene, pere, portocale}. Primele patru soluții generate sunt, în această ordine: (căpșune, mere, pepene), (căpșune, mere, pepene, pere), (căpșune, mere, pepene, portocale), (căpșune, mere, pere). Indicați cea de a șasea soluție generată.",
+  "options": [
+   "(pepene, pere, portocale)",
+   "(mere, pepene, pere, portocale)",
+   "(căpșune, mere, portocale)",
+   "(căpșune, mere, pere, pepene)"
+  ],
+  "answer": 2,
+  "explanation": "Continuarea după a patra soluție este (căpșune, mere, pere, portocale), a cincea, apoi (căpșune, mere, portocale), a șasea. Fructele apar în ordinea din mulțime.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v05-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v05",
+   "item": "4",
+   "label": "BAC 2020, varianta 5, item 4"
+  },
+  "statement": "Un arbore cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (8,6,4,2,3,0,4,2,7). Indicați un „frate” al nodului 4.",
+  "options": [
+   "1",
+   "2",
+   "7",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Nodul 4 are tatăl 2 (al patrulea element al vectorului). Frații au același tată; singurul alt nod cu tatăl 2 este nodul 8, al optulea element.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2020-v05-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "v05",
+   "item": "5",
+   "label": "BAC 2020, varianta 5, item 5"
+  },
+  "statement": "Un graf neorientat eulerian cu 5 noduri are un nod cu gradul 4. Indicați numărul minim de muchii ale grafului.",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Nodul de grad 4 e adiacent cu toate celelalte. Fiecare dintre ele are acum grad 1 și trebuie să aibă grad par, deci mai are cel puțin o muchie. Cele 4 noduri se leagă în perechi cu 2 muchii: 4+2=6.",
+  "review_status": "draft"
+ }
+]

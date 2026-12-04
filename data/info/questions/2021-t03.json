@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2021-t03-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t03",
+   "item": "1",
+   "label": "BAC 2021, test de antrenament 3, item 1"
+  },
+  "statement": "Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul memorat în variabila întreagă x aparține reuniunii de intervale [-21,-2] ∪ [2,21].",
+  "options": [
+   "`x>=-21 && x<=-2 && x>=2 && x<=21`",
+   "`!(x<-21 || x>-2) || !(x<2 || x>21)`",
+   "`x>=-21 || x<=-2 || x>=2 || x<=21`",
+   "`!(x<-21 && x>21 && x>-2 || x<2)`"
+  ],
+  "answer": 1,
+  "explanation": "!(x<-21 || x>-2) înseamnă x în [-21,-2], iar !(x<2 || x>21) înseamnă x în [2,21]; reuniunea se exprimă cu ||. Varianta a e mereu falsă, iar c mereu adevărată.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t03-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t03",
+   "item": "2",
+   "label": "BAC 2021, test de antrenament 3, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului f(54321);\n```cpp\nvoid f (int x)\n{ cout<<\"*\";\n  if(x>0)\n  { cout<<x;\n    f(x/100);\n  }\n  cout<<\"/\";\n}\n```",
+  "options": [
+   "`****554354321`",
+   "`****/5/543/54321/`",
+   "`*54321*543*5*////`",
+   "`/5/543/54321/`"
+  ],
+  "answer": 2,
+  "explanation": "Apelurile sunt f(54321), f(543), f(5), f(0). Fiecare afișează întâi * și numărul (f(0) doar *), apoi se apelează următorul; la întoarcere se afișează câte un /. Rezultat: *54321*543*5*////.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t03-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t03",
+   "item": "3",
+   "label": "BAC 2021, test de antrenament 3, item 3"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate modalitățile de a selecta un grup de patru muzee de vizitat în București, dintre cele aflate în mulțimea {Muzeul de Artă Veche Apuseană (MAVA), Muzeul Colecțiilor de Artă (MCA), Muzeul Căilor Ferate Române (MCFR), Muzeul Național al Hărților și Cărții Vechi (MNHCV), Muzeul Național al Literaturii Române (MNLR), Muzeul Național Tehnic (MNT)}. Două grupuri diferă prin cel puțin un muzeu. Primele cinci soluții generate sunt, în această ordine: (MAVA, MCA, MCFR, MNHCV), (MAVA, MCA, MCFR, MNLR), (MAVA, MCA, MCFR, MNT), (MAVA, MCA, MNHCV, MNLR), (MAVA, MCA, MNHCV, MNT). Indicați o enumerare care este generată ca soluție, în această ordine.",
+  "options": [
+   "(MNHCV, MNLR, MCFR, MNT)",
+   "(MCA, MNHCV, MNLR, MNT)",
+   "(MCA, MCFR, MNHCV, MNLR, MNT)",
+   "(MAVA, MCA, MNHCV, MCFR)"
+  ],
+  "answer": 1,
+  "explanation": "Soluțiile sunt combinări generate în ordinea mulțimii, cu elementele în ordine strict crescătoare. Doar (MCA, MNHCV, MNLR, MNT) are 4 muzee în ordine; a și d sunt în ordine greșită, iar c are 5 muzee.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t03-4",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t03",
+   "item": "4",
+   "label": "BAC 2021, test de antrenament 3, item 4"
+  },
+  "statement": "Un graf neorientat cu 5 noduri este reprezentat prin matricea de adiacență de mai jos. Indicați numărul de muchii care pot fi eliminate, astfel încât graful parțial obținut să fie arbore.\n```\n0 1 1 0 1\n1 0 1 0 0\n1 1 0 1 1\n0 0 1 0 1\n1 0 1 1 0\n```",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Matricea are 14 de valori 1, deci 7 muchii. Un arbore cu 5 noduri are 4 muchii, deci se elimină 7-4 = 3 muchii (graful e conex, deci se poate).",
+  "review_status": "draft"
+ }
+]

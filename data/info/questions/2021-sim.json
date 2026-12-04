@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-sim-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "sim",
+   "item": "1",
+   "label": "BAC 2021, simulare, item 1"
+  },
+  "statement": "Expresia C/C++ de mai jos are valoarea 1 dacă și numai dacă valoarea memorată de variabila reală x aparține intervalului:\n```cpp\n!(x<2001) && !(x<2002 || x>2020) && !(x>2021)\n```",
+  "options": [
+   "[2001,2002]",
+   "[2001,2020]",
+   "[2002,2020]",
+   "[2002,2021]"
+  ],
+  "answer": 2,
+  "explanation": "Condițiile sunt x≥2001, 2002≤x≤2020 și x≤2021. Intersecția lor este intervalul [2002,2020].",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-sim-2",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "sim",
+   "item": "2",
+   "label": "BAC 2021, simulare, item 2"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate valorile naturale formate cu cifre ale numărului 289 și care sunt strict mai mici decât acesta. Primele șase numere generate sunt, în această ordine, 2, 22, 222, 228, 229, 28. Indicați al câtelea număr generat este 8.",
+  "options": [
+   "al 10-lea",
+   "al 9-lea",
+   "al 8-lea",
+   "al 7-lea"
+  ],
+  "answer": 0,
+  "explanation": "După 28 urmează 282 și 288 (289 nu e strict mai mic), apoi 29 (extinderile lui, ca 292, depășesc 289). Deci 282 e al 7-lea, 288 al 8-lea, 29 al 9-lea, iar 8 al 10-lea.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-sim-3",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "sim",
+   "item": "3",
+   "label": "BAC 2021, simulare, item 3"
+  },
+  "statement": "Variabila s este declarată mai jos. Indicați o instrucțiune de atribuire corectă din punctul de vedere sintactic.\n```cpp\nstruct site\n{ char cod;\n  struct\n  { int nrAccesari,nrAprecieri;\n  }vizite;\n}s;\n```",
+  "options": [
+   "`s(cod,nrAccesari,nrAprecieri)=(1,10,2);`",
+   "`s=(1,(10,2));`",
+   "`s.vizite.nrAccesari=2*s.vizite.nrAprecieri;`",
+   "`s.site.cod=2021;`"
+  ],
+  "answer": 2,
+  "explanation": "Câmpurile unei structuri imbricate se accesează în lanț, cu operatorul punct: s.vizite.nrAccesari. Celelalte variante nu sunt atribuiri valide în C/C++ (liste în paranteze sau numele tipului folosit ca membru).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-sim-4",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "sim",
+   "item": "4",
+   "label": "BAC 2021, simulare, item 4"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați o expresie care poate înlocui punctele de suspensie, astfel încât valoarea f(50,2020) să fie egală cu cel mai mare divizor comun al numerelor 50 și 2020.\n```cpp\nint f(int x, int y)\n{ if(x==y) return x;\n  else if(..........) return f(x-y,y);\n       else return f(x,y-x);\n}\n```",
+  "options": [
+   "`x/10!=0`",
+   "`x%10!=0`",
+   "`x+y>0`",
+   "`x-y>0`"
+  ],
+  "answer": 3,
+  "explanation": "Este algoritmul lui Euclid prin scăderi: dacă x>y se înlocuiește x cu x-y, altfel y cu y-x. Condiția potrivită este x-y>0; x+y>0 ar scădea mereu din x și ar da valori negative.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-sim-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "sim",
+   "item": "5",
+   "label": "BAC 2021, simulare, item 5"
+  },
+  "statement": "Un graf neorientat are 40 de noduri și 5 componente conexe, fiecare dintre acestea fiind arbore. Indicați numărul de muchii ale grafului.",
+  "options": [
+   "33",
+   "35",
+   "39",
+   "41"
+  ],
+  "answer": 1,
+  "explanation": "Un arbore cu k noduri are k-1 muchii. Însumând pe cele 5 componente, numărul de muchii este 40-5 = 35.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-t02-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t02",
+   "item": "1",
+   "label": "BAC 2021, test de antrenament 2, item 1"
+  },
+  "statement": "Variabilele x și y sunt de tip întreg și memorează numere naturale nenule. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul memorat în x are cifra zecilor egală cu 2 și este un multiplu al numărului memorat în y.",
+  "options": [
+   "`x/10%10==2 && x%y==0`",
+   "`x/10%10==2 || y%x==0`",
+   "`x/2%10==10 && x%y==0`",
+   "`x/2%10==10 || y%x==0`"
+  ],
+  "answer": 0,
+  "explanation": "x/10%10 dă cifra zecilor, iar x%y==0 spune că x este multiplu al lui y; cele două condiții se leagă cu &&. Variantele cu || sau cu x/2%10 nu corespund cerinței.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t02-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t02",
+   "item": "2",
+   "label": "BAC 2021, test de antrenament 2, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului f(4);\n```cpp\nvoid f(int x)\n{ while(x>1){ x=x-1; f(x-1);}\n  cout<<x;\n}\n```",
+  "options": [
+   "11111",
+   "00000",
+   "01010",
+   "01101"
+  ],
+  "answer": 3,
+  "explanation": "f(0) și f(1) afișează 0, respectiv 1. f(2) apelează f(0) și afișează 1 (01). f(4) apelează f(2), apoi f(1) și f(0), la final afișează 1: 01 1 0 1 = 01101.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t02-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t02",
+   "item": "3",
+   "label": "BAC 2021, test de antrenament 2, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate posibilitățile de a forma selecții de câte 4 piese ale soliștilor/formațiilor din mulțimea {„Bono”, „Bruce Springsteen”, „Bon Jovi”, „Leonard Cohen”, „Portugal.The Man”}, astfel încât pe oricare două poziții alăturate să nu se afle două piese ale soliștilor/formațiilor din submulțimea {„Bono”, „Bon Jovi”, „Portugal.The Man”}. Primele cinci selecții generate sunt, în această ordine, („Bono”, „Bruce Springsteen”, „Bono”, „Bruce Springsteen”), („Bono”, „Bruce Springsteen”, „Bono”, „Leonard Cohen”), („Bono”, „Bruce Springsteen”, „Bruce Springsteen”, „Bono”), („Bono”, „Bruce Springsteen”, „Bruce Springsteen”, „Bruce Springsteen”), („Bono”, „Bruce Springsteen”, „Bruce Springsteen”, „Bon Jovi”). Ultima selecție generată este:",
+  "options": [
+   "(„Portugal.The Man”, „Leonard Cohen”, „Portugal.The Man”, „Portugal.The Man”)",
+   "(„Portugal.The Man”, „Leonard Cohen”, „Portugal.The Man”, „Bruce Springsteen”)",
+   "(„Portugal.The Man”, „Leonard Cohen”, „Portugal.The Man”, „Leonard Cohen”)",
+   "(„Portugal.The Man”, „Leonard Cohen”, „Leonard Cohen”, „Portugal.The Man”)"
+  ],
+  "answer": 2,
+  "explanation": "Ordinea de încercare e cea din mulțime, ultimul fiind Portugal.The Man. Pe poziția 1 e el; după el nu poate urma el însuși, deci poziția 2 e cel mai mare permis, Leonard Cohen. Apoi Portugal, apoi Leonard Cohen.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t02-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t02",
+   "item": "4",
+   "label": "BAC 2021, test de antrenament 2, item 4"
+  },
+  "statement": "Un arbore cu 10 noduri, numerotate de la 1 la 10, este reprezentat prin vectorul de „tați” (0,1,1,1,2,3,3,7,4,6). Indicați numărul de frunze ale arborelui.",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Frunzele sunt nodurile care nu apar ca tată în vector. Tații sunt 0, 1, 2, 3, 4, 6, 7, deci nu apar nodurile 5, 8, 9 și 10: patru frunze.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t02-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t02",
+   "item": "5",
+   "label": "BAC 2021, test de antrenament 2, item 5"
+  },
+  "statement": "Un graf neorientat are 10 noduri, numerotate de la 1 la 10, și muchiile [1,4], [1,10], [2,3], [2,6], [2,9], [3,6], [4,10], [5,7], [5,8], [5,10], [7,8]. Indicați numărul minim de muchii care trebuie adăugate pentru ca graful obținut să aibă cel puțin un ciclu care să traverseze toate muchiile sale.",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Ciclul care parcurge toate muchiile cere graf conex și toate gradele pare. Nodurile 2, 5, 9 și 10 au grad impar (3, 3, 1, 3), iar graful are două componente. Adăugând de exemplu [2,10] și [5,9] se rezolvă ambele: 2 muchii.",
+  "review_status": "draft"
+ }
+]

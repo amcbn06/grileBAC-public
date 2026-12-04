@@ -56,9 +56,9 @@ Ce ai rezolvat, cât ai nimerit din prima, ce ai de recuperat și cum stai la fi
 |---|---|---|---|
 | **Biologie** | 460 | 55 | Anatomie și fiziologie umană, genetică și ecologie umană (clasele XI–XII). 48 dintre ele sunt probleme de genetică generate de calculator, cu rezolvarea pas cu pas. |
 | **Matematică** | 1106 | 176 | Subiectul I, profilul mate-info, din 2008 până în 2027. Plus 259 de flashcarduri cu formule. |
-| **Informatică** | 65 | 13 | Subiectul I, mate-info, limbajul C/C++, 2025–2027. Restul anilor urmează. |
+| **Informatică** | 327 | 53 | Subiectul I, mate-info, limbajul C/C++, din 2015 până în 2027. Din 2015–2018 sunt doar grilele cu variante (4 pe variantă, din subiectele I, II și III), deci acele variante apar la exersare, nu ca examen întreg. |
 
-**Urmează:** informatica de la admitere (ATM și UPB) și restul variantelor de BAC la informatică.
+**Urmează:** informatica de la admitere (ATM și UPB).
 
 ### De unde vin grilele
 - **Subiectele și baremele** sunt cele oficiale, publicate de Ministerul Educației. Răspunsul corect vine din barem.

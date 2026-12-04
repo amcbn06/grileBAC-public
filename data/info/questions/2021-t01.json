@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2021-t01-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t01",
+   "item": "1",
+   "label": "BAC 2021, test de antrenament 1, item 1"
+  },
+  "statement": "Indicați o expresie C/C++ echivalentă cu cea de mai jos.\n```cpp\n(x>5) && (x<20) || (x!=y)\n```",
+  "options": [
+   "`(x>5 || x<20) && (x==y)`",
+   "`!(x<=5 || x>=20) || (x!=y)`",
+   "`(x>5 || x<20) && (x!=y)`",
+   "`!(x<5 || x>20) && (x!=y)`"
+  ],
+  "answer": 1,
+  "explanation": "Conform legilor lui De Morgan, !(x<=5 || x>=20) este x>5 && x<20, iar disjuncția cu (x!=y) rămâne neschimbată. Celelalte variante schimbă operatorii logici sau limitele.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t01-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t01",
+   "item": "2",
+   "label": "BAC 2021, test de antrenament 1, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea f(4770777,7).\n```cpp\nint f (int n, int k)\n{ if (n!=0)\n    if(n%10==k) return 1+f(n/10,k);\n  return 0;\n}\n```",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Funcția numără cifrele k de la sfârșit, până la prima cifră diferită. Din 4770777 se iau ultimele trei cifre 7; la 4 se oprește (4≠7), deci rezultatul e 3.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t01-3",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t01",
+   "item": "3",
+   "label": "BAC 2021, test de antrenament 1, item 3"
+  },
+  "statement": "Variabila x este declarată mai jos. Indicați secvența care, în urma executării, memorează în variabila x ziua, luna și anul corespunzătoare unei date calendaristice citite de la tastatură (în subiect, fiecare variantă are și echivalentul cu scanf; aici sunt date variantele cu cin).\n```cpp\nstruct data\n{ int zi, luna, an;\n}x;\n```",
+  "options": [
+   "`cin>>x.zi>>x.luna>>x.an;`",
+   "`cin>>zi.x>>luna.x>>an.x;`",
+   "`cin>>x(zi,luna,an);`",
+   "`cin>>x(zi)>>x(luna)>>x(an);`"
+  ],
+  "answer": 0,
+  "explanation": "Câmpurile structurii x se accesează cu operatorul punct: x.zi, x.luna, x.an. Celelalte variante inversează ordinea sau folosesc o sintaxă de apel de funcție inexistentă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t01-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t01",
+   "item": "4",
+   "label": "BAC 2021, test de antrenament 1, item 4"
+  },
+  "statement": "Un arbore cu rădăcină are 8 noduri, numerotate de la 1 la 8, și muchiile [1,3], [1,7], [1,8], [2,4], [3,5], [3,6], [4,5]. Știind că rădăcina arborelui este nodul numerotat cu 6, indicați nodurile de tip frunză ale arborelui dat.",
+  "options": [
+   "6,8",
+   "2,6",
+   "4,7,8",
+   "2,7,8"
+  ],
+  "answer": 3,
+  "explanation": "Cu rădăcina 6, lanțul este 6-3, iar 3 are fiii 1 și 5. Nodul 1 are fiii 7 și 8, iar 5 are fiul 4, care are fiul 2. Frunzele sunt 7, 8 și 2.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2021-t01-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "t01",
+   "item": "5",
+   "label": "BAC 2021, test de antrenament 1, item 5"
+  },
+  "statement": "Un graf neorientat are 6 noduri și fiecare dintre acestea are gradul egal cu 1. Indicați numărul de componente conexe ale grafului.",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Fiecare nod are exact o muchie, deci nodurile se împerechează. Cele 6 noduri formează 3 muchii disjuncte, adică 3 componente conexe.",
+  "review_status": "draft"
+ }
+]

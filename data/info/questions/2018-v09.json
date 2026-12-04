@@ -1,0 +1,98 @@
+[
+ {
+  "id": "inf-2018-v09-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "v09",
+   "item": "I.1",
+   "label": "BAC 2018, sesiunea specială, varianta 9, item I.1"
+  },
+  "statement": "Variabila x este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.\n```cpp\nx<=3 || x>10\n```",
+  "options": [
+   "`!(x<3 && x<10)`",
+   "`x>=3 && !(x>=10)`",
+   "`!(x<3 || x<=10)`",
+   "`!(x>3) || !(x<=10)`"
+  ],
+  "answer": 3,
+  "explanation": "!(x>3) este x<=3, iar !(x<=10) este x>10. Cu || obținem exact expresia dată.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2018-v09-2",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "v09",
+   "item": "II.1",
+   "label": "BAC 2018, sesiunea specială, varianta 9, item II.1"
+  },
+  "statement": "Un arbore cu 9 noduri, numerotate de la 1 la 9, este reprezentat prin vectorul de „tați” (3, 3, 0, 5, 2, 5, 2, 5, 8). Descendenții direcți („fii”) ai nodului cu eticheta 5 sunt:",
+  "options": [
+   "2 7",
+   "2 8",
+   "3 3 0",
+   "4 6 8"
+  ],
+  "answer": 3,
+  "explanation": "Fiii lui 5 sunt nodurile pentru care vectorul conține valoarea 5: pozițiile 4, 6 și 8.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2018-v09-3",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "v09",
+   "item": "II.2",
+   "label": "BAC 2018, sesiunea specială, varianta 9, item II.2"
+  },
+  "statement": "Numărul de noduri ale unui graf neorientat fără cicluri, cu 26 de muchii și 12 componente conexe este:",
+  "options": [
+   "18",
+   "28",
+   "38",
+   "48"
+  ],
+  "answer": 2,
+  "explanation": "Graful fără cicluri este o pădure: fiecare componentă cu k noduri are k-1 muchii. Deci nodurile sunt 26+12=38.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2018-v09-4",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "v09",
+   "item": "III.1",
+   "label": "BAC 2018, sesiunea specială, varianta 9, item III.1"
+  },
+  "statement": "Subprogramele f1 și f2 sunt definite mai jos. Cel mai mare divizor comun al lui 30 și 50 se obține în urma apelului:\n```cpp\nint f1 (int x, int y)\n{ if(x%2!=0 || y%2!=0) return 1;\n  else return 2*f1(x/2,y/2);\n}\nint f2 (int x, int y)\n{ if (x==y) return x;\n  else\n    if(x>y) return f2(x-y,y);\n    else return f2(x, y-x);\n}\n```",
+  "options": [
+   "`f1(30,50)`",
+   "`f2(30,50)`",
+   "`f1(30/2,50)`",
+   "`f2(30/2,50)`"
+  ],
+  "answer": 1,
+  "explanation": "f2 este algoritmul lui Euclid cu scăderi: (30,50), (30,20), (10,20), (10,10), deci 10, care e cmmdc. f1 returnează doar puterea lui 2 comună, adică 2.",
+  "review_status": "draft"
+ }
+]

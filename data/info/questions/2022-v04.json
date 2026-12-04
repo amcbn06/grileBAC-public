@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2022-v04-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "v04",
+   "item": "1",
+   "label": "BAC 2022, varianta 4, item 1"
+  },
+  "statement": "Indicați expresia C/C++ cu valoarea 2022.",
+  "options": [
+   "`4044/4/2`",
+   "`4044/(4*2)`",
+   "`1011*1+1`",
+   "`1011*(1+1)`"
+  ],
+  "answer": 3,
+  "explanation": "4044/4/2 = 505, 4044/8 = 505, 1011*1+1 = 1012, iar 1011*(1+1) = 1011*2 = 2022.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-v04-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "v04",
+   "item": "2",
+   "label": "BAC 2022, varianta 4, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea parametrului x pentru care f(x,3) are valoarea 2022.\n```cpp\nint f(int n,int p)\n{ if(n==0) return 0;\n  else if(p==0) return n*10+2;\n  else return f(n/10,p-1);\n}\n```",
+  "options": [
+   "120234",
+   "122023",
+   "202345",
+   "220223"
+  ],
+  "answer": 2,
+  "explanation": "f(x,3) ajunge la f(x/1000,0), adică (x/1000)*10+2. Pentru 2022 trebuie x/1000 = 202, deci x = 202345.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-v04-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "v04",
+   "item": "3",
+   "label": "BAC 2022, varianta 4, item 3"
+  },
+  "statement": "Utilizând metoda backtracking, se generează toate posibilitățile de a expune câte trei mașini produse în România, din gama Dacia, din mulţimea {Dokker (negru), Duster (negru), Lodgy (gri), Logan (alb), Sandero (roșu)}, astfel încât să nu fie expuse simultan două mașini de aceeași culoare, Sandero să NU apară pe prima poziție, iar Logan să NU fie înainte de Dokker sau Duster. Două soluții sunt distincte dacă au cel puțin o mașină diferită sau dacă ordinea mașinilor este diferită. Primele cinci soluţii generate sunt, în această ordine (Dokker, Lodgy, Logan), (Dokker, Lodgy, Sandero), (Dokker, Logan, Lodgy), (Dokker, Logan, Sandero), (Dokker, Sandero, Lodgy). Indicaţi penultima soluție, în ordinea generării acestora.",
+  "options": [
+   "Logan, Lodgy, Sandero",
+   "Logan, Sandero, Lodgy",
+   "Lodgy, Dokker, Logan",
+   "Lodgy, Logan, Dokker"
+  ],
+  "answer": 0,
+  "explanation": "Ultimele soluții încep cu Logan, singurul caz în care Dokker și Duster nu apar după el: (Logan, Lodgy, Sandero) și (Logan, Sandero, Lodgy). Penultima este prima dintre ele.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-v04-4",
+  "subject": "info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "v04",
+   "item": "4",
+   "label": "BAC 2022, varianta 4, item 4"
+  },
+  "statement": "Variabilele s și d permit memorarea câte unui șir cu maximum 50 de caractere. Indicați șirul memorat prin intermediul variabilei d în urma executării secvenței de mai jos.\n```cpp\nstrcpy(s,\"info@rocnee.eu\");\ns[strlen(s)-3]='\\0';\nstrcpy(d,strchr(s,'@')+1);\n```",
+  "options": [
+   "inf@r",
+   "info@",
+   "rocnee",
+   "rocnu"
+  ],
+  "answer": 2,
+  "explanation": "Șirul are 14 caractere, deci s[11] ('.') devine '\\0' și s rămâne \"info@rocnee\". strchr găsește '@', iar d primește ce urmează după el: \"rocnee\".",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2022-v04-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "v04",
+   "item": "5",
+   "label": "BAC 2022, varianta 4, item 5"
+  },
+  "statement": "Într-un arbore cu 7 noduri, numerotate de la 1 la 7, nodul 1 este rădăcină și pentru orice nod numerotat cu i (i∈[1,7]), dacă se notează cu F(i) numărul de descendenți direcți („fii”) ai săi, atunci F(i)=0, dacă i este „frunză”, altfel F(i)=i+1. Indicați numărul maxim de „frați” ai nodului 7.",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Rădăcina are 2 fii. Pentru 7 noduri, soluția cu cei mai mulți frați pentru 7: 1 are fiii 2, 3, iar 3 are 4 fii (4, 5, 6, 7), 2 fiind frunză. Nodul 7 are atunci 3 frați.",
+  "review_status": "draft"
+ }
+]

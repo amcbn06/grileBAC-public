@@ -1,0 +1,74 @@
+[
+ {
+  "id": "inf-2018-v02-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "v02",
+   "item": "I.1",
+   "label": "BAC 2018, sesiunea iunie, varianta 2, item I.1"
+  },
+  "statement": "Variabilele x și y sunt de tip întreg și memorează câte un număr natural nenul. O expresie echivalentă cu cea de mai jos poate fi:\n```cpp\n!(x%y!=0 || y<2)\n```",
+  "options": [
+   "`x%y==y%x && y>1`",
+   "`(x+y)%y==0 || y>=1`",
+   "`(x/y)*y==x && y>=2`",
+   "`x%y==0 || y>2`"
+  ],
+  "answer": 2,
+  "explanation": "Negând disjuncția: x%y==0 și y>=2. Condiția x%y==0 este echivalentă cu (x/y)*y==x, deoarece x/y este împărțire întreagă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2018-v02-2",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "v02",
+   "item": "II.1",
+   "label": "BAC 2018, sesiunea iunie, varianta 2, item II.1"
+  },
+  "statement": "În declararea de mai jos, variabila m memorează, pentru fiecare dintre cele 20 de medicamente dintr-o farmacie, prețul, precum și date despre substanța activă specifică: doza și codul acesteia. O expresie a cărei valoare reprezintă codul substanței active specifice din primul medicament este:\n```cpp\nstruct medicament\n{ float pret;\n  struct\n  { int cod, doza;\n  } substanta;\n} m[20];\n```",
+  "options": [
+   "`m[0].cod.substanta`",
+   "`m[0].substanta.cod`",
+   "`m.cod.substanta[0]`",
+   "`m.substanta.cod[0]`"
+  ],
+  "answer": 1,
+  "explanation": "m[0] este primul medicament, m[0].substanta este structura internă, iar codul se află în câmpul cod al acesteia: m[0].substanta.cod.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2018-v02-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "v02",
+   "item": "III.1",
+   "label": "BAC 2018, sesiunea iunie, varianta 2, item III.1"
+  },
+  "statement": "O companie organizează cursuri de programare în limbaje din mulțimea {PHP, Java, Python, C#, SQL}, astfel încât o persoană poate opta pentru un curs în care se studiază un număr par de limbaje, dar nu poate alege Java și Python în același curs. Utilizând metoda backtracking se generează toate posibilitățile unei persoane de a opta pentru un curs în cadrul ofertei companiei. Două cursuri sunt distincte dacă diferă prin cel puțin un limbaj sau prin ordinea în care se studiază limbajele. Primele cinci soluții generate sunt, în această ordine: (PHP, Java), (PHP, Java, C#, SQL), (PHP, Java, SQL, C#), (PHP, Python), (PHP, Python, C#, SQL). Soluția generată imediat după (Java, PHP, SQL, C#) este:",
+  "options": [
+   "(Java, C#)",
+   "(Java, PHP, C#, SQL)",
+   "(SQL, Python)",
+   "(SQL, Java, C#, PHP)"
+  ],
+  "answer": 0,
+  "explanation": "Cu Java pe primul loc, variantele cu PHP pe al doilea loc se termină cu (Java, PHP, SQL, C#). Urmează al doilea limbaj Python, interzis alături de Java, apoi C#: perechea (Java, C#).",
+  "review_status": "draft"
+ }
+]
