@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2025-v01-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v01",
+   "item": "1",
+   "label": "BAC 2025, varianta 1, item 1"
+  },
+  "statement": "Indicați expresia C/C++ cu aceeași valoare ca a expresiei de mai jos.\n```cpp\n2025%2019+6\n```",
+  "options": [
+   "`2025/2020+5`",
+   "`2025/2021+8`",
+   "`2025%2020+5`",
+   "`2025%2021+8`"
+  ],
+  "answer": 3,
+  "explanation": "2025%2019 = 6, deci expresia valorează 12. Variantele dau 6, 9, 10 și 12 (2025%2021 = 4, plus 8).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v01-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v01",
+   "item": "2",
+   "label": "BAC 2025, varianta 1, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(3);`.\n```cpp\nvoid f(int n)\n{ int i;\n  for(i=1;i<=n;i++)\n    if(i%2==0){ cout<<i;\n                f(i-1);\n              }\n    else { f(i-1);\n           cout<<i;\n         }\n}\n```",
+  "options": [
+   "1211213",
+   "123121",
+   "123",
+   "01201012013"
+  ],
+  "answer": 0,
+  "explanation": "f(1) afișează 1, f(2) afișează 1, apoi 2 și f(1), adică „121”. f(3): i=1 → „1”; i=2 → „2” + f(1) = „21”; i=3 → f(2) + „3” = „1213”. Total: 1211213 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v01-3",
+  "subject": "info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v01",
+   "item": "3",
+   "label": "BAC 2025, varianta 1, item 3"
+  },
+  "statement": "Indicați o declarare a unui tablou bidimensional m, care poate memora maximum 100 de numere reale.",
+  "options": [
+   "`float m[2,50];`",
+   "`float m[4][25];`",
+   "`float m[10] x float m[10];`",
+   "`int m[100];`"
+  ],
+  "answer": 1,
+  "explanation": "În C/C++ un tablou bidimensional se declară cu două perechi de paranteze drepte; 4·25 = 100 de elemente reale. `int m[100]` e unidimensional și memorează întregi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v01-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v01",
+   "item": "4",
+   "label": "BAC 2025, varianta 1, item 4"
+  },
+  "statement": "Utilizând metoda backtracking, s-au generat toate codurile posibile pentru deblocarea unor telefoane, coduri de câte 6 cifre distincte, din mulțimea cifrelor, ordonată crescător. Fiecare cod are primele trei cifre impare și ultimele trei cifre pare. Primele patru coduri sunt 135024, 135026, 135028, 135042. Indicați penultimul cod generat.",
+  "options": [
+   "957862",
+   "957846",
+   "975862",
+   "975846"
+  ],
+  "answer": 2,
+  "explanation": "Ultimele coduri încep cu cele mai mari cifre impare în ordine descrescătoare, 975. Ultimul cod e 975864, iar penultimul 975862.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v01-5",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v01",
+   "item": "5",
+   "label": "BAC 2025, varianta 1, item 5"
+  },
+  "statement": "Un graf orientat fără circuite are 10 vârfuri. Indicați numărul maxim de arce ale grafului.",
+  "options": [
+   "10",
+   "45",
+   "50",
+   "90"
+  ],
+  "answer": 1,
+  "explanation": "Fără circuite, între două vârfuri poate exista cel mult un arc (altfel s-ar forma un circuit de lungime 2), iar dacă vârfurile se ordonează și toate arcele merg „înainte”, se obțin toate cele 10·9/2 = 45 de perechi.",
+  "review_status": "draft"
+ }
+]

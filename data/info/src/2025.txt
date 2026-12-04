@@ -1,0 +1,232 @@
+=== 2025 v01 | BAC 2025, varianta 1
+@ 1 expresii
+Q: Indicați expresia C/C++ cu aceeași valoare ca a expresiei de mai jos.
+```cpp
+2025%2019+6
+```
+O: `2025/2020+5` ;; `2025/2021+8` ;; `2025%2020+5` ;; `2025%2021+8`
+K: d
+S: 2025%2019 = 6, deci expresia valorează 12. Variantele dau 6, 9, 10 și 12 (2025%2021 = 4, plus 8).
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(3);`.
+```cpp
+void f(int n)
+{ int i;
+  for(i=1;i<=n;i++)
+    if(i%2==0){ cout<<i;
+                f(i-1);
+              }
+    else { f(i-1);
+           cout<<i;
+         }
+}
+```
+O: 1211213 ;; 123121 ;; 123 ;; 01201012013
+K: a
+S: f(1) afișează 1, f(2) afișează 1, apoi 2 și f(1), adică „121”. f(3): i=1 → „1”; i=2 → „2” + f(1) = „21”; i=3 → f(2) + „3” = „1213”. Total: 1211213 (verificat prin rulare).
+@ 3 tablouri
+Q: Indicați o declarare a unui tablou bidimensional m, care poate memora maximum 100 de numere reale.
+O: `float m[2,50];` ;; `float m[4][25];` ;; `float m[10] x float m[10];` ;; `int m[100];`
+K: b
+S: În C/C++ un tablou bidimensional se declară cu două perechi de paranteze drepte; 4·25 = 100 de elemente reale. `int m[100]` e unidimensional și memorează întregi.
+@ 4 backtracking
+Q: Utilizând metoda backtracking, s-au generat toate codurile posibile pentru deblocarea unor telefoane, coduri de câte 6 cifre distincte, din mulțimea cifrelor, ordonată crescător. Fiecare cod are primele trei cifre impare și ultimele trei cifre pare. Primele patru coduri sunt 135024, 135026, 135028, 135042. Indicați penultimul cod generat.
+O: 957862 ;; 957846 ;; 975862 ;; 975846
+K: c
+S: Ultimele coduri încep cu cele mai mari cifre impare în ordine descrescătoare, 975. Ultimul cod e 975864, iar penultimul 975862.
+@ 5 grafuri-orientate
+Q: Un graf orientat fără circuite are 10 vârfuri. Indicați numărul maxim de arce ale grafului.
+O: 10 ;; 45 ;; 50 ;; 90
+K: b
+S: Fără circuite, între două vârfuri poate exista cel mult un arc (altfel s-ar forma un circuit de lungime 2), iar dacă vârfurile se ordonează și toate arcele merg „înainte”, se obțin toate cele 10·9/2 = 45 de perechi.
+
+=== 2025 v04 | BAC 2025, varianta 4
+@ 1 expresii
+Q: Indicați intervalul căruia îi aparține valoarea memorată în variabila întreagă x, dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.
+```cpp
+!(x<=2020) && !(x>2025)
+```
+O: (2020,2025] ;; (2020,2025) ;; [2020,2025] ;; (2021,2025)
+K: a
+S: !(x<=2020) înseamnă x>2020, iar !(x>2025) înseamnă x<=2025, deci x ∈ (2020,2025].
+@ 2 siruri
+Q: Variabila k este de tip întreg, iar variabila s permite memorarea unui șir de maximum 20 de caractere. Indicați valoarea variabilei k în urma executării secvenței de mai jos.
+```cpp
+strcpy(s,"calculator");
+k=strchr(s,s[1])-strchr(s,s[3]);
+```
+O: 9 ;; 3 ;; 2 ;; 1
+K: d
+S: s[1] = 'a', a cărui primă apariție e la poziția 1; s[3] = 'c', a cărui primă apariție e la poziția 0. Diferența adreselor este 1 − 0 = 1.
+@ 3 backtracking
+Q: La o probă de dans a unui concurs s-au calificat 6 perechi, notate cu litere distincte din mulțimea ordonată {A, B, C, D, E, F}, fiecare pereche prezentând câte un dans. Utilizând metoda backtracking, se generează toate posibilitățile de a stabili ordinea susținerii probei, astfel încât perechea A să prezinte prima, iar perechea F să prezinte ultima. Primele trei soluții generate sunt (A, B, C, D, E, F), (A, B, C, E, D, F), (A, B, D, C, E, F). Indicați ultima soluție generată.
+O: (A, D, B, C, E, F) ;; (A, E, D, B, C, F) ;; (A, E, D, C, B, F) ;; (A, F, E, D, C, B)
+K: c
+S: Pozițiile din mijloc conțin permutările lui B, C, D, E în ordine lexicografică; ultima este E, D, C, B.
+@ 4 grafuri-orientate
+Q: Un graf orientat cu 6 vârfuri, numerotate de la 1 la 6, are arcele (3,1), (4,1), (4,2), (4,3), (5,6), (6,4). Indicați numărul vârfurilor pentru care gradul exterior este egal cu gradul interior.
+O: 1 ;; 2 ;; 3 ;; 4
+K: b
+S: Grad exterior / interior: 1: 0/2, 2: 0/1, 3: 1/1, 4: 3/1, 5: 1/0, 6: 1/1. Egalitate la vârfurile 3 și 6.
+@ 5 arbori
+Q: Într-un arbore cu 50 de noduri, numerotate de la 1 la 50, rădăcina este nodul numerotat cu 1, iar tatăl oricărui alt nod i al său este nodul numerotat cu [i/2]. Indicați lungimea lanțului elementar cu o extremitate în nodul 32 și cealaltă extremitate în nodul 23.
+O: 5 ;; 7 ;; 9 ;; 11
+K: b
+S: Urcând spre rădăcină: 32 → 16 → 8 → 4 → 2 și 23 → 11 → 5 → 2. Primul strămoș comun e 2, deci lanțul are 4 + 3 = 7 muchii.
+
+=== 2025 v06 | BAC 2025, varianta 6
+@ 1 expresii
+Q: Variabilele m, n, p, q și x sunt de tip întreg, iar m<p<q<n. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul memorat în variabila x aparține intervalului [m,n], dar NU și intervalului (p,q).
+O: `x<=m || x>=p && x<=q || x>=n` ;; `x<=m && x>=p || x<=q && x>=n` ;; `x>=m || x<=p && x>=q || x<=n` ;; `x>=m && x<=p || x>=q && x<=n`
+K: d
+S: Mulțimea căutată este [m,p] ∪ [q,n], adică x>=m && x<=p sau x>=q && x<=n. Operatorul && are prioritate mai mare decât ||.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(2050);`.
+```cpp
+void f(int n)
+{ cout<<n<<' ';
+  if(n%10!=0) { cout<<n<<' ';
+                f(n/10);
+              }
+  else if(n!=0){ f(n/10);
+                 cout<<n<<' ';
+               }
+}
+```
+O: 2050 205 20 2 0 ;; 2050 205 20 2 0 20 2050 ;; 2050 205 205 20 2 2 0 20 2050 ;; 2050 2050 205 205 20 20 2 2 0
+K: c
+S: Fiecare apel afișează întâi n. Pentru 205 și 2 (ultima cifră nenulă) se afișează n încă o dată înainte de autoapel; pentru 2050 și 20 se afișează după întoarcerea din autoapel; pentru 0 nu se mai face nimic. Rezultă 2050 205 205 20 2 2 0 20 2050 (verificat prin rulare).
+@ 3 backtracking
+Q: Utilizând metoda backtracking se generează toate tipurile de propoziții formate din patru unități sintactice (părți ale propoziției): un subiect, un predicat, un atribut și un complement, astfel încât atributul să fie plasat imediat înainte ori imediat după subiect. Două propoziții diferă prin ordinea unităților sale sintactice. Primele patru soluții generate sunt, în această ordine: (subiect, atribut, predicat, complement), (subiect, atribut, complement, predicat), (predicat, subiect, atribut, complement), (predicat, atribut, subiect, complement). Indicați ultima soluție generată.
+O: (complement, atribut, subiect, predicat) ;; (complement, atribut, predicat, subiect) ;; (complement, subiect, atribut, predicat) ;; (complement, predicat, subiect, atribut)
+K: a
+S: Ordinea elementelor este subiect, predicat, atribut, complement. Ultimele soluții încep cu complement; după el, cea mai „mare” continuare care păstrează atributul lângă subiect este atribut, subiect, predicat.
+@ 4 tablouri
+Q: Variabila m memorează elementele unui tablou bidimensional cu 100 de linii și 100 de coloane, numerotate de la 0 la 99. Indicați o expresie C/C++ prin care poate fi accesat un element aflat pe diagonala principală a tabloului.
+O: `m[1,16]` ;; `m[16][16]` ;; `m(16,16)` ;; `m(16)(1)`
+K: b
+S: Pe diagonala principală linia și coloana sunt egale, iar un element se accesează cu m[linie][coloană].
+@ 5 grafuri-neorientate
+Q: Un graf neorientat are 7 noduri și 21 de muchii. Indicați numărul minim de muchii care pot fi eliminate din acest graf, astfel încât graful parțial obținut să aibă două componente conexe, cu cel puțin două noduri fiecare.
+O: 6 ;; 8 ;; 10 ;; 12
+K: c
+S: 7·6/2 = 21, deci graful e complet. Pentru două componente cu a și b noduri (a+b = 7) trebuie eliminate toate cele a·b muchii dintre ele; minimul, cu a, b ≥ 2, este 2·5 = 10.
+
+=== 2025 v07 | BAC 2025, varianta 7
+@ 1 expresii
+Q: Indicați valoarea expresiei C/C++ de mai jos.
+```cpp
+15.4/2+15/2
+```
+O: 14 ;; 14.7 ;; 15 ;; 15.2
+K: b
+S: 15.4/2 = 7.7 (împărțire reală), iar 15/2 = 7 (împărțire întreagă). Suma este 14.7.
+@ 2 structuri
+Q: Variabila m, declarată mai jos, memorează, pentru un medicament, codul, procentul de compensare și data expirării (ziua, luna și anul). Indicați o expresie C/C++ cu valoarea 1 dacă și numai dacă medicamentul expiră în anul 2025, după luna octombrie.
+```cpp
+struct data
+{ int zi, luna, an; };
+struct medicament
+{ int cod;
+  float compensare;
+  data expira;
+} m;
+```
+O: `m.data.an==2025 && m.data.luna>10` ;; `data.an.m==2025 && data.luna.m>10` ;; `m.expira.an==2025 && m.expira.luna>10` ;; `m.an.expira==2025 && m.luna.expira>10`
+K: c
+S: Se pornește de la variabilă (m), apoi câmpul ei (expira), apoi câmpul structurii imbricate (an, luna). „data” e numele tipului, nu al unui câmp.
+@ 3 backtracking
+Q: Un site de vânzări online oferă reduceri la încălțăminte pentru fiecare comandă care conține trei perechi de articole din categorii diferite din mulțimea ordonată {balerini, botine, cizme, ghete, sandale, teniși}, astfel încât o comandă să nu conțină simultan ghete și cizme, respectiv balerini și sandale. Două soluții diferă prin cel puțin o categorie. Utilizând metoda backtracking, se generează toate comenzile posibile, iar primele patru soluții generate sunt: (balerini, botine, cizme), (balerini, botine, ghete), (balerini, botine, teniși), (balerini, cizme, teniși). Indicați soluția generată imediat înainte de (cizme, sandale, teniși).
+O: (botine, ghete, sandale) ;; (botine, cizme, sandale) ;; (botine, cizme, teniși) ;; (botine, sandale, teniși)
+K: d
+S: Se generează combinări de câte 3, în ordine lexicografică. Ultima combinare care începe cu „botine” este (botine, sandale, teniși), iar următoarea validă este (cizme, sandale, teniși).
+@ 4 arbori
+Q: Un arbore cu 6 noduri, numerotate de la 1 la 6, are muchiile [1,2], [1,3], [2,4], [2,5], [2,6]. Indicați două noduri care pot fi alese drept rădăcină, astfel încât arborele obținut, pentru fiecare dintre acestea, să aibă trei frunze.
+O: 1,3 ;; 2,4 ;; 2,5 ;; 4,6
+K: d
+S: Nodurile de grad 1 sunt 3, 4, 5 și 6. Dacă rădăcina e una dintre ele, ea nu mai e frunză și rămân exact trei frunze; cu rădăcina 1 sau 2 ar fi patru.
+@ 5 grafuri-orientate
+Q: Un graf orientat cu 6 vârfuri, numerotate de la 1 la 6, are arcele (1,3), (2,1), (2,5), (2,6), (4,3), (6,4), (6,5). Indicați numărul minim de arce care trebuie adăugate pentru ca graful obținut să aibă două componente tare conexe.
+O: 1 ;; 2 ;; 3 ;; 4
+K: a
+S: Acum fiecare vârf e o componentă separată (graful nu are circuite). Adăugând arcul (3,2), se formează circuitul 2 → 1 → 3 → 2 și 2 → 6 → 4 → 3 → 2, deci {1, 2, 3, 4, 6} devine o componentă, iar {5} rămâne a doua.
+
+=== 2025 model | BAC 2025, model
+@ 1 expresii
+Q: Indicați intervalul căruia îi aparține valoarea variabilei reale x, dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.
+```cpp
+!(x<2004) && !(x<2005 || x>2024) && !(x>2025)
+```
+O: [2004,2005] ;; [2004,2024] ;; [2005,2024] ;; [2005,2025]
+K: c
+S: Condițiile sunt x ≥ 2004, 2005 ≤ x ≤ 2024 și x ≤ 2025; intersecția lor este [2005,2024].
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea f(2,5).
+```cpp
+int f(int n,int x)
+{ if(n>0)
+    return f(f(n-2,x)-2,x-5);
+  return x;
+}
+```
+O: 3 ;; 0 ;; -2 ;; -5
+K: d
+S: f(0,5) = 5, deci f(2,5) = f(5−2, 0) = f(3,0) = f(f(1,0)−2, −5). f(1,0) = f(f(−1,0)−2, −5) = f(−2,−5) = −5, deci f(3,0) = f(−7,−5) = −5 (verificat prin rulare).
+@ 3 siruri
+Q: Variabila s poate accesa un șir de cel mult 20 de caractere, variabila aux este de tip char, iar celelalte variabile sunt de tip întreg. Indicați șirul accesat prin intermediul variabilei s în urma executării secvenței de mai jos.
+```cpp
+strcpy(s,"ROMANIA"); i=strlen(s)-1; j=3;
+while(j>=0)
+{ aux=s[i]; s[i]=s[i-j]; s[i-j]=aux;
+  i=i-j; j=j-1;
+}
+```
+O: ARMONIA ;; IAMARON ;; MANIARO ;; MARONIA
+K: a
+S: Se interschimbă pe rând pozițiile (6,3): ROMANIA (ambele sunt A), (3,1): RAMONIA, (1,0): ARMONIA, iar la j = 0 elementul cu el însuși (verificat prin rulare).
+@ 4 grafuri-orientate
+Q: Un graf orientat are 6 vârfuri, numerotate de la 1 la 6, și arcele (1,2), (1,6), (2,3), (3,1), (3,4), (4,5), (5,3), (5,6). Indicați un circuit elementar al acestui graf.
+O: 1,2,3 ;; 1,2,3,1 ;; 1,2,3,4,5,3,1 ;; 1,2,3,4,5,6,1
+K: b
+S: Un circuit se închide în vârful de plecare și, fiind elementar, nu repetă alte vârfuri. 1,2,3 nu se închide, 1,…,5,3,1 trece de două ori prin 3, iar arcul (6,1) nu există.
+@ 5 grafuri-neorientate
+Q: Indicați numărul de noduri ale unui graf neorientat, complet, cu 300 de muchii.
+O: 25 ;; 30 ;; 299 ;; 301
+K: a
+S: Un graf complet cu n noduri are n(n−1)/2 muchii; n(n−1) = 600 dă n = 25.
+
+=== 2025 sim | BAC 2025, simulare
+@ 1 expresii
+Q: Indicați valoarea expresiei C/C++ de mai jos.
+```cpp
+20.25/2.5*100
+```
+O: 0 ;; 0.081 ;; 810 ;; 1000
+K: c
+S: Operațiile se fac de la stânga la dreapta: 20.25/2.5 = 8.1, apoi 8.1·100 = 810.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați apelul în urma căruia se obține valoarea 2025.
+```cpp
+int f(int x)
+{ if(x>500) return 5;
+  else return 5*f(x*10+5)+x;
+}
+```
+O: f(5) ;; f(2) ;; f(1) ;; f(0)
+K: d
+S: f(0) = 5·f(5); f(5) = 5·f(55) + 5; f(55) = 5·f(555) + 55 = 80; deci f(5) = 405 și f(0) = 2025 (verificat prin rulare).
+@ 3 tablouri
+Q: Variabila m memorează elementele unui tablou bidimensional cu 2025 de linii și 2025 de coloane, numerotate de la 0 la 2024. Indicați expresia C/C++ prin care poate fi accesat un element aflat pe diagonala secundară a tabloului.
+O: `m[1999][25]` ;; `m[52:1999]` ;; `m[25][52]` ;; `m[25:1999]`
+K: a
+S: Pe diagonala secundară, linia + coloana = 2024; 1999 + 25 = 2024. Celelalte forme nu sunt sintaxă C/C++ sau nu respectă condiția.
+@ 4 arbori
+Q: Un arbore cu 11 noduri, numerotate de la 1 la 11, este reprezentat prin vectorul de „tați” (4,3,7,6,7,8,6,0,7,7,7). Indicați numărul maxim de descendenți direcți („fii”) ai unui nod.
+O: 6 ;; 5 ;; 4 ;; 3
+K: b
+S: Valoarea 7 apare de 5 ori în vector (la nodurile 3, 5, 9, 10, 11), deci nodul 7 are 5 fii; niciun alt nod nu are mai mulți.
+@ 5 grafuri-neorientate
+Q: Un graf neorientat are 25 de noduri și 5 componente conexe, fiecare dintre acestea fiind fără cicluri. Indicați numărul de muchii ale grafului.
+O: 20 ;; 21 ;; 24 ;; 30
+K: a
+S: Fiecare componentă e un arbore, cu (noduri − 1) muchii; în total 25 − 5 = 20.

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2026-v04-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "v04",
+   "item": "1",
+   "label": "BAC 2026, sesiunea specială, varianta 4, item 1"
+  },
+  "statement": "Indicați expresia C/C++ a cărei valoare este egală cu 26.",
+  "options": [
+   "`(2026-26)/100`",
+   "`2026/100`",
+   "`(2026-26)%100`",
+   "`2026%100`"
+  ],
+  "answer": 3,
+  "explanation": "2026%100 este restul împărțirii la 100, adică 26. Celelalte dau 20, 20 și 0.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-v04-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "v04",
+   "item": "2",
+   "label": "BAC 2026, sesiunea specială, varianta 4, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea f(1,10).\n```cpp\nint f(int n,int m)\n{ if(n>=m) return 0;\n  else return 1+f(n+1,m-2);\n}\n```",
+  "options": [
+   "1",
+   "3",
+   "5",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "f(1,10) = 1 + f(2,8) = 2 + f(3,6) = 3 + f(4,4) = 3.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-v04-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "v04",
+   "item": "3",
+   "label": "BAC 2026, sesiunea specială, varianta 4, item 3"
+  },
+  "statement": "O agenție de turism pune la dispoziție pachete de vacanță cu câte trei destinații, în ordinea următoare: una pe Clisura Dunării, una la munte și una pe litoral. Utilizând metoda backtracking, se generează toate pachetele formate cu destinații din mulțimile ordonate astfel {Dubova, Eșelnița, Șvinița} pentru Clisura Dunării, {Bușteni, Păltiniș, Predeal} pentru munte și {Venus, Neptun, Olimp} pentru litoral. Două soluții diferă prin cel puțin o destinație de un anumit tip. Primele cinci pachete generate sunt, în această ordine, (Dubova, Bușteni, Venus), (Dubova, Bușteni, Neptun), (Dubova, Bușteni, Olimp), (Dubova, Păltiniș, Venus), (Dubova, Păltiniș, Neptun). Indicați pachetul generat imediat înainte de (Șvinița, Bușteni, Venus).",
+  "options": [
+   "(Eșelnița, Bușteni, Venus)",
+   "(Eșelnița, Predeal, Olimp)",
+   "(Șvinița, Păltiniș, Olimp)",
+   "(Șvinița, Predeal, Olimp)"
+  ],
+  "answer": 1,
+  "explanation": "Se generează produsul cartezian. (Șvinița, Bușteni, Venus) e primul pachet cu Șvinița, deci înaintea lui vine ultimul pachet cu Eșelnița: (Eșelnița, Predeal, Olimp).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-v04-4",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "v04",
+   "item": "4",
+   "label": "BAC 2026, sesiunea specială, varianta 4, item 4"
+  },
+  "statement": "Un graf orientat cu 4 vârfuri, numerotate de la 1 la 4, este reprezentat prin matricea de adiacență de mai jos. Indicați un circuit elementar în acest graf.\n```text\n0 1 1 0\n1 0 1 0\n0 0 0 1\n1 1 0 0\n```",
+  "options": [
+   "1, 2, 1, 3, 4, 1",
+   "1, 2, 3, 4",
+   "1, 3, 4, 2, 1",
+   "1, 4, 3, 2, 1"
+  ],
+  "answer": 2,
+  "explanation": "Arcele 1→3, 3→4, 4→2, 2→1 există, iar circuitul nu repetă vârfuri. Varianta a trece de două ori prin 1, b nu se închide, iar în d arcul 1→4 nu există.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-v04-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "v04",
+   "item": "5",
+   "label": "BAC 2026, sesiunea specială, varianta 4, item 5"
+  },
+  "statement": "O companie de logistică are o rețea formată din 12 centre, numerotate de la 1 la 12, între care există comunicații bidirecționale, astfel: între 1 și 2, între 1 și 3, între 2 și 3, între 2 și 4, între 3 și 5, între 4 și 5, între 4 și 6, între 5 și 6, între 6 și 7, între 7 și 8, între 7 și 9, între 8 și 9, între 9 și 10, între 10 și 11, între 10 și 12, între 11 și 12. Rețeaua este modelată ca un graf neorientat, în care nodurile reprezintă centrele, iar muchiile reprezintă comunicațiile dintre acestea. Indicați numărul minim de muchii care trebuie eliminate, astfel încât graful parțial obținut să fie format din trei componente conexe, fiecare cu câte 4 noduri.",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "De exemplu, componentele {1,2,3,4}, {5,6,7,8} și {9,10,11,12} sunt conexe, iar între ele trebuie tăiate muchiile 3–5, 4–5, 4–6, 7–9 și 8–9, adică 5. Nicio altă împărțire în trei grupuri conexe de câte 4 noduri nu cere mai puține tăieri (verificat prin enumerare).",
+  "review_status": "draft"
+ }
+]

@@ -6,7 +6,7 @@
   { "id": "mate", "name": "Matematică",  "scope": "Mate-info · Subiectul I", "available": true, "cards": true, "group": "bac", "options": 4,
     "exam": { "title": "Subiectul I", "pointsPerItem": 5, "corrections": false,
               "label": "O variantă oficială întreagă de la Subiectul I: 6 itemi, 5 puncte fiecare, 30 de puncte în total." } },
-  { "id": "info", "name": "Informatică", "scope": "Mate-info · C/C++ · Subiectul I", "available": false, "cards": false, "group": "bac", "options": 4,
+  { "id": "info", "name": "Informatică", "scope": "Mate-info · C/C++ · Subiectul I", "available": true, "cards": false, "group": "bac", "options": 4,
     "exam": { "title": "Subiectul I", "pointsPerItem": 4, "corrections": false,
               "label": "O variantă oficială întreagă de la Subiectul I, în C/C++: 5 itemi, 4 puncte fiecare, 20 de puncte în total." } },
   { "id": "atm-info", "name": "Informatică · ATM", "scope": "Admitere ATM „Ferdinand I”", "available": false, "cards": false, "group": "admitere", "options": 4,

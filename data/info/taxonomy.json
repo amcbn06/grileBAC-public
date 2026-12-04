@@ -1,0 +1,24 @@
+{
+  "subject": "info",
+  "source": "Programa BAC Informatică, mate-info, limbajul C/C++, Subiectul I (clasele IX–XI)",
+  "chapters": [
+    { "id": "expresii", "name": "Expresii și operatori C/C++", "class": 9,
+      "topics": ["operatori aritmetici, / și %", "operatori logici", "intervale și condiții"] },
+    { "id": "tablouri", "name": "Tablouri bidimensionale", "class": 10,
+      "topics": ["declarare", "diagonale", "parcurgere"] },
+    { "id": "siruri", "name": "Șiruri de caractere", "class": 10,
+      "topics": ["strcpy, strlen, strchr", "prelucrarea caracterelor"] },
+    { "id": "structuri", "name": "Structuri (struct)", "class": 10,
+      "topics": ["accesarea câmpurilor", "structuri imbricate"] },
+    { "id": "subprograme", "name": "Subprograme și recursivitate", "class": 11,
+      "topics": ["apeluri recursive", "ce afișează / ce returnează", "completarea unui subprogram"] },
+    { "id": "backtracking", "name": "Backtracking și generare", "class": 11,
+      "topics": ["ordinea soluțiilor", "soluția următoare / anterioară", "condiții de generare"] },
+    { "id": "grafuri-neorientate", "name": "Grafuri neorientate", "class": 11,
+      "topics": ["grad, muchii, graf complet", "conexitate", "grafuri euleriene și hamiltoniene"] },
+    { "id": "grafuri-orientate", "name": "Grafuri orientate", "class": 11,
+      "topics": ["grad interior și exterior", "circuite", "tare conexitate"] },
+    { "id": "arbori", "name": "Arbori", "class": 11,
+      "topics": ["vector de tați", "rădăcină, frunze, descendenți", "lanțuri"] }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2026-model-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "model",
+   "item": "1",
+   "label": "BAC 2026, model, item 1"
+  },
+  "statement": "Indicați valoarea expresiei C/C++ de mai jos.\n```cpp\n20/25*20/2\n```",
+  "options": [
+   "0",
+   "0.02",
+   "0.08",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "Toți operanzii sunt întregi: 20/25 = 0, deci tot produsul e 0.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-model-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "model",
+   "item": "2",
+   "label": "BAC 2026, model, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Știind că variabila x memorează un tablou unidimensional cu elementele (2,0,2,6,8), în această ordine, numerotate de la 0 la 4, indicați valoarea f(0,4,x).\n```cpp\nint f(int s,int d,int v[])\n{ if(s==d) if(v[d]==2*d) return 1;\n           else return 0;\n  else return f(s,(s+d)/2,v) + f(1+(s+d)/2,d,v);\n}\n```",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Funcția numără pozițiile i pentru care v[i] = 2·i: v[1] = 0 ≠ 2, v[3] = 6 = 2·3, v[4] = 8 = 2·4, v[0] = 2 ≠ 0, v[2] = 2 ≠ 4. Rezultă 2 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-model-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "model",
+   "item": "3",
+   "label": "BAC 2026, model, item 3"
+  },
+  "statement": "La un târg pentru copii, fiecare joc este asociat cu câte o singură abilitate-cheie, dintre cele pe care le poate dezvolta. Utilizând metoda backtracking, se generează toate posibilitățile de a expune seturi de câte trei jocuri din mulțimea {jenga (motricitate), kendama (motricitate), lego (creativitate), șah (strategie), scrabble (vocabular)}, astfel încât să nu fie alese simultan două jocuri care dezvoltă aceeași abilitate-cheie, scrabble să NU apară pe prima poziție, iar șahul să NU fie înainte de jenga sau kendama. Două seturi sunt distincte dacă diferă prin cel puțin un joc sau dacă ordinea jocurilor este diferită. Primele cinci seturi generate sunt, în această ordine: (jenga, lego, șah), (jenga, lego, scrabble), (jenga, șah, lego), (jenga, șah, scrabble), (jenga, scrabble, lego). Indicați penultimul set generat.",
+  "options": [
+   "(șah, lego, scrabble)",
+   "(șah, scrabble, lego)",
+   "(lego, jenga, șah)",
+   "(lego, șah, jenga)"
+  ],
+  "answer": 0,
+  "explanation": "Ultimele seturi încep cu șah; după șah nu mai pot urma jenga sau kendama, deci rămân (șah, lego, scrabble) și (șah, scrabble, lego), în această ordine (verificat prin enumerare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-model-4",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "model",
+   "item": "4",
+   "label": "BAC 2026, model, item 4"
+  },
+  "statement": "Variabila z, declarată mai jos, memorează unele date despre 100 dintre zonele continentului. Știind că densitatea unei zone este egală cu raportul dintre numărul de locuitori și suprafața acesteia (exprimată în km²), indicați o expresie a cărei valoare este egală cu numărul de locuitori ai primei zone.\n```cpp\nstruct zona\n{ char nume[21];\n  int densitate;\n  int suprafata;\n} z[100];\n```",
+  "options": [
+   "`z[0].densitate*z[0].suprafata`",
+   "`z.densitate[0]*z.suprafata[0]`",
+   "`densitate[0].z*suprafata[0].z`",
+   "`densitate.z[0]*suprafata.z[0]`"
+  ],
+  "answer": 0,
+  "explanation": "Locuitori = densitate · suprafață. z e un tablou de structuri, deci întâi elementul z[0], apoi câmpul.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-model-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "model",
+   "item": "5",
+   "label": "BAC 2026, model, item 5"
+  },
+  "statement": "Un graf neorientat are 7 noduri, numerotate de la 1 la 7, și 8 muchii, dintre care șase sunt: [1,2], [2,5], [2,6], [2,7], [3,7], [4,7]. Știind că unul dintre lanțurile elementare care au lungimea maximă este 3, 7, 4, 5, 2, 1, indicați care ar putea fi celelalte două muchii ale grafului.",
+  "options": [
+   "[1,6] și [4,5]",
+   "[2,3] și [2,4]",
+   "[2,3] și [4,5]",
+   "[2,4] și [5,7]"
+  ],
+  "answer": 2,
+  "explanation": "Lanțul dat folosește muchia [4,5], care lipsește din cele șase, deci b și d cad. Cu [1,6] (varianta a) ar exista un lanț mai lung, 3, 7, 4, 5, 2, 1, 6, deci lanțul dat n-ar mai fi de lungime maximă (verificat prin enumerare).",
+  "review_status": "draft"
+ }
+]

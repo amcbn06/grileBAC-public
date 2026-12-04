@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2025-v06-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v06",
+   "item": "1",
+   "label": "BAC 2025, varianta 6, item 1"
+  },
+  "statement": "Variabilele m, n, p, q și x sunt de tip întreg, iar m<p<q<n. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numărul memorat în variabila x aparține intervalului [m,n], dar NU și intervalului (p,q).",
+  "options": [
+   "`x<=m || x>=p && x<=q || x>=n`",
+   "`x<=m && x>=p || x<=q && x>=n`",
+   "`x>=m || x<=p && x>=q || x<=n`",
+   "`x>=m && x<=p || x>=q && x<=n`"
+  ],
+  "answer": 3,
+  "explanation": "Mulțimea căutată este [m,p] ∪ [q,n], adică x>=m && x<=p sau x>=q && x<=n. Operatorul && are prioritate mai mare decât ||.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v06-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v06",
+   "item": "2",
+   "label": "BAC 2025, varianta 6, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați ce se afișează în urma apelului `f(2050);`.\n```cpp\nvoid f(int n)\n{ cout<<n<<' ';\n  if(n%10!=0) { cout<<n<<' ';\n                f(n/10);\n              }\n  else if(n!=0){ f(n/10);\n                 cout<<n<<' ';\n               }\n}\n```",
+  "options": [
+   "2050 205 20 2 0",
+   "2050 205 20 2 0 20 2050",
+   "2050 205 205 20 2 2 0 20 2050",
+   "2050 2050 205 205 20 20 2 2 0"
+  ],
+  "answer": 2,
+  "explanation": "Fiecare apel afișează întâi n. Pentru 205 și 2 (ultima cifră nenulă) se afișează n încă o dată înainte de autoapel; pentru 2050 și 20 se afișează după întoarcerea din autoapel; pentru 0 nu se mai face nimic. Rezultă 2050 205 205 20 2 2 0 20 2050 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v06-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v06",
+   "item": "3",
+   "label": "BAC 2025, varianta 6, item 3"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate tipurile de propoziții formate din patru unități sintactice (părți ale propoziției): un subiect, un predicat, un atribut și un complement, astfel încât atributul să fie plasat imediat înainte ori imediat după subiect. Două propoziții diferă prin ordinea unităților sale sintactice. Primele patru soluții generate sunt, în această ordine: (subiect, atribut, predicat, complement), (subiect, atribut, complement, predicat), (predicat, subiect, atribut, complement), (predicat, atribut, subiect, complement). Indicați ultima soluție generată.",
+  "options": [
+   "(complement, atribut, subiect, predicat)",
+   "(complement, atribut, predicat, subiect)",
+   "(complement, subiect, atribut, predicat)",
+   "(complement, predicat, subiect, atribut)"
+  ],
+  "answer": 0,
+  "explanation": "Ordinea elementelor este subiect, predicat, atribut, complement. Ultimele soluții încep cu complement; după el, cea mai „mare” continuare care păstrează atributul lângă subiect este atribut, subiect, predicat.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v06-4",
+  "subject": "info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v06",
+   "item": "4",
+   "label": "BAC 2025, varianta 6, item 4"
+  },
+  "statement": "Variabila m memorează elementele unui tablou bidimensional cu 100 de linii și 100 de coloane, numerotate de la 0 la 99. Indicați o expresie C/C++ prin care poate fi accesat un element aflat pe diagonala principală a tabloului.",
+  "options": [
+   "`m[1,16]`",
+   "`m[16][16]`",
+   "`m(16,16)`",
+   "`m(16)(1)`"
+  ],
+  "answer": 1,
+  "explanation": "Pe diagonala principală linia și coloana sunt egale, iar un element se accesează cu m[linie][coloană].",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v06-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v06",
+   "item": "5",
+   "label": "BAC 2025, varianta 6, item 5"
+  },
+  "statement": "Un graf neorientat are 7 noduri și 21 de muchii. Indicați numărul minim de muchii care pot fi eliminate din acest graf, astfel încât graful parțial obținut să aibă două componente conexe, cu cel puțin două noduri fiecare.",
+  "options": [
+   "6",
+   "8",
+   "10",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "7·6/2 = 21, deci graful e complet. Pentru două componente cu a și b noduri (a+b = 7) trebuie eliminate toate cele a·b muchii dintre ele; minimul, cu a, b ≥ 2, este 2·5 = 10.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2026-v01-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "v01",
+   "item": "1",
+   "label": "BAC 2026, sesiunea august, varianta 1, item 1"
+  },
+  "statement": "Variabila x este de tip întreg și memorează un număr natural nenul. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă valoarea variabilei x este divizibilă cu 26, dar NU este divizibilă cu 2026.",
+  "options": [
+   "`!(x%26!=0) || x%2026!=0`",
+   "`!(x%26!=0) && !(x%2026==0)`",
+   "`!(x%26==0 || x%2026==0)`",
+   "`!(x%26!=0 && x%2026!=0)`"
+  ],
+  "answer": 1,
+  "explanation": "!(x%26!=0) înseamnă „x divizibil cu 26”, iar !(x%2026==0) înseamnă „x nu e divizibil cu 2026”. Cele două condiții trebuie legate cu &&.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-v01-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "v01",
+   "item": "2",
+   "label": "BAC 2026, sesiunea august, varianta 1, item 2"
+  },
+  "statement": "Subprogramul f de mai jos este incomplet definit. Indicați o expresie cu care pot fi înlocuite punctele de suspensie astfel încât, în urma apelului `f(10);`, să se afișeze, în ordine strict crescătoare, primele 10 numere naturale nenule, separate prin câte un spațiu.\n```cpp\nvoid f(int x)\n{ if(......)\n  { f(x-1);\n    cout<<x<<' ';\n  }\n}\n```",
+  "options": [
+   "`x<=10`",
+   "`x<=11`",
+   "`x>=2`",
+   "`x>=1`"
+  ],
+  "answer": 3,
+  "explanation": "Afișarea se face după autoapel, deci numerele apar crescător. Recursivitatea trebuie să se oprească la 0, ca 1 să fie încă afișat: condiția x>=1 (verificat prin rulare). Cu x>=2, 1 n-ar mai apărea.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-v01-3",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "v01",
+   "item": "3",
+   "label": "BAC 2026, sesiunea august, varianta 1, item 3"
+  },
+  "statement": "Variabila m, declarată mai jos, memorează simultan, pentru o casă de marcat a unui magazin, numărul de tipuri de bancnote prezente la sfârșitul zilei (maximum 20) și, pentru fiecare tip, valoarea unei bancnote (număr natural) și numărul de exemplare existente. Indicați expresia C/C++ care are valoarea egală cu suma de bani obținută cu bancnotele de primul tip.\n```cpp\nstruct magazin\n{ int nr;\n  int valoare[20];\n  int exemplare[20];\n} m;\n```",
+  "options": [
+   "`m[0].valoare*m[0].exemplare`",
+   "`m.[0][valoare]*m.[0][exemplare]`",
+   "`m.valoare[0]*m.exemplare[0]`",
+   "`m.[valoare.0]*m.[exemplare.0]`"
+  ],
+  "answer": 2,
+  "explanation": "m nu e tablou, ci o structură; tablourile sunt câmpurile ei. Se accesează câmpul, apoi elementul: m.valoare[0].",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-v01-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "v01",
+   "item": "4",
+   "label": "BAC 2026, sesiunea august, varianta 1, item 4"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate posibilitățile de a selecta poezii ale autorilor din mulțimea ordonată astfel: {Arghezi, Blaga, Coșbuc, Eminescu}. Două soluții diferă prin cel puțin un autor. Primele patru soluții generate sunt, în această ordine: {Arghezi}, {Arghezi, Blaga}, {Arghezi, Blaga, Coșbuc}, {Arghezi, Blaga, Coșbuc, Eminescu}. Indicați a 5-a soluție generată.",
+  "options": [
+   "{Arghezi, Blaga, Eminescu}",
+   "{Arghezi, Coșbuc, Eminescu, Blaga}",
+   "{Blaga, Coșbuc, Eminescu}",
+   "{Coșbuc, Eminescu}"
+  ],
+  "answer": 0,
+  "explanation": "Fiecare soluție parțială e afișată, apoi se extinde. După {Arghezi, Blaga, Coșbuc, Eminescu} nu mai există extindere, se revine și Coșbuc se înlocuiește cu Eminescu.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-v01-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "v01",
+   "item": "5",
+   "label": "BAC 2026, sesiunea august, varianta 1, item 5"
+  },
+  "statement": "Într-un arbore cu rădăcină, un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui, are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina).\nSe consideră următoarea operație prin care se transformă un arbore cu rădăcină: i se adaugă un nod „frunză”, astfel încât acesta să aibă cel mult un nod „frate”, iar valoarea absolută a diferenței dintre eticheta nodului adăugat și eticheta nodului său ascendent direct („tată”) să fie minimă.\nAsupra unui arbore cu rădăcină, având inițial doar un nod, cu eticheta 4, se efectuează de șase ori, succesiv, operația precizată, etichetele nodurilor adăugate fiind, în această ordine: 2, 3, 1, 5, 7, 6. Indicați numărul minim de niveluri ale arborelui obținut.",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "2 devine fiul lui 4. Pentru 3 se poate alege 4 sau 2 (diferența 1); ca să rămână loc sub 4, îl punem sub 2. 1 devine fiul lui 2, 5 fiul lui 4, 7 fiul lui 5 (diferența 2), iar 6 tot fiul lui 5. Nivelurile sunt 0: 4; 1: 2, 5; 2: 3, 1, 7, 6, deci 3 niveluri (verificat prin enumerarea tuturor alegerilor permise).",
+  "review_status": "draft"
+ }
+]

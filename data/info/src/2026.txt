@@ -1,0 +1,305 @@
+=== 2026 v01 | BAC 2026, sesiunea august, varianta 1
+@ 1 expresii
+Q: Variabila x este de tip întreg și memorează un număr natural nenul. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă valoarea variabilei x este divizibilă cu 26, dar NU este divizibilă cu 2026.
+O: `!(x%26!=0) || x%2026!=0` ;; `!(x%26!=0) && !(x%2026==0)` ;; `!(x%26==0 || x%2026==0)` ;; `!(x%26!=0 && x%2026!=0)`
+K: b
+S: !(x%26!=0) înseamnă „x divizibil cu 26”, iar !(x%2026==0) înseamnă „x nu e divizibil cu 2026”. Cele două condiții trebuie legate cu &&.
+@ 2 subprograme
+Q: Subprogramul f de mai jos este incomplet definit. Indicați o expresie cu care pot fi înlocuite punctele de suspensie astfel încât, în urma apelului `f(10);`, să se afișeze, în ordine strict crescătoare, primele 10 numere naturale nenule, separate prin câte un spațiu.
+```cpp
+void f(int x)
+{ if(......)
+  { f(x-1);
+    cout<<x<<' ';
+  }
+}
+```
+O: `x<=10` ;; `x<=11` ;; `x>=2` ;; `x>=1`
+K: d
+S: Afișarea se face după autoapel, deci numerele apar crescător. Recursivitatea trebuie să se oprească la 0, ca 1 să fie încă afișat: condiția x>=1 (verificat prin rulare). Cu x>=2, 1 n-ar mai apărea.
+@ 3 structuri
+Q: Variabila m, declarată mai jos, memorează simultan, pentru o casă de marcat a unui magazin, numărul de tipuri de bancnote prezente la sfârșitul zilei (maximum 20) și, pentru fiecare tip, valoarea unei bancnote (număr natural) și numărul de exemplare existente. Indicați expresia C/C++ care are valoarea egală cu suma de bani obținută cu bancnotele de primul tip.
+```cpp
+struct magazin
+{ int nr;
+  int valoare[20];
+  int exemplare[20];
+} m;
+```
+O: `m[0].valoare*m[0].exemplare` ;; `m.[0][valoare]*m.[0][exemplare]` ;; `m.valoare[0]*m.exemplare[0]` ;; `m.[valoare.0]*m.[exemplare.0]`
+K: c
+S: m nu e tablou, ci o structură; tablourile sunt câmpurile ei. Se accesează câmpul, apoi elementul: m.valoare[0].
+@ 4 backtracking
+Q: Utilizând metoda backtracking se generează toate posibilitățile de a selecta poezii ale autorilor din mulțimea ordonată astfel: {Arghezi, Blaga, Coșbuc, Eminescu}. Două soluții diferă prin cel puțin un autor. Primele patru soluții generate sunt, în această ordine: {Arghezi}, {Arghezi, Blaga}, {Arghezi, Blaga, Coșbuc}, {Arghezi, Blaga, Coșbuc, Eminescu}. Indicați a 5-a soluție generată.
+O: {Arghezi, Blaga, Eminescu} ;; {Arghezi, Coșbuc, Eminescu, Blaga} ;; {Blaga, Coșbuc, Eminescu} ;; {Coșbuc, Eminescu}
+K: a
+S: Fiecare soluție parțială e afișată, apoi se extinde. După {Arghezi, Blaga, Coșbuc, Eminescu} nu mai există extindere, se revine și Coșbuc se înlocuiește cu Eminescu.
+@ 5 arbori
+Q: Într-un arbore cu rădăcină, un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui, are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina).
+Se consideră următoarea operație prin care se transformă un arbore cu rădăcină: i se adaugă un nod „frunză”, astfel încât acesta să aibă cel mult un nod „frate”, iar valoarea absolută a diferenței dintre eticheta nodului adăugat și eticheta nodului său ascendent direct („tată”) să fie minimă.
+Asupra unui arbore cu rădăcină, având inițial doar un nod, cu eticheta 4, se efectuează de șase ori, succesiv, operația precizată, etichetele nodurilor adăugate fiind, în această ordine: 2, 3, 1, 5, 7, 6. Indicați numărul minim de niveluri ale arborelui obținut.
+O: 2 ;; 3 ;; 4 ;; 5
+K: b
+S: 2 devine fiul lui 4. Pentru 3 se poate alege 4 sau 2 (diferența 1); ca să rămână loc sub 4, îl punem sub 2. 1 devine fiul lui 2, 5 fiul lui 4, 7 fiul lui 5 (diferența 2), iar 6 tot fiul lui 5. Nivelurile sunt 0: 4; 1: 2, 5; 2: 3, 1, 7, 6, deci 3 niveluri (verificat prin enumerarea tuturor alegerilor permise).
+
+=== 2026 v03 | BAC 2026, sesiunea iunie, varianta 3
+@ 1 expresii
+Q: Variabilele x și y sunt întregi. Indicați o expresie C/C++ care are valoarea 1 dacă și numai dacă numerele naturale memorate în variabilele x și y au aceeași paritate.
+O: `(x*y)%2==0` ;; `x%2==0 && y%2==0` ;; `(x+y)%2==0` ;; `!(x%2==y%2)`
+K: c
+S: Suma a două numere e pară exact când au aceeași paritate. Varianta b exclude perechile de numere impare, iar d e negația cerinței.
+@ 2 subprograme
+Q: Subprogramul f de mai jos este incomplet definit. Indicați expresia cu care pot fi înlocuite punctele de suspensie, astfel încât, în urma apelului `f(35,17);`, să se afișeze 7.
+```cpp
+void f(int n, int d)
+{ if(n%d==0)
+    cout<<d;
+  else f(........);
+}
+```
+O: `n+1,d+1` ;; `n-1,d-1` ;; `n,d+1` ;; `n,d-1`
+K: d
+S: Cu f(n,d-1) se caută, coborând de la 17, primul divizor al lui 35: 17, 16, …, 8 nu divid, 7 divide, deci se afișează 7. Cu d+1 s-ar ajunge la 35.
+@ 3 structuri
+Q: Variabila p, declarată mai jos, memorează primul termen și rația unei progresii aritmetice. Știind că diferența dintre un termen al progresiei și termenul anterior este egală cu rația, indicați expresia a cărei valoare este egală cu cel de al 10-lea termen al progresiei.
+```cpp
+struct progresie
+{ int prim;
+  int ratie;
+} p;
+```
+O: `prim.p+ratie.p*9` ;; `p.prim+9*p.ratie` ;; `progresie.prim.p+9*progresie.ratie.p` ;; `p.progresie.prim+9*p.progresie.ratie`
+K: b
+S: Al 10-lea termen este primul termen plus 9 rații. Câmpurile se accesează prin variabilă: p.prim și p.ratie.
+@ 4 grafuri-orientate
+Q: Un graf orientat cu 5 vârfuri, numerotate de la 1 la 5, este reprezentat prin matricea de adiacență de mai jos. Indicați numărul de vârfuri ale grafului cu proprietatea că valoarea absolută a diferenței gradelor intern și extern este 1.
+```text
+0 1 0 0 1
+1 0 0 0 0
+1 1 0 1 0
+0 0 1 0 1
+0 0 1 1 0
+```
+O: 2 ;; 3 ;; 4 ;; 5
+K: a
+S: Gradul extern e suma pe linie, cel intern suma pe coloană. Ext/int: 1: 2/2, 2: 1/2, 3: 3/2, 4: 2/2, 5: 2/2. Diferența 1 apare la vârfurile 2 și 3.
+@ 5 grafuri-neorientate
+Q: Un graf neorientat cu 6 noduri, numerotate de la 1 la 6, are muchiile [1,2], [1,3], [1,5], [2,3], [3,6], [5,6], iar nodul 4 este izolat. Indicați numărul maxim de muchii care pot fi adăugate, astfel încât graful obținut să fie eulerian.
+O: 9 ;; 6 ;; 3 ;; 2
+K: b
+S: În subiect graful e dat printr-un desen; aici e descris prin muchii. Un graf eulerian are toate gradele pare. Graful complet cu 6 noduri are grade 5 (impare), deci nu se pot adăuga toate cele 9 muchii lipsă; maximul care păstrează toate gradele pare și graful conex este 6 (verificat prin enumerare).
+
+=== 2026 v04 | BAC 2026, sesiunea specială, varianta 4
+@ 1 expresii
+Q: Indicați expresia C/C++ a cărei valoare este egală cu 26.
+O: `(2026-26)/100` ;; `2026/100` ;; `(2026-26)%100` ;; `2026%100`
+K: d
+S: 2026%100 este restul împărțirii la 100, adică 26. Celelalte dau 20, 20 și 0.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea f(1,10).
+```cpp
+int f(int n,int m)
+{ if(n>=m) return 0;
+  else return 1+f(n+1,m-2);
+}
+```
+O: 1 ;; 3 ;; 5 ;; 7
+K: b
+S: f(1,10) = 1 + f(2,8) = 2 + f(3,6) = 3 + f(4,4) = 3.
+@ 3 backtracking
+Q: O agenție de turism pune la dispoziție pachete de vacanță cu câte trei destinații, în ordinea următoare: una pe Clisura Dunării, una la munte și una pe litoral. Utilizând metoda backtracking, se generează toate pachetele formate cu destinații din mulțimile ordonate astfel {Dubova, Eșelnița, Șvinița} pentru Clisura Dunării, {Bușteni, Păltiniș, Predeal} pentru munte și {Venus, Neptun, Olimp} pentru litoral. Două soluții diferă prin cel puțin o destinație de un anumit tip. Primele cinci pachete generate sunt, în această ordine, (Dubova, Bușteni, Venus), (Dubova, Bușteni, Neptun), (Dubova, Bușteni, Olimp), (Dubova, Păltiniș, Venus), (Dubova, Păltiniș, Neptun). Indicați pachetul generat imediat înainte de (Șvinița, Bușteni, Venus).
+O: (Eșelnița, Bușteni, Venus) ;; (Eșelnița, Predeal, Olimp) ;; (Șvinița, Păltiniș, Olimp) ;; (Șvinița, Predeal, Olimp)
+K: b
+S: Se generează produsul cartezian. (Șvinița, Bușteni, Venus) e primul pachet cu Șvinița, deci înaintea lui vine ultimul pachet cu Eșelnița: (Eșelnița, Predeal, Olimp).
+@ 4 grafuri-orientate
+Q: Un graf orientat cu 4 vârfuri, numerotate de la 1 la 4, este reprezentat prin matricea de adiacență de mai jos. Indicați un circuit elementar în acest graf.
+```text
+0 1 1 0
+1 0 1 0
+0 0 0 1
+1 1 0 0
+```
+O: 1, 2, 1, 3, 4, 1 ;; 1, 2, 3, 4 ;; 1, 3, 4, 2, 1 ;; 1, 4, 3, 2, 1
+K: c
+S: Arcele 1→3, 3→4, 4→2, 2→1 există, iar circuitul nu repetă vârfuri. Varianta a trece de două ori prin 1, b nu se închide, iar în d arcul 1→4 nu există.
+@ 5 grafuri-neorientate
+Q: O companie de logistică are o rețea formată din 12 centre, numerotate de la 1 la 12, între care există comunicații bidirecționale, astfel: între 1 și 2, între 1 și 3, între 2 și 3, între 2 și 4, între 3 și 5, între 4 și 5, între 4 și 6, între 5 și 6, între 6 și 7, între 7 și 8, între 7 și 9, între 8 și 9, între 9 și 10, între 10 și 11, între 10 și 12, între 11 și 12. Rețeaua este modelată ca un graf neorientat, în care nodurile reprezintă centrele, iar muchiile reprezintă comunicațiile dintre acestea. Indicați numărul minim de muchii care trebuie eliminate, astfel încât graful parțial obținut să fie format din trei componente conexe, fiecare cu câte 4 noduri.
+O: 2 ;; 4 ;; 5 ;; 7
+K: c
+S: De exemplu, componentele {1,2,3,4}, {5,6,7,8} și {9,10,11,12} sunt conexe, iar între ele trebuie tăiate muchiile 3–5, 4–5, 4–6, 7–9 și 8–9, adică 5. Nicio altă împărțire în trei grupuri conexe de câte 4 noduri nu cere mai puține tăieri (verificat prin enumerare).
+
+=== 2026 v05 | BAC 2026, sesiunea iunie, varianta 5
+@ 1 expresii
+Q: Indicați o expresie C/C++ cu valoarea 1.
+O: `!(2>3 || 3>4)` ;; `!(2>3) && 3>4` ;; `2>3 && !(3>4)` ;; `4>3>2`
+K: a
+S: 2>3 și 3>4 sunt false, deci !(fals || fals) = 1. În d, 4>3 dă 1, iar 1>2 dă 0.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea lui f(56579).
+```cpp
+int f(int n)
+{ if(n==0) return 0;
+  if(n%2==1) return f(n/10)+1;
+  return f(n/10)-1;
+}
+```
+O: 0 ;; 1 ;; 2 ;; 3
+K: d
+S: Fiecare cifră impară adaugă 1, fiecare cifră pară scade 1. 56579 are 4 cifre impare și una pară: 4 − 1 = 3.
+@ 3 structuri
+Q: În muzica clasică, o sonată este o lucrare compusă din trei părți. Variabila declarată mai jos memorează indicativul unei sonate și durata fiecăreia dintre cele trei părți ale acesteia, exprimată în minute și secunde. Indicați o expresie a cărei valoare este egală cu durata celei de a doua părți a sonatei, exprimată în secunde.
+```cpp
+struct sonata
+{ int indicativ;
+  struct
+  { int min,sec;
+  } unu,doi,trei;
+} s;
+```
+O: `s.doi.sec+60*s.doi.min` ;; `sonata.doi.sec+60*sonata.doi.min` ;; `sec.doi.s+60*min.doi.s` ;; `doi.sec.sonata.s+60*doi.min.sonata.s`
+K: a
+S: Variabila e s, a doua parte e câmpul doi, iar acesta are câmpurile min și sec: s.doi.sec + 60·s.doi.min.
+@ 4 arbori
+Q: Într-un arbore cu rădăcină considerăm că un nod se află pe nivelul x dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina). Un arbore cu 8 noduri, numerotate de la 1 la 8, este reprezentat prin vectorul de tați: (3,4,0,3,4,8,2,3). Indicați numărul de niveluri ale arborelui.
+O: 7 ;; 5 ;; 4 ;; 2
+K: c
+S: Rădăcina e 3. Nivelul 1: 1, 4, 8; nivelul 2: 2, 5, 6; nivelul 3: 7. Deci 4 niveluri (0–3).
+@ 5 grafuri-orientate
+Q: Un graf orientat cu 7 vârfuri, numerotate de la 1 la 7, are arcele (1,2), (2,3), (3,1), (4,5), (4,6), (5,6), (6,7), (7,4). Indicați numărul minim de arce care pot fi adăugate și poziționate adecvat, astfel încât graful orientat obținut să fie tare conex.
+O: 1 ;; 2 ;; 3 ;; 4
+K: b
+S: Graful are două componente tare conexe, {1,2,3} și {4,5,6,7}, fără arce între ele. E nevoie de un arc dus și unul întors între ele, de exemplu (3,4) și (7,1).
+
+=== 2026 model | BAC 2026, model
+@ 1 expresii
+Q: Indicați valoarea expresiei C/C++ de mai jos.
+```cpp
+20/25*20/2
+```
+O: 0 ;; 0.02 ;; 0.08 ;; 8
+K: a
+S: Toți operanzii sunt întregi: 20/25 = 0, deci tot produsul e 0.
+@ 2 subprograme
+Q: Subprogramul f este definit mai jos. Știind că variabila x memorează un tablou unidimensional cu elementele (2,0,2,6,8), în această ordine, numerotate de la 0 la 4, indicați valoarea f(0,4,x).
+```cpp
+int f(int s,int d,int v[])
+{ if(s==d) if(v[d]==2*d) return 1;
+           else return 0;
+  else return f(s,(s+d)/2,v) + f(1+(s+d)/2,d,v);
+}
+```
+O: 1 ;; 2 ;; 4 ;; 5
+K: b
+S: Funcția numără pozițiile i pentru care v[i] = 2·i: v[1] = 0 ≠ 2, v[3] = 6 = 2·3, v[4] = 8 = 2·4, v[0] = 2 ≠ 0, v[2] = 2 ≠ 4. Rezultă 2 (verificat prin rulare).
+@ 3 backtracking
+Q: La un târg pentru copii, fiecare joc este asociat cu câte o singură abilitate-cheie, dintre cele pe care le poate dezvolta. Utilizând metoda backtracking, se generează toate posibilitățile de a expune seturi de câte trei jocuri din mulțimea {jenga (motricitate), kendama (motricitate), lego (creativitate), șah (strategie), scrabble (vocabular)}, astfel încât să nu fie alese simultan două jocuri care dezvoltă aceeași abilitate-cheie, scrabble să NU apară pe prima poziție, iar șahul să NU fie înainte de jenga sau kendama. Două seturi sunt distincte dacă diferă prin cel puțin un joc sau dacă ordinea jocurilor este diferită. Primele cinci seturi generate sunt, în această ordine: (jenga, lego, șah), (jenga, lego, scrabble), (jenga, șah, lego), (jenga, șah, scrabble), (jenga, scrabble, lego). Indicați penultimul set generat.
+O: (șah, lego, scrabble) ;; (șah, scrabble, lego) ;; (lego, jenga, șah) ;; (lego, șah, jenga)
+K: a
+S: Ultimele seturi încep cu șah; după șah nu mai pot urma jenga sau kendama, deci rămân (șah, lego, scrabble) și (șah, scrabble, lego), în această ordine (verificat prin enumerare).
+@ 4 structuri
+Q: Variabila z, declarată mai jos, memorează unele date despre 100 dintre zonele continentului. Știind că densitatea unei zone este egală cu raportul dintre numărul de locuitori și suprafața acesteia (exprimată în km²), indicați o expresie a cărei valoare este egală cu numărul de locuitori ai primei zone.
+```cpp
+struct zona
+{ char nume[21];
+  int densitate;
+  int suprafata;
+} z[100];
+```
+O: `z[0].densitate*z[0].suprafata` ;; `z.densitate[0]*z.suprafata[0]` ;; `densitate[0].z*suprafata[0].z` ;; `densitate.z[0]*suprafata.z[0]`
+K: a
+S: Locuitori = densitate · suprafață. z e un tablou de structuri, deci întâi elementul z[0], apoi câmpul.
+@ 5 grafuri-neorientate
+Q: Un graf neorientat are 7 noduri, numerotate de la 1 la 7, și 8 muchii, dintre care șase sunt: [1,2], [2,5], [2,6], [2,7], [3,7], [4,7]. Știind că unul dintre lanțurile elementare care au lungimea maximă este 3, 7, 4, 5, 2, 1, indicați care ar putea fi celelalte două muchii ale grafului.
+O: [1,6] și [4,5] ;; [2,3] și [2,4] ;; [2,3] și [4,5] ;; [2,4] și [5,7]
+K: c
+S: Lanțul dat folosește muchia [4,5], care lipsește din cele șase, deci b și d cad. Cu [1,6] (varianta a) ar exista un lanț mai lung, 3, 7, 4, 5, 2, 1, 6, deci lanțul dat n-ar mai fi de lungime maximă (verificat prin enumerare).
+
+=== 2026 sim | BAC 2026, simulare
+@ 1 expresii
+Q: Variabila x este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.
+```cpp
+x<=20 || x>26
+```
+O: `!(x>20) || !(x<=26)` ;; `!(x>=20) && !(x>=26)` ;; `!(x<20 || x<=26)` ;; `!(x<20 && x<26)`
+K: a
+S: !(x>20) e același lucru cu x<=20, iar !(x<=26) cu x>26.
+@ 2 tablouri
+Q: Un mozaic este alcătuit din plăcuțe de formă pătrată, cu dimensiuni egale, de culoare albă sau roșie, așezate pe două rânduri și aliniate ca în exemplu. Mozaicul are un model în zig-zag dacă oricare două plăcuțe cu o latură comună au culoare diferită. Se știe că plăcuțele de pe latura din dreapta au culori diferite.
+Variabilele j și ok sunt întregi, iar variabila a este un tablou bidimensional cu două linii și 12 coloane, cu elemente de tip char, în care fiecare linie, în ordine, memorează succesiunea de plăcuțe aflate pe un rând al mozaicului, notându-se cu litera R cele roșii și cu litera A cele albe. Liniile și coloanele sunt numerotate începând de la 0.
+Indicați expresia care poate înlocui punctele de suspensie astfel încât, în urma executării secvenței C/C++ obținute, variabila ok să aibă valoarea 1, dacă mozaicul are un model în zig-zag, sau valoarea 0 în caz contrar. Exemplu: pentru tabloul de mai jos, în care două zone nu respectă modelul, ok=0.
+```text
+R A A R A R A R A R A R
+A R R A R A R A R R R A
+```
+```cpp
+ok=1;
+for(j=0;j<11;j++)
+  if(........) ok=0;
+```
+O: `a[0][j]==a[0][j-1] || a[0][j]==a[1][j-1]` ;; `a[0][j]==a[0][j+1] || a[0][j]==a[1][j+1]` ;; `a[0][j]==a[0][j-1] || a[0][j]==a[1][j+1]` ;; `a[0][j]==a[0][j+1] || a[0][j]==a[1][j]`
+K: d
+S: Pentru j de la 0 la 10 se compară plăcuța de sus cu vecina din dreapta și cu cea de dedesubt. Coloana 11 nu mai trebuie verificată (plăcuțele din dreapta au culori diferite), iar j−1 ar ieși din tablou la j = 0.
+@ 3 subprograme
+Q: Subprogramul f este definit mai jos, iar variabila x este de tip întreg. Indicați ce se afișează în urma executării secvenței `x=3; f(x);`.
+```cpp
+void f(int &n)
+{ if(n>0) { cout<<n;
+            n=n-1; f(n);
+            cout<<n;
+          }
+}
+```
+O: 321000 ;; 321012 ;; 321123 ;; 3210123
+K: a
+S: n e transmis prin referință, deci toate apelurile modifică aceeași variabilă. Se afișează 3, 2, 1, iar la întoarcere n este deja 0 în toate apelurile: 321000 (verificat prin rulare).
+@ 4 backtracking
+Q: La balul absolvenților se acordă șase premii pe baza unei tombole cu 30 de bilete, numerotate de la 30 la 1, în această ordine. Utilizând metoda backtracking, se generează toate variantele de a alege biletele celor șase câștigători, care sunt anunțați în ordine descrescătoare a numerelor de pe bilete. Două soluții diferă prin cel puțin un bilet. Primele trei soluții generate sunt, în această ordine: (30,29,28,27,26,25), (30,29,28,27,26,24), (30,29,28,27,26,23). Indicați penultima soluție generată.
+O: (7,6,5,4,3,2) ;; (7,6,5,3,2,1) ;; (7,6,4,3,2,1) ;; (7,5,4,3,2,1)
+K: d
+S: Ultima soluție e (6,5,4,3,2,1). Înaintea ei vin soluțiile care încep cu 7, iar cea mai „mică” dintre ele este (7,5,4,3,2,1).
+@ 5 arbori
+Q: Într-un arbore cu 7 noduri, numerotate de la 1 la 7, nodul 3 este rădăcină și pentru orice nod numerotat cu i (i ∈ [1,7]), dacă se notează cu F(i) numărul de descendenți direcți („fii”) ai lui, atunci F(i)=0, dacă i este „frunză”, sau F(i)=i-1, în caz contrar. Indicați numărul maxim de „frați” ai nodului 1.
+O: 1 ;; 2 ;; 3 ;; 4
+K: c
+S: Arborele are 6 muchii, deci suma fiilor e 6. Rădăcina 3 are 2 fii; ceilalți 4 fii pot veni de la nodul 5 (care are 4 fii). Dacă 1 e printre fiii lui 5, are 3 frați.
+
+=== 2027 model | BAC 2027, model
+@ 1 expresii
+Q: Indicați expresia C/C++ a cărei valoare este 0.
+O: `27==27/(3*3*3)` ;; `27==(27+1)/3*3` ;; `27==27/3+27/3+27/3` ;; `27==(27+2)/3+(27+1)/3+27/3`
+K: a
+S: 27/(3·3·3) = 1, deci 27==1 e fals (0). Celelalte dau 27 în dreapta: 28/3·3 = 27, 9+9+9 = 27, 9+9+9 = 27.
+@ 2 structuri
+Q: Variabila p, declarată mai jos, memorează mărimea și prețul pentru fiecare dintre cele 100 de perechi de pantofi dintr-un magazin. Indicați expresia C/C++ prin care se accesează prețul celei de a treia perechi.
+```cpp
+struct pantof
+{ int marime;
+  float pret;
+} p[100];
+```
+O: `pret[2].p` ;; `pret.p[2]` ;; `p.pret[2]` ;; `p[2].pret`
+K: d
+S: p e un tablou de structuri numerotat de la 0, deci a treia pereche e p[2], iar prețul ei p[2].pret.
+@ 3 subprograme
+Q: Subprogramul f este definit mai jos. Indicați valoarea f(97,0).
+```cpp
+int f(int n, int k)
+{ if(n==0) return 0;
+  else if(k*k<=n) return k+f(n/2,k+1);
+       else return k+f(n/2,n);
+}
+```
+O: 10 ;; 16 ;; 19 ;; 30
+K: c
+S: Apelurile sunt f(97,0), f(48,1), f(24,2), f(12,3), f(6,4), apoi, cum 4·4 > 6, f(3,6), f(1,3), f(0,1). Se adună k din fiecare apel: 0+1+2+3+4+6+3 = 19 (verificat prin rulare).
+@ 4 backtracking
+Q: Utilizând metoda backtracking se generează toate seturile de echipamente pentru drumeție din mulțimea ordonată astfel: {rucsac (100 de lei), bocanci (200 de lei), lanternă (50 de lei), bidon (20 de lei), pelerină (100 de lei), busolă (50 de lei), hartă (30 de lei)}. Într-un set, echipamentele sunt distincte și costă, în total, 200 de lei. Două soluții diferă prin cel puțin un echipament. Primele trei soluții generate sunt, în această ordine: (rucsac, lanternă, bidon, hartă), (rucsac, lanternă, busolă), (rucsac, bidon, busolă, hartă). Indicați a șasea soluție.
+O: (bocanci) ;; (rucsac, pelerină) ;; (lanternă, pelerină, busolă) ;; (lanternă, bidon, pelerină, hartă)
+K: d
+S: Urmează (rucsac, pelerină), apoi (bocanci), iar a șasea este prima care începe cu lanternă: (lanternă, bidon, pelerină, hartă) (verificat prin enumerare).
+@ 5 arbori
+Q: Într-un arbore cu rădăcină considerăm că un nod se află pe nivelul x, dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina).
+Un arbore cu rădăcină are cinci niveluri. Nodurile de pe nivelul 2 au câte patru descendenți direcți („fii”), toate nodurile de pe același nivel au același număr de descendenți direcți și oricare două noduri aflate pe niveluri diferite au număr diferit de descendenți direcți. Indicați numărul de noduri de pe ultimul nivel, astfel încât numărul total de noduri ale arborelui să fie minim.
+O: 16 ;; 24 ;; 32 ;; 40
+K: b
+S: Nivelul 4 are frunze (0 fii), nivelul 2 are 4 fii, deci nivelurile 0, 1 și 3 au numere distincte de fii, diferite de 0 și 4; minimul se obține cu 1, 2, 3. Pe ultimul nivel sunt 1·2·4·3 = 24 de noduri, oricum s-ar așeza 1, 2, 3.

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2026-sim-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "sim",
+   "item": "1",
+   "label": "BAC 2026, simulare, item 1"
+  },
+  "statement": "Variabila x este de tip întreg. Indicați o expresie care are valoarea 1 dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.\n```cpp\nx<=20 || x>26\n```",
+  "options": [
+   "`!(x>20) || !(x<=26)`",
+   "`!(x>=20) && !(x>=26)`",
+   "`!(x<20 || x<=26)`",
+   "`!(x<20 && x<26)`"
+  ],
+  "answer": 0,
+  "explanation": "!(x>20) e același lucru cu x<=20, iar !(x<=26) cu x>26.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-sim-2",
+  "subject": "info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "sim",
+   "item": "2",
+   "label": "BAC 2026, simulare, item 2"
+  },
+  "statement": "Un mozaic este alcătuit din plăcuțe de formă pătrată, cu dimensiuni egale, de culoare albă sau roșie, așezate pe două rânduri și aliniate ca în exemplu. Mozaicul are un model în zig-zag dacă oricare două plăcuțe cu o latură comună au culoare diferită. Se știe că plăcuțele de pe latura din dreapta au culori diferite.\nVariabilele j și ok sunt întregi, iar variabila a este un tablou bidimensional cu două linii și 12 coloane, cu elemente de tip char, în care fiecare linie, în ordine, memorează succesiunea de plăcuțe aflate pe un rând al mozaicului, notându-se cu litera R cele roșii și cu litera A cele albe. Liniile și coloanele sunt numerotate începând de la 0.\nIndicați expresia care poate înlocui punctele de suspensie astfel încât, în urma executării secvenței C/C++ obținute, variabila ok să aibă valoarea 1, dacă mozaicul are un model în zig-zag, sau valoarea 0 în caz contrar. Exemplu: pentru tabloul de mai jos, în care două zone nu respectă modelul, ok=0.\n```text\nR A A R A R A R A R A R\nA R R A R A R A R R R A\n```\n```cpp\nok=1;\nfor(j=0;j<11;j++)\n  if(........) ok=0;\n```",
+  "options": [
+   "`a[0][j]==a[0][j-1] || a[0][j]==a[1][j-1]`",
+   "`a[0][j]==a[0][j+1] || a[0][j]==a[1][j+1]`",
+   "`a[0][j]==a[0][j-1] || a[0][j]==a[1][j+1]`",
+   "`a[0][j]==a[0][j+1] || a[0][j]==a[1][j]`"
+  ],
+  "answer": 3,
+  "explanation": "Pentru j de la 0 la 10 se compară plăcuța de sus cu vecina din dreapta și cu cea de dedesubt. Coloana 11 nu mai trebuie verificată (plăcuțele din dreapta au culori diferite), iar j−1 ar ieși din tablou la j = 0.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-sim-3",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "sim",
+   "item": "3",
+   "label": "BAC 2026, simulare, item 3"
+  },
+  "statement": "Subprogramul f este definit mai jos, iar variabila x este de tip întreg. Indicați ce se afișează în urma executării secvenței `x=3; f(x);`.\n```cpp\nvoid f(int &n)\n{ if(n>0) { cout<<n;\n            n=n-1; f(n);\n            cout<<n;\n          }\n}\n```",
+  "options": [
+   "321000",
+   "321012",
+   "321123",
+   "3210123"
+  ],
+  "answer": 0,
+  "explanation": "n e transmis prin referință, deci toate apelurile modifică aceeași variabilă. Se afișează 3, 2, 1, iar la întoarcere n este deja 0 în toate apelurile: 321000 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-sim-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "sim",
+   "item": "4",
+   "label": "BAC 2026, simulare, item 4"
+  },
+  "statement": "La balul absolvenților se acordă șase premii pe baza unei tombole cu 30 de bilete, numerotate de la 30 la 1, în această ordine. Utilizând metoda backtracking, se generează toate variantele de a alege biletele celor șase câștigători, care sunt anunțați în ordine descrescătoare a numerelor de pe bilete. Două soluții diferă prin cel puțin un bilet. Primele trei soluții generate sunt, în această ordine: (30,29,28,27,26,25), (30,29,28,27,26,24), (30,29,28,27,26,23). Indicați penultima soluție generată.",
+  "options": [
+   "(7,6,5,4,3,2)",
+   "(7,6,5,3,2,1)",
+   "(7,6,4,3,2,1)",
+   "(7,5,4,3,2,1)"
+  ],
+  "answer": 3,
+  "explanation": "Ultima soluție e (6,5,4,3,2,1). Înaintea ei vin soluțiile care încep cu 7, iar cea mai „mică” dintre ele este (7,5,4,3,2,1).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2026-sim-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "sim",
+   "item": "5",
+   "label": "BAC 2026, simulare, item 5"
+  },
+  "statement": "Într-un arbore cu 7 noduri, numerotate de la 1 la 7, nodul 3 este rădăcină și pentru orice nod numerotat cu i (i ∈ [1,7]), dacă se notează cu F(i) numărul de descendenți direcți („fii”) ai lui, atunci F(i)=0, dacă i este „frunză”, sau F(i)=i-1, în caz contrar. Indicați numărul maxim de „frați” ai nodului 1.",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Arborele are 6 muchii, deci suma fiilor e 6. Rădăcina 3 are 2 fii; ceilalți 4 fii pot veni de la nodul 5 (care are 4 fii). Dacă 1 e printre fiii lui 5, are 3 frați.",
+  "review_status": "draft"
+ }
+]

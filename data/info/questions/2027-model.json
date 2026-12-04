@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2027-model-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "model",
+   "item": "1",
+   "label": "BAC 2027, model, item 1"
+  },
+  "statement": "Indicați expresia C/C++ a cărei valoare este 0.",
+  "options": [
+   "`27==27/(3*3*3)`",
+   "`27==(27+1)/3*3`",
+   "`27==27/3+27/3+27/3`",
+   "`27==(27+2)/3+(27+1)/3+27/3`"
+  ],
+  "answer": 0,
+  "explanation": "27/(3·3·3) = 1, deci 27==1 e fals (0). Celelalte dau 27 în dreapta: 28/3·3 = 27, 9+9+9 = 27, 9+9+9 = 27.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2027-model-2",
+  "subject": "info",
+  "chapter": "structuri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "model",
+   "item": "2",
+   "label": "BAC 2027, model, item 2"
+  },
+  "statement": "Variabila p, declarată mai jos, memorează mărimea și prețul pentru fiecare dintre cele 100 de perechi de pantofi dintr-un magazin. Indicați expresia C/C++ prin care se accesează prețul celei de a treia perechi.\n```cpp\nstruct pantof\n{ int marime;\n  float pret;\n} p[100];\n```",
+  "options": [
+   "`pret[2].p`",
+   "`pret.p[2]`",
+   "`p.pret[2]`",
+   "`p[2].pret`"
+  ],
+  "answer": 3,
+  "explanation": "p e un tablou de structuri numerotat de la 0, deci a treia pereche e p[2], iar prețul ei p[2].pret.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2027-model-3",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "model",
+   "item": "3",
+   "label": "BAC 2027, model, item 3"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea f(97,0).\n```cpp\nint f(int n, int k)\n{ if(n==0) return 0;\n  else if(k*k<=n) return k+f(n/2,k+1);\n       else return k+f(n/2,n);\n}\n```",
+  "options": [
+   "10",
+   "16",
+   "19",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "Apelurile sunt f(97,0), f(48,1), f(24,2), f(12,3), f(6,4), apoi, cum 4·4 > 6, f(3,6), f(1,3), f(0,1). Se adună k din fiecare apel: 0+1+2+3+4+6+3 = 19 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2027-model-4",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "model",
+   "item": "4",
+   "label": "BAC 2027, model, item 4"
+  },
+  "statement": "Utilizând metoda backtracking se generează toate seturile de echipamente pentru drumeție din mulțimea ordonată astfel: {rucsac (100 de lei), bocanci (200 de lei), lanternă (50 de lei), bidon (20 de lei), pelerină (100 de lei), busolă (50 de lei), hartă (30 de lei)}. Într-un set, echipamentele sunt distincte și costă, în total, 200 de lei. Două soluții diferă prin cel puțin un echipament. Primele trei soluții generate sunt, în această ordine: (rucsac, lanternă, bidon, hartă), (rucsac, lanternă, busolă), (rucsac, bidon, busolă, hartă). Indicați a șasea soluție.",
+  "options": [
+   "(bocanci)",
+   "(rucsac, pelerină)",
+   "(lanternă, pelerină, busolă)",
+   "(lanternă, bidon, pelerină, hartă)"
+  ],
+  "answer": 3,
+  "explanation": "Urmează (rucsac, pelerină), apoi (bocanci), iar a șasea este prima care începe cu lanternă: (lanternă, bidon, pelerină, hartă) (verificat prin enumerare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2027-model-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "model",
+   "item": "5",
+   "label": "BAC 2027, model, item 5"
+  },
+  "statement": "Într-un arbore cu rădăcină considerăm că un nod se află pe nivelul x, dacă lanțul elementar care are o extremitate în nodul respectiv și cealaltă extremitate în rădăcina arborelui are lungimea x. Pe nivelul 0 se află un singur nod (rădăcina).\nUn arbore cu rădăcină are cinci niveluri. Nodurile de pe nivelul 2 au câte patru descendenți direcți („fii”), toate nodurile de pe același nivel au același număr de descendenți direcți și oricare două noduri aflate pe niveluri diferite au număr diferit de descendenți direcți. Indicați numărul de noduri de pe ultimul nivel, astfel încât numărul total de noduri ale arborelui să fie minim.",
+  "options": [
+   "16",
+   "24",
+   "32",
+   "40"
+  ],
+  "answer": 1,
+  "explanation": "Nivelul 4 are frunze (0 fii), nivelul 2 are 4 fii, deci nivelurile 0, 1 și 3 au numere distincte de fii, diferite de 0 și 4; minimul se obține cu 1, 2, 3. Pe ultimul nivel sunt 1·2·4·3 = 24 de noduri, oricum s-ar așeza 1, 2, 3.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2025-sim-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "sim",
+   "item": "1",
+   "label": "BAC 2025, simulare, item 1"
+  },
+  "statement": "Indicați valoarea expresiei C/C++ de mai jos.\n```cpp\n20.25/2.5*100\n```",
+  "options": [
+   "0",
+   "0.081",
+   "810",
+   "1000"
+  ],
+  "answer": 2,
+  "explanation": "Operațiile se fac de la stânga la dreapta: 20.25/2.5 = 8.1, apoi 8.1·100 = 810.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-sim-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "sim",
+   "item": "2",
+   "label": "BAC 2025, simulare, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați apelul în urma căruia se obține valoarea 2025.\n```cpp\nint f(int x)\n{ if(x>500) return 5;\n  else return 5*f(x*10+5)+x;\n}\n```",
+  "options": [
+   "f(5)",
+   "f(2)",
+   "f(1)",
+   "f(0)"
+  ],
+  "answer": 3,
+  "explanation": "f(0) = 5·f(5); f(5) = 5·f(55) + 5; f(55) = 5·f(555) + 55 = 80; deci f(5) = 405 și f(0) = 2025 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-sim-3",
+  "subject": "info",
+  "chapter": "tablouri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "sim",
+   "item": "3",
+   "label": "BAC 2025, simulare, item 3"
+  },
+  "statement": "Variabila m memorează elementele unui tablou bidimensional cu 2025 de linii și 2025 de coloane, numerotate de la 0 la 2024. Indicați expresia C/C++ prin care poate fi accesat un element aflat pe diagonala secundară a tabloului.",
+  "options": [
+   "`m[1999][25]`",
+   "`m[52:1999]`",
+   "`m[25][52]`",
+   "`m[25:1999]`"
+  ],
+  "answer": 0,
+  "explanation": "Pe diagonala secundară, linia + coloana = 2024; 1999 + 25 = 2024. Celelalte forme nu sunt sintaxă C/C++ sau nu respectă condiția.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-sim-4",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "sim",
+   "item": "4",
+   "label": "BAC 2025, simulare, item 4"
+  },
+  "statement": "Un arbore cu 11 noduri, numerotate de la 1 la 11, este reprezentat prin vectorul de „tați” (4,3,7,6,7,8,6,0,7,7,7). Indicați numărul maxim de descendenți direcți („fii”) ai unui nod.",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Valoarea 7 apare de 5 ori în vector (la nodurile 3, 5, 9, 10, 11), deci nodul 7 are 5 fii; niciun alt nod nu are mai mulți.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-sim-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "sim",
+   "item": "5",
+   "label": "BAC 2025, simulare, item 5"
+  },
+  "statement": "Un graf neorientat are 25 de noduri și 5 componente conexe, fiecare dintre acestea fiind fără cicluri. Indicați numărul de muchii ale grafului.",
+  "options": [
+   "20",
+   "21",
+   "24",
+   "30"
+  ],
+  "answer": 0,
+  "explanation": "Fiecare componentă e un arbore, cu (noduri − 1) muchii; în total 25 − 5 = 20.",
+  "review_status": "draft"
+ }
+]

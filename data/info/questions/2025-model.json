@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2025-model-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "model",
+   "item": "1",
+   "label": "BAC 2025, model, item 1"
+  },
+  "statement": "Indicați intervalul căruia îi aparține valoarea variabilei reale x, dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.\n```cpp\n!(x<2004) && !(x<2005 || x>2024) && !(x>2025)\n```",
+  "options": [
+   "[2004,2005]",
+   "[2004,2024]",
+   "[2005,2024]",
+   "[2005,2025]"
+  ],
+  "answer": 2,
+  "explanation": "Condițiile sunt x ≥ 2004, 2005 ≤ x ≤ 2024 și x ≤ 2025; intersecția lor este [2005,2024].",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-model-2",
+  "subject": "info",
+  "chapter": "subprograme",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "model",
+   "item": "2",
+   "label": "BAC 2025, model, item 2"
+  },
+  "statement": "Subprogramul f este definit mai jos. Indicați valoarea f(2,5).\n```cpp\nint f(int n,int x)\n{ if(n>0)\n    return f(f(n-2,x)-2,x-5);\n  return x;\n}\n```",
+  "options": [
+   "3",
+   "0",
+   "-2",
+   "-5"
+  ],
+  "answer": 3,
+  "explanation": "f(0,5) = 5, deci f(2,5) = f(5−2, 0) = f(3,0) = f(f(1,0)−2, −5). f(1,0) = f(f(−1,0)−2, −5) = f(−2,−5) = −5, deci f(3,0) = f(−7,−5) = −5 (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-model-3",
+  "subject": "info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "model",
+   "item": "3",
+   "label": "BAC 2025, model, item 3"
+  },
+  "statement": "Variabila s poate accesa un șir de cel mult 20 de caractere, variabila aux este de tip char, iar celelalte variabile sunt de tip întreg. Indicați șirul accesat prin intermediul variabilei s în urma executării secvenței de mai jos.\n```cpp\nstrcpy(s,\"ROMANIA\"); i=strlen(s)-1; j=3;\nwhile(j>=0)\n{ aux=s[i]; s[i]=s[i-j]; s[i-j]=aux;\n  i=i-j; j=j-1;\n}\n```",
+  "options": [
+   "ARMONIA",
+   "IAMARON",
+   "MANIARO",
+   "MARONIA"
+  ],
+  "answer": 0,
+  "explanation": "Se interschimbă pe rând pozițiile (6,3): ROMANIA (ambele sunt A), (3,1): RAMONIA, (1,0): ARMONIA, iar la j = 0 elementul cu el însuși (verificat prin rulare).",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-model-4",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "model",
+   "item": "4",
+   "label": "BAC 2025, model, item 4"
+  },
+  "statement": "Un graf orientat are 6 vârfuri, numerotate de la 1 la 6, și arcele (1,2), (1,6), (2,3), (3,1), (3,4), (4,5), (5,3), (5,6). Indicați un circuit elementar al acestui graf.",
+  "options": [
+   "1,2,3",
+   "1,2,3,1",
+   "1,2,3,4,5,3,1",
+   "1,2,3,4,5,6,1"
+  ],
+  "answer": 1,
+  "explanation": "Un circuit se închide în vârful de plecare și, fiind elementar, nu repetă alte vârfuri. 1,2,3 nu se închide, 1,…,5,3,1 trece de două ori prin 3, iar arcul (6,1) nu există.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-model-5",
+  "subject": "info",
+  "chapter": "grafuri-neorientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "model",
+   "item": "5",
+   "label": "BAC 2025, model, item 5"
+  },
+  "statement": "Indicați numărul de noduri ale unui graf neorientat, complet, cu 300 de muchii.",
+  "options": [
+   "25",
+   "30",
+   "299",
+   "301"
+  ],
+  "answer": 0,
+  "explanation": "Un graf complet cu n noduri are n(n−1)/2 muchii; n(n−1) = 600 dă n = 25.",
+  "review_status": "draft"
+ }
+]

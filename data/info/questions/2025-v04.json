@@ -1,0 +1,122 @@
+[
+ {
+  "id": "inf-2025-v04-1",
+  "subject": "info",
+  "chapter": "expresii",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v04",
+   "item": "1",
+   "label": "BAC 2025, varianta 4, item 1"
+  },
+  "statement": "Indicați intervalul căruia îi aparține valoarea memorată în variabila întreagă x, dacă și numai dacă expresia C/C++ de mai jos are valoarea 1.\n```cpp\n!(x<=2020) && !(x>2025)\n```",
+  "options": [
+   "(2020,2025]",
+   "(2020,2025)",
+   "[2020,2025]",
+   "(2021,2025)"
+  ],
+  "answer": 0,
+  "explanation": "!(x<=2020) înseamnă x>2020, iar !(x>2025) înseamnă x<=2025, deci x ∈ (2020,2025].",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v04-2",
+  "subject": "info",
+  "chapter": "siruri",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v04",
+   "item": "2",
+   "label": "BAC 2025, varianta 4, item 2"
+  },
+  "statement": "Variabila k este de tip întreg, iar variabila s permite memorarea unui șir de maximum 20 de caractere. Indicați valoarea variabilei k în urma executării secvenței de mai jos.\n```cpp\nstrcpy(s,\"calculator\");\nk=strchr(s,s[1])-strchr(s,s[3]);\n```",
+  "options": [
+   "9",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "s[1] = 'a', a cărui primă apariție e la poziția 1; s[3] = 'c', a cărui primă apariție e la poziția 0. Diferența adreselor este 1 − 0 = 1.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v04-3",
+  "subject": "info",
+  "chapter": "backtracking",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v04",
+   "item": "3",
+   "label": "BAC 2025, varianta 4, item 3"
+  },
+  "statement": "La o probă de dans a unui concurs s-au calificat 6 perechi, notate cu litere distincte din mulțimea ordonată {A, B, C, D, E, F}, fiecare pereche prezentând câte un dans. Utilizând metoda backtracking, se generează toate posibilitățile de a stabili ordinea susținerii probei, astfel încât perechea A să prezinte prima, iar perechea F să prezinte ultima. Primele trei soluții generate sunt (A, B, C, D, E, F), (A, B, C, E, D, F), (A, B, D, C, E, F). Indicați ultima soluție generată.",
+  "options": [
+   "(A, D, B, C, E, F)",
+   "(A, E, D, B, C, F)",
+   "(A, E, D, C, B, F)",
+   "(A, F, E, D, C, B)"
+  ],
+  "answer": 2,
+  "explanation": "Pozițiile din mijloc conțin permutările lui B, C, D, E în ordine lexicografică; ultima este E, D, C, B.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v04-4",
+  "subject": "info",
+  "chapter": "grafuri-orientate",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v04",
+   "item": "4",
+   "label": "BAC 2025, varianta 4, item 4"
+  },
+  "statement": "Un graf orientat cu 6 vârfuri, numerotate de la 1 la 6, are arcele (3,1), (4,1), (4,2), (4,3), (5,6), (6,4). Indicați numărul vârfurilor pentru care gradul exterior este egal cu gradul interior.",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "Grad exterior / interior: 1: 0/2, 2: 0/1, 3: 1/1, 4: 3/1, 5: 1/0, 6: 1/1. Egalitate la vârfurile 3 și 6.",
+  "review_status": "draft"
+ },
+ {
+  "id": "inf-2025-v04-5",
+  "subject": "info",
+  "chapter": "arbori",
+  "format": "code",
+  "type": "single",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "v04",
+   "item": "5",
+   "label": "BAC 2025, varianta 4, item 5"
+  },
+  "statement": "Într-un arbore cu 50 de noduri, numerotate de la 1 la 50, rădăcina este nodul numerotat cu 1, iar tatăl oricărui alt nod i al său este nodul numerotat cu [i/2]. Indicați lungimea lanțului elementar cu o extremitate în nodul 32 și cealaltă extremitate în nodul 23.",
+  "options": [
+   "5",
+   "7",
+   "9",
+   "11"
+  ],
+  "answer": 1,
+  "explanation": "Urcând spre rădăcină: 32 → 16 → 8 → 4 → 2 și 23 → 11 → 5 → 2. Primul strămoș comun e 2, deci lanțul are 4 + 3 = 7 muchii.",
+  "review_status": "draft"
+ }
+]
