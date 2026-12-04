@@ -1,6 +1,8 @@
-# bioBAC
+# grileBAC
 
-Grile pentru BAC biologie, *Anatomie și fiziologie umană, genetică și ecologie umană* (XI–XII): exersare pe capitole sau din toată materia, grile greșite puse deoparte până le recuperezi, resetare pe capitol și un clasament pentru un grup mic (sub 10 elevi).
+Grile pentru BAC, pe materii: **biologie** (*Anatomie și fiziologie umană, genetică și ecologie umană*, XI–XII) și **matematică** (M_mate-info, Subiectul I). Informatica urmează. La fiecare materie: exersare pe capitole sau din toată materia, grile greșite puse deoparte până le recuperezi, examen cu variante oficiale, resetare pe capitol și un clasament pentru un grup mic (sub 10 elevi). Fiecare materie își are „lumea” ei: `/bio/...`, `/mate/...`; alegerea materiei e la `/materii`.
+
+(Fostul bioBAC; mate a fost importată din `subiectul-1`.)
 
 ## Rulare locală
 
@@ -15,9 +17,11 @@ Dezvoltare cu reîncărcare: `npm run dev`. La prima pornire, cu baza de date go
 
 ## Cum funcționează
 
+- **Materii**: registrul e `data/subjects.json` (id, nume, dacă are flashcarduri, regulile examenului). Progresul, greșelile și clasamentul sunt pe materie; seria de zile numără orice materie.
 - **Exersare**: pe capitol (întâi grilele nevăzute, apoi greșelile), din toată materia, sau doar grilele de recuperat. Tastele 1–4 aleg varianta, A/F la adevărat-fals, Enter trece mai departe. Răspunsul corect nu ajunge în browser înainte să răspunzi.
-- **Examen**: o variantă oficială întreagă de la Subiectul I (C + D), cu cronometru și notare ca la BAC (2p pe item, plus corecturile afirmațiilor false, pe care elevul și le notează singur). Maximum 20p (A și B nu sunt incluși).
-- **Explicații**: fiecare grilă are o explicație scurtă; la afirmațiile false, forma adevărată.
+- **Examen**: o variantă oficială întreagă, cu cronometru. La bio: Subiectul I (C + D), notare ca la BAC (2p pe item, plus corecturile afirmațiilor false, pe care elevul și le notează singur), maximum 20p (A și B nu sunt incluși). La mate: cei 6 itemi de la Subiectul I, 5p fiecare, 30p.
+- **Explicații**: fiecare grilă are o explicație scurtă; la afirmațiile false, forma adevărată. La mate formulele se randează cu KaTeX.
+- **Formule** (mate): 259 de flashcarduri cu formule, cu progres salvat pe server (`/mate/formule`).
 - **Genetică moleculară**: 48 de probleme generate din cod (`pipeline/bio/genetics.py`), cu răspunsul calculat și rezolvarea pas cu pas.
 - **Grile de recuperat**: o grilă greșită iese din listă după 2 răspunsuri corecte la rând, în zile diferite.
 - **Resetare capitol**: șterge progresul și greșelile capitolului; clasamentul rămâne neschimbat.
@@ -27,15 +31,24 @@ Dezvoltare cu reîncărcare: `npm run dev`. La prima pornire, cu baza de date go
 
 ## Date
 
-Banca de întrebări e în `data/bio/questions/*.json`, generată din `data/bio/src/*.txt` cu `npm run data`. Cum adaugi grile noi: [docs/ADAUGARE-GRILE.md](docs/ADAUGARE-GRILE.md). Detalii: `CLAUDE.md`, `PLAN.md`, `data/bio/sources.md`. Toate grilele sunt `draft`: cheile vin din bareme; capitolele, explicațiile și corecturile sunt scrise de noi. A doua verificare și ce e de decis: [docs/VERIFICARE.md](docs/VERIFICARE.md). Aprobare: `python3 pipeline/bio/approve.py <id sau prefix>`.
+Fiecare materie are un folder `data/<materie>/`: `taxonomy.json` (capitolele), `src/*.txt` (sursa editabilă), `questions/*.json` (generat, nu se editează de mână), `sources.md`, `urls.txt` și, local, `raw/` (PDF-uri oficiale, gitignored). Scripturile sunt în `pipeline/<materie>/`; `pipeline/validate.py` validează toate materiile. `npm run data` rulează build-urile și validarea.
+
+Cum adaugi grile noi: bio în [docs/ADAUGARE-GRILE.md](docs/ADAUGARE-GRILE.md), mate în [docs/MATE.md](docs/MATE.md). Detalii: `CLAUDE.md`, `PLAN.md`, `docs/PLAN-GRILEBAC.md`, `data/bio/sources.md`, `data/mate/sources.md`. Toate grilele sunt `draft`: cheile vin din bareme; capitolele, explicațiile și corecturile sunt scrise de noi. A doua verificare și ce e de decis: [docs/VERIFICARE.md](docs/VERIFICARE.md). Aprobare: `python3 pipeline/bio/approve.py <id sau prefix>`.
+
+## O materie nouă
+
+1. O intrare în `data/subjects.json` (`id`, `name`, `scope`, `available`, `cards`, `exam`).
+2. Folderul `data/<id>/` cu `taxonomy.json` (formatul din `data/bio/taxonomy.json`: `subject`, `source`, `chapters[]`).
+3. `pipeline/<id>/build.py`, care scrie `data/<id>/questions/*.json` și `sessions.json` în formatul comun (câmpuri ca în `data/mate/questions/`; `format: "tex"` pentru formule între `$...$`), plus un pas în scriptul `data` din `package.json`. Id-urile întrebărilor trebuie să fie unice între materii.
+4. Informatica e deja în registru, cu `available: false`.
 
 ## Tehnic
 
-Next.js 16 (App Router), React 19, SQLite prin `node:sqlite` (Node ≥ 22.13), fără alte dependențe la rulare. Stil: CSS simplu cu tokeni în `app/globals.css`.
+Next.js 16 (App Router), React 19, SQLite prin `node:sqlite` (Node ≥ 22.13), KaTeX pentru formule, fără alte dependențe la rulare. La pornire, o bază de date veche (doar bio) primește coloana `subject` (`'bio'` pe rândurile existente). Stil: CSS simplu cu tokeni în `app/globals.css`.
 
 ## Deploy pe Railway
 
-Live: https://biobac.up.railway.app (proiectul Railway `biobac`, serviciul `app`, deploy din 2026-11-29).
+Live: https://biobac.up.railway.app (proiectul Railway `biobac`, serviciul `app`, deploy din 2026-11-29). Adresa nouă `grilebac.up.railway.app`, redenumirea repo-ului și oprirea serviciului `subiectul-1` se fac manual (vezi `docs/PLAN-GRILEBAC.md`, „Pași manuali”); până atunci rămân cele vechi.
 
 - Volum `app-volume` montat la `/data`; baza de date e `DATABASE_PATH=/data/biobac.db` și supraviețuiește deploy-urilor.
 - Variabile: `APP_USERNAME`, `APP_PASSWORD` (parola e și local, în `.env.railway`, ignorat de git), `NODE_ENV=production`, `DEMO_SEED=0`.
