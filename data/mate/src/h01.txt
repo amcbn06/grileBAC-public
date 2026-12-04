@@ -90,7 +90,7 @@ D: $\left(\frac{80}{13},\frac{49}{13}\right)$ ;; $\left(\frac{74}{13},\frac{55}{
 S: Valoarea la $A$ este $2\cdot6-3\cdot4+1=1$. Proiecția este $A-\frac1{13}(2,-3)=\left(\frac{76}{13},\frac{55}{13}\right)$.
 @ 6 trigonometrie
 Q: Pentru $a,b\in\left(-\frac\pi4,\frac\pi4\right)$, expresia $\operatorname{tg}a\operatorname{tg}b+1-\operatorname{tg}a-\operatorname{tg}b$ este egală cu:
-A: $(1-\operatorname{tg}a)(1-\operatorname{tg}b)$, deci este pozitivă
+A: $(1-\operatorname{tg}a)(1-\operatorname{tg}b)$
 D: $(1+\operatorname{tg}a)(1+\operatorname{tg}b)$ ;; $(1-\operatorname{tg}a)(1+\operatorname{tg}b)$ ;; $(\operatorname{tg}a-1)(\operatorname{tg}b+1)$
 S: $\operatorname{tg}a\operatorname{tg}b+1-\operatorname{tg}a-\operatorname{tg}b=(1-\operatorname{tg}a)(1-\operatorname{tg}b)$. Cum $|\operatorname{tg}|<1$ pe interval, ambii factori sunt pozitivi.
 
@@ -102,7 +102,7 @@ D: $\{1,-1,i,-i\}$ ;; $\{0,1,-1\}$ ;; $\{0,1,i\}$
 S: $|z|^3=|z|$ dă $z=0$ sau $|z|=1$. Atunci $z^4=z\overline z=1$, deci $z\in\{1,-1,i,-i\}$.
 @ 2 functii-ecuatii
 Q: Determinați coordonatele vârfului parabolei $y=x^2+5x+1$.
-A: $V\left(-\frac52,-\frac{21}4\right)$ (în cadranul III)
+A: $V\left(-\frac52,-\frac{21}4\right)$
 D: $V\left(\frac52,-\frac{21}4\right)$ ;; $V\left(-\frac52,\frac{21}4\right)$ ;; $V(-5,1)$
 S: $x_V=-\frac52$ și $y_V=1-\frac{25}4=-\frac{21}4$; ambele negative, deci vârful este în cadranul III.
 @ 3 exponentiale-radicali
@@ -501,8 +501,8 @@ D: $9$ ;; $17$ ;; $20$
 S: $C_n^8=C_n^{10}$ implică $8+10=n$, deci $n=18$.
 @ 5 geometrie-analitica
 Q: Determinați cel mai mare unghi al triunghiului $ABC$, știind că $A(2,-2)$, $B(2,3)$, $C(-2,3)$.
-A: unghiul $B$, de $90^\circ$
-D: unghiul $A$ ;; unghiul $C$ ;; $120^\circ$
+A: unghiul $B$
+D: unghiul $A$ ;; unghiul $C$ ;; toate unghiurile sunt egale
 S: $AB=5$ (vertical) și $BC=4$ (orizontal), deci unghiul $B$ este drept, iar $AC=\sqrt{41}$ este latura cea mai mare.
 @ 6 trigonometrie
 Q: Fie $\alpha\in\left(\frac\pi2,\pi\right)$ astfel încât $\sin\alpha=\frac35$. Calculați $\sin2\alpha$.

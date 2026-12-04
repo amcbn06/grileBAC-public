@@ -41,7 +41,7 @@
   "statement": "Determinați coordonatele vârfului parabolei $y=x^2+5x+1$.",
   "options": [
    "$V\\left(-\\frac52,\\frac{21}4\\right)$",
-   "$V\\left(-\\frac52,-\\frac{21}4\\right)$ (în cadranul III)",
+   "$V\\left(-\\frac52,-\\frac{21}4\\right)$",
    "$V(-5,1)$",
    "$V\\left(\\frac52,-\\frac{21}4\\right)$"
   ],

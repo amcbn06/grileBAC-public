@@ -250,6 +250,6 @@ D: $\frac13$ ;; $-\frac53$ ;; $\frac35$
 S: $\overrightarrow{AB}\cdot\overrightarrow{CD}=(-3)(a-1)+2\cdot1=0$, deci $a=\frac53$.
 @ 6 trigonometrie
 Q: Într-un triunghi ascuțitunghic $ABC$ are loc relația $\sin B+\cos B=\sin C+\cos C$. Ce rezultă?
-A: $B=C$ (triunghiul este isoscel)
+A: $B=C$
 D: $B+C=\frac\pi2$ ;; $A=B$ ;; $B=2C$
 S: $\sqrt2\sin\left(B+\frac\pi4\right)=\sqrt2\sin\left(C+\frac\pi4\right)$ dă $B=C$ sau $B+C=\frac\pi2$. Al doilea caz ar face $A=90^\circ$, imposibil într-un triunghi ascuțitunghic.

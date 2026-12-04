@@ -80,7 +80,7 @@ D: $\{2\}$ ;; $\left\{\frac{10}9\right\}$ ;; $\{1,\ 2\}$
 S: Cu $t=\sqrt{x-1}$ expresiile devin $(t-3)^2$ și $(2t-1)^2$, deci $|t-3|+|2t-1|=3$. Soluțiile sunt $t=1$ și $t=\frac13$, adică $x=2$ și $x=\frac{10}9$.
 @ 4 probabilitati
 Q: Care eveniment are probabilitatea mai mare: să se obțină suma $7$ aruncând două zaruri, sau să se obțină suma $10$ aruncând trei zaruri?
-A: suma $7$ cu două zaruri ($\frac16>\frac18$)
+A: suma $7$ cu două zaruri
 D: suma $10$ cu trei zaruri ;; au aceeași probabilitate ;; nu se poate decide
 S: Pentru două zaruri: $\frac6{36}=\frac16$. Pentru trei zaruri, suma $10$ se obține în $27$ de moduri din $216$: $\frac{27}{216}=\frac18$.
 @ 5 geometrie-analitica

@@ -21,7 +21,7 @@ D: $\frac12$ ;; $\frac13$ ;; $\frac19$
 S: Produsul este impar dacă ambele numere sunt impare: $3\cdot3=9$ perechi din $36$, adică $\frac14$.
 @ 5 geometrie-analitica
 Q: În sistemul cartezian $xOy$ se consideră punctele $A(1,3)$ și $C(-1,1)$. Determinați coordonatele punctelor $B$ și $D$ astfel încât patrulaterul $ABCD$ să fie pătrat.
-A: $B(-1,3)$ și $D(1,1)$ (sau invers)
+A: $B(-1,3)$ și $D(1,1)$
 D: $B(3,1)$ și $D(-3,3)$ ;; $B(0,4)$ și $D(0,0)$ ;; $B(2,2)$ și $D(-2,2)$
 S: $AC$ este diagonală, cu mijlocul $M(0,2)$ și $\overrightarrow{MA}=(1,1)$. Celelalte vârfuri sunt $M\pm(-1,1)$, adică $(-1,3)$ și $(1,1)$.
 @ 6 trigonometrie

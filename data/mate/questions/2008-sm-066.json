@@ -43,7 +43,7 @@
    "$T=\\frac74$",
    "$T=\\frac54$",
    "$T=\\frac32$",
-   "$T=\\frac43$ (la fel și $T=\\frac53$)"
+   "$T=\\frac43$"
   ],
   "answer": 3,
   "explanation": "$\\{3(x+T)\\}=\\{3x+3T\\}=\\{3x\\}$ dacă $3T\\in\\mathbb Z$, deci $T=\\frac k3$. În $(1,2)$: $\\frac43$ și $\\frac53$.",

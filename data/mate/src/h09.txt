@@ -102,7 +102,7 @@ D: $\left(\frac12,1\right)$ ;; $\left(-\infty,\frac12\right]\cup[1,\infty)$ ;; $
 S: Rădăcinile sunt $\frac12$ și $1$, iar ramurile sunt în sus.
 @ 3 functii-ecuatii
 Q: Funcția $f:\mathbb R\to\mathbb R$, $f(x)=\log_32^x-x$ se scrie $f(x)=x\left(\log_32-1\right)$. Coeficientul lui $x$ este:
-A: $\log_32-1<0$ (deci funcția este strict descrescătoare, injectivă)
+A: $\log_32-1$
 D: $\log_32+1$ ;; $\log_23-1$ ;; $0$
 S: $\log_32^x=x\log_32$, iar $\log_32<1$, deci coeficientul este nenul (negativ) și funcția este injectivă.
 @ 4 combinatorica

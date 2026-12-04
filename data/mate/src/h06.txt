@@ -26,7 +26,7 @@ D: $\frac{17}{13}$ ;; $13$ ;; $\frac{21}{13}$
 S: $d(A,d)=\frac{|5+12-4|}{\sqrt{25+144}}=\frac{13}{13}=1$.
 @ 6 trigonometrie
 Q: Pentru $a,b\in\left(-\frac\pi4,\frac\pi4\right)$, expresia $1-\operatorname{tg}a\operatorname{tg}b-\operatorname{tg}a+\operatorname{tg}b$ este egală cu:
-A: $(1-\operatorname{tg}a)(1+\operatorname{tg}b)$, deci este pozitivă
+A: $(1-\operatorname{tg}a)(1+\operatorname{tg}b)$
 D: $(1+\operatorname{tg}a)(1+\operatorname{tg}b)$ ;; $(1-\operatorname{tg}a)(1-\operatorname{tg}b)$ ;; $(1+\operatorname{tg}a)(1-\operatorname{tg}b)$
 S: $1-\operatorname{tg}a\operatorname{tg}b-\operatorname{tg}a+\operatorname{tg}b=(1-\operatorname{tg}a)(1+\operatorname{tg}b)$, iar $|\operatorname{tg}|<1$ pe interval, deci ambii factori sunt pozitivi.
 

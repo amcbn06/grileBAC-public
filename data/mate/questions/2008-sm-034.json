@@ -143,7 +143,7 @@
    "$A=B$",
    "$B=2C$",
    "$B+C=\\frac\\pi2$",
-   "$B=C$ (triunghiul este isoscel)"
+   "$B=C$"
   ],
   "answer": 3,
   "explanation": "$\\sqrt2\\sin\\left(B+\\frac\\pi4\\right)=\\sqrt2\\sin\\left(C+\\frac\\pi4\\right)$ dă $B=C$ sau $B+C=\\frac\\pi2$. Al doilea caz ar face $A=90^\\circ$, imposibil într-un triunghi ascuțitunghic.",

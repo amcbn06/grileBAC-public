@@ -65,7 +65,7 @@
   "type": "single",
   "statement": "Funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=\\log_32^x-x$ se scrie $f(x)=x\\left(\\log_32-1\\right)$. Coeficientul lui $x$ este:",
   "options": [
-   "$\\log_32-1<0$ (deci funcția este strict descrescătoare, injectivă)",
+   "$\\log_32-1$",
    "$0$",
    "$\\log_32+1$",
    "$\\log_23-1$"

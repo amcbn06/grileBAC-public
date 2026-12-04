@@ -115,9 +115,9 @@
   "type": "single",
   "statement": "Determinați cel mai mare unghi al triunghiului $ABC$, știind că $A(2,-2)$, $B(2,3)$, $C(-2,3)$.",
   "options": [
-   "$120^\\circ$",
+   "toate unghiurile sunt egale",
    "unghiul $A$",
-   "unghiul $B$, de $90^\\circ$",
+   "unghiul $B$",
    "unghiul $C$"
   ],
   "answer": 2,
