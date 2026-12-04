@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-038-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 38, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Numărul $\\log_23$ este:",
+  "options": [
+   "rațional",
+   "natural",
+   "irațional",
+   "întreg"
+  ],
+  "answer": 2,
+  "explanation": "Dacă $\\log_23=\\frac pq$, atunci $2^p=3^q$, imposibil (stânga este par, dreapta impar) pentru $p,q$ naturale nenule.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-038-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 38, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valorile reale ale lui $m$ pentru care $mx^2+3x+m>0$, oricare ar fi $x\\in\\mathbb R$.",
+  "options": [
+   "$\\left(-\\infty,-\\frac32\\right)\\cup\\left(\\frac32,\\infty\\right)$",
+   "$\\left(\\frac32,\\infty\\right)$",
+   "$\\left(0,\\frac32\\right)$",
+   "$\\left[\\frac32,\\infty\\right)$"
+  ],
+  "answer": 1,
+  "explanation": "Trebuie $m>0$ și $\\Delta=9-4m^2<0$, adică $m>\\frac32$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-038-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 38, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $\\sin x+\\cos x=1$.",
+  "options": [
+   "$\\left\\{\\frac\\pi2+2k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+   "$\\{2k\\pi\\mid k\\in\\mathbb Z\\}\\cup\\left\\{\\frac\\pi2+2k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+   "$\\{2k\\pi\\mid k\\in\\mathbb Z\\}$",
+   "$\\{k\\pi\\mid k\\in\\mathbb Z\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$\\sqrt2\\sin\\left(x+\\frac\\pi4\\right)=1$ dă $x+\\frac\\pi4\\in\\left\\{\\frac\\pi4,\\frac{3\\pi}4\\right\\}+2k\\pi$, adică $x=2k\\pi$ sau $x=\\frac\\pi2+2k\\pi$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-038-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 38, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $C_{10}^1+2C_{10}^2+3C_{10}^3+\\dots+10C_{10}^{10}$.",
+  "options": [
+   "$1024$",
+   "$2560$",
+   "$5120$",
+   "$10240$"
+  ],
+  "answer": 2,
+  "explanation": "$kC_n^k=nC_{n-1}^{k-1}$, deci suma este $n\\cdot2^{n-1}=10\\cdot2^9=5120$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-038-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 38, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră dreptele $d_1:\\ 2x+3y+1=0$, $d_2:\\ 3x+y-2=0$ și $d_3:\\ x+y+a=0$. Determinați $a\\in\\mathbb R$ pentru care cele trei drepte sunt concurente.",
+  "options": [
+   "$0$",
+   "$2$",
+   "$1$",
+   "$-1$"
+  ],
+  "answer": 0,
+  "explanation": "$d_1\\cap d_2$: $(1,-1)$. Din $d_3$: $1-1+a=0$, deci $a=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-038-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 38, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați perimetrul triunghiului $ABC$, știind că $AB=4$, $AC=3$ și $m(\\angle BAC)=60^\\circ$.",
+  "options": [
+   "$10$",
+   "$7+\\sqrt{13}$",
+   "$7+\\sqrt{19}$",
+   "$7+\\sqrt{37}$"
+  ],
+  "answer": 1,
+  "explanation": "$BC^2=16+9-2\\cdot4\\cdot3\\cdot\\frac12=13$, deci perimetrul este $7+\\sqrt{13}$.",
+  "review_status": "draft"
+ }
+]

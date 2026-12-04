@@ -1,0 +1,127 @@
+[
+ {
+  "id": "2008-sm-069-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 69, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $z\\in\\mathbb C$, știind că $\\frac{\\overline z+7i}z=6$.",
+  "options": [
+   "$-i$",
+   "$7i$",
+   "$1+i$",
+   "$i$"
+  ],
+  "answer": 3,
+  "explanation": "Cu $z=a+bi$: $a-bi+7i=6a+6bi$, deci $a=0$ și $7-b=6b$, adică $b=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-069-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 69, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Care este simetrica dreptei $d_1:\\ 2x-y+1=0$ față de axa $Oy$?",
+  "options": [
+   "$2x-y-1=0$",
+   "$2x+y-1=0$",
+   "$x+2y-1=0$",
+   "$2x+y+1=0$"
+  ],
+  "answer": 1,
+  "explanation": "Simetria față de $Oy$ înlocuiește $x$ cu $-x$: $-2x-y+1=0$, adică $2x+y-1=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-069-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 69, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Funcția $f:\\mathbb N\\to\\mathbb N$, $f(x)=3x+1$ nu este inversabilă deoarece nu este:",
+  "options": [
+   "surjectivă",
+   "definită pe $\\mathbb N$",
+   "strict crescătoare",
+   "injectivă"
+  ],
+  "answer": 0,
+  "explanation": "$f$ este injectivă, dar nu surjectivă (de exemplu $0$ sau $2$ nu sunt valori ale funcției), deci nu este bijectivă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-069-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 69, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând o cifră $x$, aceasta să verifice inegalitatea $(x+1)!-x!\\le100$.",
+  "options": [
+   "$\\frac25$",
+   "$\\frac35$",
+   "$\\frac12$",
+   "$\\frac9{10}$"
+  ],
+  "answer": 2,
+  "explanation": "$(x+1)!-x!=x\\cdot x!$. Valori: $0,1,4,18,96$ pentru $x=0,\\dots,4$, iar pentru $x=5$ este $600$. Convin $5$ cifre din $10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-069-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 69, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\cos\\frac{7\\pi}{12}$.",
+  "options": [
+   "$\\frac{\\sqrt6-\\sqrt2}4$",
+   "$\\frac{\\sqrt2-\\sqrt6}4$",
+   "$\\frac{\\sqrt6+\\sqrt2}4$",
+   "$-\\frac{\\sqrt6+\\sqrt2}4$"
+  ],
+  "answer": 1,
+  "explanation": "$\\cos105^\\circ=-\\sin15^\\circ=-\\frac{\\sqrt6-\\sqrt2}4=\\frac{\\sqrt2-\\sqrt6}4$.",
+  "review_status": "draft"
+ }
+]

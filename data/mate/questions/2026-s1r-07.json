@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2026-s1r-07-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S1R",
+   "item": "1",
+   "label": "BAC 2026, Sesiunea 1, rezervă, varianta 7, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $3i(2+i)+2(2-3i)$, unde $i^2=-1$.",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$7$",
+   "$-3$"
+  ],
+  "answer": 1,
+  "explanation": "$6i+3i^2+4-6i=-3+4=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-s1r-07-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S1R",
+   "item": "2",
+   "label": "BAC 2026, Sesiunea 1, rezervă, varianta 7, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=2x-5$. Determinați numărul real $a$ pentru care $a+f(a-1)+f(a+1)=0$.",
+  "options": [
+   "$1$",
+   "$-2$",
+   "$2$",
+   "$\\frac{10}{3}$"
+  ],
+  "answer": 2,
+  "explanation": "$f(a-1)=2a-7$ și $f(a+1)=2a-3$. Din $a+2a-7+2a-3=0$ rezultă $5a=10$, deci $a=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-s1r-07-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S1R",
+   "item": "3",
+   "label": "BAC 2026, Sesiunea 1, rezervă, varianta 7, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\frac12\\log_2(6x-8)=\\log_2x$.",
+  "options": [
+   "$\\{2,4\\}$",
+   "$\\{-4,-2\\}$",
+   "$\\{2\\}$",
+   "$\\{4\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$\\log_2(6x-8)=\\log_2x^2$, deci $x^2-6x+8=0$ și $x\\in\\{2,4\\}$, care convin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-s1r-07-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S1R",
+   "item": "4",
+   "label": "BAC 2026, Sesiunea 1, rezervă, varianta 7, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{3,6,9,\\dots,60\\}$. Determinați probabilitatea ca, alegând un număr din $A$, acesta să fie divizibil cu $5$.",
+  "options": [
+   "$\\frac{3}{20}$",
+   "$\\frac14$",
+   "$\\frac1{10}$",
+   "$\\frac15$"
+  ],
+  "answer": 3,
+  "explanation": "$A$ are 20 de elemente. Cele divizibile cu 5 sunt $15,30,45,60$: 4 cazuri favorabile. $p=\\frac4{20}=\\frac15$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-s1r-07-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S1R",
+   "item": "5",
+   "label": "BAC 2026, Sesiunea 1, rezervă, varianta 7, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(2,2)$, $B(a,0)$ și $C(1,b)$, unde $a$ și $b$ sunt numere reale. Determinați numerele reale $a$ și $b$ pentru care $\\overrightarrow{OB}+\\overrightarrow{OC}=2\\overrightarrow{OA}$.",
+  "options": [
+   "$a=3,\\ b=2$",
+   "$a=5,\\ b=4$",
+   "$a=3,\\ b=4$",
+   "$a=1,\\ b=4$"
+  ],
+  "answer": 2,
+  "explanation": "Relația înseamnă că $A$ este mijlocul lui $BC$: $\\frac{a+1}{2}=2$ și $\\frac{0+b}{2}=2$, deci $a=3$ și $b=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-s1r-07-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S1R",
+   "item": "6",
+   "label": "BAC 2026, Sesiunea 1, rezervă, varianta 7, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AC=6$ și $B=\\frac\\pi3$. Calculați aria triunghiului $ABC$.",
+  "options": [
+   "$6$",
+   "$3\\sqrt3$",
+   "$6\\sqrt3$",
+   "$12\\sqrt3$"
+  ],
+  "answer": 2,
+  "explanation": "$\\operatorname{tg}B=\\frac{AC}{AB}$, deci $\\sqrt3=\\frac6{AB}$ și $AB=2\\sqrt3$. Aria este $\\frac{2\\sqrt3\\cdot6}{2}=6\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

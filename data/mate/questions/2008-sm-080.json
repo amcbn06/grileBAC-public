@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-080-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 80, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați produsul $(1-i)\\left(1-i^2\\right)\\left(1-i^3\\right)\\cdots\\left(1-i^{2008}\\right)$.",
+  "options": [
+   "$-2$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 1,
+  "explanation": "Factorul pentru $k=4$ este $1-i^4=0$, deci tot produsul este $0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-080-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 80, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=1-x$ și $g(x)=2x-1$. Calculați $(f\\circ g)(x)$.",
+  "options": [
+   "$2x$",
+   "$2x-2$",
+   "$-2x$",
+   "$2-2x$"
+  ],
+  "answer": 3,
+  "explanation": "$(f\\circ g)(x)=1-(2x-1)=2-2x$, funcție strict descrescătoare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-080-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 80, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ inecuația $\\sqrt[3]{2-x^2}\\ge1$.",
+  "options": [
+   "$[-1,1]$",
+   "$(-1,1)$",
+   "$(-\\infty,-1]\\cup[1,\\infty)$",
+   "$[0,1]$"
+  ],
+  "answer": 0,
+  "explanation": "$2-x^2\\ge1$ înseamnă $x^2\\le1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-080-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 80, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Într-o urnă sunt $8$ bile, dintre care $4$ albe și $4$ roșii. Se extrage pe rând câte o bilă din urnă (fără întoarcere). Calculați probabilitatea ca primele două bile extrase să fie albe.",
+  "options": [
+   "$\\frac37$",
+   "$\\frac3{14}$",
+   "$\\frac14$",
+   "$\\frac17$"
+  ],
+  "answer": 1,
+  "explanation": "$\\frac48\\cdot\\frac37=\\frac{12}{56}=\\frac3{14}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-080-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 80, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră dreptele $d_1:\\ x-2y+1=0$ și $d_2:\\ x+y-3=0$. Determinați ecuația paralelei la $d_1$ duse prin punctul $P\\in d_2$, știind că abscisa lui $P$ este $4$.",
+  "options": [
+   "$x-2y-6=0$",
+   "$2x-y-9=0$",
+   "$x-2y+6=0$",
+   "$x+2y-2=0$"
+  ],
+  "answer": 0,
+  "explanation": "$P(4,-1)$. Paralela are panta $\\frac12$: $y+1=\\frac12(x-4)$, adică $x-2y-6=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-080-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 80, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $x\\in\\mathbb R$ astfel încât $\\sin x=\\frac12+\\cos x$. Calculați $\\sin2x$.",
+  "options": [
+   "$\\frac12$",
+   "$\\frac34$",
+   "$\\frac14$",
+   "$-\\frac34$"
+  ],
+  "answer": 1,
+  "explanation": "$\\sin x-\\cos x=\\frac12$. Ridicând la pătrat: $1-\\sin2x=\\frac14$, deci $\\sin2x=\\frac34$.",
+  "review_status": "draft"
+ }
+]

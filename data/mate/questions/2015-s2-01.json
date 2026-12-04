@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2015-s2-01-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2015, Sesiunea 2, varianta 1, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați al treilea termen al progresiei aritmetice $(a_n)_{n\\ge1}$, știind că $a_1=2$ și $a_2=5$.",
+  "options": [
+   "$11$",
+   "$7$",
+   "$10$",
+   "$8$"
+  ],
+  "answer": 3,
+  "explanation": "Rația este $r=3$, deci $a_3=5+3=8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-s2-01-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2015, Sesiunea 2, varianta 1, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $a$, știind că punctul $A(3,5)$ aparține graficului funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=a-x$.",
+  "options": [
+   "$2$",
+   "$15$",
+   "$-2$",
+   "$8$"
+  ],
+  "answer": 3,
+  "explanation": "$f(3)=5$, deci $a-3=5$ și $a=8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-s2-01-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2015, Sesiunea 2, varianta 1, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $8^{4-x}=2^{2x+2}$.",
+  "options": [
+   "$\\frac{14}5$",
+   "$1$",
+   "$2$",
+   "$0$"
+  ],
+  "answer": 2,
+  "explanation": "$2^{12-3x}=2^{2x+2}$, deci $12-3x=2x+2$ și $x=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-s2-01-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2015, Sesiunea 2, varianta 1, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă produsul cifrelor egal cu $0$.",
+  "options": [
+   "$\\frac15$",
+   "$\\frac1{10}$",
+   "$\\frac1{18}$",
+   "$\\frac19$"
+  ],
+  "answer": 1,
+  "explanation": "Sunt 90 de cazuri posibile. Produsul este 0 când cifra unităților este 0: $10,20,\\dots,90$, adică 9 cazuri. $p=\\frac9{90}=\\frac1{10}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-s2-01-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2015, Sesiunea 2, varianta 1, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctul $M(1,1)$. Determinați ecuația dreptei care trece prin $M$ și are panta egală cu $2$.",
+  "options": [
+   "$y=2x+1$",
+   "$y=x$",
+   "$y=2x-1$",
+   "$y=-2x+3$"
+  ],
+  "answer": 2,
+  "explanation": "$y-1=2(x-1)$, deci $y=2x-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-s2-01-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2015, Sesiunea 2, varianta 1, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ cu $AB=5$, $AC=12$ și $BC=13$. Calculați $\\sin C$.",
+  "options": [
+   "$\\frac{12}{13}$",
+   "$\\frac5{13}$",
+   "$\\frac5{12}$",
+   "$\\frac{13}5$"
+  ],
+  "answer": 1,
+  "explanation": "$13^2=5^2+12^2$, deci triunghiul este dreptunghic în $A$ și $\\sin C=\\frac{AB}{BC}=\\frac5{13}$.",
+  "review_status": "draft"
+ }
+]

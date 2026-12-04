@@ -1,0 +1,27 @@
+[
+ {
+  "id": "2008-sm-048-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 48, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $M=\\{0,4,8,12,16,20,24\\}$. Determinați numărul tripletelor $(a,b,c)$ cu proprietatea că $a,b,c\\in M$, $a<b<c$ și $a,b,c$ sunt în progresie aritmetică.",
+  "options": [
+   "$7$",
+   "$10$",
+   "$12$",
+   "$9$"
+  ],
+  "answer": 3,
+  "explanation": "Elementele sunt $4k$, $k\\in\\{0,\\dots,6\\}$. Progresii cu rația (în $k$) $1$: 5; cu rația $2$: 3; cu rația $3$: 1. Total $9$.",
+  "review_status": "draft"
+ }
+]

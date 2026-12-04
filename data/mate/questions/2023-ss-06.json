@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2023-ss-06-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2023, Sesiune specială, varianta 6, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $(2-i)^2+i(4+i)$, unde $i^2=-1$.",
+  "options": [
+   "$4$",
+   "$0$",
+   "$2$",
+   "$-2$"
+  ],
+  "answer": 2,
+  "explanation": "$4-4i+i^2+4i+i^2=4-1-1=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-ss-06-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2023, Sesiune specială, varianta 6, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x+3$. Determinați numărul real $m$ pentru care $(f\\circ f)(m)=2m$.",
+  "options": [
+   "$2$",
+   "$6$",
+   "$3$",
+   "$-6$"
+  ],
+  "answer": 1,
+  "explanation": "$(f\\circ f)(m)=m+6$. Din $m+6=2m$ rezultă $m=6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-ss-06-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2023, Sesiune specială, varianta 6, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $5^{x+1}-3\\cdot5^x=10$.",
+  "options": [
+   "$5$",
+   "$1$",
+   "$2$",
+   "$0$"
+  ],
+  "answer": 1,
+  "explanation": "$5\\cdot5^x-3\\cdot5^x=10$, deci $2\\cdot5^x=10$, $5^x=5$ și $x=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-ss-06-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2023, Sesiune specială, varianta 6, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele mai mari sau egale cu $7$.",
+  "options": [
+   "$\\frac3{10}$",
+   "$\\frac19$",
+   "$\\frac1{10}$",
+   "$\\frac1{30}$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt 90 de cazuri posibile. Cifrele pot fi 7, 8 sau 9, deci sunt $3\\cdot3=9$ cazuri favorabile. $p=\\frac9{90}=\\frac1{10}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-ss-06-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2023, Sesiune specială, varianta 6, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,4)$, $B(3,-2)$ și $C(2a,a)$, unde $a$ este număr real nenul. Calculați produsul pantelor dreptelor $AB$ și $OC$.",
+  "options": [
+   "$1$",
+   "$-2$",
+   "$-1$",
+   "$-\\frac12$"
+  ],
+  "answer": 2,
+  "explanation": "$m_{AB}=\\frac{-2-4}{3}=-2$ și $m_{OC}=\\frac{a}{2a}=\\frac12$. Produsul este $-2\\cdot\\frac12=-1$, deci dreptele sunt perpendiculare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-ss-06-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2023, Sesiune specială, varianta 6, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră expresia $E(x)=\\sin x+4\\cos\\frac x3\\sin\\frac{2x}3$, unde $x$ este număr real. Calculați $E\\left(\\frac\\pi2\\right)$.",
+  "options": [
+   "$1+2\\sqrt3$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "answer": 2,
+  "explanation": "$\\sin\\frac\\pi2=1$, $\\cos\\frac\\pi6=\\frac{\\sqrt3}2$ și $\\sin\\frac\\pi3=\\frac{\\sqrt3}2$. Deci $E\\left(\\frac\\pi2\\right)=1+4\\cdot\\frac34=4$.",
+  "review_status": "draft"
+ }
+]

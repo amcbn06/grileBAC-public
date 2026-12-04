@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-054-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 54, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați partea întreagă a numărului $\\left(\\sqrt3+\\sqrt7\\right)^2$.",
+  "options": [
+   "$19$",
+   "$20$",
+   "$18$",
+   "$10$"
+  ],
+  "answer": 0,
+  "explanation": "$\\left(\\sqrt3+\\sqrt7\\right)^2=10+2\\sqrt{21}\\approx19{,}17$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-054-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 54, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ inecuația $\\frac{2x-1}{1-x}\\ge\\frac{3x+2}{1-2x}$.",
+  "options": [
+   "$\\left(-\\infty,\\frac12\\right)\\cup(1,\\infty)$",
+   "$(1,\\infty)$",
+   "$\\left[\\frac12,1\\right]$",
+   "$\\left(\\frac12,1\\right)$"
+  ],
+  "answer": 3,
+  "explanation": "Diferența este $\\frac{-x^2+3x-3}{(1-x)(1-2x)}$. Numărătorul este negativ pentru orice $x$ ($\\Delta<0$), deci trebuie $(1-x)(1-2x)<0$, adică $x\\in\\left(\\frac12,1\\right)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-054-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 54, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $\\sqrt[3]{2-x}+x=2$.",
+  "options": [
+   "$\\{1,2,3\\}$",
+   "$\\{1,2\\}$",
+   "$\\{0,1,2\\}$",
+   "$\\{2,3\\}$"
+  ],
+  "answer": 0,
+  "explanation": "Cu $t=\\sqrt[3]{2-x}$: $t+2-t^3=2$, deci $t^3=t$ și $t\\in\\{0,1,-1\\}$, adică $x\\in\\{2,1,3\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-054-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 54, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În dezvoltarea $\\left(\\sqrt[3]{x^2}+\\sqrt y\\right)^{49}$ se caută termenul care îi conține pe $x$ și pe $y$ la aceleași puteri. Determinați rangul lui.",
+  "options": [
+   "$29$",
+   "$21$",
+   "$30$",
+   "$28$"
+  ],
+  "answer": 0,
+  "explanation": "$T_{k+1}=C_{49}^k\\,x^{\\frac{2(49-k)}3}y^{\\frac k2}$. Egalitatea $\\frac{2(49-k)}3=\\frac k2$ dă $k=28$, deci termenul este $T_{29}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-054-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 54, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Vectorii de poziție ai vârfurilor triunghiului $ABC$ sunt $\\vec r_A=2\\vec i+\\vec j$, $\\vec r_B=\\vec i+3\\vec j$, $\\vec r_C=3\\vec i+2\\vec j$. Determinați vectorul de poziție al centrului de greutate.",
+  "options": [
+   "$6\\vec i+6\\vec j$",
+   "$2\\vec i+2\\vec j$",
+   "$\\vec i+\\vec j$",
+   "$2\\vec i+3\\vec j$"
+  ],
+  "answer": 1,
+  "explanation": "$\\vec r_G=\\frac{\\vec r_A+\\vec r_B+\\vec r_C}3=\\frac{6\\vec i+6\\vec j}3=2\\vec i+2\\vec j$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-054-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 54, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Într-un triunghi ascuțitunghic $ABC$ (cu $a=BC$, $b=AC$, $c=AB$), exprimați $\\frac{\\operatorname{tg}A-\\operatorname{tg}B}{\\operatorname{tg}A+\\operatorname{tg}B}$ în funcție de $a$, $b$, $c$.",
+  "options": [
+   "$\\frac{a^2-b^2}{c^2}$",
+   "$\\frac{a-b}{c}$",
+   "$\\frac{a^2-b^2}{a^2+b^2}$",
+   "$\\frac{a^2+b^2}{c^2}$"
+  ],
+  "answer": 0,
+  "explanation": "$\\frac{\\operatorname{tg}A-\\operatorname{tg}B}{\\operatorname{tg}A+\\operatorname{tg}B}=\\frac{\\sin(A-B)}{\\sin(A+B)}=\\frac{\\sin^2A-\\sin^2B}{\\sin^2C}$, iar cu teorema sinusurilor aceasta este $\\frac{a^2-b^2}{c^2}$.",
+  "review_status": "draft"
+ }
+]

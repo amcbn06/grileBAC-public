@@ -1,0 +1,127 @@
+[
+ {
+  "id": "2008-sm-050-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 50, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $\\frac{10}{13}=0{,}a_1a_2a_3\\dots$ fracția zecimală infinită. Calculați $a_1+a_2+\\dots+a_{2008}$.",
+  "options": [
+   "$9033$",
+   "$9042$",
+   "$9018$",
+   "$9060$"
+  ],
+  "answer": 1,
+  "explanation": "$\\frac{10}{13}=0{,}(769230)$, perioadă cu suma $27$. $2008=6\\cdot334+4$: $334\\cdot27+(7+6+9+2)=9018+24=9042$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-050-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 50, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Câte puncte comune au dreapta $y=2x-1$ și parabola $y=x^2+x+1$?",
+  "options": [
+   "$0$",
+   "$2$",
+   "$1$",
+   "$3$"
+  ],
+  "answer": 0,
+  "explanation": "$x^2+x+1=2x-1$ dă $x^2-x+2=0$, cu $\\Delta=1-8<0$, deci nu există puncte comune.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-050-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 50, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\left(\\sqrt2+1\\right)^x+\\left(\\sqrt2-1\\right)^x=6$.",
+  "options": [
+   "$\\{-2,2\\}$",
+   "$\\{-1,1\\}$",
+   "$\\{-3,3\\}$",
+   "$\\{2\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$\\left(\\sqrt2-1\\right)=\\frac1{\\sqrt2+1}$, deci $t+\\frac1t=6$ cu $t=3\\pm2\\sqrt2=\\left(\\sqrt2\\pm1\\right)^2$. Rezultă $x=\\pm2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-050-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 50, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Într-o clasă de $25$ de elevi, dintre care $13$ sunt fete, se alege un comitet reprezentativ format din $3$ fete și $2$ băieți. În câte moduri se poate face alegerea?",
+  "options": [
+   "$18876$",
+   "$37752$",
+   "$9438$",
+   "$19006$"
+  ],
+  "answer": 0,
+  "explanation": "$C_{13}^3\\cdot C_{12}^2=286\\cdot66=18876$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-050-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 50, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Știind că $\\alpha\\in\\left(\\pi,\\frac{3\\pi}2\\right)$ și $\\sin\\alpha=-\\frac45$, calculați $\\operatorname{tg}\\frac\\alpha2$.",
+  "options": [
+   "$2$",
+   "$-\\frac12$",
+   "$-2$",
+   "$\\frac12$"
+  ],
+  "answer": 2,
+  "explanation": "$\\cos\\alpha=-\\frac35$, iar $\\operatorname{tg}\\frac\\alpha2=\\frac{\\sin\\alpha}{1+\\cos\\alpha}=\\frac{-4/5}{2/5}=-2$.",
+  "review_status": "draft"
+ }
+]

@@ -6,7 +6,7 @@
     "dev": "NODE_OPTIONS=--disable-warning=ExperimentalWarning next dev",
     "build": "NODE_OPTIONS=--disable-warning=ExperimentalWarning next build",
     "start": "NODE_OPTIONS=--disable-warning=ExperimentalWarning next start",
-    "data": "python3 pipeline/build.py && python3 pipeline/validate.py",
+    "data": "python3 pipeline/bio/build.py && python3 pipeline/mate/build.py && python3 pipeline/mate/build_cards.py && python3 pipeline/validate.py",
     "typecheck": "tsc --noEmit"
   },
   "engines": {

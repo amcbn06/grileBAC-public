@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-051-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "multimi-numere",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 51, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul elementelor mulțimii $(A\\setminus B)\\cap\\mathbb Z$, știind că $A=(-3,4]$ și $B=(1,5]$.",
+  "options": [
+   "$5$",
+   "$6$",
+   "$4$",
+   "$3$"
+  ],
+  "answer": 2,
+  "explanation": "$A\\setminus B=(-3,1]$, cu elementele întregi $-2,-1,0,1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-051-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 51, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați punctele de intersecție dintre dreapta $2x+1=y$ și parabola $y=x^2-x+3$.",
+  "options": [
+   "$\\{(-1,-1),\\ (-2,-3)\\}$",
+   "$\\{(1,3),\\ (2,5)\\}$",
+   "$\\{(1,3),\\ (2,4)\\}$",
+   "$\\{(1,3)\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$x^2-x+3=2x+1$ dă $x^2-3x+2=0$, deci $x\\in\\{1,2\\}$ și punctele $(1,3)$, $(2,5)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-051-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 51, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\sqrt{x-1}+\\sqrt{2-x}=1$.",
+  "options": [
+   "$\\left\\{\\frac32\\right\\}$",
+   "$\\{1\\}$",
+   "$\\{1,2\\}$",
+   "$\\{2\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Pentru $x\\in[1,2]$, cu $a=\\sqrt{x-1}$ și $b=\\sqrt{2-x}$: $a^2+b^2=1$ și $a+b=1$, deci $ab=0$, adică $x=1$ sau $x=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-051-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 51, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul soluțiilor $(x,y)$, $x,y\\in\\mathbb N$, ale sistemului de inecuații $\\begin{cases}x!<7\\\\y!<25\\end{cases}$.",
+  "options": [
+   "$20$",
+   "$12$",
+   "$16$",
+   "$30$"
+  ],
+  "answer": 0,
+  "explanation": "$x!<7$ pentru $x\\in\\{0,1,2,3\\}$ (4 valori), $y!<25$ pentru $y\\in\\{0,1,2,3,4\\}$ (5 valori). Total $4\\cdot5=20$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-051-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 51, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați distanța de la punctul $A(1,1)$ la dreapta $d:\\ 5x+12y-4=0$.",
+  "options": [
+   "$1$",
+   "$13$",
+   "$\\frac{17}{13}$",
+   "$\\frac{21}{13}$"
+  ],
+  "answer": 0,
+  "explanation": "$d(A,d)=\\frac{|5+12-4|}{\\sqrt{25+144}}=\\frac{13}{13}=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-051-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 51, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Pentru $a,b\\in\\left(-\\frac\\pi4,\\frac\\pi4\\right)$, expresia $1-\\operatorname{tg}a\\operatorname{tg}b-\\operatorname{tg}a+\\operatorname{tg}b$ este egală cu:",
+  "options": [
+   "$(1-\\operatorname{tg}a)(1+\\operatorname{tg}b)$, deci este pozitivă",
+   "$(1-\\operatorname{tg}a)(1-\\operatorname{tg}b)$",
+   "$(1+\\operatorname{tg}a)(1+\\operatorname{tg}b)$",
+   "$(1+\\operatorname{tg}a)(1-\\operatorname{tg}b)$"
+  ],
+  "answer": 0,
+  "explanation": "$1-\\operatorname{tg}a\\operatorname{tg}b-\\operatorname{tg}a+\\operatorname{tg}b=(1-\\operatorname{tg}a)(1+\\operatorname{tg}b)$, iar $|\\operatorname{tg}|<1$ pe interval, deci ambii factori sunt pozitivi.",
+  "review_status": "draft"
+ }
+]

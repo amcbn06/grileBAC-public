@@ -1,4 +1,4 @@
-"""Compilează data/src/*.txt în data/questions/{fișier}.json.
+"""Compilează data/bio/src/*.txt în data/bio/questions/{fișier}.json.
 
 Format (un bloc per subiect):
   === 2024 V04 | 2024/E_d_..._var_04_LRO.pdf      (an, sesiune, pdf sursă)
@@ -20,7 +20,7 @@ from pathlib import Path
 
 import genetics
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 SESSIONS = {"MOD": "Model", "SIM": "Simulare"}
 
 
@@ -67,13 +67,13 @@ def to_question(head, pdf, it):
 
 
 def main():
-    out = ROOT / "data" / "questions"
+    out = ROOT / "data" / "bio" / "questions"
     out.mkdir(exist_ok=True)
     for old in out.glob("*.json"):
         old.unlink()
     seen, n, dup = {}, 0, 0  # cheie de conținut -> id-ul păstrat
     sessions = {}  # varianta oficială -> id-urile celor 8 itemi (I.C + I.D), cu duplicatele trimise la id-ul păstrat
-    for src in sorted((ROOT / "data" / "src").glob("*.txt"), reverse=True):  # cele mai noi întâi
+    for src in sorted((ROOT / "data" / "bio" / "src").glob("*.txt"), reverse=True):  # cele mai noi întâi
         qs = []
         for head, pdf, items in parse(src.read_text()):
             for it in items:

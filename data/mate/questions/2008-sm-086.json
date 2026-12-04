@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-086-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 86, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\frac{1+3i}{1-3i}+\\frac{1-3i}{1+3i}$.",
+  "options": [
+   "$-\\frac45$",
+   "$-\\frac85$",
+   "$\\frac85$",
+   "$2$"
+  ],
+  "answer": 1,
+  "explanation": "Suma este $\\frac{(1+3i)^2+(1-3i)^2}{10}=\\frac{2(1-9)}{10}=-\\frac85$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-086-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 86, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Numerele reale $a$ și $b$ au suma $5$ și produsul $2$. Calculați valoarea sumei $\\frac ab+\\frac ba$.",
+  "options": [
+   "$\\frac{21}2$",
+   "$\\frac{29}2$",
+   "$\\frac52$",
+   "$\\frac{25}2$"
+  ],
+  "answer": 0,
+  "explanation": "$\\frac{a^2+b^2}{ab}=\\frac{25-4}2=\\frac{21}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-086-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 86, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $\\sin x=\\cos x$.",
+  "options": [
+   "$\\left\\{\\frac{3\\pi}4+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+   "$\\left\\{\\frac\\pi4+2k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+   "$\\left\\{\\frac\\pi4+k\\pi\\mid k\\in\\mathbb Z\\right\\}$",
+   "$\\left\\{\\frac\\pi4+\\frac{k\\pi}2\\mid k\\in\\mathbb Z\\right\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$\\operatorname{tg}x=1$ (cosinusul nu poate fi nul), deci $x=\\frac\\pi4+k\\pi$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-086-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 86, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\left\\{x\\mid x=C_{11}^k,\\ k\\in\\mathbb N,\\ k\\le11\\right\\}$. Calculați probabilitatea ca, alegând un element al mulțimii $A$, acesta să fie divizibil cu $11$.",
+  "options": [
+   "$\\frac56$",
+   "$\\frac23$",
+   "$\\frac45$",
+   "$\\frac12$"
+  ],
+  "answer": 0,
+  "explanation": "$A=\\{1,11,55,165,330,462\\}$ (valori distincte, 6 elemente). Divizibile cu 11: $11,55,165,330,462$, adică 5.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-086-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 86, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABCD$ un dreptunghi cu $AB=3$ și $AD=6$. Calculați modulul vectorului $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}$.",
+  "options": [
+   "$9$",
+   "$3\\sqrt5$",
+   "$12$",
+   "$6\\sqrt5$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$, deci suma este $2\\overrightarrow{AC}$, de modul $2\\sqrt{9+36}=6\\sqrt5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-086-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 86, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați suma $\\cos1^\\circ+\\cos2^\\circ+\\cos3^\\circ+\\dots+\\cos179^\\circ$.",
+  "options": [
+   "$0$",
+   "$-1$",
+   "$1$",
+   "$179$"
+  ],
+  "answer": 0,
+  "explanation": "$\\cos k^\\circ+\\cos(180^\\circ-k^\\circ)=0$, iar termenul din mijloc este $\\cos90^\\circ=0$.",
+  "review_status": "draft"
+ }
+]

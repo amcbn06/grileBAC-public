@@ -1,0 +1,255 @@
+=== 2026 SM Simulare
+@ 1 numere-complexe
+Q: Se consideră numărul complex $z=2+i$. Calculați $z+\overline z+z\cdot\overline z$, unde $\overline z$ este conjugatul lui $z$.
+A: $9$
+D: $4$ ;; $5$ ;; $3$
+S: $z+\overline z=4$ și $z\cdot\overline z=(2+i)(2-i)=5$. Suma este $9$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=2x-1$ și $g(x)=x^2-4x+m$, unde $m$ este număr real. Determinați numărul real $m$ pentru care graficele funcțiilor $f$ și $g$ au exact un punct comun.
+A: $8$
+D: $9$ ;; $7$ ;; $-8$
+S: $f(x)=g(x)$ dă $x^2-6x+m+1=0$. Soluția unică impune $\Delta=36-4(m+1)=32-4m=0$, deci $m=8$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $(1+\log_x2)\log_2x=5$.
+A: $16$
+D: $8$ ;; $4$ ;; $32$
+S: $\log_2x+\log_x2\cdot\log_2x=\log_2x+1=5$, deci $\log_2x=4$ și $x=16$, care convine.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A$ a numerelor naturale de două cifre, formate cu cifre nenule. Determinați probabilitatea ca, alegând un număr din $A$, acesta să aibă produsul cifrelor divizibil cu $5$.
+A: $\frac{17}{81}$
+D: $\frac19$ ;; $\frac29$ ;; $\frac{16}{81}$
+S: $A$ are $9\cdot9=81$ de elemente. Produsul cifrelor este divizibil cu 5 dacă o cifră este 5: $9+9-1=17$ numere. $p=\frac{17}{81}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(0,5)$ și $B(4,2)$. Determinați ecuația dreptei $d$ care trece prin $A$ și este perpendiculară pe dreapta $OB$.
+A: $y=-2x+5$
+D: $y=2x+5$ ;; $y=-\frac12x+5$ ;; $y=-2x$
+S: $m_{OB}=\frac12$ și $m_{OB}\cdot m_d=-1$, deci $m_d=-2$. Ecuația este $y-5=-2x$, adică $y=-2x+5$.
+@ 6 geometrie-plana
+Q: Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AB=9$ și $AC=12$. Punctul $M$ este mijlocul segmentului $BC$. Calculați distanța de la punctul $C$ la dreapta $AM$.
+A: $\frac{36}{5}$
+D: $6$ ;; $\frac{15}2$ ;; $\frac{18}5$
+S: $BC=15$ și $AM=CM=\frac{15}{2}$. Din aria triunghiului $ACM$ (jumătate din aria lui $ABC$): $\frac{AM\cdot d}{2}=\frac{9\cdot12}{4}$, deci $d=\frac{27\cdot2}{15/2}=\frac{36}{5}=7{,}2$.
+
+=== 2027 SM Model
+@ 1 numere-complexe
+Q: Se consideră numerele complexe $z_1=1+i$, $z_2=3-2i$ și numărul real $a$ astfel încât $z_3=az_1+iz_2$ este real. Determinați $z_3$.
+A: $-1$
+D: $1$ ;; $-3$ ;; $5i$
+S: $z_3=a+ai+3i+2=(a+2)+(a+3)i$. $z_3$ real înseamnă $a=-3$, deci $z_3=-3+2=-1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția inversabilă $f:\mathbb R\to(3,+\infty)$, $f(x)=2^x+3$. Determinați $t\in(3,+\infty)$ astfel încât $f^{-1}(t)=0$, unde $f^{-1}$ este inversa funcției $f$.
+A: $4$
+D: $2$ ;; $3$ ;; $0$
+S: $f^{-1}(t)=0$ înseamnă $t=f(0)=2^0+3=4$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $x\sqrt2-\sqrt2=\sqrt{x^2+2}$.
+A: $4$
+D: $0$ ;; $\{0,4\}$ ;; $2$
+S: Ridicând la pătrat: $2x^2-4x+2=x^2+2$, deci $x^2-4x=0$. $x=0$ nu convine (membrul stâng ar fi negativ), iar $x=4$ convine.
+@ 4 combinatorica
+Q: Determinați numărul submulțimilor nevide, cu cel mult două elemente, ale mulțimii $A=\{1,3,5,7\}$.
+A: $10$
+D: $11$ ;; $14$ ;; $6$
+S: Sunt 4 submulțimi cu un element și $C_4^2=6$ cu două elemente: $4+6=10$.
+@ 5 vectori
+Q: Se consideră triunghiul $ABC$ cu centrul de greutate $G$ și punctul $D$ astfel încât $\overrightarrow{AD}=\frac23\left(\overrightarrow{AB}+\overrightarrow{AC}\right)$. Fie $M$ mijlocul lui $BC$. Determinați numărul real $k$ pentru care $\overrightarrow{GD}=k\cdot\overrightarrow{GM}$.
+A: $2$
+D: $\frac12$ ;; $3$ ;; $-2$
+S: $\overrightarrow{GM}=\overrightarrow{AM}-\overrightarrow{AG}=\frac12(\overrightarrow{AB}+\overrightarrow{AC})-\frac13(\overrightarrow{AB}+\overrightarrow{AC})=\frac16(\overrightarrow{AB}+\overrightarrow{AC})$, iar $\overrightarrow{GD}=\frac13(\overrightarrow{AB}+\overrightarrow{AC})$. Deci $k=2$ ($M$ este mijlocul lui $GD$).
+@ 6 geometrie-plana
+Q: Se consideră triunghiul $ABC$, cu $AB=AC$, $A=\frac{2\pi}3$ și raza cercului circumscris egală cu $2$. Determinați distanța de la punctul $B$ la dreapta $AC$.
+A: $\sqrt3$
+D: $2\sqrt3$ ;; $\frac{\sqrt3}{2}$ ;; $3$
+S: $BC=2R\sin A=2\cdot2\cdot\frac{\sqrt3}2=2\sqrt3$ și $C=\frac\pi6$. Distanța este $BD=BC\sin C=2\sqrt3\cdot\frac12=\sqrt3$.
+
+=== 2024 SM Model
+@ 1 numere-complexe
+Q: Calculați $2(1-2i)+i(4+i)$, unde $i^2=-1$.
+A: $1$
+D: $3$ ;; $-1$ ;; $2$
+S: $2-4i+4i+i^2=2-1=1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2+ax-a$, unde $a$ este număr real. Determinați numărul real $a$ pentru care punctul $A(3,-3)$ aparține graficului funcției $f$.
+A: $-6$
+D: $6$ ;; $-3$ ;; $3$
+S: $f(3)=-3$, deci $9+3a-a=-3$, adică $2a=-12$ și $a=-6$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_2(x^2+8)=\log_2(8-2x)$.
+A: $\{-2,0\}$
+D: $\{0\}$ ;; $\{-2\}$ ;; $\{0,2\}$
+S: $x^2+8=8-2x$, deci $x^2+2x=0$ și $x\in\{-2,0\}$, care convin.
+@ 4 combinatorica
+Q: Determinați câte numere naturale de două cifre distincte, cu cifra zecilor pară, se pot forma cu elementele mulțimii $A=\{1,2,3,4,5\}$.
+A: $8$
+D: $10$ ;; $12$ ;; $16$
+S: Cifra zecilor se alege în 2 moduri (2 sau 4), iar cifra unităților în câte 4 moduri: $2\cdot4=8$.
+@ 5 vectori
+Q: În sistemul cartezian $xOy$ se consideră punctele $A(0,3)$ și $B(4,0)$. Determinați coordonatele punctului $C$ pentru care $\overrightarrow{OA}+\overrightarrow{OB}=\overrightarrow{OC}$.
+A: $C(4,3)$
+D: $C(4,-3)$ ;; $C\left(2,\frac32\right)$ ;; $C(3,4)$
+S: $\overrightarrow{OA}=3\vec j$ și $\overrightarrow{OB}=4\vec i$, deci $\overrightarrow{OC}=4\vec i+3\vec j$ și $C(4,3)$.
+@ 6 geometrie-plana
+Q: Se consideră triunghiul ascuțitunghic $ABC$, cu $AB=5$, $C=\frac\pi4$ și înălțimea $AD=4$. Determinați lungimea laturii $BC$.
+A: $7$
+D: $9$ ;; $5$ ;; $4\sqrt2$
+S: În triunghiul $ADB$: $BD=\sqrt{25-16}=3$. Cum $C=\frac\pi4$, triunghiul $ADC$ este isoscel dreptunghic, deci $DC=AD=4$. $BC=BD+DC=7$.
+
+=== 2024 SM Simulare
+@ 1 exponentiale-radicali
+Q: Calculați $\left(3+\lg\frac1{10}\right)\cdot\lg\sqrt{10}$.
+A: $1$
+D: $2$ ;; $\frac12$ ;; $\frac32$
+S: $\lg\frac1{10}=-1$ și $\lg\sqrt{10}=\frac12$. Produsul este $(3-1)\cdot\frac12=1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2+ax-1$, unde $a$ este număr real. Determinați numerele reale $a$ pentru care $(f\circ f)(1)=1$.
+A: $\{-1,1\}$
+D: $\{1\}$ ;; $\{-1\}$ ;; $\{0\}$
+S: $f(1)=a$ și $(f\circ f)(1)=f(a)=2a^2-1$. Din $2a^2-1=1$ rezultă $a\in\{-1,1\}$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $2^{x+1}\cdot8^x=32$.
+A: $1$
+D: $2$ ;; $0$ ;; $\frac12$
+S: $2^{x+1}\cdot2^{3x}=2^{4x+1}=2^5$, deci $4x+1=5$ și $x=1$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, numărul $\sqrt{n+100}$ să fie natural.
+A: $\frac2{45}$
+D: $\frac1{10}$ ;; $\frac1{15}$ ;; $\frac1{18}$
+S: $110\le n+100\le199$ și $n+100$ pătrat perfect dă $121,144,169,196$, deci $n\in\{21,44,69,96\}$: 4 cazuri favorabile din 90. $p=\frac4{90}=\frac2{45}$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(1,4)$, $B(4,6)$ și $C(4,2)$. Determinați coordonatele punctului $D$, știind că $\overrightarrow{OD}=\frac12\left(\overrightarrow{AB}+\overrightarrow{AC}\right)$.
+A: $D(3,0)$
+D: $D(6,0)$ ;; $D(3,2)$ ;; $D(0,3)$
+S: $\overrightarrow{AB}=3\vec i+2\vec j$ și $\overrightarrow{AC}=3\vec i-2\vec j$, deci $\overrightarrow{OD}=\frac12\cdot6\vec i=3\vec i$ și $D(3,0)$.
+@ 6 trigonometrie
+Q: Se consideră expresia $E(x)=\operatorname{tg}x-4\cos\frac x2\cos x$, unde $x\in\left(0,\frac\pi2\right)$. Calculați $E\left(\frac\pi3\right)$.
+A: $0$
+D: $\sqrt3$ ;; $2\sqrt3$ ;; $-\sqrt3$
+S: $\operatorname{tg}\frac\pi3=\sqrt3$, $\cos\frac\pi6=\frac{\sqrt3}2$, $\cos\frac\pi3=\frac12$. Deci $E\left(\frac\pi3\right)=\sqrt3-4\cdot\frac{\sqrt3}2\cdot\frac12=0$.
+
+=== 2021 SM Model
+@ 1 exponentiale-radicali
+Q: Calculați $N=\log_26-2\log_23+\log_224$.
+A: $4$
+D: $3$ ;; $5$ ;; $8$
+S: $N=\log_2\frac{6\cdot24}{9}=\log_216=4$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-x+2$. Determinați numărul punctelor de intersecție ale dreptei $y=2$ cu graficul funcției $f$.
+A: $2$
+D: $0$ ;; $1$ ;; $4$
+S: $f(x)=2$ dă $x^2-x=0$, ecuație cu două soluții reale distincte ($0$ și $1$). Deci sunt 2 puncte.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\sqrt{x^2-5}=\sqrt{3x-1}$.
+A: $4$
+D: $-1$ ;; $\{-1,4\}$ ;; $1$
+S: $x^2-5=3x-1$, deci $x^2-3x-4=0$. $x=-1$ nu convine, iar $x=4$ convine.
+@ 4 combinatorica
+Q: Determinați numărul de elemente ale unei mulțimi $A$, știind că $A$ are exact $15$ submulțimi cu două elemente.
+A: $6$
+D: $5$ ;; $15$ ;; $7$
+S: $C_n^2=\frac{n(n-1)}2=15$, deci $n=6$.
+@ 5 vectori
+Q: Se consideră triunghiul $ABC$ și punctele $M$, $N$ și $P$, mijloacele segmentelor $BC$, $BM$, respectiv $CM$. Determinați numărul real $k$ pentru care $\overrightarrow{AM}+\overrightarrow{AN}+\overrightarrow{AP}=k\left(\overrightarrow{AB}+\overrightarrow{AC}\right)$.
+A: $\frac32$
+D: $\frac12$ ;; $2$ ;; $3$
+S: $\overrightarrow{AM}=\frac12(\overrightarrow{AB}+\overrightarrow{AC})$, iar $M$ este mijlocul lui $NP$, deci $\overrightarrow{AN}+\overrightarrow{AP}=2\overrightarrow{AM}$. Suma este $3\overrightarrow{AM}=\frac32(\overrightarrow{AB}+\overrightarrow{AC})$.
+@ 6 trigonometrie
+Q: Determinați $x\in(0,\pi)$, știind că $\sin2x+2\sin^2x=0$.
+A: $\frac{3\pi}4$
+D: $\frac\pi4$ ;; $\frac\pi2$ ;; $\frac{2\pi}3$
+S: $2\sin x\cos x+2\sin^2x=2\sin x(\cos x+\sin x)=0$. Cum $\sin x\ne0$, $\operatorname{tg}x=-1$, deci $x=\frac{3\pi}4$.
+
+=== 2021 SM Simulare
+@ 1 progresii
+Q: Se consideră progresia geometrică $(b_n)_{n\ge1}$ cu $b_2=2$ și $b_4=4$. Determinați $b_6$.
+A: $8$
+D: $6$ ;; $16$ ;; $12$
+S: $b_4^2=b_2\cdot b_6$, deci $16=2b_6$ și $b_6=8$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-2x+m$, unde $m$ este număr real. Determinați numărul real $m$ pentru care vârful parabolei asociate funcției $f$ este situat pe dreapta $y=3x$.
+A: $4$
+D: $3$ ;; $2$ ;; $-2$
+S: Vârful este $V(1,m-1)$. Din $y_V=3x_V$ rezultă $m-1=3$, deci $m=4$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $4^x-2^{x+1}-3=0$.
+A: $\log_23$
+D: $\log_32$ ;; $3$ ;; $\{-1,\log_23\}$
+S: Cu $t=2^x>0$: $t^2-2t-3=0$, deci $(t+1)(t-3)=0$. Cum $t>0$, $t=3$ și $x=\log_23$.
+@ 4 combinatorica
+Q: Determinați numărul de numere naturale de trei cifre care au exact două cifre egale.
+A: $243$
+D: $270$ ;; $252$ ;; $225$
+S: Numerele sunt de forma $aab$, $aba$ sau $baa$, cu $a\ne b$. Fiecare formă dă $81$ de numere, deci $3\cdot81=243$.
+@ 5 vectori
+Q: Segmentele $AB$ și $A'B'$ au același mijloc. Calculați $\overrightarrow{AB'}+\overrightarrow{BA'}$.
+A: $\vec0$
+D: $2\overrightarrow{AA'}$ ;; $\overrightarrow{AB}+\overrightarrow{A'B'}$ ;; $\overrightarrow{AB'}$
+S: Cu $M$ mijlocul comun: $\overrightarrow{AB'}+\overrightarrow{BA'}=\overrightarrow{AM}+\overrightarrow{MB'}+\overrightarrow{BM}+\overrightarrow{MA'}=\vec0+\vec0=\vec0$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$ și $R$ raza cercului circumscris. Exprimați perimetrul triunghiului $ABC$ în funcție de $R$ și de sinusurile unghiurilor.
+A: $2R(\sin A+\sin B+\sin C)$
+D: $R(\sin A+\sin B+\sin C)$ ;; $2R(\cos A+\cos B+\cos C)$ ;; $\frac{2R}{\sin A+\sin B+\sin C}$
+S: Din teorema sinusurilor, $BC=2R\sin A$, $AC=2R\sin B$ și $AB=2R\sin C$. Prin însumare se obține perimetrul.
+
+=== 2020 S2 03
+@ 1 numere-complexe
+Q: Se consideră numărul complex $z=2+i$. Calculați $z^2-4z+5$.
+A: $0$
+D: $2$ ;; $10$ ;; $-2$
+S: $z^2-4z+5=4+4i+i^2-8-4i+5=i^2+1=0$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2+x+a$, unde $a$ este număr real. Determinați numărul real $a$, știind că punctul $M(0,2)$ aparține graficului funcției $f$.
+A: $2$
+D: $0$ ;; $1$ ;; $4$
+S: $f(0)=2$, deci $a=2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $x=\sqrt[3]{x^3+2x}$.
+A: $0$
+D: $1$ ;; $-1$ ;; $2$
+S: $x^3=x^3+2x$, deci $2x=0$ și $x=0$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de cinci cifre distincte, formate cu cifre din mulțimea $\{1,2,3,4,5\}$, acesta să aibă cifra zecilor egală cu $2$ și cifra unităților egală cu $3$.
+A: $\frac1{20}$
+D: $\frac1{10}$ ;; $\frac1{24}$ ;; $\frac1{12}$
+S: Sunt $5!=120$ de cazuri posibile. Cu cifra zecilor 2 și a unităților 3, celelalte trei cifre se aranjează în $3!=6$ moduri. $p=\frac6{120}=\frac1{20}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(0,1)$, $B(2,3)$ și $C(4,a)$, unde $a$ este număr real. Determinați numărul real $a$, știind că punctul $C$ se află pe mediatoarea segmentului $AB$.
+A: $-1$
+D: $1$ ;; $3$ ;; $-3$
+S: $CA=CB$, deci $16+(a-1)^2=4+(a-3)^2$. Se obține $16+a^2-2a+1=4+a^2-6a+9$, adică $4a=-4$ și $a=-1$.
+@ 6 trigonometrie
+Q: Măsurile unghiurilor $A$, $B$ și $C$ ale triunghiului $ABC$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice. Determinați măsura unghiului $B$.
+A: $\frac\pi3$
+D: $\frac\pi6$ ;; $\frac\pi4$ ;; $\frac\pi2$
+S: $2B=A+C$ și $A+B+C=\pi$, deci $3B=\pi$ și $B=\frac\pi3$.
+
+=== 2020 SS 01
+@ 1 exponentiale-radicali
+Q: Calculați $a=3+2\sqrt2+\frac1{3+2\sqrt2}$.
+A: $6$
+D: $3+4\sqrt2$ ;; $4$ ;; $9$
+S: $\frac1{3+2\sqrt2}=\frac{3-2\sqrt2}{9-8}=3-2\sqrt2$. Deci $a=3+2\sqrt2+3-2\sqrt2=6$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=2x+1$. Calculați $(f\circ f)(1)$.
+A: $7$
+D: $5$ ;; $9$ ;; $3$
+S: $f(1)=3$, iar $(f\circ f)(1)=f(3)=7$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $9^{x^2}=3\cdot3^x$.
+A: $\left\{-\frac12,1\right\}$
+D: $\{1\}$ ;; $\left\{-1,\frac12\right\}$ ;; $\left\{-\frac12\right\}$
+S: $3^{2x^2}=3^{x+1}$, deci $2x^2-x-1=0$ și $x\in\left\{-\frac12,1\right\}$.
+@ 4 combinatorica
+Q: Determinați numărul natural nenul $n$, știind că mulțimea $A=\{1,2,3,\dots,n\}$ are exact $10$ submulțimi cu două elemente.
+A: $5$
+D: $4$ ;; $10$ ;; $6$
+S: $C_n^2=\frac{n(n-1)}{2}=10$, deci $n^2-n-20=0$ și, cum $n$ este natural, $n=5$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $M(1,0)$, $N(7,0)$ și $A(a,3)$, unde $a$ este număr real. Știind că $AM=AN$, determinați lungimea segmentului $AO$.
+A: $5$
+D: $4$ ;; $7$ ;; $\sqrt{58}$
+S: $AM=AN$ dă $a=4$ (mijlocul lui $MN$). Atunci $A(4,3)$ și $AO=\sqrt{3^2+4^2}=5$.
+@ 6 trigonometrie
+Q: Se consideră $x\in\left(0,\frac\pi2\right)$ pentru care $3\cos x-2=2\cos2x$. Calculați $\cos x$.
+A: $\frac34$
+D: $\frac14$ ;; $\frac23$ ;; $\frac12$
+S: $2\cos2x=4\cos^2x-2$, deci $4\cos^2x-3\cos x=0$, adică $\cos x(4\cos x-3)=0$. Cum $x\in\left(0,\frac\pi2\right)$, $\cos x=\frac34$.

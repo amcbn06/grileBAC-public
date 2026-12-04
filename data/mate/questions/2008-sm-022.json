@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-022-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 22, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $0{,}a_1a_2a_3\\dots$ scrierea zecimală a numărului $\\frac37$. Calculați $a_1+a_2+\\dots+a_{2008}$.",
+  "options": [
+   "$9036$",
+   "$9037$",
+   "$9018$",
+   "$9045$"
+  ],
+  "answer": 1,
+  "explanation": "$\\frac37=0{,}(428571)$, perioadă cu suma $27$. $2008=6\\cdot334+4$: $334\\cdot27+(4+2+8+5)=9018+19=9037$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-022-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 22, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-3x+2$ și $g(x)=2x-1$. Rezolvați ecuația $(f\\circ g)(x)=0$.",
+  "options": [
+   "$\\left\\{\\frac32\\right\\}$",
+   "$\\left\\{1,\\frac32\\right\\}$",
+   "$\\{1,2\\}$",
+   "$\\left\\{\\frac12,1\\right\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$(2x-1)^2-3(2x-1)+2=4x^2-10x+6=0$, deci $x\\in\\left\\{1,\\frac32\\right\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-022-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 22, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\lg(8x+9)+\\lg x=1+\\lg(x^2-1)$.",
+  "options": [
+   "$\\left\\{\\frac{9-\\sqrt{161}}4,\\frac{9+\\sqrt{161}}4\\right\\}$",
+   "$\\frac{9+\\sqrt{161}}4$",
+   "$\\frac{9-\\sqrt{161}}4$",
+   "$5$"
+  ],
+  "answer": 1,
+  "explanation": "$x(8x+9)=10(x^2-1)$ dă $2x^2-9x-10=0$, cu $x=\\frac{9\\pm\\sqrt{161}}4$. Condițiile ($x>1$) lasă doar $x=\\frac{9+\\sqrt{161}}4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-022-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 22, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați inecuația $C_{4n+5}^{\\,n^2}>10$, cu $n\\in\\mathbb N$.",
+  "options": [
+   "$\\{2,3,4,5\\}$",
+   "$\\{2,3\\}$",
+   "$\\{2,3,4\\}$",
+   "$\\{1,2,3,4\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Trebuie $n^2\\le4n+5$, adică $n\\le5$. Valori: $n=0$: $1$; $n=1$: $9$; $n=2$: $C_{13}^4=715$; $n=3$: $C_{17}^9=24310$; $n=4$: $C_{21}^{16}=20349$; $n=5$: $C_{25}^{25}=1$. Convin $n\\in\\{2,3,4\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-022-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 22, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră dreptele $d_1:\\ x-2y=0$ și $d_2:\\ 2x-4y-1=0$. Calculați distanța dintre cele două drepte.",
+  "options": [
+   "$\\frac{\\sqrt5}5$",
+   "$\\frac12$",
+   "$\\frac{\\sqrt5}{10}$",
+   "$\\frac1{10}$"
+  ],
+  "answer": 2,
+  "explanation": "Dreptele sunt paralele; $O(0,0)\\in d_1$ și $d(O,d_2)=\\frac{|-1|}{\\sqrt{4+16}}=\\frac1{2\\sqrt5}=\\frac{\\sqrt5}{10}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-022-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 22, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin75^\\circ+\\sin15^\\circ$.",
+  "options": [
+   "$\\frac{\\sqrt6}2$",
+   "$\\frac{\\sqrt6}4$",
+   "$\\frac{\\sqrt2}2$",
+   "$\\frac{\\sqrt3}2$"
+  ],
+  "answer": 0,
+  "explanation": "$\\sin75^\\circ+\\sin15^\\circ=2\\sin45^\\circ\\cos30^\\circ=2\\cdot\\frac{\\sqrt2}2\\cdot\\frac{\\sqrt3}2=\\frac{\\sqrt6}2$.",
+  "review_status": "draft"
+ }
+]

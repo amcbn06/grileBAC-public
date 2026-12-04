@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-027-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 27, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați modulul numărului complex $1+i+i^2+i^3+\\dots+i^{2008}$.",
+  "options": [
+   "$2009$",
+   "$1$",
+   "$0$",
+   "$\\sqrt2$"
+  ],
+  "answer": 1,
+  "explanation": "Suma este $\\frac{i^{2009}-1}{i-1}$. Cum $2009=4\\cdot502+1$, $i^{2009}=i$, deci suma este $1$ și modulul $1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-027-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 27, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valoarea maximă a funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=-2x^2+x$.",
+  "options": [
+   "$-\\frac18$",
+   "$\\frac12$",
+   "$\\frac18$",
+   "$\\frac14$"
+  ],
+  "answer": 2,
+  "explanation": "Maximul este în $x=\\frac14$: $f\\left(\\frac14\\right)=-\\frac18+\\frac14=\\frac18$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-027-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 27, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în intervalul $(0,\\infty)$ ecuația $\\lg^2x+5\\lg x-6=0$.",
+  "options": [
+   "$\\{10\\}$",
+   "$\\{1,\\ -6\\}$",
+   "$\\left\\{10^{-1},\\ 10^6\\right\\}$",
+   "$\\left\\{10^{-6},\\ 10\\right\\}$"
+  ],
+  "answer": 3,
+  "explanation": "Cu $t=\\lg x$: $t^2+5t-6=0$, deci $t\\in\\{1,-6\\}$ și $x\\in\\{10,10^{-6}\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-027-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 27, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul funcțiilor $f:\\{0,1,2,3\\}\\to\\{0,1,2,3\\}$ care au proprietatea $f(0)+f(1)=2$.",
+  "options": [
+   "$24$",
+   "$64$",
+   "$48$",
+   "$32$"
+  ],
+  "answer": 2,
+  "explanation": "Perechile $(f(0),f(1))$ cu suma 2 sunt $(0,2),(1,1),(2,0)$: 3 perechi. $f(2)$ și $f(3)$ au câte 4 valori: $3\\cdot16=48$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-027-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 27, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În sistemul cartezian $xOy$ se consideră punctele $O(0,0)$, $A(1,2)$ și $B(3,1)$. Determinați măsura în radiani a unghiului $AOB$.",
+  "options": [
+   "$\\frac\\pi2$",
+   "$\\frac\\pi4$",
+   "$\\frac\\pi6$",
+   "$\\frac\\pi3$"
+  ],
+  "answer": 1,
+  "explanation": "$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=3+2=5$, $OA=\\sqrt5$, $OB=\\sqrt{10}$, deci $\\cos\\angle AOB=\\frac5{\\sqrt{50}}=\\frac{\\sqrt2}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-027-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 27, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Știind că $\\alpha\\in\\mathbb R$ și $\\sin\\alpha+\\cos\\alpha=\\frac13$, calculați $\\sin2\\alpha$.",
+  "options": [
+   "$-\\frac49$",
+   "$-\\frac19$",
+   "$\\frac89$",
+   "$-\\frac89$"
+  ],
+  "answer": 3,
+  "explanation": "Ridicând la pătrat: $1+\\sin2\\alpha=\\frac19$, deci $\\sin2\\alpha=-\\frac89$.",
+  "review_status": "draft"
+ }
+]

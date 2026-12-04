@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-056-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 56, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb C$ ecuația $|z|+z=4+4i$.",
+  "options": [
+   "$4+4i$",
+   "$4i$",
+   "$3+4i$",
+   "$-4i$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $z=a+bi$: $b=4$ și $\\sqrt{a^2+16}+a=4$, deci $\\sqrt{a^2+16}=4-a$ și $a=0$. $z=4i$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-056-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 56, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Știind că $x_1$ și $x_2$ sunt rădăcinile ecuației $x^2+3x+1=0$, calculați $\\frac{x_1^2+1}{x_1+1}+\\frac{x_2^2+1}{x_2+1}$.",
+  "options": [
+   "$1$",
+   "$3$",
+   "$-1$",
+   "$-3$"
+  ],
+  "answer": 3,
+  "explanation": "Din $x^2=-3x-1$: $x^2+1=-3x$. Suma este $-3\\left(\\frac{x_1}{x_1+1}+\\frac{x_2}{x_2+1}\\right)=-3\\cdot\\frac{2P+S}{P+S+1}=-3\\cdot\\frac{-1}{-1}=-3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-056-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 56, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $5\\cdot3^{2x}+\\frac13\\cdot15^x-2\\cdot25^x=0$.",
+  "options": [
+   "$-1$",
+   "$0$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "Împărțind la $25^x$ și notând $t=\\left(\\frac35\\right)^x$: $15t^2+t-6=0$, deci $t=\\frac35$ și $x=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-056-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 56, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În dezvoltarea $\\left(a^2+\\frac1{\\sqrt[3]a}\\right)^9$, $a\\ne0$, determinați rangul termenului care îl conține pe $a^4$.",
+  "options": [
+   "$9$",
+   "$8$",
+   "$6$",
+   "$7$"
+  ],
+  "answer": 3,
+  "explanation": "$T_{k+1}=C_9^k\\,a^{18-2k-\\frac k3}$. Din $18-\\frac{7k}3=4$ rezultă $k=6$, deci rangul este $7$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-056-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 56, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\vec u^{\\,2}-\\vec v^{\\,2}$, știind că $\\vec u-\\vec v=3\\vec i+2\\vec j$ și $\\vec u+\\vec v=2\\vec i+3\\vec j$.",
+  "options": [
+   "$0$",
+   "$12$",
+   "$13$",
+   "$5$"
+  ],
+  "answer": 1,
+  "explanation": "$\\vec u^{\\,2}-\\vec v^{\\,2}=(\\vec u-\\vec v)\\cdot(\\vec u+\\vec v)=3\\cdot2+2\\cdot3=12$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-056-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 56, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea razei cercului circumscris unui triunghi dreptunghic care are catetele de lungimi $5$ și $12$.",
+  "options": [
+   "$13$",
+   "$\\frac{17}2$",
+   "$6$",
+   "$\\frac{13}2$"
+  ],
+  "answer": 3,
+  "explanation": "Ipotenuza este $13$, iar raza cercului circumscris este jumătate din ea.",
+  "review_status": "draft"
+ }
+]

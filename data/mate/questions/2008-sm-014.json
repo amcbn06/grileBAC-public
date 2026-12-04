@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-014-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 14, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\lg\\frac12+\\lg\\frac23+\\lg\\frac34+\\dots+\\lg\\frac{99}{100}$.",
+  "options": [
+   "$-1$",
+   "$2$",
+   "$\\lg\\frac{99}{100}$",
+   "$-2$"
+  ],
+  "answer": 3,
+  "explanation": "Produsul telescopează: $\\lg\\left(\\frac12\\cdot\\frac23\\cdots\\frac{99}{100}\\right)=\\lg\\frac1{100}=-2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-014-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 14, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $a\\in\\mathbb R$ pentru care inecuația $ax^2+2(a+1)x+2a-1\\ge0$ nu are soluții în mulțimea numerelor reale.",
+  "options": [
+   "$\\left(-\\infty,\\frac{3-\\sqrt{13}}2\\right]$",
+   "$\\left(-\\infty,\\frac{3-\\sqrt{13}}2\\right)$",
+   "$\\left(-\\infty,\\frac{3+\\sqrt{13}}2\\right)$",
+   "$\\left(\\frac{3-\\sqrt{13}}2,0\\right)$"
+  ],
+  "answer": 1,
+  "explanation": "Trebuie $ax^2+2(a+1)x+2a-1<0$ pentru orice $x$: $a<0$ și $\\Delta'=-a^2+3a+1<0$, adică $a<\\frac{3-\\sqrt{13}}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-014-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 14, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\sqrt[3]{1-3x}+\\sqrt[3]{8-x}=\\sqrt[3]{9-4x}$.",
+  "options": [
+   "$\\left\\{\\frac94\\right\\}$",
+   "$\\left\\{\\frac13,\\ \\frac94,\\ 8\\right\\}$",
+   "$\\left\\{\\frac13,\\ 8\\right\\}$",
+   "$\\left\\{\\frac13,\\ \\frac94\\right\\}$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $a=\\sqrt[3]{1-3x}$, $b=\\sqrt[3]{8-x}$, $c=\\sqrt[3]{9-4x}$ avem $a^3+b^3=c^3$. Ridicând $a+b=c$ la cub rămâne $3abc=0$, deci $x=\\frac13$, $x=8$ sau $x=\\frac94$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-014-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 14, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul elementelor unei mulțimi, știind că aceasta are exact $121$ de submulțimi cu cel mult două elemente.",
+  "options": [
+   "$15$",
+   "$14$",
+   "$16$",
+   "$120$"
+  ],
+  "answer": 0,
+  "explanation": "$1+n+\\frac{n(n-1)}2=121$, deci $n^2+n=240$ și $n=15$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-014-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 14, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați ecuația dreptei $AB$, știind că $A(2,3)$ și $B(-5,4)$.",
+  "options": [
+   "$7x+y-17=0$",
+   "$x+7y-19=0$",
+   "$x-7y+19=0$",
+   "$x+7y-23=0$"
+  ],
+  "answer": 3,
+  "explanation": "Panta este $\\frac{4-3}{-5-2}=-\\frac17$, deci $y-3=-\\frac17(x-2)$, adică $x+7y-23=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-014-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 14, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Triunghiul ascuțitunghic $ABC$ are $AC=2\\sqrt3$ și raza cercului circumscris egală cu $2$. Calculați $m(\\angle B)$.",
+  "options": [
+   "$45^\\circ$",
+   "$30^\\circ$",
+   "$120^\\circ$",
+   "$60^\\circ$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin B=\\frac{AC}{2R}=\\frac{\\sqrt3}2$ și triunghiul este ascuțitunghic, deci $B=60^\\circ$.",
+  "review_status": "draft"
+ }
+]

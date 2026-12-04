@@ -1,4 +1,4 @@
-"""Marchează grile ca revizuite (adaugă „ok” pe rândul @ din data/src/official-*.txt).
+"""Marchează grile ca revizuite (adaugă „ok” pe rândul @ din data/bio/src/official-*.txt).
 
   python3 pipeline/approve.py 2024-v04-c1 2024-v04-d2     id-uri exacte
   python3 pipeline/approve.py 2024-                        tot ce începe cu prefixul (un an, o sesiune)
@@ -10,7 +10,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 
 
 def main(args):
@@ -19,7 +19,7 @@ def main(args):
     if not targets:
         sys.exit(__doc__)
     changed = 0
-    for f in sorted((ROOT / "data" / "src").glob("official-*.txt")):
+    for f in sorted((ROOT / "data" / "bio" / "src").glob("official-*.txt")):
         lines = f.read_text().split("\n")
         year = sess = None
         for i, line in enumerate(lines):

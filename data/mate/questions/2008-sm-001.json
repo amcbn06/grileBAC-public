@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-001-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 1, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul natural $n$ din egalitatea $1+5+9+\\dots+n=231$.",
+  "options": [
+   "$11$",
+   "$39$",
+   "$45$",
+   "$41$"
+  ],
+  "answer": 3,
+  "explanation": "Progresie aritmetică cu $a_1=1$, $r=4$. Suma a $k$ termeni este $k(2k-1)=231$, deci $k=11$ și $n=1+4\\cdot10=41$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-001-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 1, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați inecuația $2x^2-5x+3\\le0$.",
+  "options": [
+   "$\\left[1,\\frac32\\right]$",
+   "$\\left(1,\\frac32\\right)$",
+   "$\\left[-\\frac32,-1\\right]$",
+   "$(-\\infty,1]\\cup\\left[\\frac32,\\infty\\right)$"
+  ],
+  "answer": 0,
+  "explanation": "Rădăcinile sunt $1$ și $\\frac32$, iar parabola are ramurile în sus, deci $x\\in\\left[1,\\frac32\\right]$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-001-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 1, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați inversa funcției $f:(0,\\infty)\\to(1,\\infty)$, $f(x)=x^2+x+1$.",
+  "options": [
+   "$f^{-1}(x)=\\frac{-1+\\sqrt{4x-3}}2$",
+   "$f^{-1}(x)=\\frac{1+\\sqrt{4x-3}}2$",
+   "$f^{-1}(x)=\\frac{-1+\\sqrt{4x+3}}2$",
+   "$f^{-1}(x)=\\sqrt{x-1}$"
+  ],
+  "answer": 0,
+  "explanation": "Din $y=x^2+x+1$ rezultă $x^2+x+1-y=0$, cu rădăcina pozitivă $x=\\frac{-1+\\sqrt{4y-3}}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-001-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 1, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,3,\\dots,10\\}$. Determinați numărul submulțimilor lui $A$ care au trei elemente, iar suma lor este număr par.",
+  "options": [
+   "$55$",
+   "$60$",
+   "$50$",
+   "$120$"
+  ],
+  "answer": 1,
+  "explanation": "Suma e pară dacă toate trei sunt pare ($C_5^3=10$) sau unul par și două impare ($5\\cdot C_5^2=50$). Total $60$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-001-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 1, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $m\\in\\mathbb R$, astfel încât distanța dintre punctele $A(2,m)$ și $B(m,-2)$ să fie $4$.",
+  "options": [
+   "$\\{2\\}$",
+   "$\\{-4,4\\}$",
+   "$\\{-2,2\\}$",
+   "$\\{-2\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$(m-2)^2+(m+2)^2=16$, deci $2m^2+8=16$ și $m=\\pm2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-001-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 1, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Într-un triunghi $ABC$ are loc relația $\\cos^2A-\\cos^2B+\\cos^2C=1$. Triunghiul este:",
+  "options": [
+   "ascuțitunghic",
+   "dreptunghic în $A$",
+   "dreptunghic în $C$",
+   "dreptunghic în $B$"
+  ],
+  "answer": 3,
+  "explanation": "Dacă $B=90^\\circ$, $\\cos B=0$ și $\\cos^2A+\\cos^2C=\\cos^2A+\\sin^2A=1$, deci relația se verifică. Triunghiul este dreptunghic în $B$.",
+  "review_status": "draft"
+ }
+]

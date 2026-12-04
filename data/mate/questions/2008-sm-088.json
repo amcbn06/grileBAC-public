@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-088-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 88, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră numărul complex $z=\\frac{-1+i\\sqrt3}2$. Calculați $z^9$.",
+  "options": [
+   "$i$",
+   "$-1$",
+   "$1$",
+   "$z$"
+  ],
+  "answer": 2,
+  "explanation": "$z^3=1$, deci $z^9=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-088-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 88, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați imaginea intervalului $[-2,1]$ prin funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=-x^2-2x$.",
+  "options": [
+   "$[-3,1]$",
+   "$[0,1]$",
+   "$[-2,1]$",
+   "$[-3,0]$"
+  ],
+  "answer": 0,
+  "explanation": "Vârful este în $x=-1$, cu $f(-1)=1$ (maxim). $f(-2)=0$, $f(1)=-3$ (minim).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-088-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 88, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\arcsin(1-x)+\\arccos x=\\frac\\pi2$.",
+  "options": [
+   "$1$",
+   "$\\frac14$",
+   "$\\frac12$",
+   "$0$"
+  ],
+  "answer": 2,
+  "explanation": "$\\arcsin(1-x)=\\frac\\pi2-\\arccos x=\\arcsin x$, deci $1-x=x$ și $x=\\frac12$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-088-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 88, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $A=\\{1,2,3,4,5\\}$ și $M$ mulțimea funcțiilor definite pe $A$ cu valori în $A$. Calculați probabilitatea ca, alegând o funcție din $M$, aceasta să fie bijectivă.",
+  "options": [
+   "$\\frac{24}{3125}$",
+   "$\\frac4{125}$",
+   "$\\frac{24}{625}$",
+   "$\\frac6{125}$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt $5^5=3125$ de funcții, dintre care $5!=120$ bijective. $p=\\frac{120}{3125}=\\frac{24}{625}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-088-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 88, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie triunghiul $ABC$ și $M(0,3)$, $N(1,1)$, $P(-1,2)$ mijloacele laturilor $AB$, $BC$, respectiv $AC$. Determinați coordonatele punctelor $A$, $B$, $C$.",
+  "options": [
+   "$A(-2,4)$, $B(2,2)$, $C(0,0)$",
+   "$A(2,2)$, $B(-2,4)$, $C(0,0)$",
+   "$A(-2,2)$, $B(2,4)$, $C(0,0)$",
+   "$A(-2,4)$, $B(0,0)$, $C(2,2)$"
+  ],
+  "answer": 0,
+  "explanation": "$A=M+P-N=(-2,4)$, $B=M+N-P=(2,2)$, $C=N+P-M=(0,0)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-088-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 88, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $a\\in\\left(0,\\frac\\pi2\\right)$ astfel încât $\\sin a=\\frac45$. Calculați $\\operatorname{tg}\\frac a2$.",
+  "options": [
+   "$\\frac13$",
+   "$2$",
+   "$\\frac12$",
+   "$\\frac34$"
+  ],
+  "answer": 2,
+  "explanation": "$\\cos a=\\frac35$, deci $\\operatorname{tg}\\frac a2=\\frac{\\sin a}{1+\\cos a}=\\frac{4/5}{8/5}=\\frac12$.",
+  "review_status": "draft"
+ }
+]

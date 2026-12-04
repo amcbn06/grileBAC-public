@@ -1,0 +1,255 @@
+=== 2019 S1 06
+@ 1 numere-complexe
+Q: Calculați $(3-i\sqrt2)(3+i\sqrt2)$, unde $i^2=-1$.
+A: $11$
+D: $7$ ;; $9$ ;; $13$
+S: $(3-i\sqrt2)(3+i\sqrt2)=3^2-i^2\cdot2=9+2=11$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=2x+a$. Determinați numărul real $a$, știind că punctul $A(a,3)$ aparține graficului funcției $f$.
+A: $1$
+D: $3$ ;; $\frac13$ ;; $0$
+S: $f(a)=3$, deci $2a+a=3$ și $a=1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $2019^x+2019^{-x}=2$.
+A: $0$
+D: $1$ ;; $-1$ ;; $2019$
+S: $2019^x+2019^{-x}-2=0 \iff \left(2019^{x/2}-2019^{-x/2}\right)^2=0$, deci $2019^x=1$ și $x=0$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifra unităților impară.
+A: $\frac12$
+D: $\frac13$ ;; $\frac49$ ;; $\frac15$
+S: Sunt 90 de cazuri posibile și 45 de numere cu cifra unităților impară. $p=\frac{45}{90}=\frac12$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(3,-3)$ și $B(2,-2)$. Determinați ecuația dreptei $d$ care trece prin $A$ și este perpendiculară pe $AB$.
+A: $y=x-6$
+D: $y=-x$ ;; $y=x+6$ ;; $y=x-5$
+S: $m_{AB}=-1$, deci $m_d=1$. Ecuația este $y-y_A=1\cdot(x-x_A)$, adică $y=x-6$.
+@ 6 trigonometrie
+Q: Pentru orice numere reale $a$ și $b$, expresia $\sin(a-b)\sin(a+b)$ este egală cu:
+A: $\sin^2a-\sin^2b$
+D: $\sin^2a+\sin^2b$ ;; $\cos^2a-\cos^2b$ ;; $\sin a\sin b$
+S: $\sin(a-b)\sin(a+b)=(\sin a\cos b-\sin b\cos a)(\sin a\cos b+\sin b\cos a)=\sin^2a\cos^2b-\sin^2b\cos^2a=\sin^2a-\sin^2b$.
+
+=== 2021 S1 02
+@ 1 numere-complexe
+Q: Calculați $(1+i)^2-2(1+i)+2$, unde $i^2=-1$.
+A: $0$
+D: $2$ ;; $2i$ ;; $-2$
+S: $1+2i+i^2-2-2i+2=1-1=0$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2+ax-5$, unde $a$ este număr real. Determinați numărul real $a$, știind că punctul $M(1,2)$ aparține graficului funcției $f$.
+A: $6$
+D: $-6$ ;; $2$ ;; $8$
+S: $f(1)=2$, deci $1+a-5=2$ și $a=6$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_4(x^2+1)=\log_4x+\log_4(x+1)$.
+A: $1$
+D: $0$ ;; $-1$ ;; $2$
+S: $\log_4(x^2+1)=\log_4(x(x+1))$, deci $x^2+1=x^2+x$ și $x=1$, care convine.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie divizibil cu $2$ și cu $5$.
+A: $\frac1{10}$
+D: $\frac15$ ;; $\frac19$ ;; $\frac12$
+S: Sunt 90 de cazuri posibile. Numerele divizibile cu 2 și cu 5 sunt multiplii lui 10: 9 cazuri favorabile. $p=\frac{9}{90}=\frac{1}{10}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $M(3,4)$, $N(0,1)$ și $P(3,0)$. Determinați ecuația dreptei $d$ care trece prin $P$ și este paralelă cu dreapta $MN$.
+A: $y=x-3$
+D: $y=x+3$ ;; $y=-x+3$ ;; $y=-x-3$
+S: $m_{MN}=1$, deci $m_d=1$. Cum $P\in d$, ecuația este $y-0=1\cdot(x-3)$, adică $y=x-3$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$, dreptunghic în $C$. Calculați $\operatorname{tg}A\cdot\operatorname{tg}B$.
+A: $1$
+D: $-1$ ;; $0$ ;; $2$
+S: $\operatorname{tg}A=\frac{BC}{AC}$ și $\operatorname{tg}B=\frac{AC}{BC}$, deci $\operatorname{tg}A\cdot\operatorname{tg}B=1$.
+
+=== 2020 S1 06
+@ 1 numere-complexe
+Q: Calculați numărul $z=(1-i\sqrt2)(1+i\sqrt2)$, unde $i^2=-1$.
+A: $3$
+D: $-1$ ;; $1$ ;; $5$
+S: $z=1-i^2\cdot2=1+2=3$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=3x+a$, unde $a$ este număr real. Determinați numărul real $a$, știind că $f(x)+f(1-x)=7$, pentru orice număr real $x$.
+A: $2$
+D: $4$ ;; $\frac72$ ;; $1$
+S: $f(x)+f(1-x)=3x+a+3(1-x)+a=2a+3$. Din $2a+3=7$ rezultă $a=2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $5^x+5^{-x}=2$.
+A: $0$
+D: $1$ ;; $-1$ ;; $2$
+S: $5^x+5^{-x}-2=\left(5^{x/2}-5^{-x/2}\right)^2=0$, deci $5^x=1$ și $x=0$.
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{1,2,3,4,5\}$. Determinați numărul submulțimilor cu trei elemente ale lui $A$, care îl conțin pe $1$.
+A: $6$
+D: $4$ ;; $10$ ;; $12$
+S: Submulțimile căutate sunt formate din $1$ și două elemente din $\{2,3,4,5\}$: $C_4^2=\frac{4!}{2!\,2!}=6$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctul $M(-4,4)$. Determinați ecuația dreptei $d$ care trece prin $M$ și este perpendiculară pe dreapta $OM$.
+A: $y=x+8$
+D: $y=-x$ ;; $y=x-8$ ;; $y=-x+8$
+S: $m_{OM}=-1$ și $m_{OM}\cdot m_d=-1$, deci $m_d=1$. Ecuația este $y-4=x+4$, adică $y=x+8$.
+@ 6 trigonometrie
+Q: Triunghiul $ABC$ este dreptunghic în $A$ și $\sin B=\cos B$. Determinați măsura unghiului $B$.
+A: $\frac\pi4$
+D: $\frac\pi6$ ;; $\frac\pi3$ ;; $\frac\pi2$
+S: $\sin B=\frac{AC}{BC}$ și $\cos B=\frac{AB}{BC}$, deci $AB=AC$ și triunghiul este isoscel dreptunghic. Rezultă $B=\frac\pi4$.
+
+=== 2024 S1 10
+@ 1 exponentiale-radicali
+Q: Calculați $2\lg100+\lg2+\lg5$.
+A: $5$
+D: $4$ ;; $6$ ;; $10$
+S: $2\lg100=2\cdot2=4$ și $\lg2+\lg5=\lg10=1$, deci suma este $5$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x-6$. Determinați numărul real $a$ pentru care $f(a)+f(3a)=0$.
+A: $3$
+D: $6$ ;; $-3$ ;; $4$
+S: $f(a)=a-6$ și $f(3a)=3a-6$. Din $4a-12=0$ rezultă $a=3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $5^{3x}\cdot5^2=5^x$.
+A: $-1$
+D: $1$ ;; $2$ ;; $-2$
+S: $5^{3x+2}=5^x$, deci $3x+2=x$ și $x=-1$.
+@ 4 combinatorica
+Q: Determinați câte submulțimi cu două elemente, ambele numere pare, are mulțimea $A=\{1,2,4,6,8,9\}$.
+A: $6$
+D: $15$ ;; $12$ ;; $9$
+S: În $A$ sunt 4 numere pare, deci există $C_4^2=\frac{4!}{2!\,2!}=6$ submulțimi.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(3,1)$ și $B(3,0)$. Determinați coordonatele punctului $C$ pentru care $\overrightarrow{AC}=\overrightarrow{OB}$.
+A: $C(6,1)$
+D: $C(0,1)$ ;; $C(6,0)$ ;; $C(3,1)$
+S: $\overrightarrow{AC}=(x_C-3)\vec i+(y_C-1)\vec j$ și $\overrightarrow{OB}=3\vec i$, deci $x_C=6$ și $y_C=1$.
+@ 6 geometrie-plana
+Q: Se consideră triunghiul $ABC$, dreptunghic în $A$, cu aria egală cu $18$ și $B=\frac\pi4$. Determinați lungimea laturii $AB$.
+A: $6$
+D: $3\sqrt2$ ;; $9$ ;; $6\sqrt2$
+S: Unghiul $B=\frac\pi4$, deci $AB=AC$. Aria $\frac{AB^2}{2}=18$ dă $AB^2=36$, adică $AB=6$.
+
+=== 2025 S2 09
+@ 1 numere-complexe
+Q: Calculați $3(4-5i)+5i(3+2i)$, unde $i^2=-1$.
+A: $2$
+D: $22$ ;; $12$ ;; $-8$
+S: $12-15i+15i+10i^2=12-10=2$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=x+4$ și $g(x)=2x+a$, unde $a$ este număr real. Determinați numărul real $a$ pentru care $(g\circ f)(1)=1$.
+A: $-9$
+D: $9$ ;; $-10$ ;; $-4$
+S: $f(1)=5$ și $(g\circ f)(1)=g(5)=10+a$. Din $10+a=1$ rezultă $a=-9$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_2(6x-x^2)=\log_2(4+x)$.
+A: $\{1,4\}$
+D: $\{1\}$ ;; $\{4\}$ ;; $\{2,3\}$
+S: $6x-x^2=4+x$, deci $x^2-5x+4=0$ și $x\in\{1,4\}$. Ambele convin, fiindcă $6x-x^2>0$ și $4+x>0$.
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{3,4,5,7,9\}$. Determinați câte numere naturale impare, de două cifre distincte, se pot forma cu cifre din mulțimea $A$.
+A: $16$
+D: $20$ ;; $12$ ;; $10$
+S: Cifra unităților se alege în 4 moduri (3, 5, 7 sau 9), iar cifra zecilor, diferită de ea, în câte 4 moduri. Sunt $4\cdot4=16$ numere.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(0,2)$ și $B(6,4)$. Determinați coordonatele punctului $C$ pentru care $2\overrightarrow{AC}=\overrightarrow{OB}$.
+A: $C(3,4)$
+D: $C(6,6)$ ;; $C(3,2)$ ;; $C(6,2)$
+S: $\overrightarrow{OB}=6\vec i+4\vec j$ și $2\overrightarrow{AC}=2x_C\vec i+2(y_C-2)\vec j$, deci $x_C=3$ și $y_C=4$.
+@ 6 geometrie-plana
+Q: Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AB=4$ și raza cercului circumscris egală cu $4$. Calculați aria triunghiului $ABC$.
+A: $8\sqrt3$
+D: $16\sqrt3$ ;; $16$ ;; $4\sqrt3$
+S: Raza cercului circumscris este $\frac{BC}{2}=4$, deci $BC=8$. Atunci $AC=\sqrt{64-16}=4\sqrt3$, iar aria este $\frac{4\cdot4\sqrt3}{2}=8\sqrt3$.
+
+=== 2018 S2 09
+@ 1 exponentiale-radicali
+Q: Calculați $\left|1-\sqrt2\right|+\left|2-\sqrt2\right|$.
+A: $1$
+D: $3$ ;; $3-2\sqrt2$ ;; $2\sqrt2-3$
+S: $|1-\sqrt2|=\sqrt2-1$ și $|2-\sqrt2|=2-\sqrt2$. Suma este $\sqrt2-1+2-\sqrt2=1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=11-x$ și $g(x)=1-11x$. Rezolvați în mulțimea numerelor reale inecuația $f(x)\ge g(x)$.
+A: $[-1,+\infty)$
+D: $(-\infty,-1]$ ;; $(-1,+\infty)$ ;; $[1,+\infty)$
+S: $11-x\ge1-11x\iff10x\ge-10\iff x\ge-1$, deci $x\in[-1,+\infty)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $3^x\cdot2^{x+1}=72$.
+A: $2$
+D: $3$ ;; $1$ ;; $6$
+S: $3^x\cdot2^x\cdot2=72$, deci $6^x=36$ și $x=2$.
+@ 4 combinatorica
+Q: Determinați câte numere naturale de trei cifre distincte se pot forma folosind doar cifre impare.
+A: $60$
+D: $125$ ;; $120$ ;; $30$
+S: Cifra sutelor se alege în 5 moduri, cea a zecilor în 4 moduri, iar cea a unităților în 3 moduri: $5\cdot4\cdot3=60$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(-3,3)$, $B(1,3)$ și $C(1,5)$. Calculați aria triunghiului $ABC$.
+A: $4$
+D: $8$ ;; $2$ ;; $6$
+S: $AB=4$ și $BC=2$, iar triunghiul $ABC$ este dreptunghic în $B$. Aria este $\frac{4\cdot2}{2}=4$.
+@ 6 trigonometrie
+Q: Calculați lungimea razei cercului circumscris triunghiului $ABC$, știind că $BC=4$, $B=\frac\pi3$ și $C=\frac\pi6$.
+A: $2$
+D: $4$ ;; $2\sqrt3$ ;; $\frac{4\sqrt3}{3}$
+S: $A=\pi-\left(\frac\pi3+\frac\pi6\right)=\frac\pi2$, deci $BC$ este diametru și $R=\frac{BC}{2}=2$.
+
+=== 2019 S2 07
+@ 1 multimi-numere
+Q: Calculați suma elementelor mulțimii $A=\{n\in\mathbb N\mid |n-1|\le4\}$.
+A: $15$
+D: $10$ ;; $21$ ;; $9$
+S: $|n-1|\le4$ și $n\in\mathbb N$ dau $n\le5$, deci $A=\{0,1,2,3,4,5\}$. Suma este $0+1+2+3+4+5=15$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-2x+m$, unde $m$ este număr real. Determinați numărul real $m$, știind că vârful parabolei asociate funcției $f$ are ordonata egală cu $2$.
+A: $3$
+D: $1$ ;; $2$ ;; $-3$
+S: $\Delta=4-4m$, iar ordonata vârfului este $-\frac{\Delta}{4}=\frac{4m-4}{4}=m-1$. Din $m-1=2$ rezultă $m=3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\sqrt{x+3}=\sqrt{9-x}$.
+A: $3$
+D: $-3$ ;; $6$ ;; $\frac92$
+S: $x+3=9-x$, deci $2x=6$ și $x=3$, care convine.
+@ 4 combinatorica
+Q: Determinați numărul submulțimilor cu cel puțin $8$ elemente ale unei mulțimi cu exact $10$ elemente.
+A: $56$
+D: $55$ ;; $46$ ;; $100$
+S: Sunt $C_{10}^8+C_{10}^9+C_{10}^{10}=45+10+1=56$ submulțimi.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(5,1)$, $B(-1,3)$ și $C(8,10)$. Determinați lungimea segmentului $CD$, unde punctul $D$ este mijlocul segmentului $AB$.
+A: $10$
+D: $\sqrt{10}$ ;; $5$ ;; $2\sqrt5$
+S: $D(2,2)$, iar $CD=\sqrt{(8-2)^2+(10-2)^2}=\sqrt{100}=10$.
+@ 6 trigonometrie
+Q: Calculați $1+\cos\pi+\cos2\pi+\cos3\pi+\dots+\cos2019\pi$.
+A: $0$
+D: $1$ ;; $-1$ ;; $2019$
+S: $\cos2k\pi=1$ și $\cos(2k+1)\pi=-1$, deci suma este $1+(-1)+1+(-1)+\dots+1+(-1)=0$.
+
+=== 2026 S1 03
+@ 1 numere-complexe
+Q: Se consideră numărul complex $z=3-i$. Calculați $z(z+2i)$.
+A: $10$
+D: $8$ ;; $9$ ;; $6$
+S: $z(z+2i)=(3-i)(3+i)=9-i^2=9+1=10$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=3x-4$. Determinați numărul real $a$ pentru care $f(a)+f(-2a)=a$.
+A: $-2$
+D: $2$ ;; $-\frac83$ ;; $-8$
+S: $f(a)=3a-4$ și $f(-2a)=-6a-4$. Din $-3a-8=a$ rezultă $a=-2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\sqrt{x^2+7}=2\sqrt{x+1}$.
+A: $\{1,3\}$
+D: $\{1\}$ ;; $\{3\}$ ;; $\{-3,-1\}$
+S: Ridicând la pătrat: $x^2+7=4(x+1)$, deci $x^2-4x+3=0$ și $x\in\{1,3\}$. Ambele convin.
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{1,2,3,5,7\}$. Determinați câte dintre submulțimile mulțimii $A$ au exact trei elemente și conțin numărul $5$.
+A: $6$
+D: $10$ ;; $4$ ;; $12$
+S: Submulțimile căutate sunt formate din $5$ și două elemente din $A\setminus\{5\}$, care are 4 elemente: $C_4^2=6$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(3,6)$, $B(4,1)$ și $C(5,a)$, unde $a$ este număr real. Determinați numărul real $a$ pentru care dreptele $OA$ și $BC$ sunt paralele.
+A: $3$
+D: $2$ ;; $5$ ;; $\frac72$
+S: $m_{OA}=2$ și $m_{BC}=a-1$. Din $m_{OA}=m_{BC}$ rezultă $a=3$.
+@ 6 trigonometrie
+Q: Se consideră expresia $E(x)=(1+\operatorname{tg}^2x)\sin\frac x2+\cos3x$, unde $x\in\left(0,\frac\pi2\right)$. Calculați $E\left(\frac\pi3\right)$.
+A: $1$
+D: $3$ ;; $2$ ;; $0$
+S: $\operatorname{tg}\frac\pi3=\sqrt3$, $\sin\frac\pi6=\frac12$, $\cos\pi=-1$. Deci $E\left(\frac\pi3\right)=(1+3)\cdot\frac12-1=1$.

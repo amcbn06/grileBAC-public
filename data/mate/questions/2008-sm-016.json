@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-016-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 16, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Șirul $(a_n)_{n\\ge1}$ este dat de $a_1=2$ și $a_n=a_{n-1}+n^2+n$, $n\\ge2$. Se știe că $a_n=\\frac{n(n+1)(n+2)}3$. Calculați $a_{10}$.",
+  "options": [
+   "$330$",
+   "$660$",
+   "$220$",
+   "$440$"
+  ],
+  "answer": 3,
+  "explanation": "$a_{10}=\\frac{10\\cdot11\\cdot12}3=440$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-016-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 16, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valorile lui $a\\in\\mathbb R$ pentru care $\\frac{x^2+ax+2}{x^2+1}\\ge0$, pentru orice $x\\in\\mathbb R$.",
+  "options": [
+   "$\\left(-2\\sqrt2,2\\sqrt2\\right)$",
+   "$\\left[-2\\sqrt2,2\\sqrt2\\right]$",
+   "$\\left(-\\infty,-2\\sqrt2\\right]\\cup\\left[2\\sqrt2,\\infty\\right)$",
+   "$[-4,4]$"
+  ],
+  "answer": 1,
+  "explanation": "Cum $x^2+1>0$, trebuie $x^2+ax+2\\ge0$ pentru orice $x$: $\\Delta=a^2-8\\le0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-016-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 16, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\arcsin\\frac{2-x}{1+x^2}=\\frac\\pi2$.",
+  "options": [
+   "$\\left\\{\\frac{1-\\sqrt5}2,\\frac{1+\\sqrt5}2\\right\\}$",
+   "$\\left\\{\\frac{-1+\\sqrt5}2\\right\\}$",
+   "$\\left\\{\\frac{-1-\\sqrt5}2,\\frac{-1+\\sqrt5}2\\right\\}$",
+   "$\\{-1,1\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$\\frac{2-x}{1+x^2}=1$ dă $x^2+x-1=0$, deci $x=\\frac{-1\\pm\\sqrt5}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-016-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 16, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $C_n^8=C_n^{10}$.",
+  "options": [
+   "$9$",
+   "$18$",
+   "$20$",
+   "$17$"
+  ],
+  "answer": 1,
+  "explanation": "$C_n^8=C_n^{10}$ implică $8+10=n$, deci $n=18$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-016-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 16, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați cel mai mare unghi al triunghiului $ABC$, știind că $A(2,-2)$, $B(2,3)$, $C(-2,3)$.",
+  "options": [
+   "$120^\\circ$",
+   "unghiul $A$",
+   "unghiul $B$, de $90^\\circ$",
+   "unghiul $C$"
+  ],
+  "answer": 2,
+  "explanation": "$AB=5$ (vertical) și $BC=4$ (orizontal), deci unghiul $B$ este drept, iar $AC=\\sqrt{41}$ este latura cea mai mare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-016-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 16, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $\\alpha\\in\\left(\\frac\\pi2,\\pi\\right)$ astfel încât $\\sin\\alpha=\\frac35$. Calculați $\\sin2\\alpha$.",
+  "options": [
+   "$-\\frac{24}{25}$",
+   "$-\\frac{12}{25}$",
+   "$\\frac{24}{25}$",
+   "$-\\frac7{25}$"
+  ],
+  "answer": 0,
+  "explanation": "$\\cos\\alpha=-\\frac45$, deci $\\sin2\\alpha=2\\cdot\\frac35\\cdot\\left(-\\frac45\\right)=-\\frac{24}{25}$.",
+  "review_status": "draft"
+ }
+]

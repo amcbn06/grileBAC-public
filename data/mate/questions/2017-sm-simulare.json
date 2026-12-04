@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2017-sm-simulare-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2017, Simulare, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $\\frac{2+i}{2-i}+\\frac{2-i}{2+i}$, unde $i^2=-1$.",
+  "options": [
+   "$\\frac45$",
+   "$1$",
+   "$\\frac85$",
+   "$\\frac65$"
+  ],
+  "answer": 3,
+  "explanation": "Suma este $\\frac{(2+i)^2+(2-i)^2}{(2-i)(2+i)}=\\frac{4+4i+i^2+4-4i+i^2}{4-i^2}=\\frac{6}{5}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sm-simulare-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2017, Simulare, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră $x_1$ și $x_2$ soluțiile ecuației $x^2-(2m+3)x+m^2+3m+2=0$, unde $m$ este număr real. Calculați $(x_1-x_2)^2$.",
+  "options": [
+   "$0$",
+   "$2$",
+   "$(2m+3)^2$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "$x_1+x_2=2m+3$ și $x_1x_2=m^2+3m+2$. $(x_1-x_2)^2=(x_1+x_2)^2-4x_1x_2=4m^2+12m+9-4m^2-12m-8=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sm-simulare-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2017, Simulare, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x-3}=5-x$.",
+  "options": [
+   "$7$",
+   "$4$",
+   "$3$",
+   "$\\{4,7\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$x-3=(5-x)^2$, deci $x^2-11x+28=0$. $x=7$ nu verifică ecuația, iar $x=4$ o verifică.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sm-simulare-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2017, Simulare, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați câte numere naturale de trei cifre distincte, formate doar cu cifre pare, se pot forma.",
+  "options": [
+   "$100$",
+   "$48$",
+   "$60$",
+   "$64$"
+  ],
+  "answer": 1,
+  "explanation": "Cifra sutelor se alege în 4 moduri (2, 4, 6, 8), cea a zecilor în 4 moduri (inclusiv 0, diferită de prima), iar cea a unităților în 3 moduri: $4\\cdot4\\cdot3=48$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sm-simulare-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2017, Simulare, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ și punctele $M$, $N$, $P$, mijloacele laturilor $AB$, $BC$, respectiv $AC$. Exprimați $\\overrightarrow{BM}+\\overrightarrow{BN}$.",
+  "options": [
+   "$\\overrightarrow{PB}$",
+   "$\\overrightarrow{MN}$",
+   "$\\overrightarrow{AC}$",
+   "$\\overrightarrow{BP}$"
+  ],
+  "answer": 3,
+  "explanation": "$MP\\parallel BC$ și $NP\\parallel AB$, deci $BNPM$ este paralelogram, iar $\\overrightarrow{BM}+\\overrightarrow{BN}=\\overrightarrow{BP}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sm-simulare-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2017, Simulare, item 6"
+  },
+  "type": "single",
+  "statement": "Determinați numerele reale $x\\in\\left[\\frac\\pi2,\\pi\\right]$, știind că $\\sin2x=\\cos x$.",
+  "options": [
+   "$\\left\\{\\frac\\pi2,\\frac{5\\pi}6\\right\\}$",
+   "$\\left\\{\\frac\\pi2,\\frac{2\\pi}3\\right\\}$",
+   "$\\left\\{\\frac{5\\pi}6\\right\\}$",
+   "$\\left\\{\\frac\\pi2\\right\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$2\\sin x\\cos x=\\cos x\\iff\\cos x(2\\sin x-1)=0$. Pe $\\left[\\frac\\pi2,\\pi\\right]$: $\\cos x=0$ dă $x=\\frac\\pi2$, iar $\\sin x=\\frac12$ dă $x=\\frac{5\\pi}6$.",
+  "review_status": "draft"
+ }
+]

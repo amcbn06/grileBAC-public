@@ -39,7 +39,7 @@ const g = globalThis as unknown as { __bank?: Bank };
 
 export function bank(): Bank {
   if (g.__bank) return g.__bank;
-  const dir = path.join(process.cwd(), "data");
+  const dir = path.join(process.cwd(), "data", "bio");
   const chapters: Chapter[] = JSON.parse(fs.readFileSync(path.join(dir, "taxonomy.json"), "utf8")).chapters;
   const qdir = path.join(dir, "questions");
   const questions: Question[] = fs

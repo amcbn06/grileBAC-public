@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2015-sm-simulare-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2015, Simulare, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați partea reală a numărului complex $z=\\frac{3+2i}{2-3i}$.",
+  "options": [
+   "$1$",
+   "$\\frac{12}{13}$",
+   "$0$",
+   "$\\frac6{13}$"
+  ],
+  "answer": 2,
+  "explanation": "$z=\\frac{(3+2i)(2+3i)}{4+9}=\\frac{13i}{13}=i$, deci partea reală este $0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-sm-simulare-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2015, Simulare, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $a$, știind că funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+x-a$ are graficul tangent axei $Ox$.",
+  "options": [
+   "$\\frac14$",
+   "$-4$",
+   "$-\\frac14$",
+   "$-\\frac12$"
+  ],
+  "answer": 2,
+  "explanation": "Tangența înseamnă $\\Delta=0$. $\\Delta=1+4a$, deci $a=-\\frac14$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-sm-simulare-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2015, Simulare, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $2^{2x}+3\\cdot4^x-16=0$.",
+  "options": [
+   "$0$",
+   "$1$",
+   "$\\frac12$",
+   "$2$"
+  ],
+  "answer": 1,
+  "explanation": "$4^x+3\\cdot4^x=16$, deci $4\\cdot4^x=16$, $4^x=4$ și $x=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-sm-simulare-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2015, Simulare, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,3,4,5,6,7\\}$. Calculați probabilitatea ca, alegând una dintre submulțimile cu două elemente ale lui $A$, aceasta să aibă un singur element par.",
+  "options": [
+   "$\\frac37$",
+   "$\\frac57$",
+   "$\\frac12$",
+   "$\\frac47$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt $C_7^2=21$ de cazuri posibile. Un element par (3 variante) și unul impar (4 variante): $3\\cdot4=12$ cazuri favorabile. $p=\\frac{12}{21}=\\frac47$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-sm-simulare-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2015, Simulare, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $M(2,3)$ și $N(4,1)$. Determinați ecuația mediatoarei segmentului $MN$.",
+  "options": [
+   "$y=x-2$",
+   "$y=x+1$",
+   "$y=x-1$",
+   "$y=-x+4$"
+  ],
+  "answer": 2,
+  "explanation": "Mijlocul lui $MN$ este $P(3,2)$ și $m_{MN}=-1$, deci panta mediatoarei este $1$. Ecuația este $y-2=x-3$, adică $y=x-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-sm-simulare-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2015, Simulare, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați $\\left(\\sin x+\\sin(\\pi-x)\\right)^2+\\left(\\cos x+\\cos(2\\pi-x)\\right)^2$, pentru orice număr real $x$.",
+  "options": [
+   "$8$",
+   "$1$",
+   "$2$",
+   "$4$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin(\\pi-x)=\\sin x$ și $\\cos(2\\pi-x)=\\cos x$. Expresia este $(2\\sin x)^2+(2\\cos x)^2=4$.",
+  "review_status": "draft"
+ }
+]

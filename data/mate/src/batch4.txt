@@ -1,0 +1,255 @@
+=== 2023 SS 06
+@ 1 numere-complexe
+Q: Calculați $(2-i)^2+i(4+i)$, unde $i^2=-1$.
+A: $2$
+D: $0$ ;; $4$ ;; $-2$
+S: $4-4i+i^2+4i+i^2=4-1-1=2$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x+3$. Determinați numărul real $m$ pentru care $(f\circ f)(m)=2m$.
+A: $6$
+D: $3$ ;; $-6$ ;; $2$
+S: $(f\circ f)(m)=m+6$. Din $m+6=2m$ rezultă $m=6$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $5^{x+1}-3\cdot5^x=10$.
+A: $1$
+D: $2$ ;; $5$ ;; $0$
+S: $5\cdot5^x-3\cdot5^x=10$, deci $2\cdot5^x=10$, $5^x=5$ și $x=1$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele mai mari sau egale cu $7$.
+A: $\frac1{10}$
+D: $\frac19$ ;; $\frac3{10}$ ;; $\frac1{30}$
+S: Sunt 90 de cazuri posibile. Cifrele pot fi 7, 8 sau 9, deci sunt $3\cdot3=9$ cazuri favorabile. $p=\frac9{90}=\frac1{10}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(0,4)$, $B(3,-2)$ și $C(2a,a)$, unde $a$ este număr real nenul. Calculați produsul pantelor dreptelor $AB$ și $OC$.
+A: $-1$
+D: $1$ ;; $-2$ ;; $-\frac12$
+S: $m_{AB}=\frac{-2-4}{3}=-2$ și $m_{OC}=\frac{a}{2a}=\frac12$. Produsul este $-2\cdot\frac12=-1$, deci dreptele sunt perpendiculare.
+@ 6 trigonometrie
+Q: Se consideră expresia $E(x)=\sin x+4\cos\frac x3\sin\frac{2x}3$, unde $x$ este număr real. Calculați $E\left(\frac\pi2\right)$.
+A: $4$
+D: $3$ ;; $1+2\sqrt3$ ;; $5$
+S: $\sin\frac\pi2=1$, $\cos\frac\pi6=\frac{\sqrt3}2$ și $\sin\frac\pi3=\frac{\sqrt3}2$. Deci $E\left(\frac\pi2\right)=1+4\cdot\frac34=4$.
+
+=== 2023 SM Model
+@ 1 numere-complexe
+Q: Determinați numerele reale $a$ și $b$ pentru care $(a+bi)(1+i)=4$, unde $i^2=-1$.
+A: $a=2,\ b=-2$
+D: $a=2,\ b=2$ ;; $a=4,\ b=0$ ;; $a=-2,\ b=2$
+S: $(a+bi)(1+i)=a-b+(a+b)i=4$, deci $a-b=4$ și $a+b=0$. Rezultă $a=2$ și $b=-2$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=mx^2-2x+m$, unde $m$ este număr real nenul. Determinați numerele reale $m$ pentru care $f(m-x)=f(m+x)$, pentru orice număr real $x$.
+A: $\{-1,1\}$
+D: $\{1\}$ ;; $\{-1\}$ ;; $\{0,1\}$
+S: Egalitatea se reduce la $x(m^2-1)=0$ pentru orice $x$, deci $m^2-1=0$ și $m\in\{-1,1\}$, care convin.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $2\log_2(2x)-1=\log_2(x^2+x+2)$.
+A: $2$
+D: $-1$ ;; $\{-1,2\}$ ;; $1$
+S: $\log_2(2x^2)=\log_2(x^2+x+2)$, deci $x^2-x-2=0$. $x=-1$ nu convine (logaritmul lui $2x$ nu există), iar $x=2$ convine.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\{1,2,3,4\}$ și mulțimea $F=\{f\mid f:A\to A\}$. Determinați probabilitatea ca, alegând un element $f$ din $F$, acesta să verifice inegalitatea $f(n)\le n$, pentru orice $n\in A$.
+A: $\frac3{32}$
+D: $\frac1{16}$ ;; $\frac18$ ;; $\frac1{24}$
+S: $F$ are $4^4=256$ de elemente. Pentru fiecare $n$, $f(n)$ se alege în $n$ moduri, deci sunt $1\cdot2\cdot3\cdot4=24$ cazuri favorabile. $p=\frac{24}{256}=\frac3{32}$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(5,3)$ și $B(-1,5)$. Determinați coordonatele punctului $C$, știind că $\overrightarrow{CA}+\overrightarrow{CB}=2\overrightarrow{OC}$.
+A: $C(1,2)$
+D: $C(2,4)$ ;; $C(4,2)$ ;; $C\left(\frac12,1\right)$
+S: Cu $M$ mijlocul lui $AB$, $\overrightarrow{CA}+\overrightarrow{CB}=2\overrightarrow{CM}$, deci $\overrightarrow{CM}=\overrightarrow{OC}$ și $C$ este mijlocul lui $OM$. Cum $M(2,4)$, rezultă $C(1,2)$.
+@ 6 geometrie-plana
+Q: Se consideră triunghiul $ABC$, cu $AB=8$, măsura unghiului $C$ de $30^\circ$ și punctul $O$, centrul cercului circumscris triunghiului $ABC$. Determinați distanța de la punctul $O$ la latura $AB$.
+A: $4\sqrt3$
+D: $4$ ;; $8$ ;; $2\sqrt3$
+S: $R=\frac{AB}{2\sin C}=\frac{8}{2\cdot\frac12}=8$. Triunghiul $OAB$ este echilateral cu latura 8, deci distanța de la $O$ la $AB$ este $\frac{8\sqrt3}{2}=4\sqrt3$.
+
+=== 2023 SM Simulare
+@ 1 numere-complexe
+Q: Se consideră numerele complexe $z_1=1+2i$ și $z_2=1-i$. Calculați $z_1^2+4z_2$.
+A: $1$
+D: $5$ ;; $-7$ ;; $-3$
+S: $z_1^2=1+4i+4i^2=-3+4i$ și $4z_2=4-4i$. Suma este $1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=3x+1$ și $g(x)=x^2+x+m$, unde $m$ este număr real. Determinați numărul real $m$ pentru care graficele funcțiilor $f$ și $g$ au exact un punct comun.
+A: $2$
+D: $1$ ;; $3$ ;; $-2$
+S: $f(x)=g(x)$ dă $x^2-2x+m-1=0$, care trebuie să aibă o singură soluție: $\Delta=4-4(m-1)=8-4m=0$, deci $m=2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\lg(x^2+9)=2\lg\left(x\sqrt{10}\right)$.
+A: $1$
+D: $-1$ ;; $\{-1,1\}$ ;; $3$
+S: $x^2+9=10x^2$, deci $x^2=1$. $x=-1$ nu convine, iar $x=1$ convine.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A$ a numerelor naturale de cel mult două cifre. Determinați probabilitatea ca, alegând un număr din mulțimea $A$, acesta să fie divizibil cu $9$.
+A: $\frac3{25}$
+D: $\frac{11}{100}$ ;; $\frac19$ ;; $\frac1{10}$
+S: $A=\{0,1,\dots,99\}$ are 100 de elemente. Multiplii lui 9 sunt $9\cdot0,9\cdot1,\dots,9\cdot11$: 12 cazuri favorabile. $p=\frac{12}{100}=\frac3{25}$.
+@ 5 vectori
+Q: În triunghiul $ABC$, punctul $M$ este mijlocul laturii $AC$, iar punctele $D$ și $E$ aparțin segmentului $AB$, astfel încât $AD=BE$. Exprimați $\overrightarrow{MD}+\overrightarrow{ME}$ în funcție de $\overrightarrow{CB}$.
+A: $\overrightarrow{CB}$
+D: $\overrightarrow{BC}$ ;; $2\overrightarrow{CB}$ ;; $\vec0$
+S: $\overrightarrow{MD}=\overrightarrow{MA}+\overrightarrow{AD}$ și $\overrightarrow{ME}=\overrightarrow{MC}+\overrightarrow{CB}+\overrightarrow{BE}$. Cum $\overrightarrow{MA}+\overrightarrow{MC}=\vec0$ și $\overrightarrow{AD}+\overrightarrow{BE}=\vec0$, suma este $\overrightarrow{CB}$.
+@ 6 trigonometrie
+Q: Determinați $x\in[0,\pi]$ pentru care $\sin2x=1+\cos2x$.
+A: $\left\{\frac\pi4,\frac\pi2\right\}$
+D: $\left\{\frac\pi4\right\}$ ;; $\left\{\frac\pi2\right\}$ ;; $\left\{0,\frac\pi4\right\}$
+S: $2\sin x\cos x=2\cos^2x$, deci $\cos x(\sin x-\cos x)=0$. Pentru $x\in[0,\pi]$ obținem $x=\frac\pi2$ sau $x=\frac\pi4$.
+
+=== 2022 SS 03
+@ 1 numere-complexe
+Q: Calculați $5(1+2i)-2i(5-i)$, unde $i^2=-1$.
+A: $3$
+D: $7$ ;; $5$ ;; $-3$
+S: $5+10i-10i+2i^2=5-2=3$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-2x-3$. Determinați numărul real $a$ pentru care $f(a)=1+a^2$.
+A: $-2$
+D: $2$ ;; $-1$ ;; $-\frac12$
+S: $a^2-2a-3=1+a^2$, deci $-2a=4$ și $a=-2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_3(2x^2+1)=2$.
+A: $\{-2,2\}$
+D: $\{2\}$ ;; $\{-2\}$ ;; $\{-\sqrt2,\sqrt2\}$
+S: $2x^2+1=9$, deci $x^2=4$ și $x\in\{-2,2\}$, care convin.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele impare și distincte.
+A: $\frac29$
+D: $\frac5{18}$ ;; $\frac14$ ;; $\frac15$
+S: Sunt 90 de cazuri posibile. Cifra zecilor se alege în 5 moduri, iar cea a unităților (impară, diferită) în 4 moduri: 20 de cazuri favorabile. $p=\frac{20}{90}=\frac29$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(2,0)$, $B(1,6)$ și $C(4,2)$. Determinați coordonatele punctului $D$, știind că $\overrightarrow{AB}=\overrightarrow{DC}$.
+A: $D(5,-4)$
+D: $D(5,4)$ ;; $D(3,-4)$ ;; $D(-5,4)$
+S: Patrulaterul $ABCD$ este paralelogram, deci $AC$ și $BD$ au același mijloc. Mijlocul lui $AC$ este $(3,1)$, de unde $D(5,-4)$.
+@ 6 geometrie-plana
+Q: Se consideră triunghiul $ABC$, dreptunghic în $A$, astfel încât $BC=10$ și $\sin B=2\sin C$. Calculați lungimea laturii $AB$.
+A: $2\sqrt5$
+D: $4\sqrt5$ ;; $5\sqrt2$ ;; $2\sqrt{10}$
+S: $\sin B=\frac{AC}{BC}$ și $\sin C=\frac{AB}{BC}$, deci $AC=2AB$. Din $AB^2+AC^2=100$ rezultă $5AB^2=100$, deci $AB=2\sqrt5$.
+
+=== 2022 SM Model
+@ 1 progresii
+Q: Numerele $6-3\sqrt3$, $\sqrt3$ și $2+\sqrt3$ sunt termeni consecutivi ai unei progresii geometrice. Calculați produsul $(6-3\sqrt3)(2+\sqrt3)$.
+A: $3$
+D: $12$ ;; $9$ ;; $6\sqrt3$
+S: $(6-3\sqrt3)(2+\sqrt3)=12+6\sqrt3-6\sqrt3-9=3=(\sqrt3)^2$, în acord cu proprietatea termenului din mijloc.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2+mx+1$, unde $m$ este număr real. Determinați numerele reale $m$ pentru care axa $Ox$ este tangentă graficului funcției $f$.
+A: $\{-2,2\}$
+D: $\{2\}$ ;; $\{-2\}$ ;; $\{-4,4\}$
+S: Axa $Ox$ este tangentă graficului dacă $\Delta=0$, adică $m^2-4=0$, deci $m\in\{-2,2\}$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $5^{x+2}=5^x+24$.
+A: $0$
+D: $1$ ;; $2$ ;; $-1$
+S: $25\cdot5^x-5^x=24$, deci $5^x=1$ și $x=0$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre distincte, acesta să aibă cifra zecilor multiplu de $3$.
+A: $\frac13$
+D: $\frac3{10}$ ;; $\frac19$ ;; $\frac29$
+S: Sunt 81 de numere de două cifre distincte. Cifra zecilor poate fi 3, 6 sau 9, iar cea a unităților se alege în 9 moduri: $3\cdot9=27$ cazuri favorabile. $p=\frac{27}{81}=\frac13$.
+@ 5 vectori
+Q: Se consideră triunghiul $ABC$, punctul $D$ mijlocul laturii $AC$ și punctul $M$ astfel încât $\overrightarrow{MA}+2\overrightarrow{MB}+3\overrightarrow{MC}=\vec0$. Determinați numărul real $k$ pentru care $\overrightarrow{MD}=k\cdot\overrightarrow{AB}$.
+A: $-\frac13$
+D: $\frac13$ ;; $-\frac23$ ;; $-3$
+S: Cum $\overrightarrow{MB}=\overrightarrow{MA}+\overrightarrow{AB}$, relația devine $3(\overrightarrow{MA}+\overrightarrow{MC})+2\overrightarrow{AB}=\vec0$, adică $6\overrightarrow{MD}+2\overrightarrow{AB}=\vec0$. Rezultă $\overrightarrow{MD}=-\frac13\overrightarrow{AB}$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$, în care $AC=3$ și măsurile unghiurilor $A$ și $B$ sunt de $30^\circ$, respectiv $60^\circ$. Calculați lungimea laturii $AB$.
+A: $2\sqrt3$
+D: $3\sqrt3$ ;; $6$ ;; $\sqrt3$
+S: $C=90^\circ$, deci triunghiul este dreptunghic în $C$. $\sin B=\frac{AC}{AB}$, deci $\frac{\sqrt3}{2}=\frac3{AB}$ și $AB=2\sqrt3$.
+
+=== 2022 SM Simulare
+@ 1 numere-complexe
+Q: Se consideră numerele complexe $z_1=1-2i$ și $z_2=2+i$. Calculați $(z_1+i)(z_2-1)$.
+A: $2$
+D: $0$ ;; $1$ ;; $2i$
+S: $(1-2i+i)(2+i-1)=(1-i)(1+i)=1-i^2=2$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2+4x+m$, unde $m$ este număr real. Determinați valorile reale ale lui $m$ pentru care $f(x)>0$, pentru orice număr real $x$.
+A: $(4,+\infty)$
+D: $[4,+\infty)$ ;; $(-\infty,4)$ ;; $(0,+\infty)$
+S: Trebuie ca $\Delta<0$, adică $16-4m<0$, deci $m\in(4,+\infty)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $1+2\log_2\sqrt{x-2}=\log_2x$.
+A: $4$
+D: $2$ ;; $3$ ;; $\{2,4\}$
+S: $1+\log_2(x-2)=\log_2x$, deci $\log_2\frac{x}{x-2}=1$, adică $\frac{x}{x-2}=2$ și $x=4$, care convine.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A$ a numerelor naturale de două cifre. Calculați probabilitatea ca, alegând un număr $n$ din $A$, acesta să aibă exact doi multipli în mulțimea $A$.
+A: $\frac8{45}$
+D: $\frac15$ ;; $\frac4{45}$ ;; $\frac{17}{90}$
+S: Exact doi multipli în $A$ înseamnă $2n\le99<3n$, deci $n\in\{34,35,\dots,49\}$: 16 cazuri favorabile din 90. $p=\frac{16}{90}=\frac8{45}$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(-2,-2)$, $B(3,1)$ și $M(2,4)$. Determinați coordonatele punctului $N$, astfel încât patrulaterul $ABMN$ să fie paralelogram.
+A: $N(-3,1)$
+D: $N(7,7)$ ;; $N(-3,-1)$ ;; $N(3,1)$
+S: Mijlocul lui $AM$ este $P(0,1)$, iar $AM$ și $BN$ au același mijloc. De aici $N(-3,1)$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$ în care $\sin(A+B)+\cos C=1$. Determinați măsura unghiului $C$.
+A: $\frac\pi2$
+D: $\frac\pi4$ ;; $\frac\pi3$ ;; $\frac\pi6$
+S: $A+B=\pi-C$, deci $\sin C+\cos C=1$. Ridicând la pătrat: $1+\sin2C=1$, deci $\sin2C=0$ și, cum $C\in(0,\pi)$, $C=\frac\pi2$.
+
+=== 2021 S2 04
+@ 1 multimi-numere
+Q: Calculați media aritmetică a numerelor reale $a=2021-\sqrt2$ și $b=2021+\sqrt2$.
+A: $2021$
+D: $4042$ ;; $2021-\sqrt2$ ;; $\sqrt2$
+S: $m_a=\frac{a+b}{2}=\frac{2\cdot2021}{2}=2021$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-3x+1$. Determinați numărul real $m$, știind că punctul $A(1,m)$ aparține graficului funcției $f$.
+A: $-1$
+D: $1$ ;; $5$ ;; $-3$
+S: $f(1)=m$, deci $1-3+1=m$ și $m=-1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_3\left(\sqrt x+3\right)+\log_3\left(\sqrt x-3\right)=2$.
+A: $18$
+D: $12$ ;; $27$ ;; $9$
+S: $\log_3(x-9)=2$, deci $x-9=9$ și $x=18$, care convine.
+@ 4 combinatorica
+Q: Determinați numărul de elemente ale unei mulțimi, știind că aceasta are exact $16$ submulțimi.
+A: $4$
+D: $8$ ;; $16$ ;; $5$
+S: O mulțime cu $n$ elemente are $2^n$ submulțimi. Din $2^n=16$ rezultă $n=4$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $M(3,0)$, $N(8,3)$ și $P(6,3)$. Determinați coordonatele punctului $Q$, știind că $\overrightarrow{MN}+\overrightarrow{MP}=\overrightarrow{MQ}$.
+A: $Q(11,6)$
+D: $Q(14,6)$ ;; $Q(11,3)$ ;; $Q(5,0)$
+S: $\overrightarrow{MN}+\overrightarrow{MP}=(5+3)\vec i+(3+3)\vec j$, deci $MNQP$ este paralelogram, iar $Q(11,6)$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul ascuțitunghic $ABC$ în care $\sin2A\cdot\cos A=\sin A$. Determinați măsura unghiului $A$.
+A: $\frac\pi4$
+D: $\frac\pi6$ ;; $\frac\pi3$ ;; $\frac\pi8$
+S: $2\sin A\cos^2A=\sin A$, deci $\cos^2A=\frac12$. Cum $A$ este ascuțit, $\cos A=\frac{\sqrt2}2$ și $A=\frac\pi4$.
+
+=== 2021 SS 07
+@ 1 numere-complexe
+Q: Calculați modulul numărului complex $z=(2+3i)(2-3i)-(9-3i)$.
+A: $5$
+D: $7$ ;; $\sqrt7$ ;; $25$
+S: $z=4+9-9+3i=4+3i$, deci $|z|=\sqrt{4^2+3^2}=5$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=x-2$ și $g(x)=5x+20$. Calculați $(g\circ f)(2)$.
+A: $20$
+D: $0$ ;; $10$ ;; $30$
+S: $f(2)=0$, deci $(g\circ f)(2)=g(0)=20$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $4^{x-5}=\frac1{16}$.
+A: $3$
+D: $7$ ;; $-3$ ;; $1$
+S: $4^{x-5}=4^{-2}$, deci $x-5=-2$ și $x=3$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de trei cifre, acesta să aibă produsul cifrelor egal cu $8$.
+A: $\frac1{90}$
+D: $\frac1{45}$ ;; $\frac1{100}$ ;; $\frac1{30}$
+S: Sunt 900 de cazuri posibile. Numerele cu produsul cifrelor 8 sunt $118,181,811,124,142,214,241,412,421,222$: 10 cazuri favorabile. $p=\frac{10}{900}=\frac1{90}$.
+@ 5 vectori
+Q: Se consideră paralelogramul $ABCD$ cu $AB=4$, $BC=6$ și măsura unghiului $ABC$ de $120^\circ$. Determinați modulul vectorului $\overrightarrow{AM}$, unde punctul $M$ este mijlocul segmentului $BD$.
+A: $\sqrt{19}$
+D: $2\sqrt{19}$ ;; $\sqrt7$ ;; $\sqrt{13}$
+S: $M$ este mijlocul diagonalei $AC$, deci $AM=\frac{AC}{2}$. $AC^2=16+36-2\cdot4\cdot6\cos120^\circ=76$, deci $AC=2\sqrt{19}$ și $AM=\sqrt{19}$.
+@ 6 geometrie-plana
+Q: Se consideră triunghiul $ABC$ cu $AB=12$, $AC=16$ și $BC=20$. Notăm cu $r$ raza cercului înscris și cu $R$ raza cercului circumscris. Calculați raportul $\frac rR$.
+A: $\frac25$
+D: $\frac12$ ;; $\frac35$ ;; $\frac45$
+S: $BC^2=AB^2+AC^2$, deci triunghiul este dreptunghic în $A$ și $R=\frac{BC}{2}=10$. Aria este $96$ și semiperimetrul $24$, deci $r=\frac{96}{24}=4$. Raportul este $\frac4{10}=\frac25$.

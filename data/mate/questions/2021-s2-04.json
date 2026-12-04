@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2021-s2-04-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "multimi-numere",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2021, Sesiunea 2, varianta 4, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați media aritmetică a numerelor reale $a=2021-\\sqrt2$ și $b=2021+\\sqrt2$.",
+  "options": [
+   "$\\sqrt2$",
+   "$2021$",
+   "$4042$",
+   "$2021-\\sqrt2$"
+  ],
+  "answer": 1,
+  "explanation": "$m_a=\\frac{a+b}{2}=\\frac{2\\cdot2021}{2}=2021$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-s2-04-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2021, Sesiunea 2, varianta 4, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-3x+1$. Determinați numărul real $m$, știind că punctul $A(1,m)$ aparține graficului funcției $f$.",
+  "options": [
+   "$5$",
+   "$1$",
+   "$-3$",
+   "$-1$"
+  ],
+  "answer": 3,
+  "explanation": "$f(1)=m$, deci $1-3+1=m$ și $m=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-s2-04-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2021, Sesiunea 2, varianta 4, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3\\left(\\sqrt x+3\\right)+\\log_3\\left(\\sqrt x-3\\right)=2$.",
+  "options": [
+   "$12$",
+   "$27$",
+   "$9$",
+   "$18$"
+  ],
+  "answer": 3,
+  "explanation": "$\\log_3(x-9)=2$, deci $x-9=9$ și $x=18$, care convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-s2-04-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2021, Sesiunea 2, varianta 4, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați numărul de elemente ale unei mulțimi, știind că aceasta are exact $16$ submulțimi.",
+  "options": [
+   "$8$",
+   "$4$",
+   "$5$",
+   "$16$"
+  ],
+  "answer": 1,
+  "explanation": "O mulțime cu $n$ elemente are $2^n$ submulțimi. Din $2^n=16$ rezultă $n=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-s2-04-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2021, Sesiunea 2, varianta 4, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $M(3,0)$, $N(8,3)$ și $P(6,3)$. Determinați coordonatele punctului $Q$, știind că $\\overrightarrow{MN}+\\overrightarrow{MP}=\\overrightarrow{MQ}$.",
+  "options": [
+   "$Q(14,6)$",
+   "$Q(11,3)$",
+   "$Q(11,6)$",
+   "$Q(5,0)$"
+  ],
+  "answer": 2,
+  "explanation": "$\\overrightarrow{MN}+\\overrightarrow{MP}=(5+3)\\vec i+(3+3)\\vec j$, deci $MNQP$ este paralelogram, iar $Q(11,6)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-s2-04-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2021, Sesiunea 2, varianta 4, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul ascuțitunghic $ABC$ în care $\\sin2A\\cdot\\cos A=\\sin A$. Determinați măsura unghiului $A$.",
+  "options": [
+   "$\\frac\\pi4$",
+   "$\\frac\\pi3$",
+   "$\\frac\\pi8$",
+   "$\\frac\\pi6$"
+  ],
+  "answer": 0,
+  "explanation": "$2\\sin A\\cos^2A=\\sin A$, deci $\\cos^2A=\\frac12$. Cum $A$ este ascuțit, $\\cos A=\\frac{\\sqrt2}2$ și $A=\\frac\\pi4$.",
+  "review_status": "draft"
+ }
+]

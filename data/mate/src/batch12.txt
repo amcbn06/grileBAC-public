@@ -1,0 +1,223 @@
+=== 2009 S1 iunie | Iunie
+@ 1 numere-complexe
+Q: Calculați partea reală a numărului complex $\left(\sqrt3+i\right)^6$.
+A: $-64$
+D: $64$ ;; $0$ ;; $-32$
+S: $\sqrt3+i=2\left(\cos\frac\pi6+i\sin\frac\pi6\right)$, deci $\left(\sqrt3+i\right)^6=2^6(\cos\pi+i\sin\pi)=-64$. Partea reală este $-64$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:(0,\infty)\to\mathbb R$, $f(x)=\frac1{\sqrt[3]x}$. Calculați $(f\circ f)(512)$.
+A: $2$
+D: $\frac18$ ;; $8$ ;; $\frac12$
+S: $f(512)=\frac1{\sqrt[3]{512}}=\frac18$, iar $(f\circ f)(512)=f\left(\frac18\right)=\frac1{\sqrt[3]{1/8}}=2$.
+@ 3 trigonometrie
+Q: Rezolvați în mulțimea numerelor reale ecuația $\cos2x+\sin x=0$.
+A: $\left\{\frac\pi2+2k\pi\right\}\cup\left\{(-1)^{k+1}\frac\pi6+k\pi\right\},\ k\in\mathbb Z$
+D: $\left\{\frac\pi2+2k\pi\right\},\ k\in\mathbb Z$ ;; $\left\{(-1)^k\frac\pi6+k\pi\right\},\ k\in\mathbb Z$ ;; $\left\{\frac\pi2+2k\pi\right\}\cup\left\{(-1)^k\frac\pi6+k\pi\right\},\ k\in\mathbb Z$
+S: $\cos2x=1-2\sin^2x$, deci $2\sin^2x-\sin x-1=0$, cu $\sin x=1$ sau $\sin x=-\frac12$. Prima dă $x=\frac\pi2+2k\pi$, a doua $x=(-1)^k\arcsin\left(-\frac12\right)+k\pi=(-1)^{k+1}\frac\pi6+k\pi$.
+@ 4 combinatorica
+Q: Se consideră mulțimea $M=\{0,1,2,3,4,5\}$. Determinați numărul tripletelor $(a,b,c)$ cu proprietatea că $a,b,c\in M$ și $a<b<c$.
+A: $20$
+D: $120$ ;; $60$ ;; $10$
+S: Fiecare triplet corespunde unei submulțimi cu 3 elemente ale lui $M$, deci sunt $C_6^3=\frac{6!}{3!\,3!}=20$.
+@ 5 geometrie-analitica
+Q: Calculați distanța dintre dreptele paralele $x+2y=6$ și $2x+4y=11$.
+A: $\frac{\sqrt5}{10}$
+D: $\frac12$ ;; $\frac{\sqrt5}{5}$ ;; $\frac1{10}$
+S: Punctul $A(0,3)$ aparține primei drepte. Distanța de la $A$ la $2x+4y-11=0$ este $\frac{|12-11|}{\sqrt{4+16}}=\frac1{2\sqrt5}=\frac{\sqrt5}{10}$.
+@ 6 vectori
+Q: Paralelogramul $ABCD$ are $AB=1$, $BC=2$ și $m(\angle BAD)=60^\circ$. Calculați produsul scalar $\overrightarrow{AC}\cdot\overrightarrow{AD}$.
+A: $5$
+D: $3$ ;; $4$ ;; $6$
+S: $\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{AD}$, deci $\overrightarrow{AC}\cdot\overrightarrow{AD}=\overrightarrow{AB}\cdot\overrightarrow{AD}+AD^2=1\cdot2\cdot\cos60^\circ+4=1+4=5$.
+
+=== 2009 S2 august | August
+@ 1 numere-complexe
+Q: Calculați $\left(1+i\sqrt3\right)^3$.
+A: $-8$
+D: $8$ ;; $-8i$ ;; $2$
+S: $1+i\sqrt3=2\left(\cos\frac\pi3+i\sin\frac\pi3\right)$, deci $\left(1+i\sqrt3\right)^3=8(\cos\pi+i\sin\pi)=-8$, număr întreg.
+@ 2 functii-ecuatii
+Q: Determinați imaginea funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2-x+2$.
+A: $\left[\frac74,+\infty\right)$
+D: $\left(-\infty,\frac74\right]$ ;; $\left[\frac12,+\infty\right)$ ;; $[2,+\infty)$
+S: $\Delta=1-8=-7$, iar $a>0$, deci $\operatorname{Im}f=\left[-\frac\Delta{4a},+\infty\right)=\left[\frac74,+\infty\right)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\sqrt{-2x+1}=5$.
+A: $-12$
+D: $12$ ;; $-13$ ;; $-2$
+S: Condiția: $-2x+1\ge0$. Ridicând la pătrat: $-2x+1=25$, deci $x=-12$, care convine.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un număr $\overline{ab}$ din mulțimea numerelor naturale de două cifre, să avem $a+b=4$.
+A: $\frac2{45}$
+D: $\frac1{45}$ ;; $\frac1{15}$ ;; $\frac1{18}$
+S: Sunt 90 de cazuri posibile. Suma cifrelor 4 o au numerele $13,31,22,40$: 4 cazuri favorabile. $p=\frac4{90}=\frac2{45}$.
+@ 5 geometrie-analitica
+Q: Determinați ecuația dreptei care trece prin punctul $A(-1,1)$ și este perpendiculară pe dreapta $d:\ 5x-4y+1=0$.
+A: $y=-\frac45x+\frac15$
+D: $y=\frac54x+\frac94$ ;; $y=-\frac54x-\frac14$ ;; $y=-\frac45x+\frac95$
+S: $m_d=\frac54$, deci panta perpendicularei este $-\frac45$. Ecuația este $y-1=-\frac45(x+1)$, adică $y=-\frac45x+\frac15$.
+@ 6 trigonometrie
+Q: Calculați perimetrul triunghiului $ABC$, știind că $AB=6$, $B=\frac\pi4$ și $C=\frac\pi6$.
+A: $6+9\sqrt2+3\sqrt6$
+D: $6+6\sqrt2+3\sqrt6$ ;; $6+9\sqrt2$ ;; $12+3\sqrt6$
+S: $A=\frac{7\pi}{12}$. Din teorema sinusurilor: $AC=\frac{6\sin\frac\pi4}{\sin\frac\pi6}=6\sqrt2$ și $BC=\frac{6\sin\frac{7\pi}{12}}{\sin\frac\pi6}=12\cdot\frac{\sqrt6+\sqrt2}4=3\sqrt6+3\sqrt2$. Perimetrul este $6+6\sqrt2+3\sqrt6+3\sqrt2=6+9\sqrt2+3\sqrt6$.
+
+=== 2010 S1 09 | Iunie, varianta 9
+@ 1 numere-complexe
+Q: Calculați $\big((1-i)(i-1)\big)^4$.
+A: $16$
+D: $-16$ ;; $4$ ;; $8$
+S: $(1-i)(i-1)=i-1-i^2+i=2i$, deci $(2i)^4=16$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:(-3,3)\to\mathbb R$, $f(x)=\ln\frac{3-x}{3+x}$. Calculați $f(x)+f(-x)$, pentru orice $x\in(-3,3)$.
+A: $0$
+D: $1$ ;; $2\ln\frac{3-x}{3+x}$ ;; $\ln9$
+S: $f(-x)=\ln\frac{3+x}{3-x}=-\ln\frac{3-x}{3+x}=-f(x)$, deci $f(x)+f(-x)=0$ (funcția este impară).
+@ 3 functii-ecuatii
+Q: Determinați soluțiile întregi ale inecuației $x^2+2x-8<0$.
+A: $\{-3,-2,-1,0,1\}$
+D: $\{-2,-1,0,1\}$ ;; $\{-3,-2,-1,0,1,2\}$ ;; $\{-4,-3,-2,-1,0,1,2\}$
+S: Rădăcinile lui $x^2+2x-8$ sunt $-4$ și $2$, deci $x\in(-4,2)$. Soluțiile întregi sunt $-3,-2,-1,0,1$.
+@ 4 combinatorica
+Q: Câte elemente din mulțimea $A=\{1,2,3,\dots,100\}$ sunt divizibile cu $4$ sau cu $5$?
+A: $40$
+D: $45$ ;; $35$ ;; $50$
+S: Divizibile cu 4: 25. Cu 5: 20. Cu 4 și 5 (adică 20): 5. Rezultă $25+20-5=40$.
+@ 5 vectori
+Q: În sistemul de coordonate $xOy$ se consideră punctele $M(1,-2)$, $N(-3,-1)$ și $P(-1,2)$. Determinați coordonatele punctului $Q$ astfel încât $MNPQ$ să fie paralelogram.
+A: $Q(3,1)$
+D: $Q(-5,-5)$ ;; $Q(1,3)$ ;; $Q(-1,-1)$
+S: $\overrightarrow{MQ}=(a-1)\vec i+(b+2)\vec j$ și $\overrightarrow{NP}=2\vec i+3\vec j$. Din $\overrightarrow{MQ}=\overrightarrow{NP}$ rezultă $a=3$ și $b=1$.
+@ 6 geometrie-plana
+Q: Triunghiul $ABC$ are $AB=6$, $AC=3$ și $BC=5$. Calculați lungimea înălțimii $[AD]$.
+A: $\frac{4\sqrt{14}}5$
+D: $\frac{2\sqrt{14}}5$ ;; $\frac{4\sqrt{14}}3$ ;; $2\sqrt{14}$
+S: Semiperimetrul este $p=7$, iar aria (Heron) este $\sqrt{7\cdot1\cdot4\cdot2}=2\sqrt{14}$. Atunci $AD=\frac{2\cdot A}{BC}=\frac{4\sqrt{14}}5$.
+
+=== 2012 SM Model
+@ 1 multimi-numere
+Q: Determinați numărul elementelor mulțimii $A=\{x\in\mathbb Z\mid|x+1|\le24\}$.
+A: $49$
+D: $48$ ;; $50$ ;; $24$
+S: $-24\le x+1\le24$, deci $-25\le x\le23$. Mulțimea are $25+1+23=49$ de elemente.
+@ 2 functii-ecuatii
+Q: Determinați coordonatele punctelor de intersecție ale dreptei $y=2x-1$ cu parabola $y=2x^2-3x+1$.
+A: $(2,3)$ și $\left(\frac12,0\right)$
+D: $(2,3)$ și $\left(\frac12,1\right)$ ;; $(-2,-5)$ și $\left(-\frac12,-2\right)$ ;; $(2,3)$ și $(1,1)$
+S: $2x^2-3x+1=2x-1$, deci $2x^2-5x+2=0$ și $x\in\left\{2,\frac12\right\}$. Punctele sunt $(2,3)$ și $\left(\frac12,0\right)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\sqrt[3]{1+7x}=1+x$.
+A: $\{-4,0,1\}$
+D: $\{0,1\}$ ;; $\{-4,1\}$ ;; $\{-4,0\}$
+S: Ridicând la puterea a treia: $1+7x=1+3x+3x^2+x^3$, adică $x(x^2+3x-4)=0$. Soluțiile sunt $0$, $1$ și $-4$ (radicalul de ordin 3 nu are condiții de existență).
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{1,2,\dots,10\}$. Determinați numărul submulțimilor cu 3 elemente ale mulțimii $A$, care conțin exact 2 numere impare.
+A: $50$
+D: $100$ ;; $45$ ;; $60$
+S: Se aleg 2 numere impare din cele 5 în $C_5^2=10$ moduri și un număr par din cele 5 în 5 moduri. Rezultă $5\cdot10=50$ submulțimi.
+@ 5 geometrie-analitica
+Q: Determinați ecuația mediatoarei segmentului $[AB]$, unde $A(1,-2)$ și $B(3,4)$.
+A: $y=-\frac13x+\frac53$
+D: $y=3x-5$ ;; $y=-3x+7$ ;; $y=-\frac13x-\frac13$
+S: Mijlocul lui $AB$ este $M(2,1)$ și $m_{AB}=3$, deci mediatoarea are panta $-\frac13$: $y-1=-\frac13(x-2)$, adică $y=-\frac13x+\frac53$.
+@ 6 trigonometrie
+Q: Știind că $x\in\left(0,\frac\pi2\right)$ și $\cos2x=\frac13$, calculați $\sin x$.
+A: $\frac{\sqrt3}3$
+D: $\frac{\sqrt6}3$ ;; $\frac13$ ;; $\frac{\sqrt2}3$
+S: $\cos2x=1-2\sin^2x=\frac13$, deci $\sin^2x=\frac13$. Cum $x$ este în primul cadran, $\sin x=\frac{\sqrt3}3$.
+
+=== 2012 S1 05 | Iulie, varianta 5
+@ 1 numere-complexe
+Q: Calculați modulul numărului complex $(1+i)^2$.
+A: $2$
+D: $4$ ;; $2\sqrt2$ ;; $\sqrt2$
+S: $(1+i)^2=1+2i+i^2=2i$, iar $|2i|=2$.
+@ 2 functii-ecuatii
+Q: Determinați coordonatele punctelor de intersecție ale graficelor funcțiilor $f,g:\mathbb R\to\mathbb R$, $f(x)=x^2+2x$ și $g(x)=-x-2$.
+A: $(-1,-1)$ și $(-2,0)$
+D: $(-1,1)$ și $(-2,0)$ ;; $(-1,-1)$ și $(2,0)$ ;; $(1,-3)$ și $(2,-4)$
+S: $x^2+2x=-x-2$, deci $x^2+3x+2=0$ și $x\in\{-1,-2\}$. $f(-1)=-1$ și $f(-2)=0$, deci punctele sunt $(-1,-1)$ și $(-2,0)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale inecuația $2^{x+1}\le4$.
+A: $(-\infty,1]$
+D: $(-\infty,2]$ ;; $(-\infty,1)$ ;; $[1,+\infty)$
+S: $2^{x+1}\le2^2$ și baza $2>1$, deci $x+1\le2$, adică $x\le1$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând la întâmplare una dintre submulțimile cu trei elemente ale mulțimii $A=\{1,2,3,4,5\}$, elementele submulțimii alese să fie termeni consecutivi ai unei progresii aritmetice.
+A: $\frac25$
+D: $\frac15$ ;; $\frac3{10}$ ;; $\frac12$
+S: Sunt $C_5^3=10$ cazuri posibile. Cele favorabile sunt $\{1,2,3\},\{2,3,4\},\{3,4,5\},\{1,3,5\}$: 4 cazuri. $p=\frac4{10}=\frac25$.
+@ 5 vectori
+Q: Determinați numărul real $a$ pentru care vectorii $\vec u=\vec i-2\vec j$ și $\vec v=a\vec i-\vec j$ au produsul scalar $\vec u\cdot\vec v=3$.
+A: $1$
+D: $5$ ;; $-1$ ;; $2$
+S: $\vec u\cdot\vec v=1\cdot a+(-2)(-1)=a+2=3$, deci $a=1$.
+@ 6 trigonometrie
+Q: Calculați cosinusul unghiului $A$ al triunghiului $ABC$ în care $AB=4$, $AC=5$ și $BC=7$.
+A: $-\frac15$
+D: $\frac15$ ;; $-\frac45$ ;; $-\frac89$
+S: $\cos A=\frac{AB^2+AC^2-BC^2}{2\cdot AB\cdot AC}=\frac{16+25-49}{40}=-\frac15$.
+
+=== 2012 S2 09 | August, varianta 9
+@ 1 exponentiale-radicali
+Q: Calculați $\log_2\left(\sqrt7+\sqrt3\right)+\log_2\left(\sqrt7-\sqrt3\right)$.
+A: $2$
+D: $1$ ;; $4$ ;; $\log_27$
+S: $\log_2\left[(\sqrt7+\sqrt3)(\sqrt7-\sqrt3)\right]=\log_2(7-3)=\log_24=2$.
+@ 2 functii-ecuatii
+Q: Calculați distanța dintre punctele de intersecție cu axa $Ox$ a graficului funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2+5x+4$.
+A: $3$
+D: $5$ ;; $1$ ;; $4$
+S: $f(x)=0$ dă $x\in\{-4,-1\}$, deci punctele sunt $A(-4,0)$ și $B(-1,0)$, iar distanța dintre ele este $3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $3^x+3^{x+1}=4$.
+A: $0$
+D: $1$ ;; $-1$ ;; $\log_32$
+S: $3^x+3\cdot3^x=4$, deci $3^x=1$ și $x=0$.
+@ 4 combinatorica
+Q: Determinați rangul termenului care conține $x^{14}$ în dezvoltarea binomului $\left(x+\frac1{\sqrt x}\right)^{20}$, $x>0$.
+A: $5$
+D: $4$ ;; $6$ ;; $7$
+S: $T_{k+1}=C_{20}^kx^{20-\frac{3k}2}$. Din $20-\frac{3k}2=14$ rezultă $k=4$, deci termenul căutat este $T_5$, de rang $5$.
+@ 5 geometrie-analitica
+Q: Determinați ecuația dreptei care trece prin punctul $A(3,3)$ și este paralelă cu dreapta $d:\ 3x+2y-1=0$.
+A: $y=-\frac32x+\frac{15}2$
+D: $y=\frac32x-\frac32$ ;; $y=-\frac32x+\frac12$ ;; $y=-\frac23x+5$
+S: $m_d=-\frac32$, deci paralela are aceeași pantă: $y-3=-\frac32(x-3)$, adică $y=-\frac32x+\frac{15}2$.
+@ 6 trigonometrie
+Q: Determinați măsura unghiului $C$ al triunghiului $ABC$, știind că $BC=2$, $AB=\sqrt2$ și măsura unghiului $BAC$ este egală cu $45^\circ$.
+A: $30^\circ$
+D: $45^\circ$ ;; $60^\circ$ ;; $150^\circ$
+S: Din teorema sinusurilor, $\sin C=\frac{AB\cdot\sin A}{BC}=\frac{\sqrt2\cdot\frac{\sqrt2}2}2=\frac12$. Cum $AB<BC$, unghiul $C$ este mai mic decât $A$, deci $C=30^\circ$.
+
+=== 2012 SS 07 | Sesiune specială (olimpici), varianta 7
+@ 1 functii-ecuatii
+Q: Determinați numărul real $m$, știind că mulțimile $A=\{2\}$ și $B=\{x\in\mathbb R\mid x^2+mx+4=0\}$ sunt egale.
+A: $-4$
+D: $4$ ;; $-2$ ;; $-5$
+S: $2\in B$ dă $4+2m+4=0$, deci $m=-4$. Pentru $m=-4$, $x^2-4x+4=0$ are doar soluția $2$, deci $B=\{2\}$.
+@ 2 functii-ecuatii
+Q: Determinați coordonatele vârfului parabolei asociate funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2-3x+2$.
+A: $V\left(\frac32,-\frac14\right)$
+D: $V\left(-\frac32,-\frac14\right)$ ;; $V\left(\frac32,\frac14\right)$ ;; $V(3,2)$
+S: $x_V=-\frac b{2a}=\frac32$ și $\Delta=9-8=1$, deci $y_V=-\frac\Delta{4a}=-\frac14$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale inecuația $3^{\log_3x}<1$.
+A: $(0,1)$
+D: $(-\infty,1)$ ;; $(0,1]$ ;; $(1,+\infty)$
+S: Condiția de existență: $x>0$. $3^{\log_3x}=x$, deci inecuația devine $x<1$. Soluția este $x\in(0,1)$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând la întâmplare unul dintre numerele naturale de 2 cifre, acesta să fie format doar din cifre impare.
+A: $\frac5{18}$
+D: $\frac12$ ;; $\frac14$ ;; $\frac29$
+S: Sunt 90 de cazuri posibile. Ambele cifre sunt impare (5 variante fiecare): $5\cdot5=25$ cazuri favorabile. $p=\frac{25}{90}=\frac5{18}$.
+@ 5 vectori
+Q: Determinați numărul real $a$ pentru care vectorii $\vec u=3\vec i+a\vec j$ și $\vec v=a\vec i+(2a-3)\vec j$ sunt coliniari.
+A: $3$
+D: $-3$ ;; $0$ ;; $6$
+S: Coliniaritatea impune $\frac3a=\frac a{2a-3}$, deci $a^2=6a-9$, adică $(a-3)^2=0$ și $a=3$.
+@ 6 trigonometrie
+Q: Calculați raza cercului circumscris triunghiului $ABC$, știind că $AB=AC=5$ și $BC=6$.
+A: $\frac{25}8$
+D: $\frac{25}4$ ;; $\frac{15}4$ ;; $5$
+S: Înălțimea din $A$ este $\sqrt{25-9}=4$, deci aria este $\frac{6\cdot4}2=12$. Atunci $R=\frac{AB\cdot AC\cdot BC}{4\cdot A}=\frac{5\cdot5\cdot6}{48}=\frac{25}8$.

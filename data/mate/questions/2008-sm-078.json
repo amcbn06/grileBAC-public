@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-078-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 78, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $10^{\\lg7}-\\sqrt[3]{343}$.",
+  "options": [
+   "$14$",
+   "$1$",
+   "$7$",
+   "$0$"
+  ],
+  "answer": 3,
+  "explanation": "$10^{\\lg7}=7$ și $\\sqrt[3]{343}=7$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-078-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 78, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ inecuația $2x^2-3x+1\\le0$.",
+  "options": [
+   "$\\left(-\\infty,\\frac12\\right]\\cup[1,\\infty)$",
+   "$\\left[-1,-\\frac12\\right]$",
+   "$\\left[\\frac12,1\\right]$",
+   "$\\left(\\frac12,1\\right)$"
+  ],
+  "answer": 2,
+  "explanation": "Rădăcinile sunt $\\frac12$ și $1$, iar ramurile sunt în sus.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-078-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 78, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=\\log_32^x-x$ se scrie $f(x)=x\\left(\\log_32-1\\right)$. Coeficientul lui $x$ este:",
+  "options": [
+   "$\\log_32-1<0$ (deci funcția este strict descrescătoare, injectivă)",
+   "$0$",
+   "$\\log_32+1$",
+   "$\\log_23-1$"
+  ],
+  "answer": 0,
+  "explanation": "$\\log_32^x=x\\log_32$, iar $\\log_32<1$, deci coeficientul este nenul (negativ) și funcția este injectivă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-078-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 78, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați numărul diagonalelor unui poligon convex cu $8$ laturi.",
+  "options": [
+   "$28$",
+   "$20$",
+   "$16$",
+   "$24$"
+  ],
+  "answer": 1,
+  "explanation": "$C_8^2-8=28-8=20$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-078-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 78, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABCD$ un paralelogram și $P$ un punct astfel încât $\\overrightarrow{BP}=2\\overrightarrow{PD}$. Determinați $k$ cu $\\overrightarrow{BP}=k\\left(\\overrightarrow{BA}+\\overrightarrow{BC}\\right)$.",
+  "options": [
+   "$\\frac13$",
+   "$\\frac23$",
+   "$\\frac12$",
+   "$\\frac32$"
+  ],
+  "answer": 1,
+  "explanation": "$P$ este pe $BD$, cu $BP=\\frac23BD$, iar $\\overrightarrow{BD}=\\overrightarrow{BA}+\\overrightarrow{BC}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-078-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 78, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $a,b\\in\\left(-\\frac\\pi2,\\frac\\pi2\\right)$ astfel încât $a+b=\\frac\\pi4$. Calculați $\\operatorname{tg}a\\operatorname{tg}b+\\operatorname{tg}a+\\operatorname{tg}b$.",
+  "options": [
+   "$\\frac12$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 2,
+  "explanation": "$1=\\operatorname{tg}(a+b)=\\frac{\\operatorname{tg}a+\\operatorname{tg}b}{1-\\operatorname{tg}a\\operatorname{tg}b}$, deci $\\operatorname{tg}a+\\operatorname{tg}b=1-\\operatorname{tg}a\\operatorname{tg}b$.",
+  "review_status": "draft"
+ }
+]

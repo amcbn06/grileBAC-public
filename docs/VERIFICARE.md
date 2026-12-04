@@ -1,14 +1,14 @@
 # A doua verificare a grilelor (2026-11-29)
 
 Am citit toate cele 412 grile (266 cu variante, 146 adevărat/fals), cheia fiecăreia și corectura sau explicația
-scrisă de noi. Toate rămân `draft` până le aprobi tu (`python3 pipeline/approve.py …`, vezi mai jos).
+scrisă de noi. Toate rămân `draft` până le aprobi tu (`python3 pipeline/bio/approve.py …`, vezi mai jos).
 
 ## Ce s-a verificat
 
 - **Cheile din barem**: la toate cele 266 de grile, varianta marcată corectă e corectă biologic. Nicio cheie nu
   pare decalată de extragerea din PDF (eroarea cea mai probabilă: o variantă lipsă care mută literele).
 - **Adevărat/fals**: toate cheile A/F se potrivesc cu conținutul.
-- **Explicații**: fiecare grilă are acum una (`E:` în `data/src/`). La grile spune de ce varianta e corectă și,
+- **Explicații**: fiecare grilă are acum una (`E:` în `data/bio/src/`). La grile spune de ce varianta e corectă și,
   unde ajută, de ce cele apropiate nu sunt. La afirmațiile false e forma adevărată; la cele adevărate, motivul.
 - **Text**: un artefact de extragere reparat ("uretra 1" → "uretra", 2018 model C4). După reparare grila a devenit
   identică cu alta, deci acum sunt 412, nu 413.
@@ -36,8 +36,8 @@ am ales după ce testează enunțul:
 ## Cum aprobi
 
 ```bash
-python3 pipeline/approve.py 2024-          # tot anul 2024, după ce l-ai citit
-python3 pipeline/approve.py 2022-mod-c1    # o grilă anume
-python3 pipeline/approve.py --undo 2022-mod-c1
+python3 pipeline/bio/approve.py 2024-          # tot anul 2024, după ce l-ai citit
+python3 pipeline/bio/approve.py 2022-mod-c1    # o grilă anume
+python3 pipeline/bio/approve.py --undo 2022-mod-c1
 npm run data && npm run build              # apoi repornește aplicația
 ```

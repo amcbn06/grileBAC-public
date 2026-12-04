@@ -1,0 +1,240 @@
+=== 2008 SM 067 | Model 2008, varianta 67
+@ 1 progresii
+Q: Determinați primul termen al progresiei geometrice cu termeni pozitivi $b_1,6,b_3,24,\dots$
+A: $3$
+D: $12$ ;; $\frac32$ ;; $2$
+S: $q^2=\frac{b_4}{b_2}=4$, deci $q=2$ și $b_1=\frac6q=3$.
+@ 2 functii-ecuatii
+Q: Determinați $m\in\mathbb R$ astfel încât funcția $f:\mathbb R\to\mathbb R$, $f(x)=(3-m^2)x+3$ să fie strict crescătoare.
+A: $\left(-\sqrt3,\sqrt3\right)$
+D: $\left[-\sqrt3,\sqrt3\right]$ ;; $\left(-\infty,-\sqrt3\right)\cup\left(\sqrt3,\infty\right)$ ;; $\left(0,\sqrt3\right)$
+S: Trebuie $3-m^2>0$, adică $m\in\left(-\sqrt3,\sqrt3\right)$.
+@ 3 trigonometrie
+Q: Calculați $\sin\frac\pi3+\sin\frac{2\pi}3+\sin\frac{3\pi}3+\sin\frac{4\pi}3$.
+A: $\frac{\sqrt3}2$
+D: $\sqrt3$ ;; $0$ ;; $\frac12$
+S: $\frac{\sqrt3}2+\frac{\sqrt3}2+0-\frac{\sqrt3}2=\frac{\sqrt3}2$.
+@ 4 probabilitati
+Q: Se consideră mulțimea $M$ a tuturor funcțiilor definite pe $A=\{1,2,3,4\}$ cu valori în $B=\{5,6,7,8,9,10\}$. Calculați probabilitatea ca, alegând o funcție din $M$, aceasta să fie injectivă.
+A: $\frac5{18}$
+D: $\frac13$ ;; $\frac5{36}$ ;; $\frac14$
+S: Sunt $6^4=1296$ funcții, dintre care $6\cdot5\cdot4\cdot3=360$ injective. $p=\frac{360}{1296}=\frac5{18}$.
+@ 5 vectori
+Q: Fie $G$ centrul de greutate al triunghiului $ABC$. Prin $G$ se duce paralela la $AB$ care intersectează dreapta $BC$ în $P$. Determinați $m\in\mathbb R$ astfel încât $\overrightarrow{GP}=m\overrightarrow{BA}$.
+A: $-\frac13$
+D: $\frac13$ ;; $-\frac23$ ;; $\frac23$
+S: Cu originea în $A$: $G=\frac{\vec b+\vec c}3$, $P=(1-t)\vec b+t\vec c$. $GP\parallel AB$ impune $t=\frac13$, deci $\overrightarrow{GP}=\frac13\vec b=\frac13\overrightarrow{AB}=-\frac13\overrightarrow{BA}$.
+@ 6 trigonometrie
+Q: Calculați $\cos2\alpha$, dacă se cunoaște $\cos\alpha=\frac13$.
+A: $-\frac79$
+D: $\frac79$ ;; $-\frac59$ ;; $-\frac29$
+S: $\cos2\alpha=2\cos^2\alpha-1=\frac29-1=-\frac79$.
+
+=== 2008 SM 068 | Model 2008, varianta 68
+@ 1 numere-complexe
+Q: Calculați $\frac{25}{4+3i}+\frac{25}{4-3i}$.
+A: $8$
+D: $4$ ;; $0$ ;; $50$
+S: $\frac{25(4-3i)+25(4+3i)}{16+9}=\frac{200}{25}=8$.
+@ 2 functii-ecuatii
+Q: Determinați $m\in\mathbb R$ astfel încât funcția $f:\mathbb R\to\mathbb R$, $f(x)=(m^2-2)x-3$ să fie strict descrescătoare.
+A: $\left(-\sqrt2,\sqrt2\right)$
+D: $\left[-\sqrt2,\sqrt2\right]$ ;; $\left(-\infty,-\sqrt2\right)\cup\left(\sqrt2,\infty\right)$ ;; $(-2,2)$
+S: Trebuie $m^2-2<0$.
+@ 3 trigonometrie
+Q: Rezolvați ecuația $\operatorname{arctg}\frac x3+\operatorname{arctg}\frac1{\sqrt3}=\frac\pi3$.
+A: $\sqrt3$
+D: $3$ ;; $1$ ;; $\frac{\sqrt3}3$
+S: $\operatorname{arctg}\frac1{\sqrt3}=\frac\pi6$, deci $\operatorname{arctg}\frac x3=\frac\pi6$, adică $\frac x3=\frac1{\sqrt3}$ și $x=\sqrt3$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un număr din mulțimea numerelor naturale pare de două cifre, acesta să fie divizibil cu $4$.
+A: $\frac{22}{45}$
+D: $\frac14$ ;; $\frac12$ ;; $\frac{23}{45}$
+S: Numerele pare de două cifre sunt $45$ ($10,12,\dots,98$). Multiplii lui 4 de două cifre: $12,16,\dots,96$, adică $22$.
+@ 5 vectori
+Q: Pe laturile $AB$ și $AC$ ale triunghiului $ABC$ se consideră punctele $M$ și $N$ astfel încât $\overrightarrow{AM}=3\overrightarrow{MB}$ și $\overrightarrow{AN}=\frac34\overrightarrow{AC}$. Determinați $k$ cu $\overrightarrow{MN}=k\,\overrightarrow{BC}$.
+A: $\frac34$
+D: $\frac14$ ;; $\frac43$ ;; $\frac32$
+S: $\overrightarrow{AM}=\frac34\overrightarrow{AB}$, deci $\overrightarrow{MN}=\overrightarrow{AN}-\overrightarrow{AM}=\frac34\left(\overrightarrow{AC}-\overrightarrow{AB}\right)=\frac34\overrightarrow{BC}$ (vectorii sunt coliniari).
+
+=== 2008 SM 069 | Model 2008, varianta 69
+@ 1 numere-complexe
+Q: Determinați $z\in\mathbb C$, știind că $\frac{\overline z+7i}z=6$.
+A: $i$
+D: $7i$ ;; $-i$ ;; $1+i$
+S: Cu $z=a+bi$: $a-bi+7i=6a+6bi$, deci $a=0$ și $7-b=6b$, adică $b=1$.
+@ 2 geometrie-analitica
+Q: Care este simetrica dreptei $d_1:\ 2x-y+1=0$ față de axa $Oy$?
+A: $2x+y-1=0$
+D: $2x-y-1=0$ ;; $2x+y+1=0$ ;; $x+2y-1=0$
+S: Simetria față de $Oy$ înlocuiește $x$ cu $-x$: $-2x-y+1=0$, adică $2x+y-1=0$.
+@ 3 functii-ecuatii
+Q: Funcția $f:\mathbb N\to\mathbb N$, $f(x)=3x+1$ nu este inversabilă deoarece nu este:
+A: surjectivă
+D: injectivă ;; strict crescătoare ;; definită pe $\mathbb N$
+S: $f$ este injectivă, dar nu surjectivă (de exemplu $0$ sau $2$ nu sunt valori ale funcției), deci nu este bijectivă.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând o cifră $x$, aceasta să verifice inegalitatea $(x+1)!-x!\le100$.
+A: $\frac12$
+D: $\frac25$ ;; $\frac35$ ;; $\frac9{10}$
+S: $(x+1)!-x!=x\cdot x!$. Valori: $0,1,4,18,96$ pentru $x=0,\dots,4$, iar pentru $x=5$ este $600$. Convin $5$ cifre din $10$.
+@ 6 trigonometrie
+Q: Calculați $\cos\frac{7\pi}{12}$.
+A: $\frac{\sqrt2-\sqrt6}4$
+D: $\frac{\sqrt6-\sqrt2}4$ ;; $\frac{\sqrt6+\sqrt2}4$ ;; $-\frac{\sqrt6+\sqrt2}4$
+S: $\cos105^\circ=-\sin15^\circ=-\frac{\sqrt6-\sqrt2}4=\frac{\sqrt2-\sqrt6}4$.
+
+=== 2008 SM 070 | Model 2008, varianta 70
+@ 1 numere-complexe
+Q: Calculați $z^{2008}+\overline z^{\,2008}$, știind că $z$ este un număr complex astfel încât $|z|=1$ și $z+\overline z=1$.
+A: $-1$
+D: $1$ ;; $2$ ;; $-2$
+S: $z=\cos\frac\pi3\pm i\sin\frac\pi3$. Suma este $2\cos\frac{2008\pi}3=2\cos\left(669\pi+\frac\pi3\right)=-2\cos\frac\pi3=-1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R^*\to\mathbb R$, $f(x)=\frac1x$. Calculați suma $S=f(f(-10))+f(f(-9))+\dots+f(f(-1))+f(f(1))+\dots+f(f(10))$.
+A: $0$
+D: $20$ ;; $10$ ;; $-20$
+S: $f(f(x))=x$, deci $S=(-10)+\dots+(-1)+1+\dots+10=0$.
+@ 3 functii-ecuatii
+Q: Determinați $m\in\mathbb R$ astfel încât funcția $f:\mathbb R\to\mathbb R$, $f(x)=\begin{cases}x+1, & x\ge-1\\mx-3, & x<-1\end{cases}$ să fie injectivă.
+A: $(0,\infty)$
+D: $[0,\infty)$ ;; $(-\infty,0)$ ;; $(-3,\infty)$
+S: Pe $x\ge-1$ valorile sunt $[0,\infty)$. Pe $x<-1$, pentru $m>0$ valorile sunt $(-\infty,-m-3)$, disjuncte de $[0,\infty)$. Pentru $m\le0$ domeniile de valori se suprapun (sau funcția este constantă).
+@ 4 combinatorica
+Q: Determinați rangul celui mai mare termen al dezvoltării $(4+3)^{200}$.
+A: $87$
+D: $86$ ;; $88$ ;; $75$
+S: $\frac{T_{k+2}}{T_{k+1}}=\frac{3(200-k)}{4(k+1)}\ge1$ pentru $k\le85$. Termenii cresc până la $T_{87}$ ($k=86$) și apoi scad.
+@ 5 geometrie-analitica
+Q: Determinați $m\in\mathbb R$ știind că distanța de la punctul $A(m,m+1)$ la dreapta $d:\ 3x-4y-1=0$ este $1$.
+A: $\{-10,0\}$
+D: $\{0\}$ ;; $\{-10\}$ ;; $\{-5,5\}$
+S: $\frac{|3m-4m-4-1|}5=\frac{|m+5|}5=1$, deci $m+5=\pm5$.
+@ 6 trigonometrie
+Q: Calculați $\cos75^\circ-\cos15^\circ$.
+A: $-\frac{\sqrt2}2$
+D: $\frac{\sqrt2}2$ ;; $-\frac{\sqrt6}2$ ;; $-\frac12$
+S: $\cos75^\circ-\cos15^\circ=-2\sin45^\circ\sin30^\circ=-2\cdot\frac{\sqrt2}2\cdot\frac12=-\frac{\sqrt2}2$.
+
+=== 2008 SM 071 | Model 2008, varianta 71
+@ 1 exponentiale-radicali
+Q: Calculați $\log_22008-\log_2251-3$.
+A: $0$
+D: $3$ ;; $1$ ;; $-3$
+S: $\frac{2008}{251}=8$, deci $\log_28-3=0$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R^*\to\mathbb R$, $f(x)=x^2-\frac1{x^2}$. Calculați $f(-x)-f(x)$.
+A: $0$
+D: $2x^2$ ;; $-\frac2{x^2}$ ;; $2f(x)$
+S: $f(-x)=x^2-\frac1{x^2}=f(x)$, deci funcția este pară.
+@ 3 exponentiale-radicali
+Q: Se consideră funcția $f:(0,\sqrt2)\to\mathbb R$, $f(x)=\left(3-2^x\right)^{\ln x}$. Calculați $f(1)$ (valoarea maximă a funcției).
+A: $1$
+D: $0$ ;; $2$ ;; $3$
+S: $f(1)=(3-2)^{\ln1}=1^0=1$.
+@ 4 combinatorica
+Q: Determinați $n\in\mathbb N$ astfel încât $3C_n^1+2C_n^2=8$.
+A: $2$
+D: $4$ ;; $1$ ;; $3$
+S: $3n+n(n-1)=8$ dă $n^2+2n-8=0$, deci $n=2$ (rădăcina $-4$ nu convine).
+@ 6 geometrie-analitica
+Q: Calculați lungimea laturii $BC$ a triunghiului $ABC$, știind că $A(2,2)$ și că ecuațiile medianelor duse din $B$ și $C$ sunt $2x+y-2=0$, respectiv $x-y+2=0$.
+A: $\frac{2\sqrt{17}}3$
+D: $\frac{\sqrt{17}}3$ ;; $\frac{2\sqrt{17}}9$ ;; $2\sqrt{17}$
+S: Centrul de greutate este $G(0,2)$, deci $B+C=3G-A=(-2,4)$. Cu $B(b,2-2b)$ și $C(c,c+2)$: $b+c=-2$ și $c=2b$, adică $b=-\frac23$, $c=-\frac43$. $BC=\sqrt{\left(\frac23\right)^2+\left(\frac83\right)^2}=\frac{2\sqrt{17}}3$.
+
+=== 2008 SM 072 | Model 2008, varianta 72
+@ 1 numere-complexe
+Q: Calculați $\left(\cos\frac\pi4+i\sin\frac\pi4\right)^{2008}$.
+A: $1$
+D: $-1$ ;; $i$ ;; $0$
+S: Formula lui Moivre: $\cos\frac{2008\pi}4+i\sin\frac{2008\pi}4=\cos502\pi+i\sin502\pi=1$ (număr real).
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R^*\to\mathbb R$, $f(x)=x^3-\frac1x$. Calculați $f(x)+f(-x)$ (valoarea arată că funcția este impară).
+A: $0$
+D: $2f(x)$ ;; $2x^3$ ;; $-\frac2x$
+S: $f(-x)=-x^3+\frac1x=-f(x)$.
+@ 3 functii-ecuatii
+Q: Determinați mulțimea $A$ pentru care $f:[-3,4]\to A$, $f(x)=x^2-3x$ este surjectivă.
+A: $\left[-\frac94,18\right]$
+D: $\left[-\frac94,4\right]$ ;; $[0,18]$ ;; $[-3,4]$
+S: Imaginea lui $[-3,4]$: minimul în $x=\frac32$ este $-\frac94$, iar maximul $f(-3)=18$.
+@ 4 combinatorica
+Q: Calculați $C_{2008}^0\cdot5^{2008}-C_{2008}^1\cdot5^{2007}\cdot4+C_{2008}^2\cdot5^{2006}\cdot4^2-\dots+C_{2008}^{2008}\cdot4^{2008}$.
+A: $1$
+D: $9^{2008}$ ;; $0$ ;; $5^{2008}-4^{2008}$
+S: Suma este dezvoltarea lui $(5-4)^{2008}=1$.
+@ 5 geometrie-analitica
+Q: Se consideră punctul $A(1,2)$ și dreapta $d:\ 4x-2y+5=0$. Determinați ecuația perpendicularei duse din $A$ pe $d$.
+A: $x+2y-5=0$
+D: $x-2y+3=0$ ;; $2x+y-4=0$ ;; $x+2y+5=0$
+S: $m_d=2$, deci panta perpendicularei este $-\frac12$: $y-2=-\frac12(x-1)$.
+@ 6 trigonometrie
+Q: Calculați $\sin75^\circ\cdot\cos15^\circ$.
+A: $\frac{2+\sqrt3}4$
+D: $\frac{2-\sqrt3}4$ ;; $\frac{\sqrt3}4$ ;; $\frac14$
+S: $\cos15^\circ=\sin75^\circ$, deci produsul este $\sin^275^\circ=\frac{1-\cos150^\circ}2=\frac{1+\frac{\sqrt3}2}2=\frac{2+\sqrt3}4$.
+
+=== 2008 SM 073 | Model 2008, varianta 73
+@ 1 numere-complexe
+Q: Calculați $|5-12i|-|12+5i|$.
+A: $0$
+D: $26$ ;; $1$ ;; $-1$
+S: $|5-12i|=13$ și $|12+5i|=13$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-x^4$. Calculați $(f\circ f\circ f)(1)$.
+A: $0$
+D: $1$ ;; $-1$ ;; $2$
+S: $f(1)=0$ și $f(0)=0$, deci $(f\circ f\circ f)(1)=0$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $5^x+12^x=13^x$.
+A: $2$
+D: $1$ ;; $3$ ;; $\{0,2\}$
+S: Echivalent cu $\left(\frac5{13}\right)^x+\left(\frac{12}{13}\right)^x=1$, cu membrul stâng strict descrescător. $x=2$: $\frac{25+144}{169}=1$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un element al mulțimii $A=\{0,5,10,\dots,2005\}$, acesta să fie divizibil cu $25$.
+A: $\frac{27}{134}$
+D: $\frac15$ ;; $\frac{40}{201}$ ;; $\frac{41}{201}$
+S: $A$ are $402$ elemente ($0,5,\dots,2005$). Divizibile cu 25: $0,25,\dots,2000$, adică $81$. $p=\frac{81}{402}=\frac{27}{134}$.
+@ 5 vectori
+Q: Fie triunghiul $ABC$ cu $AB=c$, $AC=b$ și punctul $D$ astfel încât $\overrightarrow{AD}=b\overrightarrow{AB}+c\overrightarrow{AC}$. Semidreapta $[AD$ este:
+A: bisectoarea unghiului $BAC$
+D: mediana din $A$ ;; înălțimea din $A$ ;; mediatoarea laturii $BC$
+S: $\overrightarrow{AD}=bc\left(\frac{\overrightarrow{AB}}c+\frac{\overrightarrow{AC}}b\right)$, suma vectorilor unitari pe $AB$ și $AC$, care are direcția bisectoarei.
+@ 6 trigonometrie
+Q: Fie $\alpha\in\left(\frac\pi2,\pi\right)$ astfel încât $\cos2\alpha=\frac12$. Calculați $\cos\alpha$.
+A: $-\frac{\sqrt3}2$
+D: $\frac{\sqrt3}2$ ;; $-\frac12$ ;; $-\frac{\sqrt2}2$
+S: $2\cos^2\alpha-1=\frac12$ dă $\cos^2\alpha=\frac34$. Cum $\alpha$ este în cadranul II, $\cos\alpha=-\frac{\sqrt3}2$.
+
+=== 2008 SM 074 | Model 2008, varianta 74
+@ 1 numere-complexe
+Q: Rezolvați în $\mathbb C$ ecuația $z^4+3z^2-4=0$.
+A: $\{-1,\ 1,\ -2i,\ 2i\}$
+D: $\{-1,\ 1\}$ ;; $\{-2i,\ 2i\}$ ;; $\{-4,\ 1\}$
+S: Cu $t=z^2$: $t^2+3t-4=0$, deci $t\in\{1,-4\}$. $z^2=1$ dă $\pm1$, iar $z^2=-4$ dă $\pm2i$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:(0,\infty)\to\mathbb R$, $f(x)=(m^2-1)x-2m+2$. Determinați $m\in\mathbb R$ astfel încât graficul funcției să nu intersecteze axa $Ox$.
+A: $(-\infty,-1]$
+D: $(-\infty,-1)$ ;; $(-1,1)$ ;; $(-\infty,-1]\cup\{1\}$
+S: Pentru $m\ne\pm1$ rădăcina este $x=\frac2{m+1}$, care nu e în $(0,\infty)$ dacă $m<-1$. Pentru $m=-1$, $f=4$ (constantă nenulă). Pentru $m=1$, $f=0$ (intersectează). Deci $m\le-1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $\sqrt{2-x}-\sqrt[3]{x-2}=0$.
+A: $2$
+D: $1$ ;; $\{1,2\}$ ;; $3$
+S: Trebuie $x\le2$. Atunci $\sqrt{2-x}\ge0$ și $\sqrt[3]{x-2}\le0$, deci egalitatea cere ambele nule: $x=2$.
+@ 4 combinatorica
+Q: Se consideră dezvoltarea $\left(2^x-1\right)^5$. Determinați $x$ astfel încât suma dintre termenii al treilea și al patrulea să fie egală cu $20\cdot2^x$.
+A: $1$
+D: $2$ ;; $0$ ;; $-1$
+S: Cu $t=2^x$: $T_3=10t^3$, $T_4=-10t^2$. $10t^3-10t^2=20t$ dă $t^2-t-2=0$, deci $t=2$ și $x=1$.
+@ 5 geometrie-analitica
+Q: Determinați $m\in\mathbb R$ astfel încât punctele $A(3,3)$, $B(2,4)$ și $C(2m,1-m)$ să fie coliniare.
+A: $5$
+D: $3$ ;; $1$ ;; $6$
+S: Dreapta $AB$ este $x+y=6$. Din $2m+1-m=6$ rezultă $m=5$.
+@ 6 trigonometrie
+Q: Fie $\alpha\in\left(\frac\pi2,\pi\right)$ astfel încât $\cos2\alpha=-\frac12$. Calculați $\sin\alpha$.
+A: $\frac{\sqrt3}2$
+D: $\frac12$ ;; $\frac{\sqrt2}2$ ;; $-\frac{\sqrt3}2$
+S: $1-2\sin^2\alpha=-\frac12$ dă $\sin^2\alpha=\frac34$, iar $\sin\alpha>0$ în cadranul II.

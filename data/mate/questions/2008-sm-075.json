@@ -1,0 +1,127 @@
+[
+ {
+  "id": "2008-sm-075-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 75, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $x,y\\in\\mathbb R$, știind că $x(1+2i)+y(2-i)=4+3i$.",
+  "options": [
+   "$x=1,\\ y=2$",
+   "$x=-2,\\ y=1$",
+   "$x=2,\\ y=-1$",
+   "$x=2,\\ y=1$"
+  ],
+  "answer": 3,
+  "explanation": "$(x+2y)+(2x-y)i=4+3i$ dă $x+2y=4$ și $2x-y=3$, deci $x=2$, $y=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-075-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 75, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $m\\in\\mathbb R$ astfel încât punctul $A\\left(m-1,\\ m^2-3m\\right)$ să se afle în cadranul II.",
+  "options": [
+   "$(0,1)$",
+   "$(-\\infty,0)$",
+   "$(-\\infty,1)$",
+   "$(3,\\infty)$"
+  ],
+  "answer": 1,
+  "explanation": "Cadranul II: $m-1<0$ și $m^2-3m>0$. Rezultă $m<1$ și ($m<0$ sau $m>3$), adică $m<0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-075-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 75, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $\\log_3\\left(\\log_4\\left(x^2-17\\right)\\right)=1$.",
+  "options": [
+   "$\\{-3,3\\}$",
+   "$\\{-9,9\\}$",
+   "$\\{9\\}$",
+   "$\\{-9\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$\\log_4(x^2-17)=3$, deci $x^2-17=64$ și $x^2=81$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-075-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 75, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră punctele $A(4,-2)$, $B(2,4)$ și $C(m,n)$. Determinați $m,n\\in\\mathbb R$ astfel încât $C$ să fie centrul cercului circumscris triunghiului $AOB$.",
+  "options": [
+   "$m=3,\\ n=1$",
+   "$m=1,\\ n=3$",
+   "$m=3,\\ n=-1$",
+   "$m=2,\\ n=1$"
+  ],
+  "answer": 0,
+  "explanation": "$CO=CA=CB$ dă $2m-n=5$ și $m+2n=5$, deci $m=3$, $n=1$ (raza $\\sqrt{10}$).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-075-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 75, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie triunghiul $ABC$ dreptunghic în $A$, cu $AB=5$ și $BC=13$. Calculați lungimea segmentului $BM$, unde $M$ este mijlocul segmentului $AC$.",
+  "options": [
+   "$\\sqrt{37}$",
+   "$\\sqrt{61}$",
+   "$13$",
+   "$\\sqrt{73}$"
+  ],
+  "answer": 1,
+  "explanation": "$AC=\\sqrt{169-25}=12$, deci $AM=6$. $BM=\\sqrt{25+36}=\\sqrt{61}$.",
+  "review_status": "draft"
+ }
+]

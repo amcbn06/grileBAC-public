@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2019-s1-06-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2019, Sesiunea 1, varianta 6, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $(3-i\\sqrt2)(3+i\\sqrt2)$, unde $i^2=-1$.",
+  "options": [
+   "$7$",
+   "$9$",
+   "$11$",
+   "$13$"
+  ],
+  "answer": 2,
+  "explanation": "$(3-i\\sqrt2)(3+i\\sqrt2)=3^2-i^2\\cdot2=9+2=11$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-s1-06-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2019, Sesiunea 1, varianta 6, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=2x+a$. Determinați numărul real $a$, știind că punctul $A(a,3)$ aparține graficului funcției $f$.",
+  "options": [
+   "$1$",
+   "$0$",
+   "$3$",
+   "$\\frac13$"
+  ],
+  "answer": 0,
+  "explanation": "$f(a)=3$, deci $2a+a=3$ și $a=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-s1-06-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2019, Sesiunea 1, varianta 6, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $2019^x+2019^{-x}=2$.",
+  "options": [
+   "$0$",
+   "$-1$",
+   "$1$",
+   "$2019$"
+  ],
+  "answer": 0,
+  "explanation": "$2019^x+2019^{-x}-2=0 \\iff \\left(2019^{x/2}-2019^{-x/2}\\right)^2=0$, deci $2019^x=1$ și $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-s1-06-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2019, Sesiunea 1, varianta 6, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifra unităților impară.",
+  "options": [
+   "$\\frac15$",
+   "$\\frac13$",
+   "$\\frac49$",
+   "$\\frac12$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt 90 de cazuri posibile și 45 de numere cu cifra unităților impară. $p=\\frac{45}{90}=\\frac12$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-s1-06-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2019, Sesiunea 1, varianta 6, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(3,-3)$ și $B(2,-2)$. Determinați ecuația dreptei $d$ care trece prin $A$ și este perpendiculară pe $AB$.",
+  "options": [
+   "$y=x-5$",
+   "$y=x-6$",
+   "$y=-x$",
+   "$y=x+6$"
+  ],
+  "answer": 1,
+  "explanation": "$m_{AB}=-1$, deci $m_d=1$. Ecuația este $y-y_A=1\\cdot(x-x_A)$, adică $y=x-6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-s1-06-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2019, Sesiunea 1, varianta 6, item 6"
+  },
+  "type": "single",
+  "statement": "Pentru orice numere reale $a$ și $b$, expresia $\\sin(a-b)\\sin(a+b)$ este egală cu:",
+  "options": [
+   "$\\sin a\\sin b$",
+   "$\\sin^2a+\\sin^2b$",
+   "$\\sin^2a-\\sin^2b$",
+   "$\\cos^2a-\\cos^2b$"
+  ],
+  "answer": 2,
+  "explanation": "$\\sin(a-b)\\sin(a+b)=(\\sin a\\cos b-\\sin b\\cos a)(\\sin a\\cos b+\\sin b\\cos a)=\\sin^2a\\cos^2b-\\sin^2b\\cos^2a=\\sin^2a-\\sin^2b$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-009-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 9, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numerele complexe $z$ pentru care $z-1$, $2i$ și $z+1$ sunt afixele vârfurilor unui triunghi echilateral.",
+  "options": [
+   "$\\left\\{(2+\\sqrt3)i\\right\\}$",
+   "$\\left\\{(\\sqrt3+1)i,\\ (\\sqrt3-1)i\\right\\}$",
+   "$\\left\\{(2+\\sqrt3)i,\\ (2-\\sqrt3)i\\right\\}$",
+   "$\\left\\{1+i\\sqrt3,\\ 1-i\\sqrt3\\right\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Distanța dintre $z-1$ și $z+1$ este $2$. Cu $u=z-2i$: $|u-1|=|u+1|=2$, deci $u=\\pm i\\sqrt3$ și $z=2i\\pm i\\sqrt3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-009-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 9, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $a\\in\\mathbb R$ pentru care ecuația $ax^2+(3a-1)x+a+3=0$ are rădăcini reale.",
+  "options": [
+   "$\\left[\\frac{9-2\\sqrt{19}}5,\\frac{9+2\\sqrt{19}}5\\right]$",
+   "$\\left(\\frac{9-2\\sqrt{19}}5,\\frac{9+2\\sqrt{19}}5\\right)$",
+   "$\\left(-\\infty,\\frac{9-2\\sqrt{19}}5\\right)\\cup\\left(\\frac{9+2\\sqrt{19}}5,\\infty\\right)$",
+   "$\\left(-\\infty,\\frac{9-2\\sqrt{19}}5\\right]\\cup\\left[\\frac{9+2\\sqrt{19}}5,\\infty\\right)$"
+  ],
+  "answer": 3,
+  "explanation": "Pentru $a=0$ ecuația este de gradul I (rădăcină reală). Pentru $a\\ne0$: $\\Delta=5a^2-18a+1\\ge0$ dă $a\\le\\frac{9-2\\sqrt{19}}5$ sau $a\\ge\\frac{9+2\\sqrt{19}}5$; valoarea $a=0$ este inclusă în primul interval.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-009-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 9, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea $[0,2\\pi]$ ecuația $\\cos4x=1$.",
+  "options": [
+   "$\\left\\{0,\\frac\\pi2,\\pi,\\frac{3\\pi}2\\right\\}$",
+   "$\\left\\{0,\\frac\\pi2,\\pi,\\frac{3\\pi}2,2\\pi\\right\\}$",
+   "$\\{0,\\pi,2\\pi\\}$",
+   "$\\left\\{\\frac\\pi4,\\frac{3\\pi}4,\\frac{5\\pi}4,\\frac{7\\pi}4\\right\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$4x=2k\\pi$, deci $x=\\frac{k\\pi}2$, cu $k\\in\\{0,1,2,3,4\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-009-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 9, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul funcțiilor $f:\\{1,2,3,4,5\\}\\to\\{1,2,3,4,5\\}$ cu proprietatea că $f(1)=f(2)$.",
+  "options": [
+   "$625$",
+   "$3125$",
+   "$500$",
+   "$120$"
+  ],
+  "answer": 0,
+  "explanation": "$f(1)$ are 5 valori, $f(2)$ este determinat, iar $f(3),f(4),f(5)$ au câte 5: $5\\cdot5^3=625$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-009-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 9, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea razei cercului înscris într-un triunghi care are laturile de lungimi $13$, $14$ și $15$.",
+  "options": [
+   "$4$",
+   "$5$",
+   "$3$",
+   "$\\frac{65}8$"
+  ],
+  "answer": 0,
+  "explanation": "Aria este $84$ și semiperimetrul $21$, deci $r=\\frac{84}{21}=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-009-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 9, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Triunghiul $ABC$ are $B=\\frac\\pi6$ și $C=\\frac\\pi4$. Calculați raportul $\\frac{AB}{AC}$.",
+  "options": [
+   "$\\sqrt2$",
+   "$\\frac12$",
+   "$\\frac{\\sqrt2}2$",
+   "$\\sqrt3$"
+  ],
+  "answer": 0,
+  "explanation": "$\\frac{AB}{AC}=\\frac{\\sin C}{\\sin B}=\\frac{\\sqrt2/2}{1/2}=\\sqrt2$.",
+  "review_status": "draft"
+ }
+]

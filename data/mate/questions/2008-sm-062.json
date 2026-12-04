@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-062-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 62, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $x>0$ știind că numerele $x$, $6$ și $x-5$ sunt, în această ordine, în progresie geometrică.",
+  "options": [
+   "$\\{-4,9\\}$",
+   "$12$",
+   "$9$",
+   "$-4$"
+  ],
+  "answer": 2,
+  "explanation": "$6^2=x(x-5)$ dă $x^2-5x-36=0$, deci $x\\in\\{9,-4\\}$. Cum $x>0$, $x=9$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-062-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 62, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+x-2$. Calculați $f(2\\cdot f(-1))$.",
+  "options": [
+   "$-2$",
+   "$18$",
+   "$10$",
+   "$4$"
+  ],
+  "answer": 2,
+  "explanation": "$f(-1)=1-1-2=-2$, deci $f(2\\cdot(-2))=f(-4)=16-4-2=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-062-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 62, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $[0,2\\pi]$ ecuația $\\cos\\left(2x+\\frac\\pi2\\right)=\\cos\\left(x-\\frac\\pi2\\right)$.",
+  "options": [
+   "$\\left\\{0,\\frac{2\\pi}3,\\pi,\\frac{4\\pi}3,2\\pi\\right\\}$",
+   "$\\left\\{\\frac{2\\pi}3,\\frac{4\\pi}3\\right\\}$",
+   "$\\left\\{0,\\frac\\pi3,\\pi,\\frac{5\\pi}3,2\\pi\\right\\}$",
+   "$\\{0,\\pi,2\\pi\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$-\\sin2x=\\sin x$ dă $\\sin x(2\\cos x+1)=0$. $\\sin x=0$: $0,\\pi,2\\pi$; $\\cos x=-\\frac12$: $\\frac{2\\pi}3,\\frac{4\\pi}3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-062-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 62, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $k\\in\\mathbb N$ astfel încât $C_{48}^{4k}=C_{48}^{3k^2+9}$.",
+  "options": [
+   "$4$",
+   "$2$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": 2,
+  "explanation": "Fie $4k=3k^2+9$ (fără soluții reale), fie $4k+3k^2+9=48$, adică $3k^2+4k-39=0$, cu $k=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-062-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 62, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră punctele $A(3,2)$ și $B(6,5)$. Determinați coordonatele punctelor $M$ și $N$ care împart segmentul $[AB]$ în trei segmente congruente, ordinea punctelor fiind $A,M,N,B$.",
+  "options": [
+   "$M(5,4),\\ N(4,3)$",
+   "$M(4,4),\\ N(5,5)$",
+   "$M(3,3),\\ N(6,6)$",
+   "$M(4,3),\\ N(5,4)$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{AB}=(3,3)$, deci $M=A+\\frac13\\overrightarrow{AB}=(4,3)$ și $N=A+\\frac23\\overrightarrow{AB}=(5,4)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-062-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 62, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valoarea parametrului $a\\in\\mathbb Z$ pentru care numerele $a$, $a+1$ și $a+2$ sunt lungimile laturilor unui triunghi obtuzunghic.",
+  "options": [
+   "$4$",
+   "$2$",
+   "$1$",
+   "$3$"
+  ],
+  "answer": 1,
+  "explanation": "Existența triunghiului: $a+(a+1)>a+2$, adică $a>1$. Obtuz: $a^2+(a+1)^2<(a+2)^2$, adică $a^2-2a-3<0$, deci $a<3$. Singura valoare întreagă este $a=2$.",
+  "review_status": "draft"
+ }
+]

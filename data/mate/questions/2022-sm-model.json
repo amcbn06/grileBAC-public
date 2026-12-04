@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2022-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2022, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Numerele $6-3\\sqrt3$, $\\sqrt3$ și $2+\\sqrt3$ sunt termeni consecutivi ai unei progresii geometrice. Calculați produsul $(6-3\\sqrt3)(2+\\sqrt3)$.",
+  "options": [
+   "$6\\sqrt3$",
+   "$9$",
+   "$12$",
+   "$3$"
+  ],
+  "answer": 3,
+  "explanation": "$(6-3\\sqrt3)(2+\\sqrt3)=12+6\\sqrt3-6\\sqrt3-9=3=(\\sqrt3)^2$, în acord cu proprietatea termenului din mijloc.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2022, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+mx+1$, unde $m$ este număr real. Determinați numerele reale $m$ pentru care axa $Ox$ este tangentă graficului funcției $f$.",
+  "options": [
+   "$\\{2\\}$",
+   "$\\{-4,4\\}$",
+   "$\\{-2,2\\}$",
+   "$\\{-2\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Axa $Ox$ este tangentă graficului dacă $\\Delta=0$, adică $m^2-4=0$, deci $m\\in\\{-2,2\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2022, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $5^{x+2}=5^x+24$.",
+  "options": [
+   "$1$",
+   "$-1$",
+   "$2$",
+   "$0$"
+  ],
+  "answer": 3,
+  "explanation": "$25\\cdot5^x-5^x=24$, deci $5^x=1$ și $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2022, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre distincte, acesta să aibă cifra zecilor multiplu de $3$.",
+  "options": [
+   "$\\frac29$",
+   "$\\frac13$",
+   "$\\frac3{10}$",
+   "$\\frac19$"
+  ],
+  "answer": 1,
+  "explanation": "Sunt 81 de numere de două cifre distincte. Cifra zecilor poate fi 3, 6 sau 9, iar cea a unităților se alege în 9 moduri: $3\\cdot9=27$ cazuri favorabile. $p=\\frac{27}{81}=\\frac13$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2022, Model, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, punctul $D$ mijlocul laturii $AC$ și punctul $M$ astfel încât $\\overrightarrow{MA}+2\\overrightarrow{MB}+3\\overrightarrow{MC}=\\vec0$. Determinați numărul real $k$ pentru care $\\overrightarrow{MD}=k\\cdot\\overrightarrow{AB}$.",
+  "options": [
+   "$-\\frac23$",
+   "$-\\frac13$",
+   "$\\frac13$",
+   "$-3$"
+  ],
+  "answer": 1,
+  "explanation": "Cum $\\overrightarrow{MB}=\\overrightarrow{MA}+\\overrightarrow{AB}$, relația devine $3(\\overrightarrow{MA}+\\overrightarrow{MC})+2\\overrightarrow{AB}=\\vec0$, adică $6\\overrightarrow{MD}+2\\overrightarrow{AB}=\\vec0$. Rezultă $\\overrightarrow{MD}=-\\frac13\\overrightarrow{AB}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2022, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, în care $AC=3$ și măsurile unghiurilor $A$ și $B$ sunt de $30^\\circ$, respectiv $60^\\circ$. Calculați lungimea laturii $AB$.",
+  "options": [
+   "$6$",
+   "$\\sqrt3$",
+   "$3\\sqrt3$",
+   "$2\\sqrt3$"
+  ],
+  "answer": 3,
+  "explanation": "$C=90^\\circ$, deci triunghiul este dreptunghic în $C$. $\\sin B=\\frac{AC}{AB}$, deci $\\frac{\\sqrt3}{2}=\\frac3{AB}$ și $AB=2\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

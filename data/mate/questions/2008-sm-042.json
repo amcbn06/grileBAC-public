@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-042-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 42, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați partea întreagă a numărului $S_n=1-\\frac13+\\frac1{3^2}-\\frac1{3^3}+\\dots+\\frac{(-1)^n}{3^n}$, $n\\in\\mathbb N^*$.",
+  "options": [
+   "$-1$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 1,
+  "explanation": "$S_n=\\frac34\\left(1-\\left(-\\frac13\\right)^{n+1}\\right)\\in\\left[\\frac23,\\frac78\\right]\\subset(0,1)$, deci partea întreagă este $0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-042-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 42, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R\\times\\mathbb R$ sistemul $\\begin{cases}y=x^2-3x+1\\\\y=2x^2+x+4\\end{cases}$.",
+  "options": [
+   "$\\{(-1,5),\\ (-3,19)\\}$",
+   "$\\{(1,5),\\ (3,19)\\}$",
+   "$\\{(-1,19),\\ (-3,5)\\}$",
+   "$\\{(-1,5)\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$x^2-3x+1=2x^2+x+4$ dă $x^2+4x+3=0$, deci $x\\in\\{-1,-3\\}$, cu $y=5$, respectiv $y=19$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-042-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 42, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\operatorname{arctg}2+\\operatorname{arctg}\\frac12$.",
+  "options": [
+   "$\\frac\\pi4$",
+   "$\\frac\\pi2$",
+   "$\\pi$",
+   "$\\frac{3\\pi}4$"
+  ],
+  "answer": 1,
+  "explanation": "Pentru $x>0$: $\\operatorname{arctg}x+\\operatorname{arctg}\\frac1x=\\frac\\pi2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-042-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 42, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul termenilor raționali din dezvoltarea $\\left(\\sqrt2+\\sqrt[4]3\\right)^{100}$.",
+  "options": [
+   "$51$",
+   "$26$",
+   "$25$",
+   "$13$"
+  ],
+  "answer": 1,
+  "explanation": "$T_{k+1}=C_{100}^k\\,2^{\\frac{100-k}2}\\,3^{\\frac k4}$ este rațional dacă $k$ este par și $4\\mid k$, adică $k=0,4,\\dots,100$: $26$ termeni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-042-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 42, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați aria triunghiului $ABC$ cu $A(-1,5)$, $B(1,1)$, $C(3,-3)$.",
+  "options": [
+   "$8$",
+   "$2$",
+   "$0$",
+   "$4$"
+  ],
+  "answer": 2,
+  "explanation": "Panta $AB=\\frac{1-5}{1+1}=-2=\\frac{-3-1}{3-1}$ (panta $BC$), deci punctele sunt coliniare și aria este $0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-042-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 42, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați suma pătratelor lungimilor medianelor unui triunghi cu laturile de lungimi $4$, $5$ și $7$.",
+  "options": [
+   "$90$",
+   "$\\frac{225}4$",
+   "$\\frac{135}2$",
+   "$\\frac{135}4$"
+  ],
+  "answer": 2,
+  "explanation": "$m_a^2+m_b^2+m_c^2=\\frac34\\left(a^2+b^2+c^2\\right)=\\frac34\\cdot90=\\frac{135}2$.",
+  "review_status": "draft"
+ }
+]

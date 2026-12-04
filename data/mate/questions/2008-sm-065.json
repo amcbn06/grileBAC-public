@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-065-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 65, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați primul termen al progresiei aritmetice $a_1,a_2,13,17,\\dots$",
+  "options": [
+   "$1$",
+   "$5$",
+   "$9$",
+   "$4$"
+  ],
+  "answer": 1,
+  "explanation": "Rația este $17-13=4$, deci $a_2=9$ și $a_1=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-065-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 65, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^3+2$. Calculați $f(x)+f(-x)$ (rezultatul arată că punctul $(0,2)$ este centru de simetrie al graficului).",
+  "options": [
+   "$0$",
+   "$2x^3+4$",
+   "$2$",
+   "$4$"
+  ],
+  "answer": 3,
+  "explanation": "$f(x)+f(-x)=x^3+2-x^3+2=4=2\\cdot2$, deci graficul este simetric față de $(0,2)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-065-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 65, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $[0,2\\pi]$ ecuația $3\\sin x+\\sqrt3\\cos x=0$.",
+  "options": [
+   "$\\left\\{\\frac{2\\pi}3,\\frac{5\\pi}3\\right\\}$",
+   "$\\left\\{\\frac{5\\pi}6,\\frac{7\\pi}6\\right\\}$",
+   "$\\left\\{\\frac\\pi6,\\frac{7\\pi}6\\right\\}$",
+   "$\\left\\{\\frac{5\\pi}6,\\frac{11\\pi}6\\right\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$\\operatorname{tg}x=-\\frac{\\sqrt3}3$, deci $x=\\frac{5\\pi}6$ sau $x=\\frac{11\\pi}6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-065-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 65, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de trei cifre, acesta să aibă suma cifrelor egală cu $23$.",
+  "options": [
+   "$\\frac1{60}$",
+   "$\\frac1{45}$",
+   "$\\frac1{90}$",
+   "$\\frac1{50}$"
+  ],
+  "answer": 0,
+  "explanation": "Tripletele de cifre cu suma 23: $\\{9,9,5\\}$ (3 numere), $\\{9,8,6\\}$ (6), $\\{9,7,7\\}$ (3), $\\{8,8,7\\}$ (3): $15$ numere din $900$, adică $\\frac1{60}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-065-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 65, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $m\\in\\mathbb R$, știind că dreptele $d_1:\\ mx+3y-2=0$ și $d_2:\\ 12x+2y+1=0$ sunt perpendiculare.",
+  "options": [
+   "$2$",
+   "$-2$",
+   "$\\frac12$",
+   "$-\\frac12$"
+  ],
+  "answer": 3,
+  "explanation": "Pantele sunt $-\\frac m3$ și $-6$, iar produsul lor este $-1$: $2m=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-065-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 65, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Știind că $\\operatorname{tg}\\frac\\alpha2=\\frac1{\\sqrt3}$, calculați $\\sin\\alpha$.",
+  "options": [
+   "$\\frac{\\sqrt2}2$",
+   "$\\frac{\\sqrt3}3$",
+   "$\\frac12$",
+   "$\\frac{\\sqrt3}2$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin\\alpha=\\frac{2\\operatorname{tg}\\frac\\alpha2}{1+\\operatorname{tg}^2\\frac\\alpha2}=\\frac{\\frac2{\\sqrt3}}{\\frac43}=\\frac{\\sqrt3}2$.",
+  "review_status": "draft"
+ }
+]

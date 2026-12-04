@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2019-ss-08-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2019, Sesiune specială, varianta 8, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numerele complexe $z_1=3-i$ și $z_2=8-3i$. Calculați $3z_1-z_2$.",
+  "options": [
+   "$17$",
+   "$1$",
+   "$-1$",
+   "$1-6i$"
+  ],
+  "answer": 1,
+  "explanation": "$3(3-i)-(8-3i)=9-3i-8+3i=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-ss-08-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2019, Sesiune specială, varianta 8, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x-5$. Determinați numărul real $a$ pentru care $f(a)+f(a+1)=35$.",
+  "options": [
+   "$21$",
+   "$20$",
+   "$\\frac{35}{2}$",
+   "$22$"
+  ],
+  "answer": 3,
+  "explanation": "$a-5+(a+1)-5=35$, deci $2a-9=35$ și $a=22$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-ss-08-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2019, Sesiune specială, varianta 8, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $2\\cdot4^x-4^{x+1}+32=0$.",
+  "options": [
+   "$1$",
+   "$2$",
+   "$4$",
+   "$16$"
+  ],
+  "answer": 1,
+  "explanation": "$4^x(2-4)+32=0$, deci $4^x=16$ și $x=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-ss-08-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2019, Sesiune specială, varianta 8, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de o cifră, acesta să verifice relația $n(n+1)\\ge42$.",
+  "options": [
+   "$\\frac15$",
+   "$\\frac12$",
+   "$\\frac25$",
+   "$\\frac3{10}$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt 10 cazuri posibile. $n(n+1)\\ge42$ pentru $n\\in\\{6,7,8,9\\}$: 4 cazuri favorabile. $p=\\frac4{10}=\\frac25$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-ss-08-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2019, Sesiune specială, varianta 8, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(8,4)$, $B(0,6)$ și $C(m,5)$. Determinați numărul real $m$, știind că $\\overrightarrow{AC}=\\overrightarrow{CB}$.",
+  "options": [
+   "$4$",
+   "$2$",
+   "$8$",
+   "$-4$"
+  ],
+  "answer": 0,
+  "explanation": "$C$ este mijlocul segmentului $AB$, deci $m=\\frac{8+0}2=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-ss-08-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2019, Sesiune specială, varianta 8, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea ipotenuzei $BC$ a triunghiului dreptunghic $ABC$, știind că $AB=6$ și aria triunghiului $ABC$ este egală cu $24$.",
+  "options": [
+   "$8$",
+   "$12$",
+   "$10$",
+   "$14$"
+  ],
+  "answer": 2,
+  "explanation": "$\\frac{AB\\cdot AC}2=24$ dă $AC=8$, iar $BC=\\sqrt{36+64}=10$.",
+  "review_status": "draft"
+ }
+]

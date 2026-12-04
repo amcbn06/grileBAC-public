@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2027-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2027, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numerele complexe $z_1=1+i$, $z_2=3-2i$ și numărul real $a$ astfel încât $z_3=az_1+iz_2$ este real. Determinați $z_3$.",
+  "options": [
+   "$1$",
+   "$-3$",
+   "$-1$",
+   "$5i$"
+  ],
+  "answer": 2,
+  "explanation": "$z_3=a+ai+3i+2=(a+2)+(a+3)i$. $z_3$ real înseamnă $a=-3$, deci $z_3=-3+2=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2027, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția inversabilă $f:\\mathbb R\\to(3,+\\infty)$, $f(x)=2^x+3$. Determinați $t\\in(3,+\\infty)$ astfel încât $f^{-1}(t)=0$, unde $f^{-1}$ este inversa funcției $f$.",
+  "options": [
+   "$3$",
+   "$2$",
+   "$0$",
+   "$4$"
+  ],
+  "answer": 3,
+  "explanation": "$f^{-1}(t)=0$ înseamnă $t=f(0)=2^0+3=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2027, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $x\\sqrt2-\\sqrt2=\\sqrt{x^2+2}$.",
+  "options": [
+   "$4$",
+   "$2$",
+   "$0$",
+   "$\\{0,4\\}$"
+  ],
+  "answer": 0,
+  "explanation": "Ridicând la pătrat: $2x^2-4x+2=x^2+2$, deci $x^2-4x=0$. $x=0$ nu convine (membrul stâng ar fi negativ), iar $x=4$ convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2027, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați numărul submulțimilor nevide, cu cel mult două elemente, ale mulțimii $A=\\{1,3,5,7\\}$.",
+  "options": [
+   "$10$",
+   "$6$",
+   "$11$",
+   "$14$"
+  ],
+  "answer": 0,
+  "explanation": "Sunt 4 submulțimi cu un element și $C_4^2=6$ cu două elemente: $4+6=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2027, Model, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ cu centrul de greutate $G$ și punctul $D$ astfel încât $\\overrightarrow{AD}=\\frac23\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$. Fie $M$ mijlocul lui $BC$. Determinați numărul real $k$ pentru care $\\overrightarrow{GD}=k\\cdot\\overrightarrow{GM}$.",
+  "options": [
+   "$\\frac12$",
+   "$-2$",
+   "$3$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{GM}=\\overrightarrow{AM}-\\overrightarrow{AG}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})-\\frac13(\\overrightarrow{AB}+\\overrightarrow{AC})=\\frac16(\\overrightarrow{AB}+\\overrightarrow{AC})$, iar $\\overrightarrow{GD}=\\frac13(\\overrightarrow{AB}+\\overrightarrow{AC})$. Deci $k=2$ ($M$ este mijlocul lui $GD$).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2027-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2027,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2027, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, cu $AB=AC$, $A=\\frac{2\\pi}3$ și raza cercului circumscris egală cu $2$. Determinați distanța de la punctul $B$ la dreapta $AC$.",
+  "options": [
+   "$\\frac{\\sqrt3}{2}$",
+   "$\\sqrt3$",
+   "$3$",
+   "$2\\sqrt3$"
+  ],
+  "answer": 1,
+  "explanation": "$BC=2R\\sin A=2\\cdot2\\cdot\\frac{\\sqrt3}2=2\\sqrt3$ și $C=\\frac\\pi6$. Distanța este $BD=BC\\sin C=2\\sqrt3\\cdot\\frac12=\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

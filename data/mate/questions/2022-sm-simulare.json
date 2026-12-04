@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2022-sm-simulare-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2022, Simulare, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numerele complexe $z_1=1-2i$ și $z_2=2+i$. Calculați $(z_1+i)(z_2-1)$.",
+  "options": [
+   "$2i$",
+   "$0$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$(1-2i+i)(2+i-1)=(1-i)(1+i)=1-i^2=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sm-simulare-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2022, Simulare, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+4x+m$, unde $m$ este număr real. Determinați valorile reale ale lui $m$ pentru care $f(x)>0$, pentru orice număr real $x$.",
+  "options": [
+   "$[4,+\\infty)$",
+   "$(0,+\\infty)$",
+   "$(-\\infty,4)$",
+   "$(4,+\\infty)$"
+  ],
+  "answer": 3,
+  "explanation": "Trebuie ca $\\Delta<0$, adică $16-4m<0$, deci $m\\in(4,+\\infty)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sm-simulare-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2022, Simulare, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $1+2\\log_2\\sqrt{x-2}=\\log_2x$.",
+  "options": [
+   "$3$",
+   "$2$",
+   "$\\{2,4\\}$",
+   "$4$"
+  ],
+  "answer": 3,
+  "explanation": "$1+\\log_2(x-2)=\\log_2x$, deci $\\log_2\\frac{x}{x-2}=1$, adică $\\frac{x}{x-2}=2$ și $x=4$, care convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sm-simulare-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2022, Simulare, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A$ a numerelor naturale de două cifre. Calculați probabilitatea ca, alegând un număr $n$ din $A$, acesta să aibă exact doi multipli în mulțimea $A$.",
+  "options": [
+   "$\\frac15$",
+   "$\\frac{17}{90}$",
+   "$\\frac4{45}$",
+   "$\\frac8{45}$"
+  ],
+  "answer": 3,
+  "explanation": "Exact doi multipli în $A$ înseamnă $2n\\le99<3n$, deci $n\\in\\{34,35,\\dots,49\\}$: 16 cazuri favorabile din 90. $p=\\frac{16}{90}=\\frac8{45}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sm-simulare-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2022, Simulare, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-2,-2)$, $B(3,1)$ și $M(2,4)$. Determinați coordonatele punctului $N$, astfel încât patrulaterul $ABMN$ să fie paralelogram.",
+  "options": [
+   "$N(-3,1)$",
+   "$N(-3,-1)$",
+   "$N(3,1)$",
+   "$N(7,7)$"
+  ],
+  "answer": 0,
+  "explanation": "Mijlocul lui $AM$ este $P(0,1)$, iar $AM$ și $BN$ au același mijloc. De aici $N(-3,1)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-sm-simulare-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2022, Simulare, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ în care $\\sin(A+B)+\\cos C=1$. Determinați măsura unghiului $C$.",
+  "options": [
+   "$\\frac\\pi3$",
+   "$\\frac\\pi2$",
+   "$\\frac\\pi6$",
+   "$\\frac\\pi4$"
+  ],
+  "answer": 1,
+  "explanation": "$A+B=\\pi-C$, deci $\\sin C+\\cos C=1$. Ridicând la pătrat: $1+\\sin2C=1$, deci $\\sin2C=0$ și, cum $C\\in(0,\\pi)$, $C=\\frac\\pi2$.",
+  "review_status": "draft"
+ }
+]

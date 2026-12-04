@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-031-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 31, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Știind că $\\log_32=a$, exprimați $\\log_{16}24$ în funcție de $a$.",
+  "options": [
+   "$\\frac{3+a}4$",
+   "$\\frac{1+3a}{4a}$",
+   "$\\frac{a+3}{4a}$",
+   "$\\frac{1+3a}4$"
+  ],
+  "answer": 1,
+  "explanation": "$\\log_{16}24=\\frac{\\log_224}4=\\frac{3+\\log_23}4$, iar $\\log_23=\\frac1a$. Rezultă $\\frac{3+\\frac1a}4=\\frac{1+3a}{4a}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-031-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 31, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați două numere reale care au suma $1$ și produsul $-1$.",
+  "options": [
+   "$\\frac{-1-\\sqrt5}2$ și $\\frac{-1+\\sqrt5}2$",
+   "$\\frac{1-\\sqrt3}2$ și $\\frac{1+\\sqrt3}2$",
+   "$\\frac{1-\\sqrt5}2$ și $\\frac{1+\\sqrt5}2$",
+   "$-1$ și $2$"
+  ],
+  "answer": 2,
+  "explanation": "Numerele sunt rădăcinile ecuației $t^2-t-1=0$, adică $\\frac{1\\pm\\sqrt5}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-031-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 31, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $2^{2x+1}+2^{x+2}=160$.",
+  "options": [
+   "$2$",
+   "$8$",
+   "$\\log_210$",
+   "$3$"
+  ],
+  "answer": 3,
+  "explanation": "Cu $t=2^x$: $2t^2+4t=160$, deci $t^2+2t-80=0$ și $t=8$, adică $x=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-031-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 31, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Într-o clasă sunt $22$ de elevi, dintre care $12$ sunt fete. În câte moduri se poate alege comitetul reprezentativ al clasei format din $3$ fete și $2$ băieți?",
+  "options": [
+   "$9810$",
+   "$19800$",
+   "$4950$",
+   "$9900$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt $12$ fete și $10$ băieți: $C_{12}^3\\cdot C_{10}^2=220\\cdot45=9900$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-031-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 31, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În sistemul cartezian $xOy$ se consideră punctele $A(2,-1)$, $B(-1,1)$ și $C(1,3)$. Determinați ecuația dreptei care trece prin $C$ și este paralelă cu dreapta $AB$.",
+  "options": [
+   "$y=\\frac23x+\\frac73$",
+   "$y=-\\frac23x+\\frac73$",
+   "$y=-\\frac23x+\\frac{11}3$",
+   "$y=-\\frac32x+\\frac92$"
+  ],
+  "answer": 2,
+  "explanation": "$m_{AB}=\\frac{1+1}{-1-2}=-\\frac23$, deci $y-3=-\\frac23(x-1)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-031-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 31, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Care număr este mai mare: $\\sin6$ sau $\\sin4$ (argumentele sunt în radiani)?",
+  "options": [
+   "$\\sin4$",
+   "$\\sin6$",
+   "sunt egale",
+   "nu se pot compara"
+  ],
+  "answer": 1,
+  "explanation": "$4$ și $6$ radiani sunt în cadranele III, respectiv IV: $\\sin4\\approx-0{,}757$, $\\sin6\\approx-0{,}279$.",
+  "review_status": "draft"
+ }
+]

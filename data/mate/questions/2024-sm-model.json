@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2024-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2024, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $2(1-2i)+i(4+i)$, unde $i^2=-1$.",
+  "options": [
+   "$3$",
+   "$-1$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 2,
+  "explanation": "$2-4i+4i+i^2=2-1=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2024, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+ax-a$, unde $a$ este număr real. Determinați numărul real $a$ pentru care punctul $A(3,-3)$ aparține graficului funcției $f$.",
+  "options": [
+   "$3$",
+   "$-3$",
+   "$-6$",
+   "$6$"
+  ],
+  "answer": 2,
+  "explanation": "$f(3)=-3$, deci $9+3a-a=-3$, adică $2a=-12$ și $a=-6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2024, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(x^2+8)=\\log_2(8-2x)$.",
+  "options": [
+   "$\\{0\\}$",
+   "$\\{-2,0\\}$",
+   "$\\{-2\\}$",
+   "$\\{0,2\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$x^2+8=8-2x$, deci $x^2+2x=0$ și $x\\in\\{-2,0\\}$, care convin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2024, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați câte numere naturale de două cifre distincte, cu cifra zecilor pară, se pot forma cu elementele mulțimii $A=\\{1,2,3,4,5\\}$.",
+  "options": [
+   "$16$",
+   "$8$",
+   "$12$",
+   "$10$"
+  ],
+  "answer": 1,
+  "explanation": "Cifra zecilor se alege în 2 moduri (2 sau 4), iar cifra unităților în câte 4 moduri: $2\\cdot4=8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2024, Model, item 5"
+  },
+  "type": "single",
+  "statement": "În sistemul cartezian $xOy$ se consideră punctele $A(0,3)$ și $B(4,0)$. Determinați coordonatele punctului $C$ pentru care $\\overrightarrow{OA}+\\overrightarrow{OB}=\\overrightarrow{OC}$.",
+  "options": [
+   "$C(4,3)$",
+   "$C(3,4)$",
+   "$C\\left(2,\\frac32\\right)$",
+   "$C(4,-3)$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{OA}=3\\vec j$ și $\\overrightarrow{OB}=4\\vec i$, deci $\\overrightarrow{OC}=4\\vec i+3\\vec j$ și $C(4,3)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2024, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul ascuțitunghic $ABC$, cu $AB=5$, $C=\\frac\\pi4$ și înălțimea $AD=4$. Determinați lungimea laturii $BC$.",
+  "options": [
+   "$4\\sqrt2$",
+   "$7$",
+   "$9$",
+   "$5$"
+  ],
+  "answer": 1,
+  "explanation": "În triunghiul $ADB$: $BD=\\sqrt{25-16}=3$. Cum $C=\\frac\\pi4$, triunghiul $ADC$ este isoscel dreptunghic, deci $DC=AD=4$. $BC=BD+DC=7$.",
+  "review_status": "draft"
+ }
+]

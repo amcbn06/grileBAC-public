@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-043-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 43, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Stabiliți valoarea de adevăr a afirmației: „Suma oricăror două numere iraționale este număr irațional.”",
+  "options": [
+   "nu se poate stabili",
+   "adevărat doar pentru numere pozitive",
+   "fals",
+   "adevărat"
+  ],
+  "answer": 2,
+  "explanation": "Contraexemplu: $\\sqrt2+(-\\sqrt2)=0\\in\\mathbb Q$ (sau $\\sqrt2+(2-\\sqrt2)=2$).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-043-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 43, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Graficul unei funcții de gradul al doilea trece prin punctele $A(1,-3)$, $B(-1,3)$ și $C(0,1)$. Determinați coordonatele vârfului parabolei.",
+  "options": [
+   "$V\\left(-\\frac32,\\frac{13}4\\right)$",
+   "$V\\left(-\\frac32,\\frac54\\right)$",
+   "$V\\left(-\\frac32,-\\frac{13}4\\right)$",
+   "$V\\left(\\frac32,\\frac{13}4\\right)$"
+  ],
+  "answer": 0,
+  "explanation": "Cu $f=ax^2+bx+1$: $a+b=-4$ și $a-b=2$, deci $a=-1$, $b=-3$. $x_V=-\\frac b{2a}=-\\frac32$, $y_V=f\\left(-\\frac32\\right)=\\frac{13}4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-043-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 43, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $x+2^x=3$.",
+  "options": [
+   "$-1$",
+   "$0$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "Membrul stâng este strict crescător, iar pentru $x=1$ se obține $1+2=3$. Soluția este unică.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-043-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 43, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,3,4,5,6\\}$. Calculați probabilitatea ca, alegând o pereche $(a,b)$ din produsul cartezian $A\\times A$, produsul $a\\cdot b$ să fie impar.",
+  "options": [
+   "$\\frac19$",
+   "$\\frac12$",
+   "$\\frac14$",
+   "$\\frac13$"
+  ],
+  "answer": 2,
+  "explanation": "Produsul este impar dacă ambele numere sunt impare: $3\\cdot3=9$ perechi din $36$, adică $\\frac14$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-043-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 43, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În sistemul cartezian $xOy$ se consideră punctele $A(1,3)$ și $C(-1,1)$. Determinați coordonatele punctelor $B$ și $D$ astfel încât patrulaterul $ABCD$ să fie pătrat.",
+  "options": [
+   "$B(3,1)$ și $D(-3,3)$",
+   "$B(0,4)$ și $D(0,0)$",
+   "$B(-1,3)$ și $D(1,1)$ (sau invers)",
+   "$B(2,2)$ și $D(-2,2)$"
+  ],
+  "answer": 2,
+  "explanation": "$AC$ este diagonală, cu mijlocul $M(0,2)$ și $\\overrightarrow{MA}=(1,1)$. Celelalte vârfuri sunt $M\\pm(-1,1)$, adică $(-1,3)$ și $(1,1)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-043-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 43, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin105^\\circ$.",
+  "options": [
+   "$\\frac{\\sqrt6-\\sqrt2}4$",
+   "$-\\frac{\\sqrt6+\\sqrt2}4$",
+   "$\\frac{\\sqrt2+\\sqrt3}4$",
+   "$\\frac{\\sqrt6+\\sqrt2}4$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin105^\\circ=\\sin75^\\circ=\\sin(45^\\circ+30^\\circ)=\\frac{\\sqrt6+\\sqrt2}4$.",
+  "review_status": "draft"
+ }
+]

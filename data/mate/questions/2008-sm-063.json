@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-063-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 63, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră șirul $a_n=\\frac{4n}{n+3}$. Calculați $a_{n+1}-a_n$ (semnul ei arată că șirul este crescător).",
+  "options": [
+   "$-\\frac{12}{(n+3)(n+4)}$",
+   "$\\frac{12}{n+4}$",
+   "$\\frac4{(n+3)(n+4)}$",
+   "$\\frac{12}{(n+3)(n+4)}$"
+  ],
+  "answer": 3,
+  "explanation": "$a_{n+1}-a_n=\\frac{4(n+1)}{n+4}-\\frac{4n}{n+3}=\\frac{4[(n+1)(n+3)-n(n+4)]}{(n+3)(n+4)}=\\frac{12}{(n+3)(n+4)}>0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-063-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 63, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați punctele de intersecție ale parabolelor $y=x^2+x+1$ și $y=-x^2-2x+6$.",
+  "options": [
+   "$\\left\\{(1,3),\\ \\left(\\frac52,\\frac{35}4\\right)\\right\\}$",
+   "$\\left\\{(1,3),\\ \\left(-\\frac52,\\frac{19}4\\right)\\right\\}$",
+   "$\\left\\{(-1,1),\\ \\left(-\\frac52,\\frac{19}4\\right)\\right\\}$",
+   "$\\{(1,3)\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$x^2+x+1=-x^2-2x+6$ dă $2x^2+3x-5=0$, deci $x\\in\\left\\{1,-\\frac52\\right\\}$, cu $y=3$, respectiv $y=\\frac{19}4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-063-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 63, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $[0,2\\pi]$ ecuația $\\sin\\left(x-\\frac\\pi4\\right)=\\sin\\left(3x+\\frac\\pi4\\right)$.",
+  "options": [
+   "$\\left\\{\\frac\\pi2,\\pi,\\frac{3\\pi}2\\right\\}$",
+   "$\\left\\{\\frac\\pi4,\\frac{3\\pi}4,\\frac{5\\pi}4,\\frac{7\\pi}4\\right\\}$",
+   "$\\left\\{\\frac\\pi4,\\frac{5\\pi}4\\right\\}$",
+   "$\\left\\{\\frac{3\\pi}4,\\frac{7\\pi}4\\right\\}$"
+  ],
+  "answer": 1,
+  "explanation": "Prima serie: $x-\\frac\\pi4=3x+\\frac\\pi4+2k\\pi$ dă $x=-\\frac\\pi4-k\\pi$, adică $\\frac{3\\pi}4,\\frac{7\\pi}4$. A doua: $x-\\frac\\pi4=\\pi-3x-\\frac\\pi4+2k\\pi$ dă $x=\\frac\\pi4+\\frac{k\\pi}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-063-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 63, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Suma coeficienților binomiali ai dezvoltării $\\left(2x^2-5y\\right)^n$ este $32$. Determinați termenul de rang patru.",
+  "options": [
+   "$-2500x^4y^3$",
+   "$5000x^4y^3$",
+   "$-1000x^4y^3$",
+   "$-5000x^4y^3$"
+  ],
+  "answer": 3,
+  "explanation": "$2^n=32$ dă $n=5$. $T_4=C_5^3\\left(2x^2\\right)^2(-5y)^3=10\\cdot4x^4\\cdot(-125)y^3=-5000x^4y^3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-063-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 63, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $m,n\\in\\mathbb R$ astfel încât dreptele $d_1:\\ mx+3y+2=0$ și $d_2:\\ 2x+ny-8=0$ să coincidă.",
+  "options": [
+   "$m=-\\frac12,\\ n=12$",
+   "$m=\\frac12,\\ n=12$",
+   "$m=-\\frac12,\\ n=-12$",
+   "$m=-2,\\ n=-12$"
+  ],
+  "answer": 2,
+  "explanation": "Coincidența impune $\\frac m2=\\frac3n=\\frac2{-8}=-\\frac14$, deci $m=-\\frac12$ și $n=-12$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-063-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 63, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Un patrulater $ABCD$ are diagonalele perpendiculare dacă și numai dacă:",
+  "options": [
+   "$AB^2+CD^2=AD^2+BC^2$",
+   "$AB\\cdot CD=AD\\cdot BC$",
+   "$AC=BD$",
+   "$AB^2+BC^2=CD^2+DA^2$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{AC}\\cdot\\overrightarrow{BD}=0$ este echivalent cu $AB^2+CD^2=AD^2+BC^2$ (relația se obține din teorema lui Pitagora generalizată).",
+  "review_status": "draft"
+ }
+]

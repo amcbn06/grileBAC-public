@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2013-ss-03-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2013, Sesiune specială, varianta 3, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $x$ pentru care numerele $1$, $2x+2$ și $7$ sunt termeni consecutivi ai unei progresii aritmetice.",
+  "options": [
+   "$\\frac32$",
+   "$3$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "$2x+2=\\frac{1+7}{2}=4$, deci $x=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-ss-03-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2013, Sesiune specială, varianta 3, item 2"
+  },
+  "type": "single",
+  "statement": "Calculați distanța dintre punctele de intersecție cu axa $Ox$ a graficului funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-4x+3$.",
+  "options": [
+   "$4$",
+   "$3$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$f(x)=0$ dă $x\\in\\{1,3\\}$, deci distanța dintre punctele $(1,0)$ și $(3,0)$ este $2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-ss-03-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2013, Sesiune specială, varianta 3, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x^2+4}=x+2$.",
+  "options": [
+   "$-2$",
+   "$2$",
+   "$\\{-2,0\\}$",
+   "$0$"
+  ],
+  "answer": 3,
+  "explanation": "$x^2+4=x^2+4x+4$, deci $x=0$, care verifică ecuația.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-ss-03-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2013, Sesiune specială, varianta 3, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați câte numere impare $\\overline{ab}$ se pot forma, știind că $a,b\\in\\{2,3,4,5\\}$ și $a\\ne b$.",
+  "options": [
+   "$8$",
+   "$12$",
+   "$6$",
+   "$9$"
+  ],
+  "answer": 2,
+  "explanation": "$b$ este impar, deci $b\\in\\{3,5\\}$ (2 variante), iar pentru fiecare $b$, cifra $a$ se alege în 3 moduri. Sunt $2\\cdot3=6$ numere.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-ss-03-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2013, Sesiune specială, varianta 3, item 5"
+  },
+  "type": "single",
+  "statement": "În dreptunghiul $ABCD$, cu $AB=8$ și $BC=6$, se consideră $\\{O\\}=AC\\cap BD$ și vectorul $\\vec v=\\overrightarrow{AB}+\\overrightarrow{AO}+\\overrightarrow{AD}$. Calculați lungimea vectorului $\\vec v$.",
+  "options": [
+   "$15$",
+   "$10$",
+   "$20$",
+   "$5$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}=2\\overrightarrow{AO}$, deci $\\vec v=3\\overrightarrow{AO}$. $AC=10$, $AO=5$, iar $|\\vec v|=15$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-ss-03-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2013, Sesiune specială, varianta 3, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați sinusul unghiului $A$ al triunghiului $ABC$ în care $AB=6$, $BC=10$ și $\\sin C=\\frac35$.",
+  "options": [
+   "$\\frac45$",
+   "$\\frac35$",
+   "$1$",
+   "$\\frac56$"
+  ],
+  "answer": 2,
+  "explanation": "$\\frac{AB}{\\sin C}=\\frac{BC}{\\sin A}$ dă $\\frac{6}{3/5}=\\frac{10}{\\sin A}$, adică $10=\\frac{10}{\\sin A}$ și $\\sin A=1$.",
+  "review_status": "draft"
+ }
+]

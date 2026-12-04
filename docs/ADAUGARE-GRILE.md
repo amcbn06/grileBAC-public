@@ -1,16 +1,16 @@
 # Cum adăugăm grile
 
-Stare la 2026-11-29: **413 grile**, toate din subiectele oficiale de BAC 2015–2027 (Subiectul I.C și I.D). Lipsesc
+Doar pentru biologie (mate: `docs/MATE.md`). Stare la 2026-11-29: **413 grile**, toate din subiectele oficiale de BAC 2015–2027 (Subiectul I.C și I.D). Lipsesc
 complet *Genetică moleculară* și *Genetică umană*, iar *Alcătuirea corpului uman* are doar 3 grile.
 
 ## 1. Cum intră o grilă în aplicație
 
 ```
-PDF oficial ──prepare.py──► data/src/*.txt ──build.py──► data/questions/*.json ──► aplicația (la repornire)
+PDF oficial ──prepare.py──► data/bio/src/*.txt ──build.py──► data/bio/questions/*.json ──► aplicația (la repornire)
                             (aici se editează)            (generat, nu se editează)
 ```
 
-Formatul din `data/src/` (detalii în capul fișierului `pipeline/build.py`):
+Formatul din `data/bio/src/` (detalii în capul fișierului `pipeline/bio/build.py`):
 
 ```
 === 2024 V04 | 2024/E_d_anat_fiz_gen_ec_um_2024_var_04_LRO.pdf
@@ -25,7 +25,7 @@ K: F
 E: Urina este depozitată în vezica urinară.
 ```
 
-- `@ <item> <capitol>`: capitolul e un `id` din `data/taxonomy.json`. Un `?` în fața capitolului înseamnă „ghicit,
+- `@ <item> <capitol>`: capitolul e un `id` din `data/bio/taxonomy.json`. Un `?` în fața capitolului înseamnă „ghicit,
   de verificat”. `build.py` refuză să compileze până nu e șters.
 - `ok` la finalul rândului `@` = grilă revizuită de un om (`review_status: approved`). Fără `ok` rămâne `draft`.
 - `K:` litera corectă (a–d), sau `A`/`F` la adevărat-fals. La `F`, `E:` e afirmația corectată, schimbată parțial,
@@ -51,8 +51,8 @@ Fiecare pereche subiect + barem dă 5 grile (I.C) + 3 adevărat/fals (I.D).
 | 2010–2014 | hotnews.ro, stirileprotv.ro, ebacalaureat.ro | numele fișierelor diferă de la an la an |
 | 2008–2009 | de căutat | ar fi existat seturi mari de variante; neconfirmat |
 
-Pași: adaugă URL-urile în `data/urls.txt`, descarcă PDF-urile în `data/raw/<an>/`, rulează
-`python3 pipeline/prepare.py`. Scriptul adaugă doar sesiunile noi la `data/src/official-<an>.txt` (nu atinge ce e
+Pași: adaugă URL-urile în `data/bio/urls.txt`, descarcă PDF-urile în `data/bio/raw/<an>/`, rulează
+`python3 pipeline/bio/prepare.py`. Scriptul adaugă doar sesiunile noi la `data/bio/src/official-<an>.txt` (nu atinge ce e
 deja editat) și marchează capitolele cu `?`. Apoi: verifici capitolele, scrii corecturile pentru afirmațiile false
 și rulezi `npm run data`.
 
@@ -90,8 +90,8 @@ generator merge pentru grupe sanguine (cine poate dona cui), volume respiratorii
 ### F. Grile scrise de noi pe programă
 
 Pentru *Genetică umană*, *Ecologie umană* și *Alcătuirea corpului uman*: grile scrise pe fiecare temă din
-`data/taxonomy.json`, verificate pe manual (Corint) și pe ghidul Ene (`data/sources.md`). Intră în fișiere
-`data/src/generated-<capitol>.txt` cu antetul `=== gen <capitol>` și itemi `@ G1 <capitol>`, `@ G2 <capitol>`, …
+`data/bio/taxonomy.json`, verificate pe manual (Corint) și pe ghidul Ene (`data/bio/sources.md`). Intră în fișiere
+`data/bio/src/generated-<capitol>.txt` cu antetul `=== gen <capitol>` și itemi `@ G1 <capitol>`, `@ G2 <capitol>`, …
 Rămân `draft` până le citește cineva care știe materia.
 
 ### G. Olimpiada de biologie, clasa a XI-a (etapa județeană)

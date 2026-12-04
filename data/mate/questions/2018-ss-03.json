@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2018-ss-03-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2018, Sesiune specială, varianta 3, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numărul complex $z=1-2i$. Calculați $z^2-2z+5$.",
+  "options": [
+   "$0$",
+   "$2$",
+   "$10$",
+   "$-4$"
+  ],
+  "answer": 0,
+  "explanation": "$z^2-2z+5=1-4i+4i^2-2+4i+5=1-4-2+5=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-ss-03-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2018, Sesiune specială, varianta 3, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=2x+a$ și $g(x)=bx+2$. Determinați numerele reale $a$ și $b$, pentru care graficele funcțiilor se intersectează în punctul $M(2,8)$.",
+  "options": [
+   "$a=4,\\ b=2$",
+   "$a=4,\\ b=3$",
+   "$a=3,\\ b=4$",
+   "$a=2,\\ b=3$"
+  ],
+  "answer": 1,
+  "explanation": "$f(2)=8$ dă $4+a=8$, deci $a=4$. $g(2)=8$ dă $2b+2=8$, deci $b=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-ss-03-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2018, Sesiune specială, varianta 3, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3(4x+5)=1+\\log_3(x+3)$.",
+  "options": [
+   "$-4$",
+   "$14$",
+   "$2$",
+   "$4$"
+  ],
+  "answer": 3,
+  "explanation": "$\\log_3(4x+5)=\\log_3(3x+9)$, deci $4x+5=3x+9$ și $x=4$, care convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-ss-03-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2018, Sesiune specială, varianta 3, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele pare.",
+  "options": [
+   "$\\frac49$",
+   "$\\frac29$",
+   "$\\frac5{18}$",
+   "$\\frac14$"
+  ],
+  "answer": 1,
+  "explanation": "Sunt 90 de cazuri posibile. Cifra zecilor se alege în 4 moduri (2, 4, 6, 8), iar cea a unităților în 5: 20 de cazuri favorabile. $p=\\frac{20}{90}=\\frac29$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-ss-03-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2018, Sesiune specială, varianta 3, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(2,2)$, $B(4,1)$ și $C(0,8)$. Calculați lungimea segmentului $CM$, știind că $M$ este simetricul punctului $A$ față de punctul $B$.",
+  "options": [
+   "$5$",
+   "$8$",
+   "$2\\sqrt{10}$",
+   "$10$"
+  ],
+  "answer": 3,
+  "explanation": "$B$ este mijlocul lui $AM$, deci $M(6,0)$. $CM=\\sqrt{36+64}=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-ss-03-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2018, Sesiune specială, varianta 3, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați aria paralelogramului $ABCD$, știind că $AB=6$, $AC=10$ și $m(\\angle BAC)=\\frac\\pi6$.",
+  "options": [
+   "$30\\sqrt3$",
+   "$15$",
+   "$30$",
+   "$60$"
+  ],
+  "answer": 2,
+  "explanation": "Aria este $2\\cdot A_{\\triangle ABC}=AB\\cdot AC\\cdot\\sin\\angle BAC=6\\cdot10\\cdot\\frac12=30$.",
+  "review_status": "draft"
+ }
+]

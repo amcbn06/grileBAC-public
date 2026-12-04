@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2024-s1-10-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2024, Sesiunea 1, varianta 10, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $2\\lg100+\\lg2+\\lg5$.",
+  "options": [
+   "$4$",
+   "$10$",
+   "$5$",
+   "$6$"
+  ],
+  "answer": 2,
+  "explanation": "$2\\lg100=2\\cdot2=4$ și $\\lg2+\\lg5=\\lg10=1$, deci suma este $5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-s1-10-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2024, Sesiunea 1, varianta 10, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x-6$. Determinați numărul real $a$ pentru care $f(a)+f(3a)=0$.",
+  "options": [
+   "$3$",
+   "$-3$",
+   "$4$",
+   "$6$"
+  ],
+  "answer": 0,
+  "explanation": "$f(a)=a-6$ și $f(3a)=3a-6$. Din $4a-12=0$ rezultă $a=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-s1-10-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2024, Sesiunea 1, varianta 10, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $5^{3x}\\cdot5^2=5^x$.",
+  "options": [
+   "$-1$",
+   "$-2$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": 0,
+  "explanation": "$5^{3x+2}=5^x$, deci $3x+2=x$ și $x=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-s1-10-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2024, Sesiunea 1, varianta 10, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați câte submulțimi cu două elemente, ambele numere pare, are mulțimea $A=\\{1,2,4,6,8,9\\}$.",
+  "options": [
+   "$6$",
+   "$15$",
+   "$12$",
+   "$9$"
+  ],
+  "answer": 0,
+  "explanation": "În $A$ sunt 4 numere pare, deci există $C_4^2=\\frac{4!}{2!\\,2!}=6$ submulțimi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-s1-10-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2024, Sesiunea 1, varianta 10, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(3,1)$ și $B(3,0)$. Determinați coordonatele punctului $C$ pentru care $\\overrightarrow{AC}=\\overrightarrow{OB}$.",
+  "options": [
+   "$C(6,0)$",
+   "$C(0,1)$",
+   "$C(6,1)$",
+   "$C(3,1)$"
+  ],
+  "answer": 2,
+  "explanation": "$\\overrightarrow{AC}=(x_C-3)\\vec i+(y_C-1)\\vec j$ și $\\overrightarrow{OB}=3\\vec i$, deci $x_C=6$ și $y_C=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-s1-10-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2024, Sesiunea 1, varianta 10, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu aria egală cu $18$ și $B=\\frac\\pi4$. Determinați lungimea laturii $AB$.",
+  "options": [
+   "$6$",
+   "$9$",
+   "$3\\sqrt2$",
+   "$6\\sqrt2$"
+  ],
+  "answer": 0,
+  "explanation": "Unghiul $B=\\frac\\pi4$, deci $AB=AC$. Aria $\\frac{AB^2}{2}=18$ dă $AB^2=36$, adică $AB=6$.",
+  "review_status": "draft"
+ }
+]

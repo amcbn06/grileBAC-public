@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-083-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 83, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Ordonați crescător numerele $\\sqrt2$, $\\sqrt[3]3$ și $\\log_25$.",
+  "options": [
+   "$\\sqrt[3]3<\\sqrt2<\\log_25$",
+   "$\\sqrt2<\\log_25<\\sqrt[3]3$",
+   "$\\log_25<\\sqrt2<\\sqrt[3]3$",
+   "$\\sqrt2<\\sqrt[3]3<\\log_25$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sqrt2\\approx1{,}414$, $\\sqrt[3]3\\approx1{,}442$, $\\log_25\\approx2{,}32$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-083-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 83, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Aflați valorile reale ale lui $m$ știind că $x^2+3x+m\\ge0$, oricare ar fi $x\\in\\mathbb R$.",
+  "options": [
+   "$\\left[\\frac94,\\infty\\right)$",
+   "$\\left(-\\infty,\\frac94\\right]$",
+   "$\\left(\\frac94,\\infty\\right)$",
+   "$\\left[-\\frac94,\\infty\\right)$"
+  ],
+  "answer": 0,
+  "explanation": "Trebuie $\\Delta=9-4m\\le0$, adică $m\\ge\\frac94$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-083-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 83, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul soluțiilor din intervalul $[0,4\\pi]$ ale ecuației $\\cos2x=\\frac13$.",
+  "options": [
+   "$6$",
+   "$4$",
+   "$16$",
+   "$8$"
+  ],
+  "answer": 3,
+  "explanation": "Cu $t=2x\\in[0,8\\pi]$, ecuația $\\cos t=\\frac13$ are $2$ soluții pe fiecare perioadă $2\\pi$, deci $8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-083-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 83, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Într-o urnă sunt $49$ de bile înscripționate cu numerele de la $1$ la $49$. Se extrag două bile. Calculați probabilitatea ca pe ambele bile extrase să fie scrise numere pare.",
+  "options": [
+   "$\\frac14$",
+   "$\\frac{25}{98}$",
+   "$\\frac{23}{98}$",
+   "$\\frac{12}{49}$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt $24$ de numere pare. $p=\\frac{C_{24}^2}{C_{49}^2}=\\frac{276}{1176}=\\frac{23}{98}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-083-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 83, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră vectorii $\\vec u=2\\vec i-3\\vec j$ și $\\vec v=m\\vec i+4\\vec j$, $m\\in\\mathbb R$. Determinați $m$ știind că vectorii sunt perpendiculari.",
+  "options": [
+   "$12$",
+   "$6$",
+   "$-6$",
+   "$\\frac23$"
+  ],
+  "answer": 1,
+  "explanation": "$\\vec u\\cdot\\vec v=2m-12=0$, deci $m=6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-083-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 83, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați produsul $P=\\operatorname{tg}1^\\circ\\cdot\\operatorname{tg}2^\\circ\\cdot\\operatorname{tg}3^\\circ\\cdots\\operatorname{tg}89^\\circ$.",
+  "options": [
+   "$1$",
+   "$0$",
+   "$89$",
+   "$-1$"
+  ],
+  "answer": 0,
+  "explanation": "$\\operatorname{tg}k^\\circ\\cdot\\operatorname{tg}(90^\\circ-k)^\\circ=1$, iar factorul din mijloc este $\\operatorname{tg}45^\\circ=1$.",
+  "review_status": "draft"
+ }
+]

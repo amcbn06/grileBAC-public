@@ -1,17 +1,17 @@
-"""Extrage Subiectul I.C (grile) și I.D (adevărat/fals) din PDF-urile oficiale din data/raw/
-și scrie data/src/official-{an}.txt în formatul compact (vezi build.py).
+"""Extrage Subiectul I.C (grile) și I.D (adevărat/fals) din PDF-urile oficiale din data/bio/raw/
+și scrie data/bio/src/official-{an}.txt în formatul compact (vezi build.py).
 
 Cheile vin din barem. Capitolul e ghicit după cuvinte-cheie (`? ` în fața lui = de verificat),
 iar corecturile afirmațiilor false (E:) rămân goale: baremul nu le conține.
-Fișierele existente din data/src/ nu se suprascriu (acolo se editează de mână): li se adaugă doar sesiunile noi.
+Fișierele existente din data/bio/src/ nu se suprascriu (acolo se editează de mână): li se adaugă doar sesiunile noi.
 """
 import re
 import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-RAW, SRC = ROOT / "data" / "raw", ROOT / "data" / "src"
+ROOT = Path(__file__).resolve().parent.parent.parent
+RAW, SRC = ROOT / "data" / "bio" / "raw", ROOT / "data" / "bio" / "src"
 
 # cuvinte-cheie -> capitol (id din taxonomy.json); primul capitol cu cele mai multe potriviri câștigă
 KEYWORDS = {

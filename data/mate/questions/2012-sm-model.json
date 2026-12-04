@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2012-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "multimi-numere",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2012, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați numărul elementelor mulțimii $A=\\{x\\in\\mathbb Z\\mid|x+1|\\le24\\}$.",
+  "options": [
+   "$24$",
+   "$49$",
+   "$50$",
+   "$48$"
+  ],
+  "answer": 1,
+  "explanation": "$-24\\le x+1\\le24$, deci $-25\\le x\\le23$. Mulțimea are $25+1+23=49$ de elemente.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2012, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați coordonatele punctelor de intersecție ale dreptei $y=2x-1$ cu parabola $y=2x^2-3x+1$.",
+  "options": [
+   "$(2,3)$ și $\\left(\\frac12,0\\right)$",
+   "$(-2,-5)$ și $\\left(-\\frac12,-2\\right)$",
+   "$(2,3)$ și $(1,1)$",
+   "$(2,3)$ și $\\left(\\frac12,1\\right)$"
+  ],
+  "answer": 0,
+  "explanation": "$2x^2-3x+1=2x-1$, deci $2x^2-5x+2=0$ și $x\\in\\left\\{2,\\frac12\\right\\}$. Punctele sunt $(2,3)$ și $\\left(\\frac12,0\\right)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2012, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt[3]{1+7x}=1+x$.",
+  "options": [
+   "$\\{-4,0,1\\}$",
+   "$\\{-4,1\\}$",
+   "$\\{-4,0\\}$",
+   "$\\{0,1\\}$"
+  ],
+  "answer": 0,
+  "explanation": "Ridicând la puterea a treia: $1+7x=1+3x+3x^2+x^3$, adică $x(x^2+3x-4)=0$. Soluțiile sunt $0$, $1$ și $-4$ (radicalul de ordin 3 nu are condiții de existență).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2012, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,\\dots,10\\}$. Determinați numărul submulțimilor cu 3 elemente ale mulțimii $A$, care conțin exact 2 numere impare.",
+  "options": [
+   "$45$",
+   "$60$",
+   "$50$",
+   "$100$"
+  ],
+  "answer": 2,
+  "explanation": "Se aleg 2 numere impare din cele 5 în $C_5^2=10$ moduri și un număr par din cele 5 în 5 moduri. Rezultă $5\\cdot10=50$ submulțimi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2012, Model, item 5"
+  },
+  "type": "single",
+  "statement": "Determinați ecuația mediatoarei segmentului $[AB]$, unde $A(1,-2)$ și $B(3,4)$.",
+  "options": [
+   "$y=-\\frac13x-\\frac13$",
+   "$y=-3x+7$",
+   "$y=-\\frac13x+\\frac53$",
+   "$y=3x-5$"
+  ],
+  "answer": 2,
+  "explanation": "Mijlocul lui $AB$ este $M(2,1)$ și $m_{AB}=3$, deci mediatoarea are panta $-\\frac13$: $y-1=-\\frac13(x-2)$, adică $y=-\\frac13x+\\frac53$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2012, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Știind că $x\\in\\left(0,\\frac\\pi2\\right)$ și $\\cos2x=\\frac13$, calculați $\\sin x$.",
+  "options": [
+   "$\\frac{\\sqrt3}3$",
+   "$\\frac13$",
+   "$\\frac{\\sqrt6}3$",
+   "$\\frac{\\sqrt2}3$"
+  ],
+  "answer": 0,
+  "explanation": "$\\cos2x=1-2\\sin^2x=\\frac13$, deci $\\sin^2x=\\frac13$. Cum $x$ este în primul cadran, $\\sin x=\\frac{\\sqrt3}3$.",
+  "review_status": "draft"
+ }
+]

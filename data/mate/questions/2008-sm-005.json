@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-005-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 5, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Știind că $\\frac47=0{,}a_1a_2a_3\\dots$ (fracție zecimală periodică), calculați $a_1+a_2+\\dots+a_{61}$.",
+  "options": [
+   "$275$",
+   "$270$",
+   "$277$",
+   "$283$"
+  ],
+  "answer": 0,
+  "explanation": "$\\frac47=0{,}(571428)$, perioadă de 6 cifre cu suma $27$. În 61 de cifre: 10 perioade ($270$) și $a_{61}=5$. Suma este $275$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-005-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 5, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb Z$ inecuația $x^2-10x+12\\le0$.",
+  "options": [
+   "$\\{2,3,\\dots,8\\}$",
+   "$\\{1,2,\\dots,8\\}$",
+   "$\\{2,3,\\dots,7\\}$",
+   "$\\{1,2,\\dots,9\\}$"
+  ],
+  "answer": 0,
+  "explanation": "Rădăcinile sunt $5\\pm\\sqrt{13}\\approx1{,}39$ și $8{,}61$. Soluțiile întregi sunt $2,3,\\dots,8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-005-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 5, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați inversa funcției bijective $f:(1,\\infty)\\to(0,\\infty)$, $f(x)=\\ln\\frac{x+1}{x-1}$.",
+  "options": [
+   "$f^{-1}(x)=\\frac{e^x-1}{e^x+1}$",
+   "$f^{-1}(x)=\\ln\\frac{x-1}{x+1}$",
+   "$f^{-1}(x)=\\frac{e^x+1}{e^x-1}$",
+   "$f^{-1}(x)=\\frac{e^x+1}{e^x}$"
+  ],
+  "answer": 2,
+  "explanation": "$e^y=\\frac{x+1}{x-1}$ dă $x=\\frac{e^y+1}{e^y-1}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-005-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 5, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul funcțiilor $f:\\{1,2,3,4\\}\\to\\{1,2,3,4\\}$ cu proprietatea că $f(1)=f(4)$.",
+  "options": [
+   "$16$",
+   "$64$",
+   "$48$",
+   "$256$"
+  ],
+  "answer": 1,
+  "explanation": "$f(1)$ are 4 valori, $f(4)$ este determinat, iar $f(2)$ și $f(3)$ au câte 4 valori: $4\\cdot4\\cdot4=64$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-005-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 5, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați coordonatele vârfului $D$ al paralelogramului $ABCD$, dacă $A(-2,9)$, $B(7,-4)$, $C(8,-3)$.",
+  "options": [
+   "$D(-1,10)$",
+   "$D(17,-16)$",
+   "$D(1,10)$",
+   "$D(-1,-10)$"
+  ],
+  "answer": 0,
+  "explanation": "Diagonalele au același mijloc: $D=A+C-B=(-2+8-7,\\ 9-3+4)=(-1,10)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-005-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 5, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Triunghiul $ABC$ are $B=\\frac\\pi3$ și raza cercului circumscris egală cu $1$. Calculați lungimea laturii $AC$.",
+  "options": [
+   "$2$",
+   "$\\sqrt3$",
+   "$1$",
+   "$\\frac{\\sqrt3}2$"
+  ],
+  "answer": 1,
+  "explanation": "$AC=2R\\sin B=2\\cdot1\\cdot\\frac{\\sqrt3}2=\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

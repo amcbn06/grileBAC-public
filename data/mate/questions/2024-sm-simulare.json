@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2024-sm-simulare-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2024, Simulare, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $\\left(3+\\lg\\frac1{10}\\right)\\cdot\\lg\\sqrt{10}$.",
+  "options": [
+   "$1$",
+   "$\\frac32$",
+   "$2$",
+   "$\\frac12$"
+  ],
+  "answer": 0,
+  "explanation": "$\\lg\\frac1{10}=-1$ și $\\lg\\sqrt{10}=\\frac12$. Produsul este $(3-1)\\cdot\\frac12=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-sm-simulare-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2024, Simulare, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+ax-1$, unde $a$ este număr real. Determinați numerele reale $a$ pentru care $(f\\circ f)(1)=1$.",
+  "options": [
+   "$\\{1\\}$",
+   "$\\{-1,1\\}$",
+   "$\\{-1\\}$",
+   "$\\{0\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$f(1)=a$ și $(f\\circ f)(1)=f(a)=2a^2-1$. Din $2a^2-1=1$ rezultă $a\\in\\{-1,1\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-sm-simulare-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2024, Simulare, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $2^{x+1}\\cdot8^x=32$.",
+  "options": [
+   "$1$",
+   "$2$",
+   "$0$",
+   "$\\frac12$"
+  ],
+  "answer": 0,
+  "explanation": "$2^{x+1}\\cdot2^{3x}=2^{4x+1}=2^5$, deci $4x+1=5$ și $x=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-sm-simulare-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2024, Simulare, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, numărul $\\sqrt{n+100}$ să fie natural.",
+  "options": [
+   "$\\frac1{10}$",
+   "$\\frac1{18}$",
+   "$\\frac1{15}$",
+   "$\\frac2{45}$"
+  ],
+  "answer": 3,
+  "explanation": "$110\\le n+100\\le199$ și $n+100$ pătrat perfect dă $121,144,169,196$, deci $n\\in\\{21,44,69,96\\}$: 4 cazuri favorabile din 90. $p=\\frac4{90}=\\frac2{45}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-sm-simulare-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2024, Simulare, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,4)$, $B(4,6)$ și $C(4,2)$. Determinați coordonatele punctului $D$, știind că $\\overrightarrow{OD}=\\frac12\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$.",
+  "options": [
+   "$D(3,2)$",
+   "$D(3,0)$",
+   "$D(6,0)$",
+   "$D(0,3)$"
+  ],
+  "answer": 1,
+  "explanation": "$\\overrightarrow{AB}=3\\vec i+2\\vec j$ și $\\overrightarrow{AC}=3\\vec i-2\\vec j$, deci $\\overrightarrow{OD}=\\frac12\\cdot6\\vec i=3\\vec i$ și $D(3,0)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-sm-simulare-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2024, Simulare, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră expresia $E(x)=\\operatorname{tg}x-4\\cos\\frac x2\\cos x$, unde $x\\in\\left(0,\\frac\\pi2\\right)$. Calculați $E\\left(\\frac\\pi3\\right)$.",
+  "options": [
+   "$0$",
+   "$2\\sqrt3$",
+   "$\\sqrt3$",
+   "$-\\sqrt3$"
+  ],
+  "answer": 0,
+  "explanation": "$\\operatorname{tg}\\frac\\pi3=\\sqrt3$, $\\cos\\frac\\pi6=\\frac{\\sqrt3}2$, $\\cos\\frac\\pi3=\\frac12$. Deci $E\\left(\\frac\\pi3\\right)=\\sqrt3-4\\cdot\\frac{\\sqrt3}2\\cdot\\frac12=0$.",
+  "review_status": "draft"
+ }
+]

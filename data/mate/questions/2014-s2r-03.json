@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2014-s2r-03-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2R",
+   "item": "1",
+   "label": "BAC 2014, Sesiunea 2, rezervă, varianta 3, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numărul complex $z=1+i$. Calculați $z^2$.",
+  "options": [
+   "$-2i$",
+   "$2i$",
+   "$2$",
+   "$1+2i$"
+  ],
+  "answer": 1,
+  "explanation": "$z^2=1+2i+i^2=2i$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s2r-03-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2R",
+   "item": "2",
+   "label": "BAC 2014, Sesiunea 2, rezervă, varianta 3, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați numărul punctelor de intersecție ale parabolei asociate funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-4x+6$ cu axa $Ox$.",
+  "options": [
+   "$6$",
+   "$1$",
+   "$0$",
+   "$2$"
+  ],
+  "answer": 2,
+  "explanation": "$\\Delta=16-24=-8<0$, deci parabola nu intersectează axa $Ox$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s2r-03-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2R",
+   "item": "3",
+   "label": "BAC 2014, Sesiunea 2, rezervă, varianta 3, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(2x-3)=\\log_2(x+1)$.",
+  "options": [
+   "$\\frac23$",
+   "$4$",
+   "$2$",
+   "$3$"
+  ],
+  "answer": 1,
+  "explanation": "$2x-3=x+1$, deci $x=4$, care verifică ecuația.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s2r-03-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2R",
+   "item": "4",
+   "label": "BAC 2014, Sesiunea 2, rezervă, varianta 3, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie impar.",
+  "options": [
+   "$\\frac49$",
+   "$\\frac13$",
+   "$\\frac12$",
+   "$\\frac59$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt 90 de cazuri posibile și 45 de numere impare de două cifre. $p=\\frac{45}{90}=\\frac12$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s2r-03-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2R",
+   "item": "5",
+   "label": "BAC 2014, Sesiunea 2, rezervă, varianta 3, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ și punctele $M$, $N$ și $P$, mijloacele laturilor $AB$, $BC$, respectiv $AC$. Calculați $\\overrightarrow{AM}+\\overrightarrow{BN}+\\overrightarrow{CP}$.",
+  "options": [
+   "$\\overrightarrow{AB}$",
+   "$\\frac12\\overrightarrow{AC}$",
+   "$\\vec0$",
+   "$\\overrightarrow{BC}$"
+  ],
+  "answer": 2,
+  "explanation": "$\\overrightarrow{AM}+\\overrightarrow{BN}+\\overrightarrow{CP}=\\frac12\\overrightarrow{AB}+\\frac12\\overrightarrow{BC}+\\frac12\\overrightarrow{CA}=\\frac12\\left(\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}\\right)=\\vec0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s2r-03-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2R",
+   "item": "6",
+   "label": "BAC 2014, Sesiunea 2, rezervă, varianta 3, item 6"
+  },
+  "type": "single",
+  "statement": "Știind că $\\operatorname{tg}a=\\sqrt3$, calculați $\\frac{\\sin a-\\cos a}{\\cos a+\\sin a}$.",
+  "options": [
+   "$2-\\sqrt3$",
+   "$\\frac{\\sqrt3-1}2$",
+   "$2+\\sqrt3$",
+   "$\\sqrt3-2$"
+  ],
+  "answer": 0,
+  "explanation": "Împărțind la $\\cos a$: $\\frac{\\operatorname{tg}a-1}{1+\\operatorname{tg}a}=\\frac{\\sqrt3-1}{\\sqrt3+1}=2-\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

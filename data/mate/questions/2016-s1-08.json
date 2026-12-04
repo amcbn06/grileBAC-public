@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2016-s1-08-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2016, Sesiunea 1, varianta 8, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $\\left(\\sqrt2-3\\right)^2+\\left(\\sqrt2+3\\right)^2$.",
+  "options": [
+   "$24$",
+   "$11$",
+   "$22$",
+   "$20$"
+  ],
+  "answer": 2,
+  "explanation": "$(\\sqrt2-3)^2=11-6\\sqrt2$ și $(\\sqrt2+3)^2=11+6\\sqrt2$. Suma este $22$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s1-08-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2016, Sesiunea 1, varianta 8, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=2x+2$. Calculați produsul $f(-1)f(0)f(1)$.",
+  "options": [
+   "$2$",
+   "$-8$",
+   "$0$",
+   "$8$"
+  ],
+  "answer": 2,
+  "explanation": "$f(-1)=0$, deci produsul este $0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s1-08-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2016, Sesiunea 1, varianta 8, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3\\left(x^2-6x+6\\right)=\\log_31$.",
+  "options": [
+   "$\\{1\\}$",
+   "$\\{5\\}$",
+   "$\\{-5,-1\\}$",
+   "$\\{1,5\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$x^2-6x+6=1$, deci $x^2-6x+5=0$ și $x\\in\\{1,5\\}$, care verifică ecuația.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s1-08-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2016, Sesiunea 1, varianta 8, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați câte numere naturale pare, de trei cifre distincte, se pot forma cu cifrele $5$, $7$, $8$ și $9$.",
+  "options": [
+   "$6$",
+   "$3$",
+   "$12$",
+   "$24$"
+  ],
+  "answer": 0,
+  "explanation": "Cifra unităților este 8. Cifra zecilor se alege în 3 moduri, iar a sutelor în 2: $3\\cdot2=6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s1-08-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2016, Sesiunea 1, varianta 8, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-1,0)$ și $B(1,2)$. Determinați ecuația dreptei $d$ care trece prin punctul $O$ și este paralelă cu dreapta $AB$.",
+  "options": [
+   "$y=x+1$",
+   "$y=2x$",
+   "$y=x$",
+   "$y=-x$"
+  ],
+  "answer": 2,
+  "explanation": "$m_{AB}=1$ și $m_d=m_{AB}=1$. Cum $d$ trece prin $O$, ecuația este $y=x$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s1-08-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2016, Sesiunea 1, varianta 8, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin\\left(\\frac{3\\pi}2+x\\right)-\\sin\\left(\\frac{3\\pi}2-x\\right)$, pentru orice număr real $x$.",
+  "options": [
+   "$-2\\cos x$",
+   "$2\\cos x$",
+   "$-2\\sin x$",
+   "$0$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin\\left(\\frac{3\\pi}2+x\\right)=-\\cos x$ și $\\sin\\left(\\frac{3\\pi}2-x\\right)=-\\cos x$, deci diferența este $0$.",
+  "review_status": "draft"
+ }
+]

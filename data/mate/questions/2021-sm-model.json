@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2021-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2021, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $N=\\log_26-2\\log_23+\\log_224$.",
+  "options": [
+   "$3$",
+   "$4$",
+   "$5$",
+   "$8$"
+  ],
+  "answer": 1,
+  "explanation": "$N=\\log_2\\frac{6\\cdot24}{9}=\\log_216=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2021, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-x+2$. Determinați numărul punctelor de intersecție ale dreptei $y=2$ cu graficul funcției $f$.",
+  "options": [
+   "$2$",
+   "$1$",
+   "$0$",
+   "$4$"
+  ],
+  "answer": 0,
+  "explanation": "$f(x)=2$ dă $x^2-x=0$, ecuație cu două soluții reale distincte ($0$ și $1$). Deci sunt 2 puncte.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2021, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x^2-5}=\\sqrt{3x-1}$.",
+  "options": [
+   "$\\{-1,4\\}$",
+   "$4$",
+   "$-1$",
+   "$1$"
+  ],
+  "answer": 1,
+  "explanation": "$x^2-5=3x-1$, deci $x^2-3x-4=0$. $x=-1$ nu convine, iar $x=4$ convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2021, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați numărul de elemente ale unei mulțimi $A$, știind că $A$ are exact $15$ submulțimi cu două elemente.",
+  "options": [
+   "$7$",
+   "$5$",
+   "$15$",
+   "$6$"
+  ],
+  "answer": 3,
+  "explanation": "$C_n^2=\\frac{n(n-1)}2=15$, deci $n=6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2021, Model, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ și punctele $M$, $N$ și $P$, mijloacele segmentelor $BC$, $BM$, respectiv $CM$. Determinați numărul real $k$ pentru care $\\overrightarrow{AM}+\\overrightarrow{AN}+\\overrightarrow{AP}=k\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$.",
+  "options": [
+   "$2$",
+   "$\\frac32$",
+   "$\\frac12$",
+   "$3$"
+  ],
+  "answer": 1,
+  "explanation": "$\\overrightarrow{AM}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})$, iar $M$ este mijlocul lui $NP$, deci $\\overrightarrow{AN}+\\overrightarrow{AP}=2\\overrightarrow{AM}$. Suma este $3\\overrightarrow{AM}=\\frac32(\\overrightarrow{AB}+\\overrightarrow{AC})$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2021, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Determinați $x\\in(0,\\pi)$, știind că $\\sin2x+2\\sin^2x=0$.",
+  "options": [
+   "$\\frac\\pi2$",
+   "$\\frac{2\\pi}3$",
+   "$\\frac{3\\pi}4$",
+   "$\\frac\\pi4$"
+  ],
+  "answer": 2,
+  "explanation": "$2\\sin x\\cos x+2\\sin^2x=2\\sin x(\\cos x+\\sin x)=0$. Cum $\\sin x\\ne0$, $\\operatorname{tg}x=-1$, deci $x=\\frac{3\\pi}4$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2026-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2026, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $x$ pentru care numerele $x$, $8$ și $2x+1$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice.",
+  "options": [
+   "$3$",
+   "$5$",
+   "$\\frac{15}{2}$",
+   "$7$"
+  ],
+  "answer": 1,
+  "explanation": "$2\\cdot8=x+(2x+1)$, deci $3x=15$ și $x=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2026, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=2x+1$ și $g(x)=x+4$. Determinați numărul real $a$ pentru care $(f\\circ g)(a)=-a$.",
+  "options": [
+   "$-\\frac92$",
+   "$-9$",
+   "$-3$",
+   "$3$"
+  ],
+  "answer": 2,
+  "explanation": "$g(a)=a+4$ și $(f\\circ g)(a)=2a+9$. Din $2a+9=-a$ rezultă $a=-3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2026, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $2\\log_5x=\\log_5(4x+5)$.",
+  "options": [
+   "$5$",
+   "$\\{-1,5\\}$",
+   "$-1$",
+   "$1$"
+  ],
+  "answer": 0,
+  "explanation": "$x^2=4x+5$, deci $x^2-4x-5=0$. $x=-1$ nu convine (nu are logaritm), iar $x=5$ convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2026, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,3,5,7,8\\}$. Determinați câte numere naturale de două cifre distincte, cu cifra zecilor impară, se pot forma cu elementele mulțimii $A$.",
+  "options": [
+   "$20$",
+   "$16$",
+   "$12$",
+   "$25$"
+  ],
+  "answer": 1,
+  "explanation": "Cifra zecilor se alege în 4 moduri (1, 3, 5 sau 7), iar cifra unităților, diferită de ea, în 4 moduri: $4\\cdot4=16$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2026, Model, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,5)$ și $B(3,4)$. Determinați coordonatele punctului $C$ pentru care $3\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{OB}$.",
+  "options": [
+   "$C(3,9)$",
+   "$C(1,3)$",
+   "$C(3,3)$",
+   "$C(1,9)$"
+  ],
+  "answer": 1,
+  "explanation": "$\\overrightarrow{OA}+\\overrightarrow{OB}=3\\vec i+9\\vec j$, deci $\\overrightarrow{OC}=\\vec i+3\\vec j$ și $C(1,3)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2026, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, cu $A=\\frac\\pi2$, $C=\\frac\\pi3$ și $AE=2$, unde $E$ este punctul în care bisectoarea unghiului $C$ intersectează latura $AB$. Calculați distanța de la punctul $B$ la dreapta $CE$.",
+  "options": [
+   "$2\\sqrt3$",
+   "$4\\sqrt3$",
+   "$4$",
+   "$\\sqrt3$"
+  ],
+  "answer": 0,
+  "explanation": "$\\angle ECB=\\angle EBC=\\frac\\pi6$, deci $EB=EC$ și $d(B,CE)=d(C,BE)=CA$. Din $\\operatorname{tg}\\frac\\pi6=\\frac{AE}{AC}$ rezultă $\\frac1{\\sqrt3}=\\frac2{AC}$, deci $AC=2\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

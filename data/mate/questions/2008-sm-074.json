@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-074-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 74, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb C$ ecuația $z^4+3z^2-4=0$.",
+  "options": [
+   "$\\{-4,\\ 1\\}$",
+   "$\\{-2i,\\ 2i\\}$",
+   "$\\{-1,\\ 1\\}$",
+   "$\\{-1,\\ 1,\\ -2i,\\ 2i\\}$"
+  ],
+  "answer": 3,
+  "explanation": "Cu $t=z^2$: $t^2+3t-4=0$, deci $t\\in\\{1,-4\\}$. $z^2=1$ dă $\\pm1$, iar $z^2=-4$ dă $\\pm2i$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-074-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 74, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:(0,\\infty)\\to\\mathbb R$, $f(x)=(m^2-1)x-2m+2$. Determinați $m\\in\\mathbb R$ astfel încât graficul funcției să nu intersecteze axa $Ox$.",
+  "options": [
+   "$(-1,1)$",
+   "$(-\\infty,-1)$",
+   "$(-\\infty,-1]$",
+   "$(-\\infty,-1]\\cup\\{1\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Pentru $m\\ne\\pm1$ rădăcina este $x=\\frac2{m+1}$, care nu e în $(0,\\infty)$ dacă $m<-1$. Pentru $m=-1$, $f=4$ (constantă nenulă). Pentru $m=1$, $f=0$ (intersectează). Deci $m\\le-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-074-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 74, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $\\sqrt{2-x}-\\sqrt[3]{x-2}=0$.",
+  "options": [
+   "$3$",
+   "$\\{1,2\\}$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "Trebuie $x\\le2$. Atunci $\\sqrt{2-x}\\ge0$ și $\\sqrt[3]{x-2}\\le0$, deci egalitatea cere ambele nule: $x=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-074-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 74, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră dezvoltarea $\\left(2^x-1\\right)^5$. Determinați $x$ astfel încât suma dintre termenii al treilea și al patrulea să fie egală cu $20\\cdot2^x$.",
+  "options": [
+   "$0$",
+   "$2$",
+   "$-1$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "Cu $t=2^x$: $T_3=10t^3$, $T_4=-10t^2$. $10t^3-10t^2=20t$ dă $t^2-t-2=0$, deci $t=2$ și $x=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-074-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 74, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $m\\in\\mathbb R$ astfel încât punctele $A(3,3)$, $B(2,4)$ și $C(2m,1-m)$ să fie coliniare.",
+  "options": [
+   "$5$",
+   "$3$",
+   "$1$",
+   "$6$"
+  ],
+  "answer": 0,
+  "explanation": "Dreapta $AB$ este $x+y=6$. Din $2m+1-m=6$ rezultă $m=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-074-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 74, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $\\alpha\\in\\left(\\frac\\pi2,\\pi\\right)$ astfel încât $\\cos2\\alpha=-\\frac12$. Calculați $\\sin\\alpha$.",
+  "options": [
+   "$-\\frac{\\sqrt3}2$",
+   "$\\frac{\\sqrt3}2$",
+   "$\\frac12$",
+   "$\\frac{\\sqrt2}2$"
+  ],
+  "answer": 1,
+  "explanation": "$1-2\\sin^2\\alpha=-\\frac12$ dă $\\sin^2\\alpha=\\frac34$, iar $\\sin\\alpha>0$ în cadranul II.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2013-s2r-04-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2R",
+   "item": "1",
+   "label": "BAC 2013, Sesiunea 2, rezervă, varianta 4, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați suma primilor trei termeni ai progresiei aritmetice $(a_n)_{n\\ge1}$, dacă $a_1=2$ și $a_3=8$.",
+  "options": [
+   "$12$",
+   "$15$",
+   "$10$",
+   "$18$"
+  ],
+  "answer": 1,
+  "explanation": "$S_3=\\frac{(a_1+a_3)\\cdot3}2=\\frac{10\\cdot3}2=15$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s2r-04-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2R",
+   "item": "2",
+   "label": "BAC 2013, Sesiunea 2, rezervă, varianta 4, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați coordonatele vârfului parabolei asociate funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-4x+2$.",
+  "options": [
+   "$V(4,2)$",
+   "$V(2,-2)$",
+   "$V(-2,-2)$",
+   "$V(2,2)$"
+  ],
+  "answer": 1,
+  "explanation": "$x_V=\\frac42=2$ și $y_V=f(2)=4-8+2=-2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s2r-04-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2R",
+   "item": "3",
+   "label": "BAC 2013, Sesiunea 2, rezervă, varianta 4, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3x=\\log_3(4-x)$.",
+  "options": [
+   "$4$",
+   "$2$",
+   "$\\{2,4\\}$",
+   "$1$"
+  ],
+  "answer": 1,
+  "explanation": "$x=4-x$, deci $x=2$, care verifică ecuația.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s2r-04-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2R",
+   "item": "4",
+   "label": "BAC 2013, Sesiunea 2, rezervă, varianta 4, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de două cifre, produsul cifrelor acestuia să fie egal cu $4$.",
+  "options": [
+   "$\\frac1{10}$",
+   "$\\frac1{45}$",
+   "$\\frac1{30}$",
+   "$\\frac1{15}$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt 90 de cazuri posibile. Numerele cu produsul cifrelor 4 sunt $14$, $22$ și $41$: 3 cazuri favorabile. $p=\\frac3{90}=\\frac1{30}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s2r-04-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2R",
+   "item": "5",
+   "label": "BAC 2013, Sesiunea 2, rezervă, varianta 4, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,1)$ și $B(4,1)$. Determinați coordonatele punctului $M$, știind că $\\overrightarrow{AM}=\\frac13\\overrightarrow{AB}$.",
+  "options": [
+   "$M(5,1)$",
+   "$M(2,1)$",
+   "$M(3,1)$",
+   "$M\\left(\\frac52,1\\right)$"
+  ],
+  "answer": 1,
+  "explanation": "$\\overrightarrow{AB}=3\\vec i$ și $\\overrightarrow{AM}=(x_M-1)\\vec i+(y_M-1)\\vec j=\\vec i$, deci $x_M=2$ și $y_M=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s2r-04-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2R",
+   "item": "6",
+   "label": "BAC 2013, Sesiunea 2, rezervă, varianta 4, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați $4\\sin\\frac\\pi{12}\\cos\\frac\\pi{12}$.",
+  "options": [
+   "$\\sqrt3$",
+   "$\\frac12$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "$4\\sin\\frac\\pi{12}\\cos\\frac\\pi{12}=2\\sin\\frac\\pi6=2\\cdot\\frac12=1$.",
+  "review_status": "draft"
+ }
+]

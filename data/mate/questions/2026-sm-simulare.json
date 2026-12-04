@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2026-sm-simulare-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2026, Simulare, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numărul complex $z=2+i$. Calculați $z+\\overline z+z\\cdot\\overline z$, unde $\\overline z$ este conjugatul lui $z$.",
+  "options": [
+   "$5$",
+   "$9$",
+   "$4$",
+   "$3$"
+  ],
+  "answer": 1,
+  "explanation": "$z+\\overline z=4$ și $z\\cdot\\overline z=(2+i)(2-i)=5$. Suma este $9$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sm-simulare-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2026, Simulare, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=2x-1$ și $g(x)=x^2-4x+m$, unde $m$ este număr real. Determinați numărul real $m$ pentru care graficele funcțiilor $f$ și $g$ au exact un punct comun.",
+  "options": [
+   "$9$",
+   "$7$",
+   "$-8$",
+   "$8$"
+  ],
+  "answer": 3,
+  "explanation": "$f(x)=g(x)$ dă $x^2-6x+m+1=0$. Soluția unică impune $\\Delta=36-4(m+1)=32-4m=0$, deci $m=8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sm-simulare-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2026, Simulare, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $(1+\\log_x2)\\log_2x=5$.",
+  "options": [
+   "$8$",
+   "$32$",
+   "$16$",
+   "$4$"
+  ],
+  "answer": 2,
+  "explanation": "$\\log_2x+\\log_x2\\cdot\\log_2x=\\log_2x+1=5$, deci $\\log_2x=4$ și $x=16$, care convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sm-simulare-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2026, Simulare, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A$ a numerelor naturale de două cifre, formate cu cifre nenule. Determinați probabilitatea ca, alegând un număr din $A$, acesta să aibă produsul cifrelor divizibil cu $5$.",
+  "options": [
+   "$\\frac29$",
+   "$\\frac{17}{81}$",
+   "$\\frac{16}{81}$",
+   "$\\frac19$"
+  ],
+  "answer": 1,
+  "explanation": "$A$ are $9\\cdot9=81$ de elemente. Produsul cifrelor este divizibil cu 5 dacă o cifră este 5: $9+9-1=17$ numere. $p=\\frac{17}{81}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sm-simulare-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2026, Simulare, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,5)$ și $B(4,2)$. Determinați ecuația dreptei $d$ care trece prin $A$ și este perpendiculară pe dreapta $OB$.",
+  "options": [
+   "$y=-2x+5$",
+   "$y=-\\frac12x+5$",
+   "$y=-2x$",
+   "$y=2x+5$"
+  ],
+  "answer": 0,
+  "explanation": "$m_{OB}=\\frac12$ și $m_{OB}\\cdot m_d=-1$, deci $m_d=-2$. Ecuația este $y-5=-2x$, adică $y=-2x+5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-sm-simulare-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2026, Simulare, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AB=9$ și $AC=12$. Punctul $M$ este mijlocul segmentului $BC$. Calculați distanța de la punctul $C$ la dreapta $AM$.",
+  "options": [
+   "$\\frac{18}5$",
+   "$6$",
+   "$\\frac{36}{5}$",
+   "$\\frac{15}2$"
+  ],
+  "answer": 2,
+  "explanation": "$BC=15$ și $AM=CM=\\frac{15}{2}$. Din aria triunghiului $ACM$ (jumătate din aria lui $ABC$): $\\frac{AM\\cdot d}{2}=\\frac{9\\cdot12}{4}$, deci $d=\\frac{27\\cdot2}{15/2}=\\frac{36}{5}=7{,}2$.",
+  "review_status": "draft"
+ }
+]

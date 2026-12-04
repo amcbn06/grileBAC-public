@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2017-s1-02-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2017, Sesiunea 1, varianta 2, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numărul complex $z=2+i$. Calculați $z+\\overline z+z\\overline z$, unde $\\overline z$ este conjugatul lui $z$.",
+  "options": [
+   "$9$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "answer": 0,
+  "explanation": "$z+\\overline z=4$ și $z\\overline z=(2+i)(2-i)=5$, deci suma este $9$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s1-02-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2017, Sesiunea 1, varianta 2, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+2x-3$. Determinați numărul real $m$, știind că punctul $A(1,m)$ aparține graficului funcției $f$.",
+  "options": [
+   "$1$",
+   "$2$",
+   "$0$",
+   "$-3$"
+  ],
+  "answer": 2,
+  "explanation": "$f(1)=m$, deci $m=1+2-3=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s1-02-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2017, Sesiunea 1, varianta 2, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $(1-\\log_2x)(2-\\log_2x)=0$.",
+  "options": [
+   "$\\{1,2\\}$",
+   "$\\{4\\}$",
+   "$\\{2\\}$",
+   "$\\{2,4\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$\\log_2x=1$ sau $\\log_2x=2$, deci $x\\in\\{2,4\\}$, care convin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s1-02-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2017, Sesiunea 1, varianta 2, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifra zecilor strict mai mică decât cifra unităților.",
+  "options": [
+   "$\\frac12$",
+   "$\\frac49$",
+   "$\\frac3{10}$",
+   "$\\frac25$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt 90 de cazuri posibile și 36 de numere cu cifra zecilor mai mică decât cea a unităților. $p=\\frac{36}{90}=\\frac25$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s1-02-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2017, Sesiunea 1, varianta 2, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(3,1)$, $B(3,3)$ și $C(0,2)$. Determinați lungimea medianei din $C$ a triunghiului $ABC$.",
+  "options": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$\\sqrt{10}$"
+  ],
+  "answer": 1,
+  "explanation": "Mijlocul lui $AB$ este $M(3,2)$, iar $CM=\\sqrt{(3-0)^2+(2-2)^2}=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s1-02-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2017, Sesiunea 1, varianta 2, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați $\\left(1+\\operatorname{tg}^2x\\right)\\cos^2x-\\left(1+\\operatorname{ctg}^2x\\right)\\sin^2x$, pentru orice $x\\in\\left(0,\\frac\\pi2\\right)$.",
+  "options": [
+   "$1$",
+   "$\\operatorname{tg}^2x$",
+   "$-1$",
+   "$0$"
+  ],
+  "answer": 3,
+  "explanation": "$\\left(1+\\operatorname{tg}^2x\\right)\\cos^2x=1$ și $\\left(1+\\operatorname{ctg}^2x\\right)\\sin^2x=1$, deci diferența este $0$.",
+  "review_status": "draft"
+ }
+]

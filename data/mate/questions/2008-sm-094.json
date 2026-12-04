@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-094-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 94, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Care dintre rațiile următoare dă (pentru $b_1=1$) o progresie geometrică cu rația irațională și o infinitate de termeni raționali?",
+  "options": [
+   "$q=\\sqrt2$",
+   "$q=3$",
+   "$q=\\pi$",
+   "$q=\\frac12$"
+  ],
+  "answer": 0,
+  "explanation": "Pentru $q=\\sqrt2$, $b_n=\\left(\\sqrt2\\right)^{n-1}$ este rațional pentru $n$ impar (o infinitate de termeni). Pentru $q=\\pi$ doar $b_1$ este rațional, iar $\\frac12$ și $3$ sunt rații raționale.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-094-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 94, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:(-1,1)\\to\\mathbb R$, $f(x)=\\ln\\frac{1-x}{1+x}$. Calculați $f(x)+f(-x)$.",
+  "options": [
+   "$0$",
+   "$2f(x)$",
+   "$1$",
+   "$\\ln\\frac{1-x^2}{1+x^2}$"
+  ],
+  "answer": 0,
+  "explanation": "$f(-x)=\\ln\\frac{1+x}{1-x}=-f(x)$, deci suma este $0$ (funcția este impară).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-094-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 94, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $5^x+5^{-x}=2$.",
+  "options": [
+   "$0$",
+   "$1$",
+   "$-1$",
+   "$\\{-1,1\\}$"
+  ],
+  "answer": 0,
+  "explanation": "Cu $t=5^x$: $t+\\frac1t=2$, deci $t=1$ și $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-094-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 94, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Care este probabilitatea ca, alegând un număr de trei cifre, prima cifră să fie număr prim?",
+  "options": [
+   "$\\frac59$",
+   "$\\frac13$",
+   "$\\frac12$",
+   "$\\frac49$"
+  ],
+  "answer": 3,
+  "explanation": "Prima cifră poate fi $1,\\dots,9$ (9 variante egal probabile), iar cele prime sunt $2,3,5,7$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-094-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 94, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABC$ un triunghi, iar $O$ centrul cercului circumscris lui. Știind că $\\overrightarrow{BO}=\\overrightarrow{OC}$, triunghiul $ABC$ este:",
+  "options": [
+   "echilateral",
+   "dreptunghic în $A$",
+   "dreptunghic în $B$",
+   "isoscel cu $AB=AC$"
+  ],
+  "answer": 1,
+  "explanation": "$\\overrightarrow{BO}=\\overrightarrow{OC}$ înseamnă că $O$ este mijlocul lui $BC$, deci $BC$ este diametru și $A=90^\\circ$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-094-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 94, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $\\alpha\\in\\mathbb R$ astfel încât $\\sin\\alpha+\\cos\\alpha=1$. Calculați $\\operatorname{tg}2\\alpha$.",
+  "options": [
+   "$-1$",
+   "$\\sqrt3$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": 2,
+  "explanation": "Ridicând la pătrat: $1+\\sin2\\alpha=1$, deci $\\sin2\\alpha=0$ și $\\operatorname{tg}2\\alpha=0$ (soluțiile sunt $\\alpha=2k\\pi$ sau $\\frac\\pi2+2k\\pi$, unde $\\cos2\\alpha=\\pm1$).",
+  "review_status": "draft"
+ }
+]

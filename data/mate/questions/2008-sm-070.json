@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-070-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 70, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $z^{2008}+\\overline z^{\\,2008}$, știind că $z$ este un număr complex astfel încât $|z|=1$ și $z+\\overline z=1$.",
+  "options": [
+   "$2$",
+   "$1$",
+   "$-1$",
+   "$-2$"
+  ],
+  "answer": 2,
+  "explanation": "$z=\\cos\\frac\\pi3\\pm i\\sin\\frac\\pi3$. Suma este $2\\cos\\frac{2008\\pi}3=2\\cos\\left(669\\pi+\\frac\\pi3\\right)=-2\\cos\\frac\\pi3=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-070-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 70, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R^*\\to\\mathbb R$, $f(x)=\\frac1x$. Calculați suma $S=f(f(-10))+f(f(-9))+\\dots+f(f(-1))+f(f(1))+\\dots+f(f(10))$.",
+  "options": [
+   "$0$",
+   "$10$",
+   "$-20$",
+   "$20$"
+  ],
+  "answer": 0,
+  "explanation": "$f(f(x))=x$, deci $S=(-10)+\\dots+(-1)+1+\\dots+10=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-070-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 70, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $m\\in\\mathbb R$ astfel încât funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=\\begin{cases}x+1, & x\\ge-1\\\\mx-3, & x<-1\\end{cases}$ să fie injectivă.",
+  "options": [
+   "$(-\\infty,0)$",
+   "$(0,\\infty)$",
+   "$[0,\\infty)$",
+   "$(-3,\\infty)$"
+  ],
+  "answer": 1,
+  "explanation": "Pe $x\\ge-1$ valorile sunt $[0,\\infty)$. Pe $x<-1$, pentru $m>0$ valorile sunt $(-\\infty,-m-3)$, disjuncte de $[0,\\infty)$. Pentru $m\\le0$ domeniile de valori se suprapun (sau funcția este constantă).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-070-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 70, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați rangul celui mai mare termen al dezvoltării $(4+3)^{200}$.",
+  "options": [
+   "$87$",
+   "$75$",
+   "$88$",
+   "$86$"
+  ],
+  "answer": 0,
+  "explanation": "$\\frac{T_{k+2}}{T_{k+1}}=\\frac{3(200-k)}{4(k+1)}\\ge1$ pentru $k\\le85$. Termenii cresc până la $T_{87}$ ($k=86$) și apoi scad.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-070-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 70, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $m\\in\\mathbb R$ știind că distanța de la punctul $A(m,m+1)$ la dreapta $d:\\ 3x-4y-1=0$ este $1$.",
+  "options": [
+   "$\\{0\\}$",
+   "$\\{-5,5\\}$",
+   "$\\{-10\\}$",
+   "$\\{-10,0\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$\\frac{|3m-4m-4-1|}5=\\frac{|m+5|}5=1$, deci $m+5=\\pm5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-070-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 70, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\cos75^\\circ-\\cos15^\\circ$.",
+  "options": [
+   "$-\\frac{\\sqrt6}2$",
+   "$-\\frac{\\sqrt2}2$",
+   "$\\frac{\\sqrt2}2$",
+   "$-\\frac12$"
+  ],
+  "answer": 1,
+  "explanation": "$\\cos75^\\circ-\\cos15^\\circ=-2\\sin45^\\circ\\sin30^\\circ=-2\\cdot\\frac{\\sqrt2}2\\cdot\\frac12=-\\frac{\\sqrt2}2$.",
+  "review_status": "draft"
+ }
+]

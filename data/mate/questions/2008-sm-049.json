@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-049-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 49, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați partea întreagă a numărului real $\\log_23+\\log_32$.",
+  "options": [
+   "$2$",
+   "$1$",
+   "$4$",
+   "$3$"
+  ],
+  "answer": 0,
+  "explanation": "$\\log_23\\approx1{,}585$ și $\\log_32\\approx0{,}631$, suma $\\approx2{,}216$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-049-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 49, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=(m+2)x^2-(m-1)x+m-1$, $m\\in\\mathbb R\\setminus\\{-2\\}$. Determinați valorile lui $m$ pentru care $f(x)\\le0$ pentru orice $x\\in\\mathbb R$.",
+  "options": [
+   "$(-\\infty,-3)$",
+   "$(-\\infty,-2)$",
+   "$(-\\infty,-3]$",
+   "$[1,\\infty)$"
+  ],
+  "answer": 2,
+  "explanation": "Trebuie $m+2<0$ și $\\Delta=-3(m-1)(m+3)\\le0$, adică $m\\le-3$ (sau $m\\ge1$, exclus de $m<-2$).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-049-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 49, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $x+2^x+\\log_2x=3$.",
+  "options": [
+   "$\\frac12$",
+   "$2$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "Membrul stâng este strict crescător pe $(0,\\infty)$, iar pentru $x=1$ se obține $1+2+0=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-049-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 49, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,\\dots,1000\\}$. Calculați probabilitatea ca, alegând un element al mulțimii $\\left\\{\\sqrt[3]n\\mid n\\in A\\right\\}$, acesta să fie număr rațional.",
+  "options": [
+   "$\\frac1{10}$",
+   "$\\frac1{1000}$",
+   "$\\frac1{100}$",
+   "$\\frac9{1000}$"
+  ],
+  "answer": 2,
+  "explanation": "$\\sqrt[3]n$ este rațional dacă $n$ este cub perfect: $1^3,\\dots,10^3$, adică $10$ valori din $1000$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-049-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 49, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie triunghiul $ABC$ și $M\\in(BC)$ astfel încât $\\overrightarrow{MC}=-3\\overrightarrow{MB}$. Determinați $a,b\\in\\mathbb R$ cu $\\overrightarrow{AM}=a\\overrightarrow{AB}+b\\overrightarrow{AC}$.",
+  "options": [
+   "$a=\\frac34,\\ b=\\frac14$",
+   "$a=\\frac34,\\ b=-\\frac14$",
+   "$a=\\frac12,\\ b=\\frac12$",
+   "$a=\\frac14,\\ b=\\frac34$"
+  ],
+  "answer": 0,
+  "explanation": "Din $\\overrightarrow{MC}=-3\\overrightarrow{MB}$ rezultă $\\overrightarrow{AC}-\\overrightarrow{AM}=-3\\overrightarrow{AB}+3\\overrightarrow{AM}$, deci $\\overrightarrow{AM}=\\frac34\\overrightarrow{AB}+\\frac14\\overrightarrow{AC}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-049-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 49, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Știind că $x\\in\\left(-\\frac\\pi2,\\frac\\pi2\\right)$ și $\\operatorname{tg}x=3$, calculați $\\sin4x$.",
+  "options": [
+   "$-\\frac{24}{25}$",
+   "$-\\frac{12}{25}$",
+   "$\\frac{24}{25}$",
+   "$-\\frac7{25}$"
+  ],
+  "answer": 0,
+  "explanation": "$\\sin2x=\\frac{2\\cdot3}{1+9}=\\frac35$ și $\\cos2x=\\frac{1-9}{10}=-\\frac45$. $\\sin4x=2\\cdot\\frac35\\cdot\\left(-\\frac45\\right)=-\\frac{24}{25}$.",
+  "review_status": "draft"
+ }
+]

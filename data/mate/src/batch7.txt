@@ -1,0 +1,255 @@
+=== 2017 S1R 09
+@ 1 numere-complexe
+Q: Se consideră numerele complexe $z_1=5+2i$ și $z_2=3-3i$. Calculați $3z_1+2z_2$.
+A: $21$
+D: $9$ ;; $15$ ;; $21+12i$
+S: $3(5+2i)+2(3-3i)=15+6i+6-6i=21$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=x+1$ și $g(x)=x^2-x+2$. Determinați abscisa punctului de intersecție a graficelor celor două funcții.
+A: $1$
+D: $-1$ ;; $2$ ;; $\{1,2\}$
+S: $x+1=x^2-x+2\iff x^2-2x+1=0$, deci $x=1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $3^{x^2+3}=3\cdot3^{3x}$.
+A: $\{1,2\}$
+D: $\{1\}$ ;; $\{2\}$ ;; $\{-2,-1\}$
+S: $x^2+3=1+3x$, deci $x^2-3x+2=0$ și $x\in\{1,2\}$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie divizibil cu $3$ și cu $5$.
+A: $\frac1{15}$
+D: $\frac1{10}$ ;; $\frac1{30}$ ;; $\frac1{18}$
+S: Sunt 90 de cazuri posibile. Numerele divizibile cu 15 sunt $15,30,45,60,75,90$: 6 cazuri favorabile. $p=\frac6{90}=\frac1{15}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(0,2)$, $B(2,4)$ și $C(m,0)$, unde $m$ este număr real. Determinați numărul real $m$, știind că punctele $A$, $B$ și $C$ sunt coliniare.
+A: $-2$
+D: $2$ ;; $-4$ ;; $0$
+S: Ecuația dreptei $AB$ este $y=x+2$. $C\in AB$ înseamnă $0=m+2$, deci $m=-2$.
+@ 6 trigonometrie
+Q: Calculați lungimea laturii $BC$ a triunghiului $ABC$, știind că $AB=4$, $AC=8$ și $A=\frac\pi3$.
+A: $4\sqrt3$
+D: $4\sqrt5$ ;; $12$ ;; $4\sqrt7$
+S: $BC^2=AB^2+AC^2-2\cdot AB\cdot AC\cdot\cos A=16+64-2\cdot4\cdot8\cdot\frac12=48$, deci $BC=4\sqrt3$.
+
+=== 2017 S2R 07
+@ 1 numere-complexe
+Q: Calculați $(5-4i)^2+(5+4i)^2$, unde $i^2=-1$.
+A: $18$
+D: $50$ ;; $82$ ;; $-14$
+S: $25-40i+16i^2+25+40i+16i^2=50+32i^2=50-32=18$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-6x+8$. Determinați abscisele punctelor de intersecție a graficului funcției $f$ cu axa $Ox$.
+A: $\{2,4\}$
+D: $\{-4,-2\}$ ;; $\{2\}$ ;; $\{1,8\}$
+S: $f(x)=0\iff x^2-6x+8=0$, deci $x\in\{2,4\}$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\sqrt{x^2-x-2}=x-2$.
+A: $2$
+D: $4$ ;; $-2$ ;; $\{2,4\}$
+S: $x^2-x-2=x^2-4x+4$, deci $3x=6$ și $x=2$, care convine.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă produsul cifrelor egal cu $9$.
+A: $\frac1{30}$
+D: $\frac1{45}$ ;; $\frac1{15}$ ;; $\frac1{10}$
+S: Sunt 90 de cazuri posibile. Numerele cu produsul cifrelor 9 sunt $19$, $33$ și $91$: 3 cazuri favorabile. $p=\frac3{90}=\frac1{30}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(2,1)$ și $B(2,3)$. Determinați coordonatele punctului $M$, știind că punctul $B$ este mijlocul segmentului $AM$.
+A: $M(2,5)$
+D: $M(2,2)$ ;; $M(2,4)$ ;; $M(4,5)$
+S: $x_B=\frac{x_A+x_M}2$ dă $x_M=2$, iar $y_B=\frac{y_A+y_M}2$ dă $y_M=5$.
+@ 6 trigonometrie
+Q: Calculați aria paralelogramului $ABCD$, știind că $AB=6$, $BC=3$ și $m(\angle ABC)=30^\circ$.
+A: $9$
+D: $18$ ;; $9\sqrt3$ ;; $\frac92$
+S: $A_{ABCD}=AB\cdot BC\cdot\sin\angle ABC=6\cdot3\cdot\frac12=9$.
+
+=== 2017 S2 10
+@ 1 numere-complexe
+Q: Se consideră numerele complexe $z_1=2+3i$ și $z_2=1+2i$. Calculați $2z_1-3z_2$.
+A: $1$
+D: $7$ ;; $-1$ ;; $1+12i$
+S: $2(2+3i)-3(1+2i)=4+6i-3-6i=1$.
+@ 2 functii-ecuatii
+Q: Se consideră $x_1$ și $x_2$ soluțiile ecuației $x^2-3mx+2=0$, unde $m$ este număr real. Determinați numărul real $m$, știind că $x_1+x_2+x_1x_2+1=0$.
+A: $-1$
+D: $1$ ;; $-3$ ;; $-\frac13$
+S: $x_1+x_2=3m$ și $x_1x_2=2$, deci $3m+2+1=0$ și $m=-1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_4(x+3)+\log_4(x-3)=2$.
+A: $5$
+D: $-5$ ;; $\{-5,5\}$ ;; $\sqrt7$
+S: $x^2-9=4^2$, deci $x^2=25$. $x=-5$ nu convine, iar $x=5$ convine.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă produsul cifrelor egal cu $6$.
+A: $\frac2{45}$
+D: $\frac1{15}$ ;; $\frac1{18}$ ;; $\frac1{30}$
+S: Sunt 90 de cazuri posibile. Numerele cu produsul cifrelor 6 sunt $16$, $23$, $32$ și $61$: 4 cazuri favorabile. $p=\frac4{90}=\frac2{45}$.
+@ 5 vectori
+Q: Determinați numărul real $a$, pentru care vectorii $\vec u=a\vec i+2\vec j$ și $\vec v=3\vec i-3\vec j$ sunt coliniari.
+A: $-2$
+D: $2$ ;; $-3$ ;; $\frac92$
+S: Vectorii sunt coliniari dacă $\frac a3=\frac2{-3}$, deci $a=-2$.
+@ 6 trigonometrie
+Q: Calculați $(\sin x-\cos x)^2+\sin2x$, pentru orice număr real $x$.
+A: $1$
+D: $0$ ;; $2$ ;; $1-\sin2x$
+S: $\sin^2x-2\sin x\cos x+\cos^2x+2\sin x\cos x=\sin^2x+\cos^2x=1$.
+
+=== 2017 SS 04
+@ 1 multimi-numere
+Q: Calculați suma numerelor întregi din intervalul $(-5,5)$.
+A: $0$
+D: $5$ ;; $-5$ ;; $10$
+S: Numerele sunt $-4,-3,\dots,3,4$, iar suma lor este $0$ (termenii se reduc doi câte doi).
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-1$. Calculați $(f\circ f)(1)$.
+A: $-1$
+D: $0$ ;; $1$ ;; $3$
+S: $f(1)=0$, deci $(f\circ f)(1)=f(0)=-1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\sqrt{x+3}=x-3$.
+A: $6$
+D: $1$ ;; $\{1,6\}$ ;; $3$
+S: $x+3=x^2-6x+9$, deci $x^2-7x+6=0$. $x=1$ nu convine ($x-3<0$), iar $x=6$ convine.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea $A=\{1,2,3,\dots,100\}$, acesta să fie multiplu de $11$.
+A: $\frac9{100}$
+D: $\frac1{10}$ ;; $\frac1{11}$ ;; $\frac2{25}$
+S: $A$ are 100 de elemente, iar multiplii lui 11 sunt $11,22,\dots,99$: 9 cazuri favorabile. $p=\frac9{100}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $M(2,2)$ și $N(4,2)$. Determinați coordonatele punctului $P$ situat pe axa $Ox$, astfel încât $PM=PN$.
+A: $P(3,0)$
+D: $P(2,0)$ ;; $P(4,0)$ ;; $P(0,3)$
+S: $P(x_P,0)$ și $PM=PN$ dau $(2-x_P)^2+4=(4-x_P)^2+4$, deci $x_P=3$.
+@ 6 trigonometrie
+Q: Calculați lungimea razei cercului circumscris unui triunghi $ABC$, în care $AB=6\sqrt2$ și $C=\frac\pi4$.
+A: $6$
+D: $3$ ;; $6\sqrt2$ ;; $12$
+S: $\frac{AB}{\sin C}=2R$, deci $R=\frac{6\sqrt2}{2\cdot\frac{\sqrt2}2}=6$.
+
+=== 2017 SM Model
+@ 1 numere-complexe
+Q: Se consideră numerele complexe $z_1=2+3i$ și $z_2=4-6i$. Calculați $z_1z_2+2z_1+z_2$.
+A: $34$
+D: $26$ ;; $8$ ;; $34+12i$
+S: $(2+3i)(4-6i)=8-12i+12i+18=26$. Atunci $26+4+6i+4-6i=34$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=2x-1$ și $g(x)=x^2+x+1$. Calculați $(f\circ g)(0)$.
+A: $1$
+D: $-1$ ;; $2$ ;; $0$
+S: $g(0)=1$, deci $(f\circ g)(0)=f(1)=1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_5(x^2-4)=\log_5(5x-8)$.
+A: $4$
+D: $1$ ;; $\{1,4\}$ ;; $5$
+S: $x^2-4=5x-8$, deci $x^2-5x+4=0$. $x=1$ nu verifică ecuația, iar $x=4$ o verifică.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie multiplu de $7$.
+A: $\frac{13}{90}$
+D: $\frac17$ ;; $\frac2{15}$ ;; $\frac7{45}$
+S: Sunt 90 de cazuri posibile și 13 multipli de 7 de două cifre ($14,21,\dots,98$). $p=\frac{13}{90}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră dreapta $d$ de ecuație $y=3x-2017$ și punctul $A(1,0)$. Determinați ecuația paralelei duse prin $A$ la dreapta $d$.
+A: $y=3x-3$
+D: $y=3x-2017$ ;; $y=3x+3$ ;; $y=-\frac13x+\frac13$
+S: Paralela are panta $3$, deci ecuația este $y-0=3(x-1)$, adică $y=3x-3$.
+@ 6 trigonometrie
+Q: Calculați $\sin\left(\frac\pi2+x\right)\sin x+\cos\left(\frac\pi2+x\right)\cos x$, pentru orice număr real $x$.
+A: $0$
+D: $1$ ;; $\sin2x$ ;; $\cos2x$
+S: $\sin\left(\frac\pi2+x\right)=\cos x$ și $\cos\left(\frac\pi2+x\right)=-\sin x$. Expresia este $\cos x\sin x-\sin x\cos x=0$.
+
+=== 2017 SM Simulare
+@ 1 numere-complexe
+Q: Calculați $\frac{2+i}{2-i}+\frac{2-i}{2+i}$, unde $i^2=-1$.
+A: $\frac65$
+D: $1$ ;; $\frac85$ ;; $\frac45$
+S: Suma este $\frac{(2+i)^2+(2-i)^2}{(2-i)(2+i)}=\frac{4+4i+i^2+4-4i+i^2}{4-i^2}=\frac{6}{5}$.
+@ 2 functii-ecuatii
+Q: Se consideră $x_1$ și $x_2$ soluțiile ecuației $x^2-(2m+3)x+m^2+3m+2=0$, unde $m$ este număr real. Calculați $(x_1-x_2)^2$.
+A: $1$
+D: $0$ ;; $2$ ;; $(2m+3)^2$
+S: $x_1+x_2=2m+3$ și $x_1x_2=m^2+3m+2$. $(x_1-x_2)^2=(x_1+x_2)^2-4x_1x_2=4m^2+12m+9-4m^2-12m-8=1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\sqrt{x-3}=5-x$.
+A: $4$
+D: $7$ ;; $\{4,7\}$ ;; $3$
+S: $x-3=(5-x)^2$, deci $x^2-11x+28=0$. $x=7$ nu verifică ecuația, iar $x=4$ o verifică.
+@ 4 combinatorica
+Q: Determinați câte numere naturale de trei cifre distincte, formate doar cu cifre pare, se pot forma.
+A: $48$
+D: $60$ ;; $64$ ;; $100$
+S: Cifra sutelor se alege în 4 moduri (2, 4, 6, 8), cea a zecilor în 4 moduri (inclusiv 0, diferită de prima), iar cea a unităților în 3 moduri: $4\cdot4\cdot3=48$.
+@ 5 vectori
+Q: Se consideră triunghiul $ABC$ și punctele $M$, $N$, $P$, mijloacele laturilor $AB$, $BC$, respectiv $AC$. Exprimați $\overrightarrow{BM}+\overrightarrow{BN}$.
+A: $\overrightarrow{BP}$
+D: $\overrightarrow{PB}$ ;; $\overrightarrow{AC}$ ;; $\overrightarrow{MN}$
+S: $MP\parallel BC$ și $NP\parallel AB$, deci $BNPM$ este paralelogram, iar $\overrightarrow{BM}+\overrightarrow{BN}=\overrightarrow{BP}$.
+@ 6 trigonometrie
+Q: Determinați numerele reale $x\in\left[\frac\pi2,\pi\right]$, știind că $\sin2x=\cos x$.
+A: $\left\{\frac\pi2,\frac{5\pi}6\right\}$
+D: $\left\{\frac\pi2\right\}$ ;; $\left\{\frac{5\pi}6\right\}$ ;; $\left\{\frac\pi2,\frac{2\pi}3\right\}$
+S: $2\sin x\cos x=\cos x\iff\cos x(2\sin x-1)=0$. Pe $\left[\frac\pi2,\pi\right]$: $\cos x=0$ dă $x=\frac\pi2$, iar $\sin x=\frac12$ dă $x=\frac{5\pi}6$.
+
+=== 2017 S1 02
+@ 1 numere-complexe
+Q: Se consideră numărul complex $z=2+i$. Calculați $z+\overline z+z\overline z$, unde $\overline z$ este conjugatul lui $z$.
+A: $9$
+D: $4$ ;; $5$ ;; $3$
+S: $z+\overline z=4$ și $z\overline z=(2+i)(2-i)=5$, deci suma este $9$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2+2x-3$. Determinați numărul real $m$, știind că punctul $A(1,m)$ aparține graficului funcției $f$.
+A: $0$
+D: $-3$ ;; $1$ ;; $2$
+S: $f(1)=m$, deci $m=1+2-3=0$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $(1-\log_2x)(2-\log_2x)=0$.
+A: $\{2,4\}$
+D: $\{2\}$ ;; $\{4\}$ ;; $\{1,2\}$
+S: $\log_2x=1$ sau $\log_2x=2$, deci $x\in\{2,4\}$, care convin.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifra zecilor strict mai mică decât cifra unităților.
+A: $\frac25$
+D: $\frac12$ ;; $\frac49$ ;; $\frac3{10}$
+S: Sunt 90 de cazuri posibile și 36 de numere cu cifra zecilor mai mică decât cea a unităților. $p=\frac{36}{90}=\frac25$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(3,1)$, $B(3,3)$ și $C(0,2)$. Determinați lungimea medianei din $C$ a triunghiului $ABC$.
+A: $3$
+D: $2$ ;; $\sqrt{10}$ ;; $4$
+S: Mijlocul lui $AB$ este $M(3,2)$, iar $CM=\sqrt{(3-0)^2+(2-2)^2}=3$.
+@ 6 trigonometrie
+Q: Calculați $\left(1+\operatorname{tg}^2x\right)\cos^2x-\left(1+\operatorname{ctg}^2x\right)\sin^2x$, pentru orice $x\in\left(0,\frac\pi2\right)$.
+A: $0$
+D: $1$ ;; $-1$ ;; $\operatorname{tg}^2x$
+S: $\left(1+\operatorname{tg}^2x\right)\cos^2x=1$ și $\left(1+\operatorname{ctg}^2x\right)\sin^2x=1$, deci diferența este $0$.
+
+=== 2016 SM Model
+@ 1 progresii
+Q: Determinați numărul real $x$, știind că numerele $7$, $3x$ și $x^2+2$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice.
+A: $3$
+D: $-3$ ;; $\{3,6\}$ ;; $6$
+S: $7+x^2+2=2\cdot3x$, deci $x^2-6x+9=0$ și $x=3$.
+@ 2 functii-ecuatii
+Q: Determinați numărul real $m$, știind că parabola asociată funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2-2x+m$ este tangentă axei $Ox$.
+A: $1$
+D: $0$ ;; $2$ ;; $-1$
+S: Tangența înseamnă $\Delta=0$, adică $4-4m=0$, deci $m=1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\left(\frac12\right)^{4x-9}=32^x$.
+A: $1$
+D: $9$ ;; $-1$ ;; $\frac94$
+S: $2^{-4x+9}=2^{5x}$, deci $-4x+9=5x$ și $x=1$.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\left\{\sqrt1,\sqrt2,\sqrt3,\sqrt4,\sqrt5,\sqrt6\right\}$. Calculați probabilitatea ca, alegând o submulțime a mulțimii $A$, aceasta să aibă cel mult două elemente.
+A: $\frac{11}{32}$
+D: $\frac7{32}$ ;; $\frac{13}{32}$ ;; $\frac{11}{64}$
+S: $A$ are $2^6=64$ de submulțimi. Cu cel mult două elemente sunt $C_6^0+C_6^1+C_6^2=1+6+15=22$. $p=\frac{22}{64}=\frac{11}{32}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(-1,0)$, $B(1,0)$ și $C(1,4)$. Determinați ecuația dreptei care trece prin $B$ și este paralelă cu mediana din $A$ a triunghiului $ABC$.
+A: $y=x-1$
+D: $y=x+1$ ;; $y=-x+1$ ;; $y=2x-2$
+S: Mijlocul lui $BC$ este $M(1,2)$ și $m_{AM}=\frac{2-0}{1-(-1)}=1$. Dreapta prin $B$ cu panta 1 este $y=x-1$.
+@ 6 trigonometrie
+Q: Calculați lungimea razei cercului circumscris triunghiului $ABC$, în care $A=\frac{3\pi}4$ și $BC=\sqrt2$.
+A: $1$
+D: $\sqrt2$ ;; $2$ ;; $\frac12$
+S: $2R=\frac{BC}{\sin A}=\frac{\sqrt2}{\sqrt2/2}=2$, deci $R=1$.

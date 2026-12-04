@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-002-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 2, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numerele complexe $z$, știind că $|z|=1$ și $(z-1)(\\overline z+i)\\in\\mathbb R$.",
+  "options": [
+   "$\\{1,i\\}$",
+   "$\\{1\\}$",
+   "$\\{1,-i\\}$",
+   "$\\{i\\}$"
+  ],
+  "answer": 0,
+  "explanation": "Cu $z=a+bi$, partea imaginară a produsului este $a+b-1=0$. Împreună cu $a^2+b^2=1$ se obține $ab=0$, deci $z=1$ sau $z=i$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-002-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 2, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\frac{3x-1}{x+1}+\\frac{x+1}{2x-1}=3$.",
+  "options": [
+   "$\\{-1,5\\}$",
+   "$\\{5\\}$",
+   "$\\{1,5\\}$",
+   "$\\{1\\}$"
+  ],
+  "answer": 2,
+  "explanation": "După eliminarea numitorilor: $x^2-6x+5=0$, deci $x\\in\\{1,5\\}$, care convin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-002-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 2, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați inversa funcției bijective $f:(0,\\infty)\\to\\mathbb R$, $f(x)=x-\\frac1x$.",
+  "options": [
+   "$f^{-1}(x)=\\frac{x+\\sqrt{x^2+4}}2$",
+   "$f^{-1}(x)=\\frac{x-\\sqrt{x^2+4}}2$",
+   "$f^{-1}(x)=\\frac{x+\\sqrt{x^2-4}}2$",
+   "$f^{-1}(x)=x+\\frac1x$"
+  ],
+  "answer": 0,
+  "explanation": "Din $y=x-\\frac1x$ rezultă $x^2-yx-1=0$, iar rădăcina pozitivă este $x=\\frac{y+\\sqrt{y^2+4}}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-002-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 2, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un număr $\\overline{abc}$ din mulțimea numerelor de trei cifre, să avem $a>b$.",
+  "options": [
+   "$\\frac9{20}$",
+   "$\\frac12$",
+   "$\\frac25$",
+   "$\\frac13$"
+  ],
+  "answer": 1,
+  "explanation": "Pentru $a$ fixat există $a$ valori pentru $b<a$, iar $c$ are 10 valori. Total $45\\cdot10=450$ din $900$, deci $\\frac12$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-002-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 2, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea medianei din $A$ a triunghiului $ABC$, unde $A(-2,-1)$, $B(2,0)$, $C(0,6)$.",
+  "options": [
+   "$\\sqrt{17}$",
+   "$7$",
+   "$\\sqrt{26}$",
+   "$5$"
+  ],
+  "answer": 3,
+  "explanation": "Mijlocul lui $BC$ este $M(1,3)$, iar $AM=\\sqrt{3^2+4^2}=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-002-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 2, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie vectorii $\\vec u=m\\vec i+3\\vec j$ și $\\vec v=(m-2)\\vec i-\\vec j$. Determinați $m>0$ astfel încât $\\vec u\\perp\\vec v$.",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$3$",
+   "$\\{-1,3\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$\\vec u\\cdot\\vec v=m(m-2)-3=0$, deci $m\\in\\{-1,3\\}$; cum $m>0$, $m=3$.",
+  "review_status": "draft"
+ }
+]

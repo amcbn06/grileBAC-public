@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2023-s1-01-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2023, Sesiunea 1, varianta 1, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numărul complex $z=3+i$. Calculați $z(z-2i)$.",
+  "options": [
+   "$8$",
+   "$10$",
+   "$9$",
+   "$6+2i$"
+  ],
+  "answer": 1,
+  "explanation": "$z(z-2i)=(3+i)(3-i)=3^2-i^2=9+1=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-s1-01-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2023, Sesiunea 1, varianta 1, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=5x+1$. Calculați $f(2x)-2f(x)$, pentru orice număr real $x$.",
+  "options": [
+   "$0$",
+   "$1$",
+   "$-2$",
+   "$-1$"
+  ],
+  "answer": 3,
+  "explanation": "$f(2x)=10x+1$, deci $f(2x)-2f(x)=10x+1-10x-2=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-s1-01-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2023, Sesiunea 1, varianta 1, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt[3]{x^3-2x+2}=x$.",
+  "options": [
+   "$1$",
+   "$2$",
+   "$0$",
+   "$-1$"
+  ],
+  "answer": 0,
+  "explanation": "$x^3-2x+2=x^3$, deci $-2x+2=0$ și $x=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-s1-01-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2023, Sesiunea 1, varianta 1, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, numărul $n+5$ să fie multiplu de $10$.",
+  "options": [
+   "$\\frac15$",
+   "$\\frac19$",
+   "$\\frac{1}{10}$",
+   "$\\frac{1}{18}$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt 90 de cazuri posibile. Numărul $n+5$ este multiplu de 10 pentru $n\\in\\{15,25,\\dots,95\\}$: 9 cazuri favorabile. $p=\\frac{9}{90}=\\frac1{10}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-s1-01-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2023, Sesiunea 1, varianta 1, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(4,0)$ și $B(5,4)$. Determinați ecuația dreptei $d$ care trece prin punctul $O$ și este paralelă cu dreapta $AB$.",
+  "options": [
+   "$y=4x-16$",
+   "$y=\\frac{x}{4}$",
+   "$y=4x$",
+   "$y=-4x$"
+  ],
+  "answer": 2,
+  "explanation": "$m_{AB}=4$ și $d\\parallel AB$, deci $m_d=4$. Cum $d$ trece prin $O$, ecuația este $y=4x$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-s1-01-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2023, Sesiunea 1, varianta 1, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul isoscel $ABC$, dreptunghic în $A$, cu aria egală cu $4$. Determinați lungimea laturii $BC$.",
+  "options": [
+   "$4$",
+   "$2\\sqrt2$",
+   "$4\\sqrt2$",
+   "$8$"
+  ],
+  "answer": 0,
+  "explanation": "Înălțimea $AD$ este jumătate din $BC$, deci $\\frac{AD\\cdot BC}{2}=\\frac{BC^2}{4}=4$, de unde $BC=4$.",
+  "review_status": "draft"
+ }
+]

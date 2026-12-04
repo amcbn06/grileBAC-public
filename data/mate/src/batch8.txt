@@ -1,0 +1,255 @@
+=== 2016 S1 08
+@ 1 exponentiale-radicali
+Q: Calculați $\left(\sqrt2-3\right)^2+\left(\sqrt2+3\right)^2$.
+A: $22$
+D: $11$ ;; $20$ ;; $24$
+S: $(\sqrt2-3)^2=11-6\sqrt2$ și $(\sqrt2+3)^2=11+6\sqrt2$. Suma este $22$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=2x+2$. Calculați produsul $f(-1)f(0)f(1)$.
+A: $0$
+D: $2$ ;; $8$ ;; $-8$
+S: $f(-1)=0$, deci produsul este $0$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_3\left(x^2-6x+6\right)=\log_31$.
+A: $\{1,5\}$
+D: $\{1\}$ ;; $\{5\}$ ;; $\{-5,-1\}$
+S: $x^2-6x+6=1$, deci $x^2-6x+5=0$ și $x\in\{1,5\}$, care verifică ecuația.
+@ 4 combinatorica
+Q: Determinați câte numere naturale pare, de trei cifre distincte, se pot forma cu cifrele $5$, $7$, $8$ și $9$.
+A: $6$
+D: $12$ ;; $24$ ;; $3$
+S: Cifra unităților este 8. Cifra zecilor se alege în 3 moduri, iar a sutelor în 2: $3\cdot2=6$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(-1,0)$ și $B(1,2)$. Determinați ecuația dreptei $d$ care trece prin punctul $O$ și este paralelă cu dreapta $AB$.
+A: $y=x$
+D: $y=-x$ ;; $y=x+1$ ;; $y=2x$
+S: $m_{AB}=1$ și $m_d=m_{AB}=1$. Cum $d$ trece prin $O$, ecuația este $y=x$.
+@ 6 trigonometrie
+Q: Calculați $\sin\left(\frac{3\pi}2+x\right)-\sin\left(\frac{3\pi}2-x\right)$, pentru orice număr real $x$.
+A: $0$
+D: $-2\cos x$ ;; $2\cos x$ ;; $-2\sin x$
+S: $\sin\left(\frac{3\pi}2+x\right)=-\cos x$ și $\sin\left(\frac{3\pi}2-x\right)=-\cos x$, deci diferența este $0$.
+
+=== 2016 S1R 05
+@ 1 progresii
+Q: Determinați numărul real $a$, știind că numerele $24$, $1020$ și $a$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice.
+A: $2016$
+D: $1044$ ;; $2040$ ;; $996$
+S: $24+a=2\cdot1020$, deci $a=2016$.
+@ 2 functii-ecuatii
+Q: Determinați numărul real $m$, știind că parabola asociată funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2+4x+m$ este tangentă axei $Ox$.
+A: $4$
+D: $2$ ;; $16$ ;; $-4$
+S: $\Delta=16-4m=0$, deci $m=4$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\left(\frac13\right)^{2x-3}=27$.
+A: $0$
+D: $3$ ;; $-3$ ;; $\frac32$
+S: $3^{-2x+3}=3^3$, deci $-2x+3=3$ și $x=0$.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\left\{\sqrt1,\sqrt2,\sqrt3,\dots,\sqrt{25}\right\}$. Calculați probabilitatea ca, alegând un număr din $A$, acesta să fie număr rațional.
+A: $\frac15$
+D: $\frac14$ ;; $\frac25$ ;; $\frac1{25}$
+S: $A$ are 25 de elemente. Numerele raționale sunt $\sqrt1,\sqrt4,\sqrt9,\sqrt{16},\sqrt{25}$: 5 cazuri favorabile. $p=\frac5{25}=\frac15$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(0,1)$, $B(-2,-1)$ și $C(2,3)$. Determinați ecuația dreptei care trece prin $A$ și este perpendiculară pe dreapta $BC$.
+A: $y=-x+1$
+D: $y=x+1$ ;; $y=-x-1$ ;; $y=-x+3$
+S: $m_{BC}=1$, deci panta perpendicularei este $-1$. Ecuația $y-1=-x$ este $y=-x+1$.
+@ 6 trigonometrie
+Q: Calculați lungimea razei cercului circumscris unui triunghi $ABC$, în care $m(\angle A)=45^\circ$ și $BC=2\sqrt2$.
+A: $2$
+D: $\sqrt2$ ;; $4$ ;; $2\sqrt2$
+S: $2R=\frac{BC}{\sin A}=\frac{2\sqrt2}{\sqrt2/2}=4$, deci $R=2$.
+
+=== 2016 S2 02
+@ 1 progresii
+Q: Determinați al treilea termen al progresiei aritmetice $(a_n)_{n\ge1}$, știind că $a_1=2016$ și rația $r=2$.
+A: $2020$
+D: $2018$ ;; $2022$ ;; $4032$
+S: $a_3=a_1+2r=2016+4=2020$.
+@ 2 functii-ecuatii
+Q: Determinați numărul real $m$, știind că punctul $A(1,2)$ aparține graficului funcției $f:\mathbb R\to\mathbb R$, $f(x)=x+m$.
+A: $1$
+D: $3$ ;; $2$ ;; $-1$
+S: $f(1)=2$, deci $1+m=2$ și $m=1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $2^{4x-6}=4^{3x-4}$.
+A: $1$
+D: $-1$ ;; $2$ ;; $-7$
+S: $2^{4x-6}=2^{6x-8}$, deci $4x-6=6x-8$ și $x=1$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea $A=\{1,2,3,\dots,40\}$, acesta să conțină cifra $4$.
+A: $\frac18$
+D: $\frac14$ ;; $\frac1{10}$ ;; $\frac15$
+S: $A$ are 40 de elemente. Numerele cu cifra 4 sunt $4,14,24,34,40$: 5 cazuri favorabile. $p=\frac5{40}=\frac18$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(1,2)$ și $B(4,5)$. Determinați ecuația dreptei $AB$.
+A: $y=x+1$
+D: $y=x-1$ ;; $y=-x+3$ ;; $y=2x$
+S: $y-2=\frac{5-2}{4-1}(x-1)$, deci $y=x+1$.
+@ 6 trigonometrie
+Q: Se știe că $x\in\left(0,\frac\pi2\right)$ și $\sin x=\frac45$. Calculați $\sin2x$.
+A: $\frac{24}{25}$
+D: $\frac{12}{25}$ ;; $\frac7{25}$ ;; $\frac85$
+S: $\cos x=\sqrt{1-\sin^2x}=\frac35$, deci $\sin2x=2\sin x\cos x=2\cdot\frac45\cdot\frac35=\frac{24}{25}$.
+
+=== 2016 SM Simulare
+@ 1 numere-complexe
+Q: Determinați numerele reale $a$ și $b$, știind că $(a+b)(i+1)=(a-b+1)(i-1)$, unde $i^2=-1$.
+A: $a=-\frac12,\ b=\frac12$
+D: $a=\frac12,\ b=-\frac12$ ;; $a=-\frac12,\ b=-\frac12$ ;; $a=-1,\ b=1$
+S: Egalitatea devine $(2a+1)+(2b-1)i=0$, deci $a=-\frac12$ și $b=\frac12$.
+@ 2 functii-ecuatii
+Q: Determinați numerele reale $m$ pentru care funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-mx+1$ are valoarea minimă egală cu $-3$.
+A: $\{-4,4\}$
+D: $\{4\}$ ;; $\{-2,2\}$ ;; $\{-8,8\}$
+S: Valoarea minimă este $-\frac\Delta4=-\frac{m^2-4}{4}=-3$, deci $m^2=16$ și $m\in\{-4,4\}$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_3x=\log_x3$.
+A: $\left\{\frac13,3\right\}$
+D: $\{3\}$ ;; $\left\{\frac13\right\}$ ;; $\{1,3\}$
+S: $\log_3x=\frac1{\log_3x}$, deci $(\log_3x)^2=1$ și $\log_3x=\pm1$, adică $x\in\left\{\frac13,3\right\}$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă ambele cifre pătrate perfecte.
+A: $\frac2{15}$
+D: $\frac1{10}$ ;; $\frac4{45}$ ;; $\frac19$
+S: Sunt 90 de cazuri posibile. Cifrele pătrate perfecte sunt $0,1,4,9$; cifra zecilor se alege în 3 moduri (nenulă), cea a unităților în 4: $3\cdot4=12$. $p=\frac{12}{90}=\frac2{15}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(-1,a)$, $B(0,-3)$ și $C(1,1)$, unde $a$ este număr real. Determinați numărul real $a$, știind că $AB+BC=AC$.
+A: $-7$
+D: $7$ ;; $-1$ ;; $1$
+S: Egalitatea înseamnă că $A$, $B$, $C$ sunt coliniare, cu $B$ între $A$ și $C$. Din $m_{AB}=m_{BC}$: $\frac{-3-a}{1}=\frac{4}{1}$, deci $a=-7$.
+@ 6 trigonometrie
+Q: Determinați $a\in(0,\pi)$, știind că $\left(\sin\frac\pi7-\cos a\right)^2+\left(\cos\frac\pi7-\sin a\right)^2=2$.
+A: $\frac{6\pi}7$
+D: $\frac\pi7$ ;; $\frac{5\pi}7$ ;; $\frac\pi2$
+S: Relația devine $2-2\sin\left(\frac\pi7+a\right)=2$, deci $\sin\left(\frac\pi7+a\right)=0$ și, pentru $a\in(0,\pi)$, $a=\frac{6\pi}7$.
+
+=== 2016 SS 01
+@ 1 progresii
+Q: Determinați al patrulea termen al progresiei aritmetice $(a_n)_{n\ge1}$, știind că $a_1=1$ și $a_2=4$.
+A: $10$
+D: $13$ ;; $7$ ;; $12$
+S: $r=a_2-a_1=3$, deci $a_4=1+3\cdot3=10$.
+@ 2 functii-ecuatii
+Q: Determinați numărul real $a$, știind că punctul $A(1,a)$ aparține graficului funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2+4$.
+A: $5$
+D: $4$ ;; $3$ ;; $6$
+S: $f(1)=a$, deci $a=1+4=5$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $9^{x-2}=3^{2-x}$.
+A: $2$
+D: $0$ ;; $\frac23$ ;; $-2$
+S: $3^{2x-4}=3^{2-x}$, deci $2x-4=2-x$ și $x=2$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie mai mic sau egal cu $30$.
+A: $\frac7{30}$
+D: $\frac13$ ;; $\frac29$ ;; $\frac7{90}$
+S: Sunt 90 de cazuri posibile, iar numerele de la 10 la 30 sunt 21. $p=\frac{21}{90}=\frac7{30}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctul $A(0,3)$. Determinați ecuația dreptei care trece prin $A$ și are panta egală cu $1$.
+A: $y=x+3$
+D: $y=x-3$ ;; $y=-x+3$ ;; $y=3x$
+S: $y-3=1\cdot(x-0)$, deci $y=x+3$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$, cu $AB=10$, $AC=10$ și $BC=12$. Calculați $\sin B$.
+A: $\frac45$
+D: $\frac35$ ;; $\frac56$ ;; $\frac{12}{13}$
+S: Înălțimea din $A$ este $AD=\sqrt{100-36}=8$, deci $\sin B=\frac{AD}{AB}=\frac8{10}=\frac45$.
+
+=== 2015 S1 08
+@ 1 exponentiale-radicali
+Q: Calculați $\left(\sqrt5+1\right)^2+\left(\sqrt5-1\right)^2$.
+A: $12$
+D: $10$ ;; $24$ ;; $6$
+S: $(\sqrt5+1)^2=6+2\sqrt5$ și $(\sqrt5-1)^2=6-2\sqrt5$. Suma este $12$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x-3$. Calculați produsul $f(1)f(2)f(3)f(4)$.
+A: $0$
+D: $2$ ;; $-6$ ;; $24$
+S: $f(3)=0$, deci produsul este $0$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_2\left(x^2-4x+4\right)=0$.
+A: $\{1,3\}$
+D: $\{1\}$ ;; $\{3\}$ ;; $\{2\}$
+S: $x^2-4x+4=1$, deci $x^2-4x+3=0$ și $x\in\{1,3\}$, care verifică ecuația.
+@ 4 combinatorica
+Q: Determinați câte numere naturale impare, de trei cifre distincte, se pot forma cu cifrele $2$, $3$ și $4$.
+A: $2$
+D: $3$ ;; $4$ ;; $6$
+S: Cifra unităților este 3. Numerele sunt $243$ și $423$, deci sunt 2.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(1,2)$ și $B(2,3)$. Determinați ecuația dreptei $d$ care trece prin $A$ și este perpendiculară pe dreapta $AB$.
+A: $y=-x+3$
+D: $y=x+1$ ;; $y=-x+5$ ;; $y=-x$
+S: $m_{AB}=1$, deci $m_d=-1$. Ecuația $y-2=-(x-1)$ este $y=-x+3$.
+@ 6 trigonometrie
+Q: Calculați $\sin(\pi-x)+\sin(\pi+x)$, pentru orice număr real $x$.
+A: $0$
+D: $2\sin x$ ;; $-2\sin x$ ;; $\sin2x$
+S: $\sin(\pi-x)=\sin x$ și $\sin(\pi+x)=-\sin x$, deci suma este $0$.
+
+=== 2015 S2 01
+@ 1 progresii
+Q: Determinați al treilea termen al progresiei aritmetice $(a_n)_{n\ge1}$, știind că $a_1=2$ și $a_2=5$.
+A: $8$
+D: $7$ ;; $11$ ;; $10$
+S: Rația este $r=3$, deci $a_3=5+3=8$.
+@ 2 functii-ecuatii
+Q: Determinați numărul real $a$, știind că punctul $A(3,5)$ aparține graficului funcției $f:\mathbb R\to\mathbb R$, $f(x)=a-x$.
+A: $8$
+D: $2$ ;; $-2$ ;; $15$
+S: $f(3)=5$, deci $a-3=5$ și $a=8$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $8^{4-x}=2^{2x+2}$.
+A: $2$
+D: $1$ ;; $\frac{14}5$ ;; $0$
+S: $2^{12-3x}=2^{2x+2}$, deci $12-3x=2x+2$ și $x=2$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă produsul cifrelor egal cu $0$.
+A: $\frac1{10}$
+D: $\frac19$ ;; $\frac15$ ;; $\frac1{18}$
+S: Sunt 90 de cazuri posibile. Produsul este 0 când cifra unităților este 0: $10,20,\dots,90$, adică 9 cazuri. $p=\frac9{90}=\frac1{10}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctul $M(1,1)$. Determinați ecuația dreptei care trece prin $M$ și are panta egală cu $2$.
+A: $y=2x-1$
+D: $y=2x+1$ ;; $y=-2x+3$ ;; $y=x$
+S: $y-1=2(x-1)$, deci $y=2x-1$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$ cu $AB=5$, $AC=12$ și $BC=13$. Calculați $\sin C$.
+A: $\frac5{13}$
+D: $\frac{12}{13}$ ;; $\frac5{12}$ ;; $\frac{13}5$
+S: $13^2=5^2+12^2$, deci triunghiul este dreptunghic în $A$ și $\sin C=\frac{AB}{BC}=\frac5{13}$.
+
+=== 2015 S2R 03
+@ 1 progresii
+Q: Determinați rația progresiei aritmetice $(a_n)_{n\ge1}$, știind că $a_1=1$ și $a_2=2015$.
+A: $2014$
+D: $2015$ ;; $2016$ ;; $1007$
+S: $r=a_2-a_1=2015-1=2014$.
+@ 2 functii-ecuatii
+Q: Determinați valoarea maximă a funcției $f:[1,4]\to\mathbb R$, $f(x)=x+1$.
+A: $5$
+D: $2$ ;; $4$ ;; $1$
+S: Funcția este crescătoare, deci valoarea maximă este $f(4)=5$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_3\left(x^2-8x\right)=\log_39$.
+A: $\{-1,9\}$
+D: $\{9\}$ ;; $\{-1\}$ ;; $\{-9,1\}$
+S: $x^2-8x=9$, deci $x^2-8x-9=0$ și $x\in\{-1,9\}$, care verifică ecuația.
+@ 4 combinatorica
+Q: Determinați câte numere naturale de trei cifre distincte se pot forma cu elementele mulțimii $A=\{1,2,3,4\}$.
+A: $24$
+D: $64$ ;; $12$ ;; $36$
+S: Prima cifră se alege în 4 moduri, a doua în 3, a treia în 2: $4\cdot3\cdot2=24$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(3,3)$, $B(6,3)$ și $C(4,0)$. Determinați coordonatele punctului $D$, știind că $ABCD$ este paralelogram.
+A: $D(1,0)$
+D: $D(7,0)$ ;; $D(5,6)$ ;; $D(1,3)$
+S: Diagonalele $AC$ și $BD$ au același mijloc: $x_A+x_C=x_B+x_D$ dă $x_D=1$, iar $y_A+y_C=y_B+y_D$ dă $y_D=0$.
+@ 6 trigonometrie
+Q: Calculați lungimea laturii $BC$ a triunghiului $ABC$, în care $AB=1$, $B=\frac\pi3$ și $C=\frac\pi6$.
+A: $2$
+D: $\sqrt3$ ;; $\frac12$ ;; $\frac{\sqrt3}2$
+S: $A=\pi-\frac\pi3-\frac\pi6=\frac\pi2$. Triunghiul este dreptunghic în $A$ și $\sin C=\frac{AB}{BC}$, deci $BC=\frac{1}{1/2}=2$.

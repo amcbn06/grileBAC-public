@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-020-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 20, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Șirul $(x_n)_{n\\ge1}$ verifică $x_1+2x_2+3x_3+\\dots+nx_n=(n+1)!-1$, pentru orice $n\\in\\mathbb N^*$. Calculați $x_5$.",
+  "options": [
+   "$119$",
+   "$720$",
+   "$24$",
+   "$120$"
+  ],
+  "answer": 3,
+  "explanation": "Scăzând relația pentru $n-1$ din cea pentru $n$: $nx_n=(n+1)!-n!=n\\cdot n!$, deci $x_n=n!$ și $x_5=120$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-020-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 20, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor complexe ecuația $(x^2-2x)^2+x^2-2x=2$.",
+  "options": [
+   "$\\{-1,\\ 2\\}$",
+   "$\\{1-i,\\ 1+i\\}$",
+   "$\\{1-\\sqrt2,\\ 1+\\sqrt2,\\ 1-i,\\ 1+i\\}$",
+   "$\\{1-\\sqrt2,\\ 1+\\sqrt2\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Cu $t=x^2-2x$: $t^2+t-2=0$, deci $t\\in\\{1,-2\\}$. $x^2-2x=1$ dă $x=1\\pm\\sqrt2$, iar $x^2-2x=-2$ dă $x=1\\pm i$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-020-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 20, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $[0,2\\pi)$ ecuația $\\sin x+\\cos x=-1$.",
+  "options": [
+   "$\\left\\{\\frac{3\\pi}2\\right\\}$",
+   "$\\{\\pi\\}$",
+   "$\\left\\{\\pi,\\frac{3\\pi}2\\right\\}$",
+   "$\\left\\{\\frac\\pi2,\\pi\\right\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$\\sqrt2\\sin\\left(x+\\frac\\pi4\\right)=-1$ dă $x+\\frac\\pi4\\in\\left\\{\\frac{5\\pi}4,\\frac{7\\pi}4\\right\\}$, deci $x\\in\\left\\{\\pi,\\frac{3\\pi}2\\right\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-020-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 20, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Numărul $\\frac{90!}{(30!)^3}$ arată în câte moduri se pot împărți $90$ de obiecte distincte în trei grupe de câte $30$ (grupele fiind numerotate). Cum se scrie el cu combinări?",
+  "options": [
+   "$C_{90}^{30}\\cdot C_{90}^{30}$",
+   "$A_{90}^{30}$",
+   "$C_{90}^{30}\\cdot C_{60}^{30}$",
+   "$C_{90}^{30}+C_{60}^{30}$"
+  ],
+  "answer": 2,
+  "explanation": "Se aleg $30$ din $90$ ($C_{90}^{30}$), apoi $30$ din cele $60$ rămase ($C_{60}^{30}$), ultimele $30$ formează a treia grupă. $C_{90}^{30}C_{60}^{30}=\\frac{90!}{30!\\,60!}\\cdot\\frac{60!}{30!\\,30!}=\\frac{90!}{(30!)^3}$, deci numărul este întreg.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-020-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 20, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Pe laturile $AB$ și $AC$ ale triunghiului $ABC$ se consideră punctele $M$ și $N$ astfel încât $\\overrightarrow{AM}=4\\overrightarrow{MB}$ și $MN\\parallel BC$. Determinați $m\\in\\mathbb R$ astfel încât $\\overrightarrow{CN}=m\\,\\overrightarrow{AC}$.",
+  "options": [
+   "$-\\frac45$",
+   "$\\frac45$",
+   "$\\frac15$",
+   "$-\\frac15$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{AM}=\\frac45\\overrightarrow{AB}$ și, din $MN\\parallel BC$, $\\overrightarrow{AN}=\\frac45\\overrightarrow{AC}$. Atunci $\\overrightarrow{CN}=\\overrightarrow{AN}-\\overrightarrow{AC}=-\\frac15\\overrightarrow{AC}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-020-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 20, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați perimetrul triunghiului $OAB$, știind că $O(0,0)$, $A(-1,2)$ și $B(-2,3)$.",
+  "options": [
+   "$2+\\sqrt5+\\sqrt{13}$",
+   "$\\sqrt2+\\sqrt5+\\sqrt{11}$",
+   "$\\sqrt2+\\sqrt{13}+3$",
+   "$\\sqrt2+\\sqrt5+\\sqrt{13}$"
+  ],
+  "answer": 3,
+  "explanation": "$OA=\\sqrt5$, $OB=\\sqrt{13}$, $AB=\\sqrt{1+1}=\\sqrt2$.",
+  "review_status": "draft"
+ }
+]

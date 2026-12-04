@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-023-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 23, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\frac1{1+i}+\\frac1{1-i}$.",
+  "options": [
+   "$0$",
+   "$\\frac12$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "$\\frac{(1-i)+(1+i)}{(1+i)(1-i)}=\\frac22=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-023-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 23, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\frac{2x+3}{x+2}=\\frac{x-1}{x-2}$.",
+  "options": [
+   "$\\{-1,\\ 4\\}$",
+   "$\\left\\{1-\\sqrt3,\\ 1+\\sqrt3\\right\\}$",
+   "$\\{-2,\\ 2\\}$",
+   "$\\left\\{1-\\sqrt5,\\ 1+\\sqrt5\\right\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$(2x+3)(x-2)=(x-1)(x+2)$ dă $x^2-2x-4=0$, adică $x=1\\pm\\sqrt5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-023-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 23, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\operatorname{tg}\\left(\\frac\\pi2-\\operatorname{arcctg}\\frac12\\right)$.",
+  "options": [
+   "$2$",
+   "$-\\frac12$",
+   "$\\frac12$",
+   "$1$"
+  ],
+  "answer": 2,
+  "explanation": "$\\operatorname{tg}\\left(\\frac\\pi2-\\alpha\\right)=\\operatorname{ctg}\\alpha$, iar $\\operatorname{ctg}\\left(\\operatorname{arcctg}\\frac12\\right)=\\frac12$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-023-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 23, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un număr dintre primele $100$ de numere naturale, acesta să nu conțină cifra $7$.",
+  "options": [
+   "$\\frac{19}{100}$",
+   "$\\frac{81}{100}$",
+   "$\\frac45$",
+   "$\\frac9{10}$"
+  ],
+  "answer": 1,
+  "explanation": "Conțin cifra 7: $19$ numere ($7,17,\\dots,97$ și $70,\\dots,79$, cu $77$ numărat o dată). Rămân $81$ din $100$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-023-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 23, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea razei cercului circumscris triunghiului $ABC$, știind că $A(5,-3)$, $B(2,-1)$, $C(0,9)$.",
+  "options": [
+   "$13\\sqrt2$",
+   "$\\frac{13\\sqrt3}2$",
+   "$\\frac{13\\sqrt2}2$",
+   "$\\frac{13}2$"
+  ],
+  "answer": 2,
+  "explanation": "$AB=\\sqrt{13}$, $BC=\\sqrt{104}$, $AC=13$, iar aria este $13$. $R=\\frac{AB\\cdot BC\\cdot AC}{4\\cdot\\text{aria}}=\\frac{26\\sqrt2\\cdot13}{52}=\\frac{13\\sqrt2}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-023-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 23, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați aria triunghiului $ABC$, știind că $A(3,3)$ și că ecuațiile înălțimilor duse din $B$ și $C$ sunt $x-y+1=0$, respectiv $x+2y-3=0$.",
+  "options": [
+   "$18$",
+   "$6$",
+   "$9$",
+   "$\\frac{27}2$"
+  ],
+  "answer": 2,
+  "explanation": "$AC\\perp$ înălțimea din $B$: $AC:\\ x+y-6=0$; $AB\\perp$ înălțimea din $C$: $AB:\\ 2x-y-3=0$. Rezultă $B(4,5)$ și $C(9,-3)$. Aria este $\\frac12\\left|3\\cdot8+4\\cdot(-6)+9\\cdot(-2)\\right|=9$.",
+  "review_status": "draft"
+ }
+]

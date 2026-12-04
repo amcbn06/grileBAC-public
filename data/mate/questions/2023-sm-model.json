@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2023-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2023, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați numerele reale $a$ și $b$ pentru care $(a+bi)(1+i)=4$, unde $i^2=-1$.",
+  "options": [
+   "$a=2,\\ b=-2$",
+   "$a=2,\\ b=2$",
+   "$a=4,\\ b=0$",
+   "$a=-2,\\ b=2$"
+  ],
+  "answer": 0,
+  "explanation": "$(a+bi)(1+i)=a-b+(a+b)i=4$, deci $a-b=4$ și $a+b=0$. Rezultă $a=2$ și $b=-2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2023, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=mx^2-2x+m$, unde $m$ este număr real nenul. Determinați numerele reale $m$ pentru care $f(m-x)=f(m+x)$, pentru orice număr real $x$.",
+  "options": [
+   "$\\{-1,1\\}$",
+   "$\\{1\\}$",
+   "$\\{0,1\\}$",
+   "$\\{-1\\}$"
+  ],
+  "answer": 0,
+  "explanation": "Egalitatea se reduce la $x(m^2-1)=0$ pentru orice $x$, deci $m^2-1=0$ și $m\\in\\{-1,1\\}$, care convin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2023, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $2\\log_2(2x)-1=\\log_2(x^2+x+2)$.",
+  "options": [
+   "$-1$",
+   "$\\{-1,2\\}$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$\\log_2(2x^2)=\\log_2(x^2+x+2)$, deci $x^2-x-2=0$. $x=-1$ nu convine (logaritmul lui $2x$ nu există), iar $x=2$ convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2023, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,3,4\\}$ și mulțimea $F=\\{f\\mid f:A\\to A\\}$. Determinați probabilitatea ca, alegând un element $f$ din $F$, acesta să verifice inegalitatea $f(n)\\le n$, pentru orice $n\\in A$.",
+  "options": [
+   "$\\frac1{16}$",
+   "$\\frac3{32}$",
+   "$\\frac18$",
+   "$\\frac1{24}$"
+  ],
+  "answer": 1,
+  "explanation": "$F$ are $4^4=256$ de elemente. Pentru fiecare $n$, $f(n)$ se alege în $n$ moduri, deci sunt $1\\cdot2\\cdot3\\cdot4=24$ cazuri favorabile. $p=\\frac{24}{256}=\\frac3{32}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2023, Model, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(5,3)$ și $B(-1,5)$. Determinați coordonatele punctului $C$, știind că $\\overrightarrow{CA}+\\overrightarrow{CB}=2\\overrightarrow{OC}$.",
+  "options": [
+   "$C\\left(\\frac12,1\\right)$",
+   "$C(2,4)$",
+   "$C(1,2)$",
+   "$C(4,2)$"
+  ],
+  "answer": 2,
+  "explanation": "Cu $M$ mijlocul lui $AB$, $\\overrightarrow{CA}+\\overrightarrow{CB}=2\\overrightarrow{CM}$, deci $\\overrightarrow{CM}=\\overrightarrow{OC}$ și $C$ este mijlocul lui $OM$. Cum $M(2,4)$, rezultă $C(1,2)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2023, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, cu $AB=8$, măsura unghiului $C$ de $30^\\circ$ și punctul $O$, centrul cercului circumscris triunghiului $ABC$. Determinați distanța de la punctul $O$ la latura $AB$.",
+  "options": [
+   "$2\\sqrt3$",
+   "$4$",
+   "$4\\sqrt3$",
+   "$8$"
+  ],
+  "answer": 2,
+  "explanation": "$R=\\frac{AB}{2\\sin C}=\\frac{8}{2\\cdot\\frac12}=8$. Triunghiul $OAB$ este echilateral cu latura 8, deci distanța de la $O$ la $AB$ este $\\frac{8\\sqrt3}{2}=4\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-037-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 37, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați suma $[\\sqrt1]+[\\sqrt2]+[\\sqrt3]+\\dots+[\\sqrt{100}]$, unde $[x]$ este partea întreagă a lui $x$.",
+  "options": [
+   "$660$",
+   "$600$",
+   "$625$",
+   "$615$"
+  ],
+  "answer": 2,
+  "explanation": "$[\\sqrt k]=m$ pentru $k\\in[m^2,(m+1)^2-1]$ (adică $2m+1$ valori). Suma pentru $m=1,\\dots,9$ este $\\sum m(2m+1)=2\\cdot285+45=615$, la care se adaugă $[\\sqrt{100}]=10$. Total $625$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-037-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 37, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați imaginea funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+x+1$.",
+  "options": [
+   "$\\left(\\frac34,\\infty\\right)$",
+   "$[1,\\infty)$",
+   "$\\left(-\\infty,\\frac34\\right]$",
+   "$\\left[\\frac34,\\infty\\right)$"
+  ],
+  "answer": 3,
+  "explanation": "$a>0$, deci $\\operatorname{Im}f=\\left[-\\frac\\Delta{4a},\\infty\\right)=\\left[\\frac34,\\infty\\right)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-037-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 37, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați valoarea expresiei $E=\\sin\\left(\\arccos\\frac13\\right)+\\cos\\left(\\arcsin\\frac13\\right)$.",
+  "options": [
+   "$\\frac{2\\sqrt2}3$",
+   "$\\frac{4\\sqrt2}9$",
+   "$\\frac43$",
+   "$\\frac{4\\sqrt2}3$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin\\left(\\arccos\\frac13\\right)=\\sqrt{1-\\frac19}=\\frac{2\\sqrt2}3$ și, la fel, $\\cos\\left(\\arcsin\\frac13\\right)=\\frac{2\\sqrt2}3$. Suma este $\\frac{4\\sqrt2}3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-037-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 37, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul termenilor raționali din dezvoltarea binomului $\\left(\\sqrt2+\\sqrt[3]3\\right)^{100}$.",
+  "options": [
+   "$16$",
+   "$34$",
+   "$17$",
+   "$51$"
+  ],
+  "answer": 2,
+  "explanation": "$T_{k+1}=C_{100}^k\\,2^{\\frac{100-k}2}\\,3^{\\frac k3}$ este rațional dacă $k$ este par și divizibil cu $3$, adică $6\\mid k$: $k=0,6,\\dots,96$, deci $17$ termeni.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-037-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 37, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABCD$ un pătrat de latură $1$. Calculați lungimea vectorului $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}$.",
+  "options": [
+   "$2\\sqrt2$",
+   "$3$",
+   "$2$",
+   "$\\sqrt2$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$, deci suma este $2\\overrightarrow{AC}$, de lungime $2\\sqrt2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-037-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 37, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin75^\\circ$.",
+  "options": [
+   "$\\frac{\\sqrt6+\\sqrt2}4$",
+   "$\\frac{\\sqrt3+1}2$",
+   "$\\frac{\\sqrt6-\\sqrt2}4$",
+   "$\\frac{\\sqrt6+\\sqrt2}2$"
+  ],
+  "answer": 0,
+  "explanation": "$\\sin75^\\circ=\\sin(45^\\circ+30^\\circ)=\\frac{\\sqrt2}2\\cdot\\frac{\\sqrt3}2+\\frac{\\sqrt2}2\\cdot\\frac12=\\frac{\\sqrt6+\\sqrt2}4$.",
+  "review_status": "draft"
+ }
+]

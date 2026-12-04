@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-012-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 12, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați suma primilor $20$ de termeni ai progresiei aritmetice $(a_n)_{n\\ge1}$, știind că $a_4-a_2=4$ și $a_1+a_3+a_5+a_6=30$.",
+  "options": [
+   "$420$",
+   "$210$",
+   "$440$",
+   "$400$"
+  ],
+  "answer": 0,
+  "explanation": "$2r=4$ dă $r=2$. $4a_1+22=30$ dă $a_1=2$. $S_{20}=\\frac{20(2\\cdot2+19\\cdot2)}2=420$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-012-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 12, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\frac{x+1}{x+2}+\\frac{x+2}{x+3}=\\frac76$.",
+  "options": [
+   "$\\left\\{-\\frac{13}5,0\\right\\}$",
+   "$\\{0\\}$",
+   "$\\left\\{\\frac{13}5,0\\right\\}$",
+   "$\\left\\{-\\frac{13}5\\right\\}$"
+  ],
+  "answer": 0,
+  "explanation": "Eliminând numitorii: $12x^2+48x+42=7x^2+35x+42$, adică $5x^2+13x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-012-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 12, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea $[0,2\\pi)$ ecuația $\\cos2x=\\frac12$.",
+  "options": [
+   "$\\left\\{\\frac\\pi6,\\frac{5\\pi}6,\\frac{7\\pi}6,\\frac{11\\pi}6\\right\\}$",
+   "$\\left\\{\\frac\\pi3,\\frac{5\\pi}3\\right\\}$",
+   "$\\left\\{\\frac\\pi3,\\frac{2\\pi}3,\\frac{4\\pi}3,\\frac{5\\pi}3\\right\\}$",
+   "$\\left\\{\\frac\\pi6,\\frac{11\\pi}6\\right\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$2x=\\pm\\frac\\pi3+2k\\pi$, deci $x=\\pm\\frac\\pi6+k\\pi$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-012-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 12, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $a>0$, știind că termenul din mijloc al dezvoltării $\\left(\\sqrt[3]a+\\frac1{\\sqrt[4]a}\\right)^{12}$ este egal cu $1848$.",
+  "options": [
+   "$8$",
+   "$2$",
+   "$16$",
+   "$4$"
+  ],
+  "answer": 3,
+  "explanation": "Termenul din mijloc este $T_7=C_{12}^6\\,a^{2}\\,a^{-3/2}=924\\sqrt a=1848$, deci $\\sqrt a=2$ și $a=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-012-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 12, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați ecuația simetricei dreptei $d:\\ 2x-3y+1=0$ față de punctul $A(-3,4)$.",
+  "options": [
+   "$2x-3y+35=0$",
+   "$2x-3y-35=0$",
+   "$2x-3y+1=0$",
+   "$3x+2y+35=0$"
+  ],
+  "answer": 0,
+  "explanation": "Simetricul lui $(x,y)$ este $(-6-x,\\ 8-y)$. Substituind: $2(-6-x)-3(8-y)+1=0$, adică $2x-3y+35=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-012-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 12, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABCD$ trapez cu $AB\\parallel CD$ și $AC\\cap BD=\\{O\\}$. Notăm cu $S_1,S_2,S_3$ ariile triunghiurilor $AOB$, $BOC$, respectiv $COD$. Exprimați $S_2$ în funcție de $S_1$ și $S_3$.",
+  "options": [
+   "$S_2=\\sqrt{S_1S_3}$",
+   "$S_2=S_1+S_3$",
+   "$S_2=\\frac{S_1+S_3}2$",
+   "$S_2=S_1S_3$"
+  ],
+  "answer": 0,
+  "explanation": "Triunghiurile $BOC$ și $AOD$ au arii egale, iar $\\frac{S_1}{S_2}=\\frac{AO}{OC}=\\frac{S_2}{S_3}$. Deci $S_2^2=S_1S_3$.",
+  "review_status": "draft"
+ }
+]

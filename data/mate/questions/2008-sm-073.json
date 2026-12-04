@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-073-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 73, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $|5-12i|-|12+5i|$.",
+  "options": [
+   "$26$",
+   "$1$",
+   "$0$",
+   "$-1$"
+  ],
+  "answer": 2,
+  "explanation": "$|5-12i|=13$ și $|12+5i|=13$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-073-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 73, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-x^4$. Calculați $(f\\circ f\\circ f)(1)$.",
+  "options": [
+   "$2$",
+   "$1$",
+   "$0$",
+   "$-1$"
+  ],
+  "answer": 2,
+  "explanation": "$f(1)=0$ și $f(0)=0$, deci $(f\\circ f\\circ f)(1)=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-073-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 73, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $5^x+12^x=13^x$.",
+  "options": [
+   "$2$",
+   "$\\{0,2\\}$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": 0,
+  "explanation": "Echivalent cu $\\left(\\frac5{13}\\right)^x+\\left(\\frac{12}{13}\\right)^x=1$, cu membrul stâng strict descrescător. $x=2$: $\\frac{25+144}{169}=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-073-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 73, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un element al mulțimii $A=\\{0,5,10,\\dots,2005\\}$, acesta să fie divizibil cu $25$.",
+  "options": [
+   "$\\frac{41}{201}$",
+   "$\\frac15$",
+   "$\\frac{40}{201}$",
+   "$\\frac{27}{134}$"
+  ],
+  "answer": 3,
+  "explanation": "$A$ are $402$ elemente ($0,5,\\dots,2005$). Divizibile cu 25: $0,25,\\dots,2000$, adică $81$. $p=\\frac{81}{402}=\\frac{27}{134}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-073-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 73, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie triunghiul $ABC$ cu $AB=c$, $AC=b$ și punctul $D$ astfel încât $\\overrightarrow{AD}=b\\overrightarrow{AB}+c\\overrightarrow{AC}$. Semidreapta $[AD$ este:",
+  "options": [
+   "mediatoarea laturii $BC$",
+   "bisectoarea unghiului $BAC$",
+   "mediana din $A$",
+   "înălțimea din $A$"
+  ],
+  "answer": 1,
+  "explanation": "$\\overrightarrow{AD}=bc\\left(\\frac{\\overrightarrow{AB}}c+\\frac{\\overrightarrow{AC}}b\\right)$, suma vectorilor unitari pe $AB$ și $AC$, care are direcția bisectoarei.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-073-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 73, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $\\alpha\\in\\left(\\frac\\pi2,\\pi\\right)$ astfel încât $\\cos2\\alpha=\\frac12$. Calculați $\\cos\\alpha$.",
+  "options": [
+   "$\\frac{\\sqrt3}2$",
+   "$-\\frac12$",
+   "$-\\frac{\\sqrt2}2$",
+   "$-\\frac{\\sqrt3}2$"
+  ],
+  "answer": 3,
+  "explanation": "$2\\cos^2\\alpha-1=\\frac12$ dă $\\cos^2\\alpha=\\frac34$. Cum $\\alpha$ este în cadranul II, $\\cos\\alpha=-\\frac{\\sqrt3}2$.",
+  "review_status": "draft"
+ }
+]

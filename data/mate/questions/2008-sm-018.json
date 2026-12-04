@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-018-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 18, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor complexe ecuația $x^6-9x^3+8=0$.",
+  "options": [
+   "$\\left\\{1,\\ 2,\\ \\frac{-1\\pm i\\sqrt3}2\\right\\}$",
+   "$\\{1,\\ 2\\}$",
+   "$\\{\\pm1,\\ \\pm2\\}$",
+   "$\\left\\{1,\\ 2,\\ \\frac{-1\\pm i\\sqrt3}2,\\ -1\\pm i\\sqrt3\\right\\}$"
+  ],
+  "answer": 3,
+  "explanation": "Cu $t=x^3$: $t^2-9t+8=0$, deci $t\\in\\{1,8\\}$. $x^3=1$ dă $1,\\frac{-1\\pm i\\sqrt3}2$, iar $x^3=8$ dă $2,-1\\pm i\\sqrt3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-018-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 18, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $a,b\\in\\mathbb R$, știind că funcția $f:[-2,2]\\to[a,b]$, $f(x)=x^2-3x+2$ este surjectivă.",
+  "options": [
+   "$a=-\\frac14,\\ b=6$",
+   "$a=-\\frac14,\\ b=0$",
+   "$a=0,\\ b=12$",
+   "$a=-\\frac14,\\ b=12$"
+  ],
+  "answer": 3,
+  "explanation": "Pe $[-2,2]$: minimul este în vârf, $f\\left(\\frac32\\right)=-\\frac14$, iar maximul $f(-2)=12$. Imaginea este $\\left[-\\frac14,12\\right]$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-018-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 18, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\arcsin x+\\arccos\\frac1{\\sqrt2}=\\frac\\pi2$.",
+  "options": [
+   "$\\frac12$",
+   "$1$",
+   "$\\frac{\\sqrt3}2$",
+   "$\\frac{\\sqrt2}2$"
+  ],
+  "answer": 3,
+  "explanation": "$\\arccos\\frac1{\\sqrt2}=\\frac\\pi4$, deci $\\arcsin x=\\frac\\pi4$ și $x=\\frac{\\sqrt2}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-018-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 18, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând două numere din mulțimea $\\{0,1,2,\\dots,9\\}$, cel puțin un număr să fie prim.",
+  "options": [
+   "$\\frac23$",
+   "$\\frac35$",
+   "$\\frac45$",
+   "$\\frac13$"
+  ],
+  "answer": 0,
+  "explanation": "Perechi: $C_{10}^2=45$. Fără număr prim (din $\\{0,1,4,6,8,9\\}$): $C_6^2=15$. Favorabile $30$, deci $\\frac{30}{45}=\\frac23$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-018-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 18, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați coordonatele ortocentrului triunghiului $ABC$, știind că $A(1,0)$, $B(0,2)$, $C(2,-1)$.",
+  "options": [
+   "$H(8,6)$",
+   "$H(-6,-8)$",
+   "$H(-8,-6)$",
+   "$H(-8,6)$"
+  ],
+  "answer": 2,
+  "explanation": "Înălțimea din $A$: $2x-3y-2=0$; din $B$: $x-y+2=0$. Intersecția este $(-8,-6)$ (verificat și pe înălțimea din $C$).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-018-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 18, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\overrightarrow{AB}\\cdot\\left(\\overrightarrow{AC}+\\overrightarrow{BC}\\right)$, știind că $A(-3,4)$, $B(4,-3)$ și $C(1,2)$.",
+  "options": [
+   "$-28$",
+   "$14$",
+   "$-7$",
+   "$-14$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{AB}=(7,-7)$, $\\overrightarrow{AC}=(4,-2)$, $\\overrightarrow{BC}=(-3,5)$. Suma este $(1,3)$, iar produsul scalar $7-21=-14$.",
+  "review_status": "draft"
+ }
+]

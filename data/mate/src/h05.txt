@@ -1,0 +1,225 @@
+=== 2008 SM 043 | Model 2008, varianta 43
+@ 1 exponentiale-radicali
+Q: Stabiliți valoarea de adevăr a afirmației: „Suma oricăror două numere iraționale este număr irațional.”
+A: fals
+D: adevărat ;; adevărat doar pentru numere pozitive ;; nu se poate stabili
+S: Contraexemplu: $\sqrt2+(-\sqrt2)=0\in\mathbb Q$ (sau $\sqrt2+(2-\sqrt2)=2$).
+@ 2 functii-ecuatii
+Q: Graficul unei funcții de gradul al doilea trece prin punctele $A(1,-3)$, $B(-1,3)$ și $C(0,1)$. Determinați coordonatele vârfului parabolei.
+A: $V\left(-\frac32,\frac{13}4\right)$
+D: $V\left(\frac32,\frac{13}4\right)$ ;; $V\left(-\frac32,-\frac{13}4\right)$ ;; $V\left(-\frac32,\frac54\right)$
+S: Cu $f=ax^2+bx+1$: $a+b=-4$ și $a-b=2$, deci $a=-1$, $b=-3$. $x_V=-\frac b{2a}=-\frac32$, $y_V=f\left(-\frac32\right)=\frac{13}4$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $x+2^x=3$.
+A: $1$
+D: $2$ ;; $0$ ;; $-1$
+S: Membrul stâng este strict crescător, iar pentru $x=1$ se obține $1+2=3$. Soluția este unică.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\{1,2,3,4,5,6\}$. Calculați probabilitatea ca, alegând o pereche $(a,b)$ din produsul cartezian $A\times A$, produsul $a\cdot b$ să fie impar.
+A: $\frac14$
+D: $\frac12$ ;; $\frac13$ ;; $\frac19$
+S: Produsul este impar dacă ambele numere sunt impare: $3\cdot3=9$ perechi din $36$, adică $\frac14$.
+@ 5 geometrie-analitica
+Q: În sistemul cartezian $xOy$ se consideră punctele $A(1,3)$ și $C(-1,1)$. Determinați coordonatele punctelor $B$ și $D$ astfel încât patrulaterul $ABCD$ să fie pătrat.
+A: $B(-1,3)$ și $D(1,1)$ (sau invers)
+D: $B(3,1)$ și $D(-3,3)$ ;; $B(0,4)$ și $D(0,0)$ ;; $B(2,2)$ și $D(-2,2)$
+S: $AC$ este diagonală, cu mijlocul $M(0,2)$ și $\overrightarrow{MA}=(1,1)$. Celelalte vârfuri sunt $M\pm(-1,1)$, adică $(-1,3)$ și $(1,1)$.
+@ 6 trigonometrie
+Q: Calculați $\sin105^\circ$.
+A: $\frac{\sqrt6+\sqrt2}4$
+D: $\frac{\sqrt6-\sqrt2}4$ ;; $-\frac{\sqrt6+\sqrt2}4$ ;; $\frac{\sqrt2+\sqrt3}4$
+S: $\sin105^\circ=\sin75^\circ=\sin(45^\circ+30^\circ)=\frac{\sqrt6+\sqrt2}4$.
+
+=== 2008 SM 044 | Model 2008, varianta 44
+@ 1 numere-complexe
+Q: Determinați partea imaginară a numărului complex $z=\frac{1-i}{1+i}$.
+A: $-1$
+D: $1$ ;; $0$ ;; $-2$
+S: $z=\frac{(1-i)^2}{2}=\frac{-2i}2=-i$, deci partea imaginară este $-1$.
+@ 2 functii-ecuatii
+Q: Determinați valorile reale ale lui $m$ pentru care $x^2+mx\ge-1$, oricare ar fi $x\in\mathbb R$.
+A: $[-2,2]$
+D: $(-2,2)$ ;; $(-\infty,-2]\cup[2,\infty)$ ;; $[-1,1]$
+S: $x^2+mx+1\ge0$ pentru orice $x$ dacă $\Delta=m^2-4\le0$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $(2+\sqrt3)^x+(2-\sqrt3)^x=4$.
+A: $\{-1,1\}$
+D: $\{1\}$ ;; $\{-1\}$ ;; $\{-2,2\}$
+S: Cum $(2-\sqrt3)=\frac1{2+\sqrt3}$, cu $t=(2+\sqrt3)^x$: $t+\frac1t=4$, deci $t=2\pm\sqrt3$ și $x=\pm1$.
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{0,1,2,\dots,9\}$. Determinați numărul submulțimilor lui $A$ care au $5$ elemente, dintre care exact două sunt numere pare.
+A: $100$
+D: $252$ ;; $50$ ;; $200$
+S: Pare: $0,2,4,6,8$ (5); impare: 5. Se aleg 2 pare și 3 impare: $C_5^2\cdot C_5^3=10\cdot10=100$.
+@ 5 geometrie-analitica
+Q: În sistemul cartezian se consideră punctele $B(-2,2)$ și $C(2,-2)$. Determinați coordonatele punctelor $A$ pentru care triunghiul $ABC$ este echilateral.
+A: $\left(2\sqrt3,2\sqrt3\right)$ și $\left(-2\sqrt3,-2\sqrt3\right)$
+D: $(2,2)$ și $(-2,-2)$ ;; $\left(2\sqrt3,-2\sqrt3\right)$ și $\left(-2\sqrt3,2\sqrt3\right)$ ;; $\left(\sqrt3,\sqrt3\right)$ și $\left(-\sqrt3,-\sqrt3\right)$
+S: $BC=4\sqrt2$, mijlocul $O(0,0)$. $A$ este pe mediatoarea $y=x$ la distanța $\frac{\sqrt3}2\cdot4\sqrt2=2\sqrt6$ de $O$, adică $A=\pm2\sqrt3(1,1)$.
+@ 6 trigonometrie
+Q: Știind că $\alpha\in\left(\frac\pi2,\pi\right)$ și $\sin\alpha=\frac35$, calculați $\operatorname{ctg}\alpha$.
+A: $-\frac43$
+D: $\frac43$ ;; $-\frac34$ ;; $\frac34$
+S: $\cos\alpha=-\frac45$, deci $\operatorname{ctg}\alpha=\frac{-4/5}{3/5}=-\frac43$.
+
+=== 2008 SM 045 | Model 2008, varianta 45
+@ 1 exponentiale-radicali
+Q: Determinați partea întreagă a numărului $\frac1{5\sqrt2-4\sqrt3}$.
+A: $6$
+D: $7$ ;; $5$ ;; $13$
+S: $\frac1{5\sqrt2-4\sqrt3}=\frac{5\sqrt2+4\sqrt3}{50-48}=\frac{5\sqrt2+4\sqrt3}2\approx6{,}9996$, deci partea întreagă este $6$.
+@ 2 functii-ecuatii
+Q: Fie $x_1$ și $x_2$ soluțiile reale ale ecuației $x^2+x-1=0$. Calculați $\frac{x_1}{x_2^2}+\frac{x_2}{x_1^2}$.
+A: $-4$
+D: $4$ ;; $-3$ ;; $1$
+S: $S=-1$, $P=-1$. Expresia este $\frac{x_1^3+x_2^3}{(x_1x_2)^2}=\frac{S^3-3PS}{P^2}=\frac{-1-3}{1}=-4$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $2\cdot3^x+3^{1-x}=7$.
+A: $\{1,\ -\log_32\}$
+D: $\{1\}$ ;; $\{1,\ \log_32\}$ ;; $\left\{3,\ \frac12\right\}$
+S: Cu $t=3^x$: $2t+\frac3t=7$, deci $2t^2-7t+3=0$ și $t\in\left\{3,\frac12\right\}$. Atunci $x=1$ sau $x=\log_3\frac12=-\log_32$.
+@ 4 combinatorica
+Q: Se consideră mulțimile $A=\{1,2,3,4\}$ și $B=\{1,2,3,4,5,6\}$. Determinați numărul funcțiilor strict crescătoare $f:A\to B$.
+A: $15$
+D: $24$ ;; $360$ ;; $30$
+S: O funcție strict crescătoare este determinată de imaginea ei, o submulțime cu 4 elemente a lui $B$: $C_6^4=15$.
+@ 5 geometrie-analitica
+Q: Determinați coordonatele ortocentrului triunghiului $ABC$, știind că $A(1,3)$, $B(-2,1)$, $C(-3,-1)$.
+A: $H(-9,8)$
+D: $H(9,-8)$ ;; $H(-8,9)$ ;; $H(-9,-8)$
+S: Înălțimea din $A$: $x+2y-7=0$; din $B$: $x+y+1=0$. Intersecția este $(-9,8)$ (verificat și pe înălțimea din $C$).
+@ 6 trigonometrie
+Q: Calculați $2\left(\sin75^\circ-\sin15^\circ\right)$.
+A: $\sqrt2$
+D: $\sqrt6$ ;; $1$ ;; $\frac{\sqrt2}2$
+S: $\sin75^\circ-\sin15^\circ=2\cos45^\circ\sin30^\circ=\frac{\sqrt2}2$, deci expresia este $\sqrt2$.
+
+=== 2008 SM 046 | Model 2008, varianta 46
+@ 1 progresii
+Q: Fie $(a_n)_{n\ge1}$ o progresie aritmetică. Știind că $a_3+a_{19}=10$, calculați $a_6+a_{16}$.
+A: $10$
+D: $5$ ;; $20$ ;; $12$
+S: Într-o progresie aritmetică $a_p+a_q$ depinde doar de $p+q$. Cum $3+19=6+16=22$, $a_6+a_{16}=10$.
+@ 2 functii-ecuatii
+Q: Determinați valorile parametrului real $m$ pentru care ecuația $x^2-mx+1-m=0$ are două rădăcini reale, distincte și strict pozitive.
+A: $\left(2\sqrt2-2,\ 1\right)$
+D: $(0,1)$ ;; $\left(2\sqrt2-2,\ \infty\right)$ ;; $(-\infty,1)$
+S: $\Delta=m^2+4m-4>0$ (adică $m>2\sqrt2-2$ sau $m<-2-2\sqrt2$), suma $m>0$ și produsul $1-m>0$. Rămâne $m\in(2\sqrt2-2,1)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\lg^2x+\lg x=6$.
+A: $\left\{10^{-3},\ 100\right\}$
+D: $\{2,\ -3\}$ ;; $\{100\}$ ;; $\left\{10^{-2},\ 10^3\right\}$
+S: Cu $t=\lg x$: $t^2+t-6=0$, deci $t\in\{2,-3\}$ și $x\in\{100,10^{-3}\}$.
+@ 4 combinatorica
+Q: Se consideră mulțimile $A=\{1,2,3\}$ și $B=\{1,2,3,4,5\}$. Determinați numărul funcțiilor strict descrescătoare $f:A\to B$.
+A: $10$
+D: $60$ ;; $15$ ;; $6$
+S: Funcția este determinată de imaginea ei, o submulțime cu 3 elemente a lui $B$: $C_5^3=10$.
+@ 5 vectori
+Q: În sistemul cartezian se consideră punctele $M(2,-1)$, $N(-1,1)$ și $P(0,3)$. Determinați coordonatele punctului $Q$ astfel încât $MNPQ$ să fie paralelogram.
+A: $Q(3,1)$
+D: $Q(-3,5)$ ;; $Q(1,-3)$ ;; $Q(3,3)$
+S: $Q=M+P-N=(2+0+1,\ -1+3-1)=(3,1)$.
+@ 6 geometrie-plana
+Q: Calculați lungimea medianei duse din $A$ în triunghiul $ABC$, știind că $AB=2$, $AC=3$ și $BC=4$.
+A: $\frac{\sqrt{10}}2$
+D: $\sqrt{10}$ ;; $\frac52$ ;; $\frac{\sqrt{13}}2$
+S: $m_a^2=\frac{2AB^2+2AC^2-BC^2}4=\frac{8+18-16}4=\frac52$, deci $m_a=\sqrt{\frac52}=\frac{\sqrt{10}}2$.
+
+=== 2008 SM 047 | Model 2008, varianta 47
+@ 1 progresii
+Q: Se consideră șirul $(x_n)_{n\ge1}$ și $S_n=x_1+\dots+x_n$. Știind că $2S_n=3^n-1$, pentru orice $n\ge1$, determinați $x_n$.
+A: $x_n=3^{n-1}$
+D: $x_n=3^n$ ;; $x_n=2\cdot3^{n-1}$ ;; $x_n=\frac{3^n-1}2$
+S: $x_1=S_1=1$ și $x_n=S_n-S_{n-1}=\frac{3^n-3^{n-1}}2=3^{n-1}$. Șirul este progresie geometrică cu rația $3$.
+@ 2 functii-ecuatii
+Q: Determinați coordonatele punctelor de intersecție dintre dreapta $y=2x+1$ și parabola $y=x^2+x+1$.
+A: $\{(0,1),\ (1,3)\}$
+D: $\{(0,1)\}$ ;; $\{(1,3),\ (2,5)\}$ ;; $\{(0,1),\ (-1,-1)\}$
+S: $x^2+x+1=2x+1$ dă $x^2-x=0$, deci $x\in\{0,1\}$ și punctele sunt $(0,1)$, $(1,3)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $3^x+4^x=5^x$.
+A: $2$
+D: $1$ ;; $3$ ;; $\{0,2\}$
+S: Echivalent cu $\left(\frac35\right)^x+\left(\frac45\right)^x=1$, membrul stâng fiind strict descrescător. $x=2$: $\frac9{25}+\frac{16}{25}=1$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un număr natural de patru cifre, acesta să fie divizibil cu $9$.
+A: $\frac19$
+D: $\frac1{10}$ ;; $\frac18$ ;; $\frac1{11}$
+S: Sunt $9000$ de numere de 4 cifre. Multiplii lui 9 sunt $1008,1017,\dots,9999$: $\frac{9999-1008}9+1=1000$. $p=\frac{1000}{9000}=\frac19$.
+@ 5 geometrie-analitica
+Q: Se consideră punctele $A(-1,1)$, $B(1,3)$, $C(3,2)$. Fie $G$ centrul de greutate al triunghiului $ABC$. Determinați ecuația dreptei $OG$.
+A: $y=2x$
+D: $y=\frac12x$ ;; $y=2x+1$ ;; $y=-2x$
+S: $G\left(\frac{-1+1+3}3,\frac{1+3+2}3\right)=(1,2)$, deci $OG:\ y=2x$.
+@ 6 trigonometrie
+Q: Calculați $\cos75^\circ+\cos15^\circ$.
+A: $\frac{\sqrt6}2$
+D: $\frac{\sqrt6}4$ ;; $\frac{\sqrt2}2$ ;; $\frac{\sqrt6-\sqrt2}2$
+S: $\cos75^\circ+\cos15^\circ=2\cos45^\circ\cos30^\circ=2\cdot\frac{\sqrt2}2\cdot\frac{\sqrt3}2=\frac{\sqrt6}2$.
+
+=== 2008 SM 048 | Model 2008, varianta 48
+@ 4 combinatorica
+Q: Se consideră mulțimea $M=\{0,4,8,12,16,20,24\}$. Determinați numărul tripletelor $(a,b,c)$ cu proprietatea că $a,b,c\in M$, $a<b<c$ și $a,b,c$ sunt în progresie aritmetică.
+A: $9$
+D: $10$ ;; $7$ ;; $12$
+S: Elementele sunt $4k$, $k\in\{0,\dots,6\}$. Progresii cu rația (în $k$) $1$: 5; cu rația $2$: 3; cu rația $3$: 1. Total $9$.
+
+=== 2008 SM 049 | Model 2008, varianta 49
+@ 1 exponentiale-radicali
+Q: Calculați partea întreagă a numărului real $\log_23+\log_32$.
+A: $2$
+D: $1$ ;; $3$ ;; $4$
+S: $\log_23\approx1{,}585$ și $\log_32\approx0{,}631$, suma $\approx2{,}216$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=(m+2)x^2-(m-1)x+m-1$, $m\in\mathbb R\setminus\{-2\}$. Determinați valorile lui $m$ pentru care $f(x)\le0$ pentru orice $x\in\mathbb R$.
+A: $(-\infty,-3]$
+D: $(-\infty,-2)$ ;; $[1,\infty)$ ;; $(-\infty,-3)$
+S: Trebuie $m+2<0$ și $\Delta=-3(m-1)(m+3)\le0$, adică $m\le-3$ (sau $m\ge1$, exclus de $m<-2$).
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $x+2^x+\log_2x=3$.
+A: $1$
+D: $2$ ;; $\frac12$ ;; $3$
+S: Membrul stâng este strict crescător pe $(0,\infty)$, iar pentru $x=1$ se obține $1+2+0=3$.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\{1,2,\dots,1000\}$. Calculați probabilitatea ca, alegând un element al mulțimii $\left\{\sqrt[3]n\mid n\in A\right\}$, acesta să fie număr rațional.
+A: $\frac1{100}$
+D: $\frac1{10}$ ;; $\frac1{1000}$ ;; $\frac9{1000}$
+S: $\sqrt[3]n$ este rațional dacă $n$ este cub perfect: $1^3,\dots,10^3$, adică $10$ valori din $1000$.
+@ 5 vectori
+Q: Fie triunghiul $ABC$ și $M\in(BC)$ astfel încât $\overrightarrow{MC}=-3\overrightarrow{MB}$. Determinați $a,b\in\mathbb R$ cu $\overrightarrow{AM}=a\overrightarrow{AB}+b\overrightarrow{AC}$.
+A: $a=\frac34,\ b=\frac14$
+D: $a=\frac14,\ b=\frac34$ ;; $a=\frac12,\ b=\frac12$ ;; $a=\frac34,\ b=-\frac14$
+S: Din $\overrightarrow{MC}=-3\overrightarrow{MB}$ rezultă $\overrightarrow{AC}-\overrightarrow{AM}=-3\overrightarrow{AB}+3\overrightarrow{AM}$, deci $\overrightarrow{AM}=\frac34\overrightarrow{AB}+\frac14\overrightarrow{AC}$.
+@ 6 trigonometrie
+Q: Știind că $x\in\left(-\frac\pi2,\frac\pi2\right)$ și $\operatorname{tg}x=3$, calculați $\sin4x$.
+A: $-\frac{24}{25}$
+D: $\frac{24}{25}$ ;; $-\frac{12}{25}$ ;; $-\frac7{25}$
+S: $\sin2x=\frac{2\cdot3}{1+9}=\frac35$ și $\cos2x=\frac{1-9}{10}=-\frac45$. $\sin4x=2\cdot\frac35\cdot\left(-\frac45\right)=-\frac{24}{25}$.
+
+=== 2008 SM 050 | Model 2008, varianta 50
+@ 1 numere-complexe
+Q: Fie $\frac{10}{13}=0{,}a_1a_2a_3\dots$ fracția zecimală infinită. Calculați $a_1+a_2+\dots+a_{2008}$.
+A: $9042$
+D: $9018$ ;; $9033$ ;; $9060$
+S: $\frac{10}{13}=0{,}(769230)$, perioadă cu suma $27$. $2008=6\cdot334+4$: $334\cdot27+(7+6+9+2)=9018+24=9042$.
+@ 2 functii-ecuatii
+Q: Câte puncte comune au dreapta $y=2x-1$ și parabola $y=x^2+x+1$?
+A: $0$
+D: $1$ ;; $2$ ;; $3$
+S: $x^2+x+1=2x-1$ dă $x^2-x+2=0$, cu $\Delta=1-8<0$, deci nu există puncte comune.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\left(\sqrt2+1\right)^x+\left(\sqrt2-1\right)^x=6$.
+A: $\{-2,2\}$
+D: $\{2\}$ ;; $\{-1,1\}$ ;; $\{-3,3\}$
+S: $\left(\sqrt2-1\right)=\frac1{\sqrt2+1}$, deci $t+\frac1t=6$ cu $t=3\pm2\sqrt2=\left(\sqrt2\pm1\right)^2$. Rezultă $x=\pm2$.
+@ 4 combinatorica
+Q: Într-o clasă de $25$ de elevi, dintre care $13$ sunt fete, se alege un comitet reprezentativ format din $3$ fete și $2$ băieți. În câte moduri se poate face alegerea?
+A: $18876$
+D: $9438$ ;; $37752$ ;; $19006$
+S: $C_{13}^3\cdot C_{12}^2=286\cdot66=18876$.
+@ 6 trigonometrie
+Q: Știind că $\alpha\in\left(\pi,\frac{3\pi}2\right)$ și $\sin\alpha=-\frac45$, calculați $\operatorname{tg}\frac\alpha2$.
+A: $-2$
+D: $2$ ;; $-\frac12$ ;; $\frac12$
+S: $\cos\alpha=-\frac35$, iar $\operatorname{tg}\frac\alpha2=\frac{\sin\alpha}{1+\cos\alpha}=\frac{-4/5}{2/5}=-2$.

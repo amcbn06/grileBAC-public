@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-091-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 91, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați modulul numărului complex $z=\\left(\\sqrt{3-2\\sqrt2}+i\\sqrt{3+2\\sqrt2}\\right)^4$.",
+  "options": [
+   "$6$",
+   "$12$",
+   "$216$",
+   "$36$"
+  ],
+  "answer": 3,
+  "explanation": "$\\left|\\sqrt{3-2\\sqrt2}+i\\sqrt{3+2\\sqrt2}\\right|=\\sqrt{(3-2\\sqrt2)+(3+2\\sqrt2)}=\\sqrt6$, deci $|z|=\\left(\\sqrt6\\right)^4=36$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-091-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 91, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numerele reale $x$ și $y$ astfel încât $x+2y=1$ și $x^2-6y^2=1$.",
+  "options": [
+   "$\\{(1,0),\\ (5,-2)\\}$",
+   "$\\{(5,-2)\\}$",
+   "$\\{(1,0)\\}$",
+   "$\\{(-3,2),\\ (1,0)\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$x=1-2y$ dă $-2y^2-4y=0$, deci $y\\in\\{0,-2\\}$ și $x\\in\\{1,5\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-091-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 91, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb C\\to\\mathbb C$, $f(z)=i\\overline z$. Calculați $f(f(z))$ (de aici rezultă că $f$ este bijectivă).",
+  "options": [
+   "$z$",
+   "$\\overline z$",
+   "$iz$",
+   "$-z$"
+  ],
+  "answer": 0,
+  "explanation": "$f(f(z))=i\\,\\overline{i\\overline z}=i\\cdot(-i)z=z$, deci $f$ este propria inversă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-091-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 91, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $C_{10}^3-C_9^3$.",
+  "options": [
+   "$45$",
+   "$36$",
+   "$120$",
+   "$84$"
+  ],
+  "answer": 1,
+  "explanation": "Din $C_{10}^3=C_9^3+C_9^2$ rezultă diferența $C_9^2=36$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-091-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 91, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABCD$ un paralelogram. Dacă vectorii $\\overrightarrow{AB}+\\overrightarrow{AD}$ și $\\overrightarrow{AB}-\\overrightarrow{AD}$ au același modul, paralelogramul este:",
+  "options": [
+   "romb",
+   "trapez isoscel",
+   "oarecare",
+   "dreptunghi"
+  ],
+  "answer": 3,
+  "explanation": "Modulele sunt lungimile diagonalelor $AC$ și $DB$. Diagonale congruente înseamnă dreptunghi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-091-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 91, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\frac1{\\sin10^\\circ}-\\frac{\\sqrt3}{\\cos10^\\circ}$.",
+  "options": [
+   "$\\frac12$",
+   "$2$",
+   "$2\\sqrt3$",
+   "$4$"
+  ],
+  "answer": 3,
+  "explanation": "Expresia este $\\frac{\\cos10^\\circ-\\sqrt3\\sin10^\\circ}{\\sin10^\\circ\\cos10^\\circ}=\\frac{2\\cos70^\\circ}{\\frac12\\sin20^\\circ}=\\frac{2\\sin20^\\circ}{\\frac12\\sin20^\\circ}=4$.",
+  "review_status": "draft"
+ }
+]

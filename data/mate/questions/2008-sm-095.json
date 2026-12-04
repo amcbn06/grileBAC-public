@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-095-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 95, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $x\\in\\mathbb R^*$. Pentru ce valori ale lui $x$ avem $\\left[\\frac1x\\right]=0$? ($[\\,\\cdot\\,]$ este partea întreagă.)",
+  "options": [
+   "$x<-1$",
+   "$x\\ge1$",
+   "$|x|>1$",
+   "$x>1$"
+  ],
+  "answer": 3,
+  "explanation": "$\\left[\\frac1x\\right]=0\\iff0\\le\\frac1x<1\\iff x>1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-095-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 95, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $x+\\frac1{|1+x|}=1$.",
+  "options": [
+   "$\\left\\{-\\sqrt2\\right\\}$",
+   "$\\{0\\}$",
+   "$\\left\\{-\\sqrt2,\\ 0\\right\\}$",
+   "$\\left\\{1-\\sqrt2,\\ 0\\right\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Pentru $x>-1$, cu $u=x+1$: $u+\\frac1u=2$, deci $u=1$ și $x=0$. Pentru $x<-1$: $u-\\frac1u=2$ dă $u=1-\\sqrt2<0$, adică $x=-\\sqrt2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-095-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 95, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $a\\in(0,\\infty)$, $a\\ne1$. Cum este monotonia funcției $f:(0,\\infty)\\to\\mathbb R$, $f(x)=a^x+\\log_ax$?",
+  "options": [
+   "nu este monotonă",
+   "strict crescătoare pentru orice $a$",
+   "strict descrescătoare pentru $a>1$ și crescătoare pentru $a<1$",
+   "strict crescătoare pentru $a>1$, strict descrescătoare pentru $a\\in(0,1)$"
+  ],
+  "answer": 3,
+  "explanation": "Pentru $a>1$, $a^x$ și $\\log_ax$ sunt crescătoare (suma este strict crescătoare). Pentru $a\\in(0,1)$ ambele sunt descrescătoare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-095-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 95, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Care este probabilitatea ca, alegând un număr de trei cifre, produsul cifrelor sale să fie impar?",
+  "options": [
+   "$\\frac19$",
+   "$\\frac18$",
+   "$\\frac14$",
+   "$\\frac5{36}$"
+  ],
+  "answer": 3,
+  "explanation": "Produsul este impar dacă toate cifrele sunt impare: $5\\cdot5\\cdot5=125$ numere din $900$, adică $\\frac{125}{900}=\\frac5{36}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-095-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 95, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră vectorii $\\vec u=3\\vec i+a\\vec j$ și $\\vec v=(a+1)\\vec i+a\\vec j$. Calculați valoarea minimă a produsului scalar $\\vec u\\cdot\\vec v$ (ea este pozitivă, deci vectorii nu sunt perpendiculari).",
+  "options": [
+   "$\\frac34$",
+   "$0$",
+   "$-\\frac34$",
+   "$3$"
+  ],
+  "answer": 0,
+  "explanation": "$\\vec u\\cdot\\vec v=3(a+1)+a^2=a^2+3a+3$, cu minimul în $a=-\\frac32$: $\\frac94-\\frac92+3=\\frac34$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-095-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 95, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Exprimați $\\sin x+\\sin3x+\\sin5x$ ca produs.",
+  "options": [
+   "$(1+2\\cos2x)\\sin3x$",
+   "$3\\sin3x$",
+   "$(1+\\cos2x)\\sin3x$",
+   "$(1+2\\cos x)\\sin3x$"
+  ],
+  "answer": 0,
+  "explanation": "$\\sin x+\\sin5x=2\\sin3x\\cos2x$, deci suma este $\\sin3x(1+2\\cos2x)$.",
+  "review_status": "draft"
+ }
+]

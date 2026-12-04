@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-099-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 99, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $n$ un număr natural nenul. Calculați partea întreagă a numărului $\\sqrt{n^2+n}$.",
+  "options": [
+   "$\\left[\\frac n2\\right]$",
+   "$n-1$",
+   "$n$",
+   "$n+1$"
+  ],
+  "answer": 2,
+  "explanation": "$n^2<n^2+n<(n+1)^2$, deci $n<\\sqrt{n^2+n}<n+1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-099-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 99, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $f(x)=ax+b$ o funcție de gradul întâi. Coeficientul lui $x$ în expresia $(f\\circ f)(x)$ este:",
+  "options": [
+   "$a$",
+   "$2a$",
+   "$a+b$",
+   "$a^2$"
+  ],
+  "answer": 3,
+  "explanation": "$(f\\circ f)(x)=a(ax+b)+b=a^2x+ab+b$. Cum $a\\ne0$, $a^2>0$, deci $f\\circ f$ este strict crescătoare.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-099-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 99, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $2x+\\sqrt{16+x^2}=11$.",
+  "options": [
+   "$\\left\\{3,\\frac{35}3\\right\\}$",
+   "$5$",
+   "$\\frac{35}3$",
+   "$3$"
+  ],
+  "answer": 3,
+  "explanation": "$16+x^2=(11-2x)^2$ dă $3x^2-44x+105=0$, cu $x\\in\\left\\{3,\\frac{35}3\\right\\}$. Condiția $11-2x\\ge0$ elimină $\\frac{35}3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-099-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 99, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Câte funcții $f:\\{1,2,3,\\dots,10\\}\\to\\{0,1\\}$ au proprietatea $f(1)+f(2)+f(3)+\\dots+f(10)=2$?",
+  "options": [
+   "$45$",
+   "$100$",
+   "$20$",
+   "$90$"
+  ],
+  "answer": 0,
+  "explanation": "Două valori ale lui $f$ sunt $1$, restul $0$: $C_{10}^2=45$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-099-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 99, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră punctele $M(1,2)$, $N(2,5)$ și $P(3,m)$, $m\\in\\mathbb R$. Determinați $m$ astfel încât $\\overrightarrow{MN}\\cdot\\overrightarrow{MP}=5$.",
+  "options": [
+   "$\\frac13$",
+   "$-3$",
+   "$1$",
+   "$3$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{MN}=(1,3)$ și $\\overrightarrow{MP}=(2,m-2)$. Produsul scalar $2+3(m-2)=5$ dă $m=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-099-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 99, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Care este cel mai mare element al mulțimii $\\{\\cos1,\\cos2,\\cos3\\}$ (argumente în radiani)?",
+  "options": [
+   "$\\cos1$",
+   "$\\cos3$",
+   "sunt egale",
+   "$\\cos2$"
+  ],
+  "answer": 0,
+  "explanation": "$1,2,3\\in(0,\\pi)$, intervalul în care cosinusul este strict descrescător, deci $\\cos1>\\cos2>\\cos3$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,29 @@
+{
+  "subject": "mate",
+  "source": "Programa BAC Matematică M_mate-info, Subiectul I (clasele IX–X); capitolele sunt temele din subiectul-1",
+  "chapters": [
+    { "id": "multimi-numere", "name": "Mulțimi și calcul cu numere", "class": 9,
+      "topics": ["operații cu mulțimi", "intervale", "fracții și procente"] },
+    { "id": "progresii", "name": "Progresii aritmetice și geometrice", "class": 9,
+      "topics": ["termen general", "sumă", "trei termeni consecutivi"] },
+    { "id": "functii-ecuatii", "name": "Funcții și ecuații (gr. I, gr. II, modul, parte întreagă)", "class": 9,
+      "topics": ["funcția de gradul I", "funcția de gradul II", "inecuații", "modul și parte întreagă"] },
+    { "id": "vectori", "name": "Vectori în plan", "class": 9,
+      "topics": ["operații cu vectori", "coliniaritate", "relația lui Chasles"] },
+    { "id": "trigonometrie", "name": "Trigonometrie", "class": 9,
+      "topics": ["formule fundamentale", "valori ale funcțiilor trigonometrice", "ecuații trigonometrice"] },
+    { "id": "geometrie-plana", "name": "Geometrie plană (arii, triunghiuri, teorema sinusurilor/cosinusurilor)", "class": 9,
+      "topics": ["arii", "teorema sinusurilor", "teorema cosinusului", "triunghiul dreptunghic"] },
+
+    { "id": "exponentiale-radicali", "name": "Exponențiale, logaritmi, radicali", "class": 10,
+      "topics": ["radicali", "ecuații exponențiale", "logaritmi", "ecuații logaritmice"] },
+    { "id": "numere-complexe", "name": "Numere complexe", "class": 10,
+      "topics": ["forma algebrică", "conjugat și modul", "puterile lui i"] },
+    { "id": "combinatorica", "name": "Combinatorică", "class": 10,
+      "topics": ["permutări", "aranjamente", "combinări", "binomul lui Newton"] },
+    { "id": "probabilitati", "name": "Probabilități", "class": 10,
+      "topics": ["cazuri favorabile și posibile", "probabilitatea unui eveniment"] },
+    { "id": "geometrie-analitica", "name": "Geometrie analitică (drepte, cerc, distanțe)", "class": 10,
+      "topics": ["distanța dintre două puncte", "ecuația dreptei", "poziția a două drepte", "cercul"] }
+  ]
+}

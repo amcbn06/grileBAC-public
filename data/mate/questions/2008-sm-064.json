@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-064-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 64, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră șirul $a_n=n^2-n$, $n\\ge1$. Calculați $a_{n+1}-a_n$ (semnul ei arată că șirul este strict crescător).",
+  "options": [
+   "$2n+1$",
+   "$2n-1$",
+   "$2n$",
+   "$n$"
+  ],
+  "answer": 2,
+  "explanation": "$a_{n+1}-a_n=(n+1)^2-(n+1)-n^2+n=2n>0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-064-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 64, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+2x+1$ și $g(x)=x-2008$. Calculați $(f\\circ g)(x)$.",
+  "options": [
+   "$x^2-2007$",
+   "$(x-2008)^2$",
+   "$(x-2009)^2$",
+   "$(x-2007)^2$"
+  ],
+  "answer": 3,
+  "explanation": "$(f\\circ g)(x)=(g(x)+1)^2=(x-2007)^2\\ge0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-064-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 64, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $(0,\\pi)$ ecuația $\\operatorname{tg}\\left(x+\\frac\\pi3\\right)=\\operatorname{tg}\\left(\\frac\\pi2-x\\right)$.",
+  "options": [
+   "$\\left\\{\\frac\\pi{12}\\right\\}$",
+   "$\\left\\{\\frac\\pi{12},\\frac{7\\pi}{12}\\right\\}$",
+   "$\\left\\{\\frac\\pi6,\\frac{2\\pi}3\\right\\}$",
+   "$\\left\\{\\frac\\pi{12},\\frac{5\\pi}{12}\\right\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$x+\\frac\\pi3=\\frac\\pi2-x+k\\pi$ dă $x=\\frac\\pi{12}+\\frac{k\\pi}2$. În $(0,\\pi)$: $\\frac\\pi{12}$ și $\\frac{7\\pi}{12}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-064-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 64, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $x\\in\\mathbb N$ știind că $C_x^{x-1}+C_{x-1}^{x-3}\\le9$.",
+  "options": [
+   "$\\{3,4,5\\}$",
+   "$\\{3,4\\}$",
+   "$\\{2,3,4\\}$",
+   "$\\{4\\}$"
+  ],
+  "answer": 1,
+  "explanation": "Trebuie $x\\ge3$. $C_x^{x-1}=x$ și $C_{x-1}^{x-3}=\\frac{(x-1)(x-2)}2$. Inegalitatea devine $x^2-x-16\\le0$, deci $x\\le4{,}5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-064-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 64, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră dreptele $d_1:\\ mx+(m+2)y-1=0$ și $d_2:\\ (m+2)x+4my-8=0$. Determinați $m\\in\\mathbb R$ astfel încât dreptele să fie paralele.",
+  "options": [
+   "$\\{2\\}$",
+   "$\\left\\{-\\frac23\\right\\}$",
+   "$\\{-2,\\ 2\\}$",
+   "$\\left\\{-\\frac23,\\ 2\\right\\}$"
+  ],
+  "answer": 3,
+  "explanation": "Paralelismul: $m\\cdot4m=(m+2)^2$, adică $2m=\\pm(m+2)$, deci $m=2$ sau $m=-\\frac23$ (dreptele nu coincid).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-064-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 64, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABC$ un triunghi cu $\\operatorname{tg}A=2$ și $\\operatorname{tg}B=3$. Determinați măsura unghiului $C$.",
+  "options": [
+   "$60^\\circ$",
+   "$30^\\circ$",
+   "$135^\\circ$",
+   "$45^\\circ$"
+  ],
+  "answer": 3,
+  "explanation": "$\\operatorname{tg}C=-\\operatorname{tg}(A+B)=-\\frac{2+3}{1-6}=1$, deci $C=45^\\circ$.",
+  "review_status": "draft"
+ }
+]

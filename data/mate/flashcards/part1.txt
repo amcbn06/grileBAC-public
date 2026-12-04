@@ -1,0 +1,136 @@
+## Progresii
+Termenul general al unei progresii aritmetice || $a_n=a_1+(n-1)\,r$
+Termenul general al unei progresii geometrice || $b_n=b_1\cdot q^{\,n-1}$
+Formula de recurență a progresiei aritmetice și rația ei || $a_{n+1}=a_n+r,\qquad r=a_{n+1}-a_n$
+Formula de recurență a progresiei geometrice și rația ei || $b_{n+1}=b_n\cdot q,\qquad q=\dfrac{b_{n+1}}{b_n}\ (b_n\ne0)$
+Suma primilor $n$ termeni ai unei progresii aritmetice || $S_n=\dfrac{(a_1+a_n)\cdot n}{2}$
+Suma primilor $n$ termeni ai unei progresii geometrice || $S_n=\begin{cases}\dfrac{b_1(q^n-1)}{q-1}, & q\ne1\\[2mm] n\cdot b_1, & q=1\end{cases}$
+Când sunt $A$, $B$, $C$ termeni consecutivi ai unei progresii aritmetice? || $2B=A+C$
+Când sunt $A$, $B$, $C$ termeni consecutivi ai unei progresii geometrice? || $B^2=A\cdot C$
+
+## Logaritmi
+Definiția logaritmului || $a^x=N\ \Rightarrow\ x=\log_aN,\quad a>0,\ a\ne1,\ N>0$
+Condițiile de existență ale lui $\log_aN$ || $a>0,\quad a\ne1,\quad N>0$
+Logaritmul zecimal și cel natural || $\lg x=\log_{10}x,\qquad \ln x=\log_ex,\ \ e\approx2{,}71$
+Valorile lui $\log_a1$ și $\log_aa$ || $\log_a1=0,\qquad \log_aa=1$
+Logaritmul unei puteri: $\log_ax^n$ || $\log_ax^n=n\cdot\log_ax$
+Formula $a^{\log_ax}$ || $a^{\log_ax}=x$
+Suma a doi logaritmi || $\log_ax+\log_ay=\log_a(x\cdot y)$
+Diferența a doi logaritmi || $\log_ax-\log_ay=\log_a\dfrac xy$
+Formula $a^{\log_bc}$ || $a^{\log_bc}=c^{\log_ba}$
+Baza ridicată la putere: $\log_{a^n}x$ || $\log_{a^n}x=\dfrac1n\cdot\log_ax$
+Schimbarea bazei logaritmului || $\log_ab=\dfrac{\log_cb}{\log_ca}$
+Inversarea logaritmului: $\log_ab$ în funcție de $\log_ba$ || $\log_ab=\dfrac1{\log_ba}$
+Formula lanțului pentru logaritmi || $\log_ab=\log_cb\cdot\log_ac$
+Monotonia funcției logaritmice $f(x)=\log_ax$ || $a>1$: strict crescătoare, $x_1<x_2\iff\log_ax_1<\log_ax_2$. $0<a<1$: strict descrescătoare, $x_1<x_2\iff\log_ax_1>\log_ax_2$
+Monotonia funcției exponențiale $f(x)=a^x$ || $a>1$: strict crescătoare, $x_1<x_2\iff a^{x_1}<a^{x_2}$. $0<a<1$: strict descrescătoare, $x_1<x_2\iff a^{x_1}>a^{x_2}$
+
+## Puteri și radicali
+Puterea zero și puterea lui 1 || $a^0=1,\qquad 1^n=1$
+Produsul și câtul puterilor cu aceeași bază || $a^n\cdot a^m=a^{n+m},\qquad \dfrac{a^n}{a^m}=a^{n-m}$
+Puteri cu același exponent || $a^n\cdot b^n=(a\cdot b)^n,\qquad \dfrac{a^n}{b^n}=\left(\dfrac ab\right)^n$
+Puterea unei puteri || $(a^n)^m=(a^m)^n=a^{n\cdot m}$
+Exponent negativ || $a^{-1}=\dfrac1a,\qquad a^{-n}=\dfrac1{a^n},\qquad \left(\dfrac ab\right)^{-n}=\left(\dfrac ba\right)^n$
+Condițiile de existență ale radicalilor || $\sqrt{f(x)}$ există dacă $f(x)\ge0$. $\sqrt[3]{f(x)}$ există întotdeauna (nu are condiții).
+Produsul și câtul radicalilor || $\sqrt a\cdot\sqrt b=\sqrt{a\cdot b},\qquad \dfrac{\sqrt a}{\sqrt b}=\sqrt{\dfrac ab}$
+Radicalul ridicat la puterea lui || $\left(\sqrt a\right)^2=a,\qquad \left(\sqrt[3]a\right)^3=a$
+Radicalii ca puteri cu exponent fracționar || $\sqrt x=x^{\frac12},\qquad \sqrt[3]x=x^{\frac13},\qquad \sqrt[n]{x^q}=x^{\frac qn}$
+
+## Numere complexe
+Forma algebrică a unui număr complex || $z=a+bi,\ \ a,b\in\mathbb R,\ \ i^2=-1$, cu $a=\operatorname{Re}(z)$ și $b=\operatorname{Im}(z)$
+Egalitatea a două numere complexe || $a_1+b_1i=a_2+b_2i\iff a_1=a_2\ \text{și}\ b_1=b_2$
+Conjugatul și modulul lui $z=a+bi$ || $\overline z=a-bi,\qquad |z|=\sqrt{a^2+b^2}$
+Când este $z$ număr real? || $z\in\mathbb R\iff\operatorname{Im}(z)=0\iff z=\overline z$
+Modulul unui produs, al unui cât și al unei puteri || $|z_1\cdot z_2|=|z_1|\cdot|z_2|,\quad \left|\dfrac{z_1}{z_2}\right|=\dfrac{|z_1|}{|z_2|},\quad |z^n|=|z|^n$
+Legătura dintre $|z|^2$, $z$ și $\overline z$ || $|z|^2=z\cdot\overline z$
+Cum se calculează câtul $\dfrac{z_1}{z_2}$? || Se amplifică cu conjugatul numitorului: $\dfrac{a+bi}{c+di}=\dfrac{(a+bi)(c-di)}{c^2+d^2}$
+Puterile lui $i$ || $i^{4n}=1,\quad i^{4n+1}=i,\quad i^{4n+2}=-1,\quad i^{4n+3}=-i$
+Soluțiile ecuației de gradul II în $\mathbb C$, când $\Delta<0$ || $x_{1,2}=\dfrac{-b\mp i\sqrt{-\Delta}}{2a}$. Iar $x^2=a<0\Rightarrow x=\pm i\sqrt{-a}$
+
+## Calcul prescurtat
+Diferența de pătrate || $a^2-b^2=(a-b)(a+b)$
+Pătratul sumei || $(a+b)^2=a^2+2ab+b^2$
+Pătratul diferenței || $(a-b)^2=a^2-2ab+b^2$
+Diferența de cuburi || $a^3-b^3=(a-b)(a^2+ab+b^2)$
+Suma de cuburi || $a^3+b^3=(a+b)(a^2-ab+b^2)$
+Cubul sumei || $(a+b)^3=a^3+3a^2b+3ab^2+b^3$
+Cubul diferenței || $(a-b)^3=a^3-3a^2b+3ab^2-b^3$
+
+## Parte întreagă și modul
+Definiția părții întregi || $[x]=n\iff n\le x<n+1,\ \ n\in\mathbb Z$ (cel mai mare întreg mai mic sau egal cu $x$)
+Partea fracționară a lui $x$ || $\{x\}=x-[x],\qquad \{x\}\in[0,1)$
+Proprietățile părții întregi || $x-1<[x]\le x,\qquad [x+n]=[x]+n\ (n\in\mathbb Z),\qquad x=[x]+\{x\}$
+Partea fracționară a lui $x+n$ || $\{x+n\}=\{x\},\ \ n\in\mathbb Z$
+Definiția modulului || $|x|=\begin{cases}-x, & x<0\\ x, & x\ge0\end{cases}$
+Inecuația $|x|\le A$ (unde $A\ge0$) || $|x|\le A\iff -A\le x\le A$
+Inecuația $|x|\ge A$ (unde $A\ge0$) || $|x|\ge A\iff x\le-A\ \text{sau}\ x\ge A$
+
+## Funcții
+Când aparține un punct graficului? || $A(x,y)\in G_f\iff f(x)=y$
+Intersecția graficului cu axele || Cu $Ox$: $y=0\Rightarrow f(x)=0$. Cu $Oy$: $x=0\Rightarrow y=f(0)$
+Intersecția graficelor a două funcții || Se rezolvă $f(x)=g(x)$ (abscisele), apoi se află ordonatele
+Compunerea funcțiilor || $(f\circ g)(x)=f\big(g(x)\big)$
+Funcție pară și funcție impară || Pară: $f(-x)=f(x)$. Impară: $f(-x)=-f(x)$, pentru orice $x\in A$
+Funcție periodică || $f(x+T)=f(x)$, pentru orice $x\in D$ cu $x+T\in D$; cel mai mic $T>0$ este perioada principală
+Imaginea unei funcții || $\operatorname{Im}f=\{f(x)\mid x\in A\}$
+Funcție injectivă || $f(x_1)=f(x_2)\Rightarrow x_1=x_2$ (echivalent: $x_1\ne x_2\Rightarrow f(x_1)\ne f(x_2)$)
+Funcție surjectivă || $\operatorname{Im}f=B$ (ecuația $f(x)=y$ are cel puțin o soluție în $A$ pentru orice $y\in B$)
+Funcție bijectivă și inversabilă || Bijectivă înseamnă injectivă și surjectivă. O funcție este inversabilă dacă și numai dacă este bijectivă.
+Inversa unei funcții || $f^{-1}(y)=x\iff f(x)=y,\qquad f\big(f^{-1}(x)\big)=x,\quad f^{-1}\big(f(x)\big)=x$
+Funcție strict crescătoare / strict descrescătoare || Crescătoare: $x_1<x_2\Rightarrow f(x_1)<f(x_2)$. Descrescătoare: $x_1<x_2\Rightarrow f(x_1)>f(x_2)$
+
+## Funcția de gradul I
+Forma funcției de gradul I || $f(x)=ax+b,\quad a\ne0$
+Monotonia funcției de gradul I || $a>0$: strict crescătoare. $a<0$: strict descrescătoare.
+Semnul funcției de gradul I || Zeroul este $x=-\dfrac ba$. Funcția are semnul lui $a$ la dreapta zeroului și semn contrar lui $a$ la stânga.
+
+## Funcția de gradul II
+Discriminantul ecuației $ax^2+bx+c=0$ || $\Delta=b^2-4ac$
+Soluțiile ecuației de gradul II când $\Delta>0$ || $x_{1,2}=\dfrac{-b\pm\sqrt\Delta}{2a}$ (două soluții reale distincte)
+Soluția ecuației de gradul II când $\Delta=0$ și $\Delta<0$ || $\Delta=0$: $x_1=x_2=-\dfrac b{2a}$. $\Delta<0$: nu există soluții reale.
+Relațiile lui Viète || $S=x_1+x_2=-\dfrac ba,\qquad P=x_1\cdot x_2=\dfrac ca$
+Suma pătratelor rădăcinilor || $x_1^2+x_2^2=S^2-2P$
+Ecuația de gradul II cu rădăcinile $x_1,x_2$ || $x^2-Sx+P=0$, unde $S=x_1+x_2$ și $P=x_1x_2$
+Coordonatele vârfului parabolei || $V\left(-\dfrac b{2a},\ -\dfrac\Delta{4a}\right)$
+Valoarea minimă sau maximă a funcției de gradul II || $f_{\min}=-\dfrac\Delta{4a}$ dacă $a>0$. $f_{\max}=-\dfrac\Delta{4a}$ dacă $a<0$.
+Axa de simetrie a parabolei || $x=-\dfrac b{2a}$
+Poziția parabolei față de axa $Ox$ || $\Delta>0$: două puncte distincte. $\Delta=0$: tangentă axei. $\Delta<0$: nu intersectează axa.
+Imaginea funcției de gradul II || $a>0$: $\operatorname{Im}f=\left[-\dfrac\Delta{4a},+\infty\right)$. $a<0$: $\operatorname{Im}f=\left(-\infty,-\dfrac\Delta{4a}\right]$
+Monotonia funcției de gradul II || $a>0$: descrescătoare pe $\left(-\infty,-\frac b{2a}\right]$, crescătoare pe $\left[-\frac b{2a},+\infty\right)$. $a<0$: invers.
+Semnul funcției de gradul II || $\Delta>0$: semnul lui $a$ în afara rădăcinilor, semn contrar între rădăcini. $\Delta=0$: semnul lui $a$ (cu zero în rădăcină). $\Delta<0$: semnul lui $a$ peste tot.
+
+## Ecuații
+Cum se rezolvă o ecuație irațională $\sqrt{f(x)}=g(x)$? || Condiții: $f(x)\ge0,\ g(x)\ge0$. Se ridică la pătrat: $f(x)=g(x)^2$. Se verifică soluțiile.
+Ecuația irațională cu radical de ordin 3 || $\sqrt[3]{f(x)}=g(x)\Rightarrow f(x)=\big(g(x)\big)^3$ (fără condiții de existență)
+Ecuația exponențială cu aceeași bază || $a^{f(x)}=a^{g(x)}\Rightarrow f(x)=g(x)$
+Ecuația exponențială $a^{f(x)}=b$ || $a^{f(x)}=b\Rightarrow f(x)=\log_ab$
+Ecuația logaritmică $\log_af(x)=\log_ag(x)$ || $f(x)=g(x)$, cu condițiile $f(x)>0,\ g(x)>0,\ a>0,\ a\ne1$
+Ecuația logaritmică $\log_af(x)=N$ || $f(x)=a^N$, cu condițiile $f(x)>0,\ a>0,\ a\ne1$
+Ecuația $\sin x=a$, $a\in[-1,1]$ || $x=(-1)^k\arcsin a+k\pi,\ \ k\in\mathbb Z$
+Ecuația $\cos x=a$, $a\in[-1,1]$ || $x=\pm\arccos a+2k\pi,\ \ k\in\mathbb Z$
+Ecuațiile $\operatorname{tg}x=a$ și $\operatorname{ctg}x=a$ || $\operatorname{tg}x=a\Rightarrow x=\operatorname{arctg}a+k\pi$. $\operatorname{ctg}x=a\Rightarrow x=\operatorname{arcctg}a+k\pi$, $k\in\mathbb Z$
+Ecuații de forma $\sin f(x)=\sin g(x)$ și $\cos f(x)=\cos g(x)$ || $\sin f=\sin g\Rightarrow f=(-1)^kg+k\pi$. $\cos f=\cos g\Rightarrow f=\pm g+2k\pi$.
+Ecuația $\operatorname{tg}f(x)=\operatorname{tg}g(x)$ || $f(x)=g(x)+k\pi,\ k\in\mathbb Z$, cu $\cos f(x)\ne0$ și $\cos g(x)\ne0$
+Cele mai folosite formule trigonometrice în ecuații || $\sin^2x+\cos^2x=1,\qquad \cos2x=2\cos^2x-1=1-2\sin^2x$
+Ecuația $a\cos x+b\sin x+c=0$: substituția || Se pune $\operatorname{tg}\dfrac x2=t$: $\cos x=\dfrac{1-t^2}{1+t^2},\ \ \sin x=\dfrac{2t}{1+t^2}$. Se verifică separat $x=(2k+1)\pi$.
+
+## Numărare și probabilități
+Factorialul || $n!=1\cdot2\cdot\ldots\cdot n,\qquad 0!=1$
+Permutări de $n$ elemente || $P_n=n!$
+Aranjamente de $n$ luate câte $k$ || $A_n^k=\dfrac{n!}{(n-k)!},\quad 0\le k\le n$
+Combinări de $n$ luate câte $k$ || $C_n^k=\dfrac{n!}{k!\,(n-k)!},\quad 0\le k\le n$
+Binomul lui Newton || $(a+b)^n=C_n^0a^n+C_n^1a^{n-1}b+\ldots+C_n^nb^n$
+Termenul general din binomul lui Newton || $T_{k+1}=C_n^k\cdot a^{n-k}\cdot b^k$
+Suma coeficienților binomiali || $C_n^0+C_n^1+\ldots+C_n^n=2^n$. Suma celor de rang par și suma celor de rang impar sunt fiecare $2^{n-1}$.
+Numărul de submulțimi ale unei mulțimi cu $n$ elemente || $2^n$
+Numărul de funcții $f:A\to B$ || $(\operatorname{card}B)^{\operatorname{card}A}$
+Numărul de funcții bijective $f:A\to A$ || $(\operatorname{card}A)!$
+Formula probabilității || $P=\dfrac{\text{numărul cazurilor favorabile}}{\text{numărul cazurilor posibile}}$
+
+## Matematici financiare
+Calculul procentelor || $p\%$ din $x$ $=\dfrac p{100}\cdot x$
+Scumpirea unui preț || $x+\dfrac p{100}\cdot x=p_{final}$ ($x$ = prețul inițial, $p$ = procentul)
+Reducerea unui preț || $x-\dfrac p{100}\cdot x=p_{final}$
+T.V.A. || $p_v=x+\dfrac p{100}\cdot x,\qquad T.V.A.=p_v-x$
+Dobânda simplă || $D=S\cdot\dfrac r{100}\cdot n,\qquad S_{final}=S+D$
+Dobânda compusă || $S_{final}=S\left(1+\dfrac r{100}\right)^n,\qquad D=S\left[\left(1+\dfrac r{100}\right)^n-1\right]$

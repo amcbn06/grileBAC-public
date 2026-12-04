@@ -1,0 +1,1696 @@
+{
+ "cards": [
+  {
+   "id": "progresii-1",
+   "group": "Progresii",
+   "front": "Termenul general al unei progresii aritmetice",
+   "back": "$a_n=a_1+(n-1)\\,r$",
+   "prompt": "$a_n=\\;?$"
+  },
+  {
+   "id": "progresii-2",
+   "group": "Progresii",
+   "front": "Termenul general al unei progresii geometrice",
+   "back": "$b_n=b_1\\cdot q^{\\,n-1}$",
+   "prompt": "$b_n=\\;?$"
+  },
+  {
+   "id": "progresii-3",
+   "group": "Progresii",
+   "front": "Formula de recurență a progresiei aritmetice și rația ei",
+   "back": "$a_{n+1}=a_n+r,\\qquad r=a_{n+1}-a_n$",
+   "prompt": "$a_{n+1}=\\;?$ $r=\\;?$"
+  },
+  {
+   "id": "progresii-4",
+   "group": "Progresii",
+   "front": "Formula de recurență a progresiei geometrice și rația ei",
+   "back": "$b_{n+1}=b_n\\cdot q,\\qquad q=\\dfrac{b_{n+1}}{b_n}\\ (b_n\\ne0)$",
+   "prompt": "$b_{n+1}=\\;?$ $q=\\;?$"
+  },
+  {
+   "id": "progresii-5",
+   "group": "Progresii",
+   "front": "Suma primilor $n$ termeni ai unei progresii aritmetice",
+   "back": "$S_n=\\dfrac{(a_1+a_n)\\cdot n}{2}$",
+   "prompt": "$S_n=\\;?$"
+  },
+  {
+   "id": "progresii-6",
+   "group": "Progresii",
+   "front": "Suma primilor $n$ termeni ai unei progresii geometrice",
+   "back": "$S_n=\\begin{cases}\\dfrac{b_1(q^n-1)}{q-1}, & q\\ne1\\\\[2mm] n\\cdot b_1, & q=1\\end{cases}$",
+   "prompt": "$S_n=\\;?$"
+  },
+  {
+   "id": "progresii-7",
+   "group": "Progresii",
+   "front": "Când sunt $A$, $B$, $C$ termeni consecutivi ai unei progresii aritmetice?",
+   "back": "$2B=A+C$",
+   "prompt": "$2B=\\;?$"
+  },
+  {
+   "id": "progresii-8",
+   "group": "Progresii",
+   "front": "Când sunt $A$, $B$, $C$ termeni consecutivi ai unei progresii geometrice?",
+   "back": "$B^2=A\\cdot C$",
+   "prompt": "$B^2=\\;?$"
+  },
+  {
+   "id": "logaritmi-1",
+   "group": "Logaritmi",
+   "front": "Definiția logaritmului",
+   "back": "$a^x=N\\ \\Rightarrow\\ x=\\log_aN,\\quad a>0,\\ a\\ne1,\\ N>0$"
+  },
+  {
+   "id": "logaritmi-2",
+   "group": "Logaritmi",
+   "front": "Condițiile de existență ale lui $\\log_aN$",
+   "back": "$a>0,\\quad a\\ne1,\\quad N>0$"
+  },
+  {
+   "id": "logaritmi-3",
+   "group": "Logaritmi",
+   "front": "Logaritmul zecimal și cel natural",
+   "back": "$\\lg x=\\log_{10}x,\\qquad \\ln x=\\log_ex,\\ \\ e\\approx2{,}71$"
+  },
+  {
+   "id": "logaritmi-4",
+   "group": "Logaritmi",
+   "front": "Valorile lui $\\log_a1$ și $\\log_aa$",
+   "back": "$\\log_a1=0,\\qquad \\log_aa=1$",
+   "prompt": "$\\log_a1=\\;?$ $\\log_aa=\\;?$"
+  },
+  {
+   "id": "logaritmi-5",
+   "group": "Logaritmi",
+   "front": "Logaritmul unei puteri: $\\log_ax^n$",
+   "back": "$\\log_ax^n=n\\cdot\\log_ax$",
+   "prompt": "$\\log_ax^n=\\;?$"
+  },
+  {
+   "id": "logaritmi-6",
+   "group": "Logaritmi",
+   "front": "Formula $a^{\\log_ax}$",
+   "back": "$a^{\\log_ax}=x$",
+   "prompt": "$a^{\\log_ax}=\\;?$"
+  },
+  {
+   "id": "logaritmi-7",
+   "group": "Logaritmi",
+   "front": "Suma a doi logaritmi",
+   "back": "$\\log_ax+\\log_ay=\\log_a(x\\cdot y)$",
+   "prompt": "$\\log_ax+\\log_ay=\\;?$"
+  },
+  {
+   "id": "logaritmi-8",
+   "group": "Logaritmi",
+   "front": "Diferența a doi logaritmi",
+   "back": "$\\log_ax-\\log_ay=\\log_a\\dfrac xy$",
+   "prompt": "$\\log_ax-\\log_ay=\\;?$"
+  },
+  {
+   "id": "logaritmi-9",
+   "group": "Logaritmi",
+   "front": "Formula $a^{\\log_bc}$",
+   "back": "$a^{\\log_bc}=c^{\\log_ba}$",
+   "prompt": "$a^{\\log_bc}=\\;?$"
+  },
+  {
+   "id": "logaritmi-10",
+   "group": "Logaritmi",
+   "front": "Baza ridicată la putere: $\\log_{a^n}x$",
+   "back": "$\\log_{a^n}x=\\dfrac1n\\cdot\\log_ax$",
+   "prompt": "$\\log_{a^n}x=\\;?$"
+  },
+  {
+   "id": "logaritmi-11",
+   "group": "Logaritmi",
+   "front": "Schimbarea bazei logaritmului",
+   "back": "$\\log_ab=\\dfrac{\\log_cb}{\\log_ca}$",
+   "prompt": "$\\log_ab=\\;?$"
+  },
+  {
+   "id": "logaritmi-12",
+   "group": "Logaritmi",
+   "front": "Inversarea logaritmului: $\\log_ab$ în funcție de $\\log_ba$",
+   "back": "$\\log_ab=\\dfrac1{\\log_ba}$",
+   "prompt": "$\\log_ab=\\;?$"
+  },
+  {
+   "id": "logaritmi-13",
+   "group": "Logaritmi",
+   "front": "Formula lanțului pentru logaritmi",
+   "back": "$\\log_ab=\\log_cb\\cdot\\log_ac$",
+   "prompt": "$\\log_ab=\\;?$"
+  },
+  {
+   "id": "logaritmi-14",
+   "group": "Logaritmi",
+   "front": "Monotonia funcției logaritmice $f(x)=\\log_ax$",
+   "back": "$a>1$: strict crescătoare, $x_1<x_2\\iff\\log_ax_1<\\log_ax_2$. $0<a<1$: strict descrescătoare, $x_1<x_2\\iff\\log_ax_1>\\log_ax_2$"
+  },
+  {
+   "id": "logaritmi-15",
+   "group": "Logaritmi",
+   "front": "Monotonia funcției exponențiale $f(x)=a^x$",
+   "back": "$a>1$: strict crescătoare, $x_1<x_2\\iff a^{x_1}<a^{x_2}$. $0<a<1$: strict descrescătoare, $x_1<x_2\\iff a^{x_1}>a^{x_2}$"
+  },
+  {
+   "id": "puteri-si-radicali-1",
+   "group": "Puteri și radicali",
+   "front": "Puterea zero și puterea lui 1",
+   "back": "$a^0=1,\\qquad 1^n=1$",
+   "prompt": "$a^0=\\;?$ $1^n=\\;?$"
+  },
+  {
+   "id": "puteri-si-radicali-2",
+   "group": "Puteri și radicali",
+   "front": "Produsul și câtul puterilor cu aceeași bază",
+   "back": "$a^n\\cdot a^m=a^{n+m},\\qquad \\dfrac{a^n}{a^m}=a^{n-m}$",
+   "prompt": "$a^n\\cdot a^m=\\;?$ $\\dfrac{a^n}{a^m}=\\;?$"
+  },
+  {
+   "id": "puteri-si-radicali-3",
+   "group": "Puteri și radicali",
+   "front": "Puteri cu același exponent",
+   "back": "$a^n\\cdot b^n=(a\\cdot b)^n,\\qquad \\dfrac{a^n}{b^n}=\\left(\\dfrac ab\\right)^n$",
+   "prompt": "$a^n\\cdot b^n=\\;?$ $\\dfrac{a^n}{b^n}=\\;?$"
+  },
+  {
+   "id": "puteri-si-radicali-4",
+   "group": "Puteri și radicali",
+   "front": "Puterea unei puteri",
+   "back": "$(a^n)^m=(a^m)^n=a^{n\\cdot m}$",
+   "prompt": "$(a^n)^m=\\;?$"
+  },
+  {
+   "id": "puteri-si-radicali-5",
+   "group": "Puteri și radicali",
+   "front": "Exponent negativ",
+   "back": "$a^{-1}=\\dfrac1a,\\qquad a^{-n}=\\dfrac1{a^n},\\qquad \\left(\\dfrac ab\\right)^{-n}=\\left(\\dfrac ba\\right)^n$",
+   "prompt": "$a^{-1}=\\;?$ $a^{-n}=\\;?$ $\\left(\\dfrac ab\\right)^{-n}=\\;?$"
+  },
+  {
+   "id": "puteri-si-radicali-6",
+   "group": "Puteri și radicali",
+   "front": "Condițiile de existență ale radicalilor",
+   "back": "$\\sqrt{f(x)}$ există dacă $f(x)\\ge0$. $\\sqrt[3]{f(x)}$ există întotdeauna (nu are condiții)."
+  },
+  {
+   "id": "puteri-si-radicali-7",
+   "group": "Puteri și radicali",
+   "front": "Produsul și câtul radicalilor",
+   "back": "$\\sqrt a\\cdot\\sqrt b=\\sqrt{a\\cdot b},\\qquad \\dfrac{\\sqrt a}{\\sqrt b}=\\sqrt{\\dfrac ab}$",
+   "prompt": "$\\sqrt a\\cdot\\sqrt b=\\;?$ $\\dfrac{\\sqrt a}{\\sqrt b}=\\;?$"
+  },
+  {
+   "id": "puteri-si-radicali-8",
+   "group": "Puteri și radicali",
+   "front": "Radicalul ridicat la puterea lui",
+   "back": "$\\left(\\sqrt a\\right)^2=a,\\qquad \\left(\\sqrt[3]a\\right)^3=a$",
+   "prompt": "$\\left(\\sqrt a\\right)^2=\\;?$ $\\left(\\sqrt[3]a\\right)^3=\\;?$"
+  },
+  {
+   "id": "puteri-si-radicali-9",
+   "group": "Puteri și radicali",
+   "front": "Radicalii ca puteri cu exponent fracționar",
+   "back": "$\\sqrt x=x^{\\frac12},\\qquad \\sqrt[3]x=x^{\\frac13},\\qquad \\sqrt[n]{x^q}=x^{\\frac qn}$",
+   "prompt": "$\\sqrt x=\\;?$ $\\sqrt[3]x=\\;?$ $\\sqrt[n]{x^q}=\\;?$"
+  },
+  {
+   "id": "numere-complexe-1",
+   "group": "Numere complexe",
+   "front": "Forma algebrică a unui număr complex",
+   "back": "$z=a+bi,\\ \\ a,b\\in\\mathbb R,\\ \\ i^2=-1$, cu $a=\\operatorname{Re}(z)$ și $b=\\operatorname{Im}(z)$"
+  },
+  {
+   "id": "numere-complexe-2",
+   "group": "Numere complexe",
+   "front": "Egalitatea a două numere complexe",
+   "back": "$a_1+b_1i=a_2+b_2i\\iff a_1=a_2\\ \\text{și}\\ b_1=b_2$",
+   "prompt": "$a_1+b_1i=\\;?$"
+  },
+  {
+   "id": "numere-complexe-3",
+   "group": "Numere complexe",
+   "front": "Conjugatul și modulul lui $z=a+bi$",
+   "back": "$\\overline z=a-bi,\\qquad |z|=\\sqrt{a^2+b^2}$",
+   "prompt": "$\\overline z=\\;?$ $|z|=\\;?$"
+  },
+  {
+   "id": "numere-complexe-4",
+   "group": "Numere complexe",
+   "front": "Când este $z$ număr real?",
+   "back": "$z\\in\\mathbb R\\iff\\operatorname{Im}(z)=0\\iff z=\\overline z$",
+   "prompt": "$z\\in\\mathbb R=\\;?$"
+  },
+  {
+   "id": "numere-complexe-5",
+   "group": "Numere complexe",
+   "front": "Modulul unui produs, al unui cât și al unei puteri",
+   "back": "$|z_1\\cdot z_2|=|z_1|\\cdot|z_2|,\\quad \\left|\\dfrac{z_1}{z_2}\\right|=\\dfrac{|z_1|}{|z_2|},\\quad |z^n|=|z|^n$",
+   "prompt": "$|z_1\\cdot z_2|=\\;?$ $\\left|\\dfrac{z_1}{z_2}\\right|=\\;?$ $|z^n|=\\;?$"
+  },
+  {
+   "id": "numere-complexe-6",
+   "group": "Numere complexe",
+   "front": "Legătura dintre $|z|^2$, $z$ și $\\overline z$",
+   "back": "$|z|^2=z\\cdot\\overline z$",
+   "prompt": "$|z|^2=\\;?$"
+  },
+  {
+   "id": "numere-complexe-7",
+   "group": "Numere complexe",
+   "front": "Cum se calculează câtul $\\dfrac{z_1}{z_2}$?",
+   "back": "Se amplifică cu conjugatul numitorului: $\\dfrac{a+bi}{c+di}=\\dfrac{(a+bi)(c-di)}{c^2+d^2}$"
+  },
+  {
+   "id": "numere-complexe-8",
+   "group": "Numere complexe",
+   "front": "Puterile lui $i$",
+   "back": "$i^{4n}=1,\\quad i^{4n+1}=i,\\quad i^{4n+2}=-1,\\quad i^{4n+3}=-i$",
+   "prompt": "$i^{4n}=\\;?$ $i^{4n+1}=\\;?$ $i^{4n+2}=\\;?$ $i^{4n+3}=\\;?$"
+  },
+  {
+   "id": "numere-complexe-9",
+   "group": "Numere complexe",
+   "front": "Soluțiile ecuației de gradul II în $\\mathbb C$, când $\\Delta<0$",
+   "back": "$x_{1,2}=\\dfrac{-b\\mp i\\sqrt{-\\Delta}}{2a}$. Iar $x^2=a<0\\Rightarrow x=\\pm i\\sqrt{-a}$"
+  },
+  {
+   "id": "calcul-prescurtat-1",
+   "group": "Calcul prescurtat",
+   "front": "Diferența de pătrate",
+   "back": "$a^2-b^2=(a-b)(a+b)$",
+   "prompt": "$a^2-b^2=\\;?$"
+  },
+  {
+   "id": "calcul-prescurtat-2",
+   "group": "Calcul prescurtat",
+   "front": "Pătratul sumei",
+   "back": "$(a+b)^2=a^2+2ab+b^2$",
+   "prompt": "$(a+b)^2=\\;?$"
+  },
+  {
+   "id": "calcul-prescurtat-3",
+   "group": "Calcul prescurtat",
+   "front": "Pătratul diferenței",
+   "back": "$(a-b)^2=a^2-2ab+b^2$",
+   "prompt": "$(a-b)^2=\\;?$"
+  },
+  {
+   "id": "calcul-prescurtat-4",
+   "group": "Calcul prescurtat",
+   "front": "Diferența de cuburi",
+   "back": "$a^3-b^3=(a-b)(a^2+ab+b^2)$",
+   "prompt": "$a^3-b^3=\\;?$"
+  },
+  {
+   "id": "calcul-prescurtat-5",
+   "group": "Calcul prescurtat",
+   "front": "Suma de cuburi",
+   "back": "$a^3+b^3=(a+b)(a^2-ab+b^2)$",
+   "prompt": "$a^3+b^3=\\;?$"
+  },
+  {
+   "id": "calcul-prescurtat-6",
+   "group": "Calcul prescurtat",
+   "front": "Cubul sumei",
+   "back": "$(a+b)^3=a^3+3a^2b+3ab^2+b^3$",
+   "prompt": "$(a+b)^3=\\;?$"
+  },
+  {
+   "id": "calcul-prescurtat-7",
+   "group": "Calcul prescurtat",
+   "front": "Cubul diferenței",
+   "back": "$(a-b)^3=a^3-3a^2b+3ab^2-b^3$",
+   "prompt": "$(a-b)^3=\\;?$"
+  },
+  {
+   "id": "parte-intreaga-si-modul-1",
+   "group": "Parte întreagă și modul",
+   "front": "Definiția părții întregi",
+   "back": "$[x]=n\\iff n\\le x<n+1,\\ \\ n\\in\\mathbb Z$ (cel mai mare întreg mai mic sau egal cu $x$)"
+  },
+  {
+   "id": "parte-intreaga-si-modul-2",
+   "group": "Parte întreagă și modul",
+   "front": "Partea fracționară a lui $x$",
+   "back": "$\\{x\\}=x-[x],\\qquad \\{x\\}\\in[0,1)$"
+  },
+  {
+   "id": "parte-intreaga-si-modul-3",
+   "group": "Parte întreagă și modul",
+   "front": "Proprietățile părții întregi",
+   "back": "$x-1<[x]\\le x,\\qquad [x+n]=[x]+n\\ (n\\in\\mathbb Z),\\qquad x=[x]+\\{x\\}$"
+  },
+  {
+   "id": "parte-intreaga-si-modul-4",
+   "group": "Parte întreagă și modul",
+   "front": "Partea fracționară a lui $x+n$",
+   "back": "$\\{x+n\\}=\\{x\\},\\ \\ n\\in\\mathbb Z$"
+  },
+  {
+   "id": "parte-intreaga-si-modul-5",
+   "group": "Parte întreagă și modul",
+   "front": "Definiția modulului",
+   "back": "$|x|=\\begin{cases}-x, & x<0\\\\ x, & x\\ge0\\end{cases}$",
+   "prompt": "$|x|=\\;?$"
+  },
+  {
+   "id": "parte-intreaga-si-modul-6",
+   "group": "Parte întreagă și modul",
+   "front": "Inecuația $|x|\\le A$ (unde $A\\ge0$)",
+   "back": "$|x|\\le A\\iff -A\\le x\\le A$",
+   "prompt": "$|x|\\le A=\\;?$"
+  },
+  {
+   "id": "parte-intreaga-si-modul-7",
+   "group": "Parte întreagă și modul",
+   "front": "Inecuația $|x|\\ge A$ (unde $A\\ge0$)",
+   "back": "$|x|\\ge A\\iff x\\le-A\\ \\text{sau}\\ x\\ge A$",
+   "prompt": "$|x|\\ge A=\\;?$"
+  },
+  {
+   "id": "functii-1",
+   "group": "Funcții",
+   "front": "Când aparține un punct graficului?",
+   "back": "$A(x,y)\\in G_f\\iff f(x)=y$",
+   "prompt": "$A(x,y)\\in G_f=\\;?$"
+  },
+  {
+   "id": "functii-2",
+   "group": "Funcții",
+   "front": "Intersecția graficului cu axele",
+   "back": "Cu $Ox$: $y=0\\Rightarrow f(x)=0$. Cu $Oy$: $x=0\\Rightarrow y=f(0)$"
+  },
+  {
+   "id": "functii-3",
+   "group": "Funcții",
+   "front": "Intersecția graficelor a două funcții",
+   "back": "Se rezolvă $f(x)=g(x)$ (abscisele), apoi se află ordonatele"
+  },
+  {
+   "id": "functii-4",
+   "group": "Funcții",
+   "front": "Compunerea funcțiilor",
+   "back": "$(f\\circ g)(x)=f\\big(g(x)\\big)$",
+   "prompt": "$(f\\circ g)(x)=\\;?$"
+  },
+  {
+   "id": "functii-5",
+   "group": "Funcții",
+   "front": "Funcție pară și funcție impară",
+   "back": "Pară: $f(-x)=f(x)$. Impară: $f(-x)=-f(x)$, pentru orice $x\\in A$"
+  },
+  {
+   "id": "functii-6",
+   "group": "Funcții",
+   "front": "Funcție periodică",
+   "back": "$f(x+T)=f(x)$, pentru orice $x\\in D$ cu $x+T\\in D$; cel mai mic $T>0$ este perioada principală"
+  },
+  {
+   "id": "functii-7",
+   "group": "Funcții",
+   "front": "Imaginea unei funcții",
+   "back": "$\\operatorname{Im}f=\\{f(x)\\mid x\\in A\\}$",
+   "prompt": "$\\operatorname{Im}f=\\;?$"
+  },
+  {
+   "id": "functii-8",
+   "group": "Funcții",
+   "front": "Funcție injectivă",
+   "back": "$f(x_1)=f(x_2)\\Rightarrow x_1=x_2$ (echivalent: $x_1\\ne x_2\\Rightarrow f(x_1)\\ne f(x_2)$)"
+  },
+  {
+   "id": "functii-9",
+   "group": "Funcții",
+   "front": "Funcție surjectivă",
+   "back": "$\\operatorname{Im}f=B$ (ecuația $f(x)=y$ are cel puțin o soluție în $A$ pentru orice $y\\in B$)"
+  },
+  {
+   "id": "functii-10",
+   "group": "Funcții",
+   "front": "Funcție bijectivă și inversabilă",
+   "back": "Bijectivă înseamnă injectivă și surjectivă. O funcție este inversabilă dacă și numai dacă este bijectivă."
+  },
+  {
+   "id": "functii-11",
+   "group": "Funcții",
+   "front": "Inversa unei funcții",
+   "back": "$f^{-1}(y)=x\\iff f(x)=y,\\qquad f\\big(f^{-1}(x)\\big)=x,\\quad f^{-1}\\big(f(x)\\big)=x$",
+   "prompt": "$f^{-1}(y)=\\;?$ $f\\big(f^{-1}(x)\\big)=\\;?$ $f^{-1}\\big(f(x)\\big)=\\;?$"
+  },
+  {
+   "id": "functii-12",
+   "group": "Funcții",
+   "front": "Funcție strict crescătoare / strict descrescătoare",
+   "back": "Crescătoare: $x_1<x_2\\Rightarrow f(x_1)<f(x_2)$. Descrescătoare: $x_1<x_2\\Rightarrow f(x_1)>f(x_2)$"
+  },
+  {
+   "id": "functia-de-gradul-i-1",
+   "group": "Funcția de gradul I",
+   "front": "Forma funcției de gradul I",
+   "back": "$f(x)=ax+b,\\quad a\\ne0$"
+  },
+  {
+   "id": "functia-de-gradul-i-2",
+   "group": "Funcția de gradul I",
+   "front": "Monotonia funcției de gradul I",
+   "back": "$a>0$: strict crescătoare. $a<0$: strict descrescătoare."
+  },
+  {
+   "id": "functia-de-gradul-i-3",
+   "group": "Funcția de gradul I",
+   "front": "Semnul funcției de gradul I",
+   "back": "Zeroul este $x=-\\dfrac ba$. Funcția are semnul lui $a$ la dreapta zeroului și semn contrar lui $a$ la stânga."
+  },
+  {
+   "id": "functia-de-gradul-ii-1",
+   "group": "Funcția de gradul II",
+   "front": "Discriminantul ecuației $ax^2+bx+c=0$",
+   "back": "$\\Delta=b^2-4ac$",
+   "prompt": "$\\Delta=\\;?$"
+  },
+  {
+   "id": "functia-de-gradul-ii-2",
+   "group": "Funcția de gradul II",
+   "front": "Soluțiile ecuației de gradul II când $\\Delta>0$",
+   "back": "$x_{1,2}=\\dfrac{-b\\pm\\sqrt\\Delta}{2a}$ (două soluții reale distincte)"
+  },
+  {
+   "id": "functia-de-gradul-ii-3",
+   "group": "Funcția de gradul II",
+   "front": "Soluția ecuației de gradul II când $\\Delta=0$ și $\\Delta<0$",
+   "back": "$\\Delta=0$: $x_1=x_2=-\\dfrac b{2a}$. $\\Delta<0$: nu există soluții reale."
+  },
+  {
+   "id": "functia-de-gradul-ii-4",
+   "group": "Funcția de gradul II",
+   "front": "Relațiile lui Viète",
+   "back": "$S=x_1+x_2=-\\dfrac ba,\\qquad P=x_1\\cdot x_2=\\dfrac ca$",
+   "prompt": "$S=\\;?$ $P=\\;?$"
+  },
+  {
+   "id": "functia-de-gradul-ii-5",
+   "group": "Funcția de gradul II",
+   "front": "Suma pătratelor rădăcinilor",
+   "back": "$x_1^2+x_2^2=S^2-2P$",
+   "prompt": "$x_1^2+x_2^2=\\;?$"
+  },
+  {
+   "id": "functia-de-gradul-ii-6",
+   "group": "Funcția de gradul II",
+   "front": "Ecuația de gradul II cu rădăcinile $x_1,x_2$",
+   "back": "$x^2-Sx+P=0$, unde $S=x_1+x_2$ și $P=x_1x_2$"
+  },
+  {
+   "id": "functia-de-gradul-ii-7",
+   "group": "Funcția de gradul II",
+   "front": "Coordonatele vârfului parabolei",
+   "back": "$V\\left(-\\dfrac b{2a},\\ -\\dfrac\\Delta{4a}\\right)$"
+  },
+  {
+   "id": "functia-de-gradul-ii-8",
+   "group": "Funcția de gradul II",
+   "front": "Valoarea minimă sau maximă a funcției de gradul II",
+   "back": "$f_{\\min}=-\\dfrac\\Delta{4a}$ dacă $a>0$. $f_{\\max}=-\\dfrac\\Delta{4a}$ dacă $a<0$."
+  },
+  {
+   "id": "functia-de-gradul-ii-9",
+   "group": "Funcția de gradul II",
+   "front": "Axa de simetrie a parabolei",
+   "back": "$x=-\\dfrac b{2a}$",
+   "prompt": "$x=\\;?$"
+  },
+  {
+   "id": "functia-de-gradul-ii-10",
+   "group": "Funcția de gradul II",
+   "front": "Poziția parabolei față de axa $Ox$",
+   "back": "$\\Delta>0$: două puncte distincte. $\\Delta=0$: tangentă axei. $\\Delta<0$: nu intersectează axa."
+  },
+  {
+   "id": "functia-de-gradul-ii-11",
+   "group": "Funcția de gradul II",
+   "front": "Imaginea funcției de gradul II",
+   "back": "$a>0$: $\\operatorname{Im}f=\\left[-\\dfrac\\Delta{4a},+\\infty\\right)$. $a<0$: $\\operatorname{Im}f=\\left(-\\infty,-\\dfrac\\Delta{4a}\\right]$"
+  },
+  {
+   "id": "functia-de-gradul-ii-12",
+   "group": "Funcția de gradul II",
+   "front": "Monotonia funcției de gradul II",
+   "back": "$a>0$: descrescătoare pe $\\left(-\\infty,-\\frac b{2a}\\right]$, crescătoare pe $\\left[-\\frac b{2a},+\\infty\\right)$. $a<0$: invers."
+  },
+  {
+   "id": "functia-de-gradul-ii-13",
+   "group": "Funcția de gradul II",
+   "front": "Semnul funcției de gradul II",
+   "back": "$\\Delta>0$: semnul lui $a$ în afara rădăcinilor, semn contrar între rădăcini. $\\Delta=0$: semnul lui $a$ (cu zero în rădăcină). $\\Delta<0$: semnul lui $a$ peste tot."
+  },
+  {
+   "id": "ecuatii-1",
+   "group": "Ecuații",
+   "front": "Cum se rezolvă o ecuație irațională $\\sqrt{f(x)}=g(x)$?",
+   "back": "Condiții: $f(x)\\ge0,\\ g(x)\\ge0$. Se ridică la pătrat: $f(x)=g(x)^2$. Se verifică soluțiile."
+  },
+  {
+   "id": "ecuatii-2",
+   "group": "Ecuații",
+   "front": "Ecuația irațională cu radical de ordin 3",
+   "back": "$\\sqrt[3]{f(x)}=g(x)\\Rightarrow f(x)=\\big(g(x)\\big)^3$ (fără condiții de existență)"
+  },
+  {
+   "id": "ecuatii-3",
+   "group": "Ecuații",
+   "front": "Ecuația exponențială cu aceeași bază",
+   "back": "$a^{f(x)}=a^{g(x)}\\Rightarrow f(x)=g(x)$",
+   "prompt": "$a^{f(x)}=\\;?$"
+  },
+  {
+   "id": "ecuatii-4",
+   "group": "Ecuații",
+   "front": "Ecuația exponențială $a^{f(x)}=b$",
+   "back": "$a^{f(x)}=b\\Rightarrow f(x)=\\log_ab$",
+   "prompt": "$a^{f(x)}=\\;?$"
+  },
+  {
+   "id": "ecuatii-5",
+   "group": "Ecuații",
+   "front": "Ecuația logaritmică $\\log_af(x)=\\log_ag(x)$",
+   "back": "$f(x)=g(x)$, cu condițiile $f(x)>0,\\ g(x)>0,\\ a>0,\\ a\\ne1$"
+  },
+  {
+   "id": "ecuatii-6",
+   "group": "Ecuații",
+   "front": "Ecuația logaritmică $\\log_af(x)=N$",
+   "back": "$f(x)=a^N$, cu condițiile $f(x)>0,\\ a>0,\\ a\\ne1$"
+  },
+  {
+   "id": "ecuatii-7",
+   "group": "Ecuații",
+   "front": "Ecuația $\\sin x=a$, $a\\in[-1,1]$",
+   "back": "$x=(-1)^k\\arcsin a+k\\pi,\\ \\ k\\in\\mathbb Z$"
+  },
+  {
+   "id": "ecuatii-8",
+   "group": "Ecuații",
+   "front": "Ecuația $\\cos x=a$, $a\\in[-1,1]$",
+   "back": "$x=\\pm\\arccos a+2k\\pi,\\ \\ k\\in\\mathbb Z$"
+  },
+  {
+   "id": "ecuatii-9",
+   "group": "Ecuații",
+   "front": "Ecuațiile $\\operatorname{tg}x=a$ și $\\operatorname{ctg}x=a$",
+   "back": "$\\operatorname{tg}x=a\\Rightarrow x=\\operatorname{arctg}a+k\\pi$. $\\operatorname{ctg}x=a\\Rightarrow x=\\operatorname{arcctg}a+k\\pi$, $k\\in\\mathbb Z$"
+  },
+  {
+   "id": "ecuatii-10",
+   "group": "Ecuații",
+   "front": "Ecuații de forma $\\sin f(x)=\\sin g(x)$ și $\\cos f(x)=\\cos g(x)$",
+   "back": "$\\sin f=\\sin g\\Rightarrow f=(-1)^kg+k\\pi$. $\\cos f=\\cos g\\Rightarrow f=\\pm g+2k\\pi$.",
+   "prompt": "$\\sin f=\\;?$ $\\cos f=\\;?$"
+  },
+  {
+   "id": "ecuatii-11",
+   "group": "Ecuații",
+   "front": "Ecuația $\\operatorname{tg}f(x)=\\operatorname{tg}g(x)$",
+   "back": "$f(x)=g(x)+k\\pi,\\ k\\in\\mathbb Z$, cu $\\cos f(x)\\ne0$ și $\\cos g(x)\\ne0$"
+  },
+  {
+   "id": "ecuatii-12",
+   "group": "Ecuații",
+   "front": "Cele mai folosite formule trigonometrice în ecuații",
+   "back": "$\\sin^2x+\\cos^2x=1,\\qquad \\cos2x=2\\cos^2x-1=1-2\\sin^2x$",
+   "prompt": "$\\sin^2x+\\cos^2x=\\;?$ $\\cos2x=\\;?$"
+  },
+  {
+   "id": "ecuatii-13",
+   "group": "Ecuații",
+   "front": "Ecuația $a\\cos x+b\\sin x+c=0$: substituția",
+   "back": "Se pune $\\operatorname{tg}\\dfrac x2=t$: $\\cos x=\\dfrac{1-t^2}{1+t^2},\\ \\ \\sin x=\\dfrac{2t}{1+t^2}$. Se verifică separat $x=(2k+1)\\pi$."
+  },
+  {
+   "id": "numarare-si-probabilitati-1",
+   "group": "Numărare și probabilități",
+   "front": "Factorialul",
+   "back": "$n!=1\\cdot2\\cdot\\ldots\\cdot n,\\qquad 0!=1$"
+  },
+  {
+   "id": "numarare-si-probabilitati-2",
+   "group": "Numărare și probabilități",
+   "front": "Permutări de $n$ elemente",
+   "back": "$P_n=n!$",
+   "prompt": "$P_n=\\;?$"
+  },
+  {
+   "id": "numarare-si-probabilitati-3",
+   "group": "Numărare și probabilități",
+   "front": "Aranjamente de $n$ luate câte $k$",
+   "back": "$A_n^k=\\dfrac{n!}{(n-k)!},\\quad 0\\le k\\le n$"
+  },
+  {
+   "id": "numarare-si-probabilitati-4",
+   "group": "Numărare și probabilități",
+   "front": "Combinări de $n$ luate câte $k$",
+   "back": "$C_n^k=\\dfrac{n!}{k!\\,(n-k)!},\\quad 0\\le k\\le n$"
+  },
+  {
+   "id": "numarare-si-probabilitati-5",
+   "group": "Numărare și probabilități",
+   "front": "Binomul lui Newton",
+   "back": "$(a+b)^n=C_n^0a^n+C_n^1a^{n-1}b+\\ldots+C_n^nb^n$",
+   "prompt": "$(a+b)^n=\\;?$"
+  },
+  {
+   "id": "numarare-si-probabilitati-6",
+   "group": "Numărare și probabilități",
+   "front": "Termenul general din binomul lui Newton",
+   "back": "$T_{k+1}=C_n^k\\cdot a^{n-k}\\cdot b^k$",
+   "prompt": "$T_{k+1}=\\;?$"
+  },
+  {
+   "id": "numarare-si-probabilitati-7",
+   "group": "Numărare și probabilități",
+   "front": "Suma coeficienților binomiali",
+   "back": "$C_n^0+C_n^1+\\ldots+C_n^n=2^n$. Suma celor de rang par și suma celor de rang impar sunt fiecare $2^{n-1}$."
+  },
+  {
+   "id": "numarare-si-probabilitati-8",
+   "group": "Numărare și probabilități",
+   "front": "Numărul de submulțimi ale unei mulțimi cu $n$ elemente",
+   "back": "$2^n$"
+  },
+  {
+   "id": "numarare-si-probabilitati-9",
+   "group": "Numărare și probabilități",
+   "front": "Numărul de funcții $f:A\\to B$",
+   "back": "$(\\operatorname{card}B)^{\\operatorname{card}A}$"
+  },
+  {
+   "id": "numarare-si-probabilitati-10",
+   "group": "Numărare și probabilități",
+   "front": "Numărul de funcții bijective $f:A\\to A$",
+   "back": "$(\\operatorname{card}A)!$"
+  },
+  {
+   "id": "numarare-si-probabilitati-11",
+   "group": "Numărare și probabilități",
+   "front": "Formula probabilității",
+   "back": "$P=\\dfrac{\\text{numărul cazurilor favorabile}}{\\text{numărul cazurilor posibile}}$",
+   "prompt": "$P=\\;?$"
+  },
+  {
+   "id": "matematici-financiare-1",
+   "group": "Matematici financiare",
+   "front": "Calculul procentelor",
+   "back": "$p\\%$ din $x$ $=\\dfrac p{100}\\cdot x$"
+  },
+  {
+   "id": "matematici-financiare-2",
+   "group": "Matematici financiare",
+   "front": "Scumpirea unui preț",
+   "back": "$x+\\dfrac p{100}\\cdot x=p_{final}$ ($x$ = prețul inițial, $p$ = procentul)"
+  },
+  {
+   "id": "matematici-financiare-3",
+   "group": "Matematici financiare",
+   "front": "Reducerea unui preț",
+   "back": "$x-\\dfrac p{100}\\cdot x=p_{final}$",
+   "prompt": "$x-\\dfrac p{100}\\cdot x=\\;?$"
+  },
+  {
+   "id": "matematici-financiare-4",
+   "group": "Matematici financiare",
+   "front": "T.V.A.",
+   "back": "$p_v=x+\\dfrac p{100}\\cdot x,\\qquad T.V.A.=p_v-x$",
+   "prompt": "$p_v=\\;?$ $T.V.A.=\\;?$"
+  },
+  {
+   "id": "matematici-financiare-5",
+   "group": "Matematici financiare",
+   "front": "Dobânda simplă",
+   "back": "$D=S\\cdot\\dfrac r{100}\\cdot n,\\qquad S_{final}=S+D$",
+   "prompt": "$D=\\;?$ $S_{final}=\\;?$"
+  },
+  {
+   "id": "matematici-financiare-6",
+   "group": "Matematici financiare",
+   "front": "Dobânda compusă",
+   "back": "$S_{final}=S\\left(1+\\dfrac r{100}\\right)^n,\\qquad D=S\\left[\\left(1+\\dfrac r{100}\\right)^n-1\\right]$",
+   "prompt": "$S_{final}=\\;?$ $D=\\;?$"
+  },
+  {
+   "id": "geometrie-analitica-1",
+   "group": "Geometrie analitică",
+   "front": "Distanța dintre două puncte $A(x_A,y_A)$ și $B(x_B,y_B)$",
+   "back": "$AB=\\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}$",
+   "prompt": "$AB=\\;?$"
+  },
+  {
+   "id": "geometrie-analitica-2",
+   "group": "Geometrie analitică",
+   "front": "Coordonatele mijlocului unui segment",
+   "back": "$M\\!\\left(\\dfrac{x_A+x_B}2,\\ \\dfrac{y_A+y_B}2\\right)$"
+  },
+  {
+   "id": "geometrie-analitica-3",
+   "group": "Geometrie analitică",
+   "front": "Panta dreptei care trece prin $A$ și $B$",
+   "back": "$m_{AB}=\\dfrac{y_B-y_A}{x_B-x_A},\\quad x_B\\ne x_A$"
+  },
+  {
+   "id": "geometrie-analitica-4",
+   "group": "Geometrie analitică",
+   "front": "Panta unei drepte, în funcție de unghiul cu $Ox$",
+   "back": "$m_d=\\operatorname{tg}\\alpha$, unde $\\alpha$ este unghiul format de $d$ cu axa $Ox$"
+  },
+  {
+   "id": "geometrie-analitica-5",
+   "group": "Geometrie analitică",
+   "front": "Panta dreptei $ax+by+c=0$",
+   "back": "$m_d=-\\dfrac ab,\\quad b\\ne0$. Pentru $y=mx+n$ panta este $m$."
+  },
+  {
+   "id": "geometrie-analitica-6",
+   "group": "Geometrie analitică",
+   "front": "Ecuația dreptei prin $A(x_A,y_A)$ cu panta $m_d$",
+   "back": "$y-y_A=m_d\\,(x-x_A)$",
+   "prompt": "$y-y_A=\\;?$"
+  },
+  {
+   "id": "geometrie-analitica-7",
+   "group": "Geometrie analitică",
+   "front": "Ecuația dreptei $AB$ (două forme)",
+   "back": "$\\dfrac{x-x_A}{x_B-x_A}=\\dfrac{y-y_A}{y_B-y_A}$, sau $\\begin{vmatrix}x&y&1\\\\x_A&y_A&1\\\\x_B&y_B&1\\end{vmatrix}=0$"
+  },
+  {
+   "id": "geometrie-analitica-8",
+   "group": "Geometrie analitică",
+   "front": "Ce este mediatoarea unui segment?",
+   "back": "Perpendiculara dusă prin mijlocul segmentului. (Înălțimea: perpendiculara dintr-un vârf pe latura opusă. Mediana: segmentul de la un vârf la mijlocul laturii opuse.)"
+  },
+  {
+   "id": "geometrie-analitica-9",
+   "group": "Geometrie analitică",
+   "front": "Drepte paralele și drepte perpendiculare, prin pante",
+   "back": "$d_1\\parallel d_2\\iff m_1=m_2,\\qquad d_1\\perp d_2\\iff m_1\\cdot m_2=-1$",
+   "prompt": "$d_1\\parallel d_2=\\;?$ $d_1\\perp d_2=\\;?$"
+  },
+  {
+   "id": "geometrie-analitica-10",
+   "group": "Geometrie analitică",
+   "front": "Poziția relativă a dreptelor $a_1x+b_1y+c_1=0$ și $a_2x+b_2y+c_2=0$",
+   "back": "Concurente: $\\dfrac{a_1}{a_2}\\ne\\dfrac{b_1}{b_2}$. Paralele: $\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}\\ne\\dfrac{c_1}{c_2}$. Confundate: $\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}=\\dfrac{c_1}{c_2}$"
+  },
+  {
+   "id": "geometrie-analitica-11",
+   "group": "Geometrie analitică",
+   "front": "Aria triunghiului $ABC$ cu coordonate",
+   "back": "$A_{\\triangle ABC}=\\dfrac12\\,|\\Delta|,\\quad \\Delta=\\begin{vmatrix}x_A&y_A&1\\\\x_B&y_B&1\\\\x_C&y_C&1\\end{vmatrix}$",
+   "prompt": "$A_{\\triangle ABC}=\\;?$ $\\Delta=\\;?$"
+  },
+  {
+   "id": "geometrie-analitica-12",
+   "group": "Geometrie analitică",
+   "front": "Condiția ca trei puncte să fie coliniare",
+   "back": "$A,B,C$ coliniare $\\iff\\Delta=0$, cu $\\Delta=\\begin{vmatrix}x_A&y_A&1\\\\x_B&y_B&1\\\\x_C&y_C&1\\end{vmatrix}$"
+  },
+  {
+   "id": "geometrie-analitica-13",
+   "group": "Geometrie analitică",
+   "front": "Distanța de la un punct la o dreaptă",
+   "back": "$d(A,d)=\\dfrac{|ax_A+by_A+c|}{\\sqrt{a^2+b^2}}$, pentru $d:\\ ax+by+c=0$"
+  },
+  {
+   "id": "geometrie-analitica-14",
+   "group": "Geometrie analitică",
+   "front": "Când aparține punctul $A$ dreptei $d$?",
+   "back": "$A\\in d\\iff ax_A+by_A+c=0$",
+   "prompt": "$A\\in d=\\;?$"
+  },
+  {
+   "id": "geometrie-analitica-15",
+   "group": "Geometrie analitică",
+   "front": "Coordonatele centrului de greutate al unui triunghi",
+   "back": "$G\\!\\left(\\dfrac{x_A+x_B+x_C}3,\\ \\dfrac{y_A+y_B+y_C}3\\right)$ (intersecția medianelor)"
+  },
+  {
+   "id": "vectori-1",
+   "group": "Vectori",
+   "front": "Regula triunghiului și regula paralelogramului",
+   "back": "$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$. Pentru paralelogramul $ABCD$: $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$."
+  },
+  {
+   "id": "vectori-2",
+   "group": "Vectori",
+   "front": "Vectorul opus",
+   "back": "$\\overrightarrow{AB}=-\\overrightarrow{BA}$",
+   "prompt": "$\\overrightarrow{AB}=\\;?$"
+  },
+  {
+   "id": "vectori-3",
+   "group": "Vectori",
+   "front": "Vectori coliniari",
+   "back": "$\\vec u,\\vec v$ coliniari $\\iff\\exists\\,\\alpha\\in\\mathbb R^*$ cu $\\vec u=\\alpha\\cdot\\vec v$"
+  },
+  {
+   "id": "vectori-4",
+   "group": "Vectori",
+   "front": "Vectorul de poziție al mijlocului unui segment",
+   "back": "$M$ mijlocul lui $AB\\ \\Rightarrow\\ \\overrightarrow{OM}=\\dfrac{\\overrightarrow{OA}+\\overrightarrow{OB}}{2}$, pentru orice punct $O$"
+  },
+  {
+   "id": "vectori-5",
+   "group": "Vectori",
+   "front": "Vector în reper cartezian și lungimea lui",
+   "back": "$\\vec v=x\\vec i+y\\vec j\\iff\\vec v(x,y),\\qquad |\\vec v|=\\sqrt{x^2+y^2}$",
+   "prompt": "$\\vec v=\\;?$ $|\\vec v|=\\;?$"
+  },
+  {
+   "id": "vectori-6",
+   "group": "Vectori",
+   "front": "Vectorul $\\overrightarrow{AB}$ în reper cartezian",
+   "back": "$\\overrightarrow{AB}=(x_B-x_A)\\vec i+(y_B-y_A)\\vec j$",
+   "prompt": "$\\overrightarrow{AB}=\\;?$"
+  },
+  {
+   "id": "vectori-7",
+   "group": "Vectori",
+   "front": "Doi vectori $\\vec v_1(x_1,y_1)$ și $\\vec v_2(x_2,y_2)$ sunt coliniari dacă",
+   "back": "$\\dfrac{x_1}{x_2}=\\dfrac{y_1}{y_2}$",
+   "prompt": "$\\dfrac{x_1}{x_2}=\\;?$"
+  },
+  {
+   "id": "vectori-8",
+   "group": "Vectori",
+   "front": "Produsul scalar a doi vectori",
+   "back": "$\\vec v_1\\cdot\\vec v_2=x_1x_2+y_1y_2=|\\vec v_1|\\cdot|\\vec v_2|\\cdot\\cos\\big(\\angle(\\vec v_1,\\vec v_2)\\big)$",
+   "prompt": "$\\vec v_1\\cdot\\vec v_2=\\;?$"
+  },
+  {
+   "id": "vectori-9",
+   "group": "Vectori",
+   "front": "Condiția de perpendicularitate a doi vectori",
+   "back": "$\\vec v_1\\perp\\vec v_2\\iff\\vec v_1\\cdot\\vec v_2=0$",
+   "prompt": "$\\vec v_1\\perp\\vec v_2=\\;?$"
+  },
+  {
+   "id": "trigonometrie-1",
+   "group": "Trigonometrie",
+   "front": "Valorile lui $\\sin$ și $\\cos$ în $0,\\ \\frac\\pi2,\\ \\pi,\\ \\frac{3\\pi}2,\\ 2\\pi$",
+   "back": "$\\sin$: $0,\\ 1,\\ 0,\\ -1,\\ 0$. $\\cos$: $1,\\ 0,\\ -1,\\ 0,\\ 1$."
+  },
+  {
+   "id": "trigonometrie-2",
+   "group": "Trigonometrie",
+   "front": "Valorile lui $\\sin$ pentru $30^\\circ,\\ 45^\\circ,\\ 60^\\circ$",
+   "back": "$\\sin\\dfrac\\pi6=\\dfrac12,\\qquad \\sin\\dfrac\\pi4=\\dfrac{\\sqrt2}2,\\qquad \\sin\\dfrac\\pi3=\\dfrac{\\sqrt3}2$",
+   "prompt": "$\\sin\\dfrac\\pi6=\\;?$ $\\sin\\dfrac\\pi4=\\;?$ $\\sin\\dfrac\\pi3=\\;?$"
+  },
+  {
+   "id": "trigonometrie-3",
+   "group": "Trigonometrie",
+   "front": "Valorile lui $\\cos$ pentru $30^\\circ,\\ 45^\\circ,\\ 60^\\circ$",
+   "back": "$\\cos\\dfrac\\pi6=\\dfrac{\\sqrt3}2,\\qquad \\cos\\dfrac\\pi4=\\dfrac{\\sqrt2}2,\\qquad \\cos\\dfrac\\pi3=\\dfrac12$",
+   "prompt": "$\\cos\\dfrac\\pi6=\\;?$ $\\cos\\dfrac\\pi4=\\;?$ $\\cos\\dfrac\\pi3=\\;?$"
+  },
+  {
+   "id": "trigonometrie-4",
+   "group": "Trigonometrie",
+   "front": "Valorile lui $\\operatorname{tg}$ pentru $30^\\circ,\\ 45^\\circ,\\ 60^\\circ$",
+   "back": "$\\operatorname{tg}\\dfrac\\pi6=\\dfrac1{\\sqrt3},\\qquad \\operatorname{tg}\\dfrac\\pi4=1,\\qquad \\operatorname{tg}\\dfrac\\pi3=\\sqrt3$",
+   "prompt": "$\\operatorname{tg}\\dfrac\\pi6=\\;?$ $\\operatorname{tg}\\dfrac\\pi4=\\;?$ $\\operatorname{tg}\\dfrac\\pi3=\\;?$"
+  },
+  {
+   "id": "trigonometrie-5",
+   "group": "Trigonometrie",
+   "front": "Valorile lui $\\operatorname{ctg}$ pentru $30^\\circ,\\ 45^\\circ,\\ 60^\\circ$",
+   "back": "$\\operatorname{ctg}\\dfrac\\pi6=\\sqrt3,\\qquad \\operatorname{ctg}\\dfrac\\pi4=1,\\qquad \\operatorname{ctg}\\dfrac\\pi3=\\dfrac1{\\sqrt3}$",
+   "prompt": "$\\operatorname{ctg}\\dfrac\\pi6=\\;?$ $\\operatorname{ctg}\\dfrac\\pi4=\\;?$ $\\operatorname{ctg}\\dfrac\\pi3=\\;?$"
+  },
+  {
+   "id": "trigonometrie-6",
+   "group": "Trigonometrie",
+   "front": "Semnul funcțiilor trigonometrice pe cadrane",
+   "back": "Cadran I: $\\sin>0,\\ \\cos>0$. Cadran II: $\\sin>0,\\ \\cos<0$. Cadran III: $\\sin<0,\\ \\cos<0$. Cadran IV: $\\sin<0,\\ \\cos>0$."
+  },
+  {
+   "id": "trigonometrie-7",
+   "group": "Trigonometrie",
+   "front": "Mărginirea funcțiilor $\\sin$ și $\\cos$",
+   "back": "$-1\\le\\sin x\\le1,\\qquad -1\\le\\cos x\\le1$"
+  },
+  {
+   "id": "trigonometrie-8",
+   "group": "Trigonometrie",
+   "front": "Paritatea funcțiilor trigonometrice",
+   "back": "$\\sin(-x)=-\\sin x,\\quad \\cos(-x)=\\cos x,\\quad \\operatorname{tg}(-x)=-\\operatorname{tg}x,\\quad \\operatorname{ctg}(-x)=-\\operatorname{ctg}x$",
+   "prompt": "$\\sin(-x)=\\;?$ $\\cos(-x)=\\;?$ $\\operatorname{tg}(-x)=\\;?$ $\\operatorname{ctg}(-x)=\\;?$"
+  },
+  {
+   "id": "trigonometrie-9",
+   "group": "Trigonometrie",
+   "front": "Periodicitatea funcțiilor trigonometrice",
+   "back": "$\\sin(x+2k\\pi)=\\sin x,\\quad \\cos(x+2k\\pi)=\\cos x,\\quad \\operatorname{tg}(x+k\\pi)=\\operatorname{tg}x$",
+   "prompt": "$\\sin(x+2k\\pi)=\\;?$ $\\cos(x+2k\\pi)=\\;?$ $\\operatorname{tg}(x+k\\pi)=\\;?$"
+  },
+  {
+   "id": "trigonometrie-10",
+   "group": "Trigonometrie",
+   "front": "Formula fundamentală a trigonometriei",
+   "back": "$\\sin^2x+\\cos^2x=1$",
+   "prompt": "$\\sin^2x+\\cos^2x=\\;?$"
+  },
+  {
+   "id": "trigonometrie-11",
+   "group": "Trigonometrie",
+   "front": "Formulele de reducere la primul cadran",
+   "back": "$\\sin(90^\\circ-x)=\\cos x,\\ \\ \\cos(90^\\circ-x)=\\sin x,\\ \\ \\sin(180^\\circ-x)=\\sin x,\\ \\ \\cos(180^\\circ-x)=-\\cos x$",
+   "prompt": "$\\sin(90^\\circ-x)=\\;?$ $\\cos(90^\\circ-x)=\\;?$ $\\sin(180^\\circ-x)=\\;?$ $\\cos(180^\\circ-x)=\\;?$"
+  },
+  {
+   "id": "trigonometrie-12",
+   "group": "Trigonometrie",
+   "front": "Sinusul sumei și al diferenței",
+   "back": "$\\sin(a\\pm b)=\\sin a\\cos b\\pm\\cos a\\sin b$",
+   "prompt": "$\\sin(a\\pm b)=\\;?$"
+  },
+  {
+   "id": "trigonometrie-13",
+   "group": "Trigonometrie",
+   "front": "Cosinusul sumei și al diferenței",
+   "back": "$\\cos(a\\pm b)=\\cos a\\cos b\\mp\\sin a\\sin b$",
+   "prompt": "$\\cos(a\\pm b)=\\;?$"
+  },
+  {
+   "id": "trigonometrie-14",
+   "group": "Trigonometrie",
+   "front": "Sinusul unghiului dublu",
+   "back": "$\\sin2x=2\\sin x\\cos x$",
+   "prompt": "$\\sin2x=\\;?$"
+  },
+  {
+   "id": "trigonometrie-15",
+   "group": "Trigonometrie",
+   "front": "Cosinusul unghiului dublu (trei forme)",
+   "back": "$\\cos2x=\\cos^2x-\\sin^2x=2\\cos^2x-1=1-2\\sin^2x$",
+   "prompt": "$\\cos2x=\\;?$"
+  },
+  {
+   "id": "trigonometrie-16",
+   "group": "Trigonometrie",
+   "front": "Tangenta și cotangenta în funcție de $\\sin$ și $\\cos$",
+   "back": "$\\operatorname{tg}x=\\dfrac{\\sin x}{\\cos x},\\qquad \\operatorname{ctg}x=\\dfrac{\\cos x}{\\sin x}$",
+   "prompt": "$\\operatorname{tg}x=\\;?$ $\\operatorname{ctg}x=\\;?$"
+  },
+  {
+   "id": "trigonometrie-17",
+   "group": "Trigonometrie",
+   "front": "Tangenta sumei și a diferenței",
+   "back": "$\\operatorname{tg}(a\\pm b)=\\dfrac{\\operatorname{tg}a\\pm\\operatorname{tg}b}{1\\mp\\operatorname{tg}a\\operatorname{tg}b}$",
+   "prompt": "$\\operatorname{tg}(a\\pm b)=\\;?$"
+  },
+  {
+   "id": "trigonometrie-18",
+   "group": "Trigonometrie",
+   "front": "Tangenta unghiului dublu",
+   "back": "$\\operatorname{tg}2x=\\dfrac{2\\operatorname{tg}x}{1-\\operatorname{tg}^2x}$",
+   "prompt": "$\\operatorname{tg}2x=\\;?$"
+  },
+  {
+   "id": "trigonometrie-19",
+   "group": "Trigonometrie",
+   "front": "Exprimarea lui $\\sin x$ și $\\cos x$ prin $\\operatorname{tg}\\frac x2$",
+   "back": "$\\sin x=\\dfrac{2\\operatorname{tg}\\frac x2}{1+\\operatorname{tg}^2\\frac x2},\\qquad \\cos x=\\dfrac{1-\\operatorname{tg}^2\\frac x2}{1+\\operatorname{tg}^2\\frac x2}$",
+   "prompt": "$\\sin x=\\;?$ $\\cos x=\\;?$"
+  },
+  {
+   "id": "trigonometrie-20",
+   "group": "Trigonometrie",
+   "front": "Transformarea sumei de sinusuri în produs",
+   "back": "$\\sin a+\\sin b=2\\sin\\dfrac{a+b}2\\cos\\dfrac{a-b}2$",
+   "prompt": "$\\sin a+\\sin b=\\;?$"
+  },
+  {
+   "id": "trigonometrie-21",
+   "group": "Trigonometrie",
+   "front": "Transformarea diferenței de sinusuri în produs",
+   "back": "$\\sin a-\\sin b=2\\sin\\dfrac{a-b}2\\cos\\dfrac{a+b}2$",
+   "prompt": "$\\sin a-\\sin b=\\;?$"
+  },
+  {
+   "id": "trigonometrie-22",
+   "group": "Trigonometrie",
+   "front": "Transformarea sumei de cosinusuri în produs",
+   "back": "$\\cos a+\\cos b=2\\cos\\dfrac{a+b}2\\cos\\dfrac{a-b}2$",
+   "prompt": "$\\cos a+\\cos b=\\;?$"
+  },
+  {
+   "id": "trigonometrie-23",
+   "group": "Trigonometrie",
+   "front": "Transformarea diferenței de cosinusuri în produs",
+   "back": "$\\cos a-\\cos b=-2\\sin\\dfrac{a+b}2\\sin\\dfrac{a-b}2$",
+   "prompt": "$\\cos a-\\cos b=\\;?$"
+  },
+  {
+   "id": "trigonometrie-24",
+   "group": "Trigonometrie",
+   "front": "Funcțiile trigonometrice inverse: domeniu și imagine",
+   "back": "$\\arcsin:[-1,1]\\to\\left[-\\frac\\pi2,\\frac\\pi2\\right],\\quad \\arccos:[-1,1]\\to[0,\\pi],\\quad \\operatorname{arctg}:\\mathbb R\\to\\left(-\\frac\\pi2,\\frac\\pi2\\right),\\quad \\operatorname{arcctg}:\\mathbb R\\to(0,\\pi)$"
+  },
+  {
+   "id": "trigonometrie-25",
+   "group": "Trigonometrie",
+   "front": "Paritatea funcțiilor trigonometrice inverse",
+   "back": "$\\arcsin(-x)=-\\arcsin x,\\qquad \\operatorname{arctg}(-x)=-\\operatorname{arctg}x,\\qquad \\arccos(-x)=\\pi-\\arccos x,\\qquad \\operatorname{arcctg}(-x)=\\pi-\\operatorname{arcctg}x$",
+   "prompt": "$\\arcsin(-x)=\\;?$ $\\operatorname{arctg}(-x)=\\;?$ $\\arccos(-x)=\\;?$ $\\operatorname{arcctg}(-x)=\\;?$"
+  },
+  {
+   "id": "geometrie-plana-1",
+   "group": "Geometrie plană",
+   "front": "Teorema cosinusului (în triunghiul $ABC$)",
+   "back": "$\\cos A=\\dfrac{AB^2+AC^2-BC^2}{2\\cdot AB\\cdot AC}$ (analog pentru $B$ și $C$)"
+  },
+  {
+   "id": "geometrie-plana-2",
+   "group": "Geometrie plană",
+   "front": "Teorema sinusurilor",
+   "back": "$\\dfrac{BC}{\\sin A}=\\dfrac{AC}{\\sin B}=\\dfrac{AB}{\\sin C}=2R$, unde $R$ este raza cercului circumscris"
+  },
+  {
+   "id": "geometrie-plana-3",
+   "group": "Geometrie plană",
+   "front": "Când folosim teorema cosinusului și când teorema sinusurilor?",
+   "back": "Cosinusului: când avem toate laturile (pentru un unghi) sau două laturi și unghiul dintre ele (pentru a treia latură). Altfel, teorema sinusurilor."
+  },
+  {
+   "id": "geometrie-plana-4",
+   "group": "Geometrie plană",
+   "front": "Aria unui triunghi oarecare (cu sinus)",
+   "back": "$A_\\triangle=\\dfrac{l_1\\cdot l_2\\cdot\\sin\\alpha}2$, unde $\\alpha$ este unghiul format de laturile $l_1$ și $l_2$"
+  },
+  {
+   "id": "geometrie-plana-5",
+   "group": "Geometrie plană",
+   "front": "Aria unui triunghi: baza și înălțimea",
+   "back": "$A_\\triangle=\\dfrac{b\\cdot h}2$",
+   "prompt": "$A_\\triangle=\\;?$"
+  },
+  {
+   "id": "geometrie-plana-6",
+   "group": "Geometrie plană",
+   "front": "Formula lui Heron",
+   "back": "$A_\\triangle=\\sqrt{p(p-a)(p-b)(p-c)},\\qquad p=\\dfrac{a+b+c}2$",
+   "prompt": "$A_\\triangle=\\;?$ $p=\\;?$"
+  },
+  {
+   "id": "geometrie-plana-7",
+   "group": "Geometrie plană",
+   "front": "Raza cercului circumscris, cu laturile și aria",
+   "back": "$R=\\dfrac{a\\cdot b\\cdot c}{4\\cdot A_\\triangle}$",
+   "prompt": "$R=\\;?$"
+  },
+  {
+   "id": "geometrie-plana-8",
+   "group": "Geometrie plană",
+   "front": "Raza cercului înscris în triunghi",
+   "back": "$r=\\dfrac{A_\\triangle}{p}$, cu $p$ semiperimetrul"
+  },
+  {
+   "id": "geometrie-plana-9",
+   "group": "Geometrie plană",
+   "front": "Teorema lui Pitagora",
+   "back": "$ip^2=c_1^2+c_2^2$",
+   "prompt": "$ip^2=\\;?$"
+  },
+  {
+   "id": "geometrie-plana-10",
+   "group": "Geometrie plană",
+   "front": "Aria triunghiului dreptunghic",
+   "back": "$A_\\triangle=\\dfrac{c_1\\cdot c_2}2$",
+   "prompt": "$A_\\triangle=\\;?$"
+  },
+  {
+   "id": "geometrie-plana-11",
+   "group": "Geometrie plană",
+   "front": "Înălțimea corespunzătoare ipotenuzei",
+   "back": "$h=\\dfrac{c_1\\cdot c_2}{ip}$",
+   "prompt": "$h=\\;?$"
+  },
+  {
+   "id": "geometrie-plana-12",
+   "group": "Geometrie plană",
+   "front": "Mediana corespunzătoare ipotenuzei și raza cercului circumscris",
+   "back": "$\\text{mediana}=\\dfrac{ip}2,\\qquad R=\\dfrac{ip}2$",
+   "prompt": "$\\text{mediana}=\\;?$ $R=\\;?$"
+  },
+  {
+   "id": "geometrie-plana-13",
+   "group": "Geometrie plană",
+   "front": "Funcțiile trigonometrice în triunghiul dreptunghic",
+   "back": "$\\sin\\alpha=\\dfrac{\\text{cat. opusă}}{ip},\\quad \\cos\\alpha=\\dfrac{\\text{cat. alăturată}}{ip},\\quad \\operatorname{tg}\\alpha=\\dfrac{\\text{cat. opusă}}{\\text{cat. alăturată}},\\quad \\operatorname{ctg}\\alpha=\\dfrac{\\text{cat. alăturată}}{\\text{cat. opusă}}$",
+   "prompt": "$\\sin\\alpha=\\;?$ $\\cos\\alpha=\\;?$ $\\operatorname{tg}\\alpha=\\;?$ $\\operatorname{ctg}\\alpha=\\;?$"
+  },
+  {
+   "id": "geometrie-plana-14",
+   "group": "Geometrie plană",
+   "front": "Triunghiul echilateral de latură $l$: perimetru, arie, înălțime",
+   "back": "$P=3l,\\qquad A_\\triangle=\\dfrac{l^2\\sqrt3}4,\\qquad h=\\dfrac{l\\sqrt3}2$",
+   "prompt": "$P=\\;?$ $A_\\triangle=\\;?$ $h=\\;?$"
+  },
+  {
+   "id": "permutari-si-matrice-1",
+   "group": "Permutări și matrice",
+   "front": "Semnul (signatura) unei permutări",
+   "back": "$\\varepsilon(\\sigma)=(-1)^{m(\\sigma)}$, unde $m(\\sigma)$ este numărul inversiunilor. Pară: $\\varepsilon=1$. Impară: $\\varepsilon=-1$."
+  },
+  {
+   "id": "permutari-si-matrice-2",
+   "group": "Permutări și matrice",
+   "front": "Proprietățile signaturii",
+   "back": "$\\varepsilon(\\sigma\\delta)=\\varepsilon(\\sigma)\\,\\varepsilon(\\delta),\\qquad \\varepsilon(\\sigma^n)=\\big(\\varepsilon(\\sigma)\\big)^n$",
+   "prompt": "$\\varepsilon(\\sigma\\delta)=\\;?$ $\\varepsilon(\\sigma^n)=\\;?$"
+  },
+  {
+   "id": "permutari-si-matrice-3",
+   "group": "Permutări și matrice",
+   "front": "Matricea unitate și proprietatea ei",
+   "back": "$I_2=\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix},\\ \\ I_3=\\begin{pmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix},\\qquad A\\cdot I_n=I_n\\cdot A=A$",
+   "prompt": "$I_2=\\;?$ $I_3=\\;?$ $A\\cdot I_n=\\;?$"
+  },
+  {
+   "id": "permutari-si-matrice-4",
+   "group": "Permutări și matrice",
+   "front": "Urma unei matrice pătratice",
+   "back": "$\\operatorname{tr}(A)$ = suma elementelor de pe diagonala principală"
+  },
+  {
+   "id": "permutari-si-matrice-5",
+   "group": "Permutări și matrice",
+   "front": "Transpusa unui produs",
+   "back": "$(A\\cdot B)^t=B^t\\cdot A^t$",
+   "prompt": "$(A\\cdot B)^t=\\;?$"
+  },
+  {
+   "id": "permutari-si-matrice-6",
+   "group": "Permutări și matrice",
+   "front": "Relația Hamilton–Cayley (ordin 2)",
+   "back": "$X^2-\\operatorname{tr}(X)\\cdot X+\\det(X)\\cdot I_2=O_2$",
+   "prompt": "$X^2-\\operatorname{tr}(X)\\cdot X+\\det(X)\\cdot I_2=\\;?$"
+  },
+  {
+   "id": "permutari-si-matrice-7",
+   "group": "Permutări și matrice",
+   "front": "Determinantul de ordin 2",
+   "back": "$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc$"
+  },
+  {
+   "id": "permutari-si-matrice-8",
+   "group": "Permutări și matrice",
+   "front": "Determinantul unui produs și al unei puteri",
+   "back": "$\\det(A\\cdot B)=\\det A\\cdot\\det B,\\qquad \\det(A^n)=(\\det A)^n,\\qquad \\det(A^t)=\\det A$",
+   "prompt": "$\\det(A\\cdot B)=\\;?$ $\\det(A^n)=\\;?$ $\\det(A^t)=\\;?$"
+  },
+  {
+   "id": "permutari-si-matrice-9",
+   "group": "Permutări și matrice",
+   "front": "Proprietăți ale determinanților (linii nule, identice)",
+   "back": "Un determinant cu o linie/coloană nulă sau cu două linii/coloane identice are valoarea $0$. Adăugând la o linie altă linie înmulțită cu un număr, valoarea nu se schimbă."
+  },
+  {
+   "id": "permutari-si-matrice-10",
+   "group": "Permutări și matrice",
+   "front": "Când este o matrice inversabilă?",
+   "back": "$A$ este inversabilă $\\iff\\det A\\ne0$, și atunci $A\\cdot A^{-1}=A^{-1}\\cdot A=I_n$"
+  },
+  {
+   "id": "permutari-si-matrice-11",
+   "group": "Permutări și matrice",
+   "front": "Inversa unei matrice (pașii)",
+   "back": "$A^{-1}=\\dfrac1{\\det A}\\cdot A^*$, unde $A^*$ este adjuncta: $\\delta_{ij}=(-1)^{i+j}\\cdot$ determinantul obținut din $A^t$ prin eliminarea liniei $i$ și a coloanei $j$"
+  },
+  {
+   "id": "permutari-si-matrice-12",
+   "group": "Permutări și matrice",
+   "front": "Ecuații matriceale",
+   "back": "$A\\cdot X=B\\Rightarrow X=A^{-1}\\cdot B,\\qquad X\\cdot A=B\\Rightarrow X=B\\cdot A^{-1}$ (cu $\\det A\\ne0$)"
+  },
+  {
+   "id": "sisteme-liniare-1",
+   "group": "Sisteme liniare",
+   "front": "Rezolvarea unui sistem de tip Cramer",
+   "back": "$\\det A\\ne0\\Rightarrow$ sistem compatibil determinat, cu soluția $x=\\dfrac{\\Delta_x}{\\det A},\\ \\ y=\\dfrac{\\Delta_y}{\\det A},\\ \\ z=\\dfrac{\\Delta_z}{\\det A}$"
+  },
+  {
+   "id": "sisteme-liniare-2",
+   "group": "Sisteme liniare",
+   "front": "Rangul unei matrice",
+   "back": "$\\operatorname{rang}A=r\\iff$ există un minor de ordin $r$ nenul și toți minorii de ordin $r+1$ sunt nuli"
+  },
+  {
+   "id": "sisteme-liniare-3",
+   "group": "Sisteme liniare",
+   "front": "Când este un sistem incompatibil sau compatibil nedeterminat? (cazul $\\det A=0$)",
+   "back": "Se află minorul principal și minorii caracteristici. Dacă există un minor caracteristic nenul: incompatibil. Dacă toți sunt nuli: compatibil nedeterminat."
+  },
+  {
+   "id": "legi-de-compozitie-1",
+   "group": "Legi de compoziție",
+   "front": "Proprietățile unei legi de compoziție $\\circ$ pe $M$",
+   "back": "Parte stabilă: $x\\circ y\\in M$. Asociativă: $(x\\circ y)\\circ z=x\\circ(y\\circ z)$. Comutativă: $x\\circ y=y\\circ x$. Element neutru: $x\\circ e=e\\circ x=x$."
+  },
+  {
+   "id": "legi-de-compozitie-2",
+   "group": "Legi de compoziție",
+   "front": "Elemente simetrizabile",
+   "back": "$x$ este simetrizabil dacă există $x'$ cu $x\\circ x'=x'\\circ x=e$ ($x'$ este simetricul lui $x$)"
+  },
+  {
+   "id": "legi-de-compozitie-3",
+   "group": "Legi de compoziție",
+   "front": "Definiția unui monoid comutativ",
+   "back": "$(M,\\circ)$ cu: parte stabilă, asociativă, are element neutru, comutativă"
+  },
+  {
+   "id": "legi-de-compozitie-4",
+   "group": "Legi de compoziție",
+   "front": "Definiția unui grup comutativ",
+   "back": "$(G,\\circ)$ cu: parte stabilă, asociativă, element neutru, orice element simetrizabil ($\\mathcal U(G)=G$), comutativă"
+  },
+  {
+   "id": "legi-de-compozitie-5",
+   "group": "Legi de compoziție",
+   "front": "Definiția unui inel comutativ",
+   "back": "$(A,\\circ,*)$ cu: $(A,\\circ)$ grup comutativ, $(A,*)$ monoid comutativ, distributivitatea lui $*$ față de $\\circ$"
+  },
+  {
+   "id": "legi-de-compozitie-6",
+   "group": "Legi de compoziție",
+   "front": "Definiția unui corp comutativ",
+   "back": "$(A,\\circ,*)$ inel în care $(A\\setminus\\{e_\\circ\\},*)$ este grup comutativ"
+  },
+  {
+   "id": "legi-de-compozitie-7",
+   "group": "Legi de compoziție",
+   "front": "Izomorfism de grupuri",
+   "back": "$f:G_1\\to G_2$ cu $f(x\\circ y)=f(x)*f(y)$ pentru orice $x,y$ (morfism) și $f$ bijectivă. Proprietate: $f(e_1)=e_2$."
+  },
+  {
+   "id": "legi-de-compozitie-8",
+   "group": "Legi de compoziție",
+   "front": "Subgrup",
+   "back": "$(H,\\circ)$ este subgrup al lui $G$ dacă $x\\circ y\\in H$ și $x'\\in H$ pentru orice $x,y\\in H$"
+  },
+  {
+   "id": "polinoame-1",
+   "group": "Polinoame",
+   "front": "Teorema împărțirii cu rest",
+   "back": "$f=g\\cdot c+r$, cu $\\operatorname{grad}r<\\operatorname{grad}g$ (deîmpărțit $f$, împărțitor $g$, cât $c$, rest $r$)"
+  },
+  {
+   "id": "polinoame-2",
+   "group": "Polinoame",
+   "front": "Teorema restului",
+   "back": "Restul împărțirii lui $f$ la $X-a$ este $r=f(a)$"
+  },
+  {
+   "id": "polinoame-3",
+   "group": "Polinoame",
+   "front": "Suma coeficienților unui polinom",
+   "back": "$a_n+a_{n-1}+\\ldots+a_1+a_0=f(1)$",
+   "prompt": "$a_n+a_{n-1}+\\ldots+a_1+a_0=\\;?$"
+  },
+  {
+   "id": "polinoame-4",
+   "group": "Polinoame",
+   "front": "Divizibilitatea prin $X-a$",
+   "back": "$f\\,\\vdots\\,(X-a)\\iff f(a)=0$",
+   "prompt": "$f\\,\\vdots\\,(X-a)=\\;?$"
+  },
+  {
+   "id": "polinoame-5",
+   "group": "Polinoame",
+   "front": "Rădăcini ale unui polinom (Bezout)",
+   "back": "$x=a$ este rădăcină $\\iff f(a)=0\\iff f\\,\\vdots\\,(X-a)$. Rădăcină dublă: $f(a)=0$ și $f'(a)=0$."
+  },
+  {
+   "id": "polinoame-6",
+   "group": "Polinoame",
+   "front": "Descompunerea unui polinom în factori",
+   "back": "Dacă $x_1,\\ldots,x_n\\in\\mathbb C$ sunt rădăcinile lui $f$: $f=a_n(X-x_1)(X-x_2)\\cdots(X-x_n)$"
+  },
+  {
+   "id": "polinoame-7",
+   "group": "Polinoame",
+   "front": "Relațiile lui Viète pentru gradul 3",
+   "back": "$f=aX^3+bX^2+cX+d$: $x_1+x_2+x_3=-\\dfrac ba,\\quad x_1x_2+x_1x_3+x_2x_3=\\dfrac ca,\\quad x_1x_2x_3=-\\dfrac da$"
+  },
+  {
+   "id": "polinoame-8",
+   "group": "Polinoame",
+   "front": "Ecuația de gradul 3 cu rădăcinile $x_1,x_2,x_3$",
+   "back": "$x^3-S_1x^2+S_2x-S_3=0$, cu $S_1=x_1+x_2+x_3$, $S_2=x_1x_2+x_1x_3+x_2x_3$, $S_3=x_1x_2x_3$"
+  },
+  {
+   "id": "polinoame-9",
+   "group": "Polinoame",
+   "front": "Suma pătratelor rădăcinilor (grad 3 și 4)",
+   "back": "$x_1^2+x_2^2+x_3^2=S_1^2-2S_2$, la fel și pentru patru rădăcini: $\\sum x_i^2=S_1^2-2S_2$"
+  },
+  {
+   "id": "polinoame-10",
+   "group": "Polinoame",
+   "front": "Rădăcinile întregi și raționale ale unei ecuații cu coeficienți întregi",
+   "back": "Rădăcinile întregi sunt divizori ai termenului liber. Rădăcinile raționale sunt de forma $\\dfrac pq$, cu $p$ divizor al termenului liber și $q$ divizor al coeficientului dominant."
+  },
+  {
+   "id": "polinoame-11",
+   "group": "Polinoame",
+   "front": "Rădăcini conjugate",
+   "back": "Coeficienți în $\\mathbb Q$: dacă $a+\\sqrt b$ este rădăcină, atunci și $a-\\sqrt b$. Coeficienți în $\\mathbb R$: dacă $a+bi$ este rădăcină, atunci și $a-bi$."
+  },
+  {
+   "id": "polinoame-12",
+   "group": "Polinoame",
+   "front": "Ecuația reciprocă de gradul 3",
+   "back": "$ax^3+bx^2+bx+a=0$ are rădăcina $x=-1$ și se scrie $(x+1)\\big(ax^2+(b-a)x+a\\big)=0$"
+  },
+  {
+   "id": "polinoame-13",
+   "group": "Polinoame",
+   "front": "Ecuația reciprocă de gradul 4",
+   "back": "$ax^4+bx^3+cx^2+bx+a=0$: se împarte la $x^2$ și se notează $t=x+\\dfrac1x$ (atunci $x^2+\\dfrac1{x^2}=t^2-2$), obținând $at^2+bt+c-2a=0$"
+  },
+  {
+   "id": "derivate-1",
+   "group": "Derivate",
+   "front": "Derivata constantei și a lui $x$",
+   "back": "$c'=0,\\qquad x'=1$",
+   "prompt": "$c'=\\;?$ $x'=\\;?$"
+  },
+  {
+   "id": "derivate-2",
+   "group": "Derivate",
+   "front": "Derivata unei puteri",
+   "back": "$(x^n)'=n\\,x^{n-1},\\qquad \\big(u^n\\big)'=n\\,u^{n-1}\\cdot u'$",
+   "prompt": "$(x^n)'=\\;?$ $\\big(u^n\\big)'=\\;?$"
+  },
+  {
+   "id": "derivate-3",
+   "group": "Derivate",
+   "front": "Derivata radicalilor",
+   "back": "$(\\sqrt x)'=\\dfrac1{2\\sqrt x},\\qquad (\\sqrt[3]x)'=\\dfrac1{3\\sqrt[3]{x^2}},\\qquad (\\sqrt u)'=\\dfrac{u'}{2\\sqrt u}$",
+   "prompt": "$(\\sqrt x)'=\\;?$ $(\\sqrt[3]x)'=\\;?$ $(\\sqrt u)'=\\;?$"
+  },
+  {
+   "id": "derivate-4",
+   "group": "Derivate",
+   "front": "Derivata exponențialelor",
+   "back": "$(a^x)'=a^x\\ln a,\\qquad (e^x)'=e^x,\\qquad (e^u)'=e^u\\cdot u'$",
+   "prompt": "$(a^x)'=\\;?$ $(e^x)'=\\;?$ $(e^u)'=\\;?$"
+  },
+  {
+   "id": "derivate-5",
+   "group": "Derivate",
+   "front": "Derivata logaritmilor",
+   "back": "$(\\ln x)'=\\dfrac1x,\\qquad (\\log_ax)'=\\dfrac1{x\\ln a},\\qquad (\\ln u)'=\\dfrac{u'}u$",
+   "prompt": "$(\\ln x)'=\\;?$ $(\\log_ax)'=\\;?$ $(\\ln u)'=\\;?$"
+  },
+  {
+   "id": "derivate-6",
+   "group": "Derivate",
+   "front": "Derivatele lui $\\sin$ și $\\cos$",
+   "back": "$(\\sin x)'=\\cos x,\\qquad (\\cos x)'=-\\sin x$",
+   "prompt": "$(\\sin x)'=\\;?$ $(\\cos x)'=\\;?$"
+  },
+  {
+   "id": "derivate-7",
+   "group": "Derivate",
+   "front": "Derivatele lui $\\operatorname{tg}$ și $\\operatorname{ctg}$",
+   "back": "$(\\operatorname{tg}x)'=\\dfrac1{\\cos^2x},\\qquad (\\operatorname{ctg}x)'=-\\dfrac1{\\sin^2x}$",
+   "prompt": "$(\\operatorname{tg}x)'=\\;?$ $(\\operatorname{ctg}x)'=\\;?$"
+  },
+  {
+   "id": "derivate-8",
+   "group": "Derivate",
+   "front": "Derivatele funcțiilor trigonometrice inverse",
+   "back": "$(\\arcsin x)'=\\dfrac1{\\sqrt{1-x^2}},\\quad (\\arccos x)'=-\\dfrac1{\\sqrt{1-x^2}},\\quad (\\operatorname{arctg}x)'=\\dfrac1{1+x^2},\\quad (\\operatorname{arcctg}x)'=-\\dfrac1{1+x^2}$",
+   "prompt": "$(\\arcsin x)'=\\;?$ $(\\arccos x)'=\\;?$ $(\\operatorname{arctg}x)'=\\;?$ $(\\operatorname{arcctg}x)'=\\;?$"
+  },
+  {
+   "id": "derivate-9",
+   "group": "Derivate",
+   "front": "Derivata sumei, a produsului cu constantă și a produsului",
+   "back": "$(f\\pm g)'=f'\\pm g',\\qquad (c\\cdot f)'=c\\cdot f',\\qquad (f\\cdot g)'=f'g+fg'$",
+   "prompt": "$(f\\pm g)'=\\;?$ $(c\\cdot f)'=\\;?$ $(f\\cdot g)'=\\;?$"
+  },
+  {
+   "id": "derivate-10",
+   "group": "Derivate",
+   "front": "Derivata câtului",
+   "back": "$\\left(\\dfrac fg\\right)'=\\dfrac{f'g-fg'}{g^2},\\qquad \\left(\\dfrac1g\\right)'=-\\dfrac{g'}{g^2}$",
+   "prompt": "$\\left(\\dfrac fg\\right)'=\\;?$ $\\left(\\dfrac1g\\right)'=\\;?$"
+  },
+  {
+   "id": "derivate-11",
+   "group": "Derivate",
+   "front": "Derivata funcției inverse",
+   "back": "$\\big(f^{-1}\\big)'(y_0)=\\dfrac1{f'(x_0)},\\quad y_0=f(x_0)$",
+   "prompt": "$\\big(f^{-1}\\big)'(y_0)=\\;?$ $y_0=\\;?$"
+  },
+  {
+   "id": "limite-si-asimptote-1",
+   "group": "Limite și asimptote",
+   "front": "Limita șirului $q^n$",
+   "back": "$\\lim q^n=\\begin{cases}\\text{nu există}, & q\\le-1\\\\ 0, & q\\in(-1,1)\\\\ 1, & q=1\\\\ \\infty, & q>1\\end{cases}$",
+   "prompt": "$\\lim q^n=\\;?$"
+  },
+  {
+   "id": "limite-si-asimptote-2",
+   "group": "Limite și asimptote",
+   "front": "Limitele remarcabile cu $\\sin$, $\\operatorname{tg}$, $\\arcsin$, $\\operatorname{arctg}$",
+   "back": "Dacă $u(x)\\to0$: $\\dfrac{\\sin u}{u}\\to1,\\quad \\dfrac{\\operatorname{tg}u}{u}\\to1,\\quad \\dfrac{\\arcsin u}{u}\\to1,\\quad \\dfrac{\\operatorname{arctg}u}{u}\\to1$"
+  },
+  {
+   "id": "limite-si-asimptote-3",
+   "group": "Limite și asimptote",
+   "front": "Limitele remarcabile cu $\\ln$ și cu $a^u$",
+   "back": "Dacă $u(x)\\to0$: $\\dfrac{\\ln(1+u)}{u}\\to1,\\qquad \\dfrac{a^{u}-1}{u}\\to\\ln a$"
+  },
+  {
+   "id": "limite-si-asimptote-4",
+   "group": "Limite și asimptote",
+   "front": "Cazul $1^\\infty$",
+   "back": "$\\lim\\,(1+u)^{\\frac1u}=e$, unde $u\\to0$"
+  },
+  {
+   "id": "limite-si-asimptote-5",
+   "group": "Limite și asimptote",
+   "front": "Cazurile $0^0$ și $\\infty^0$",
+   "back": "$\\lim f^g=\\lim e^{\\,g\\ln f}$",
+   "prompt": "$\\lim f^g=\\;?$"
+  },
+  {
+   "id": "limite-si-asimptote-6",
+   "group": "Limite și asimptote",
+   "front": "Regula lui l'Hospital",
+   "back": "$\\lim\\dfrac{f(x)}{g(x)}=\\lim\\dfrac{f'(x)}{g'(x)}$ (în cazurile $\\frac00$ și $\\frac\\infty\\infty$)"
+  },
+  {
+   "id": "limite-si-asimptote-7",
+   "group": "Limite și asimptote",
+   "front": "Limitele laterale și existența limitei",
+   "back": "$l_s(x_0)=\\lim_{x\\to x_0,\\,x<x_0}f(x),\\ \\ l_d(x_0)=\\lim_{x\\to x_0,\\,x>x_0}f(x)$. Există $\\lim_{x\\to x_0}f(x)\\iff l_s(x_0)=l_d(x_0)$"
+  },
+  {
+   "id": "limite-si-asimptote-8",
+   "group": "Limite și asimptote",
+   "front": "Asimptota orizontală",
+   "back": "$y=m$, unde $m=\\lim_{x\\to\\pm\\infty}f(x)$ (finit)"
+  },
+  {
+   "id": "limite-si-asimptote-9",
+   "group": "Limite și asimptote",
+   "front": "Asimptota oblică",
+   "back": "$y=mx+n$, cu $m=\\lim_{x\\to\\pm\\infty}\\dfrac{f(x)}x$ și $n=\\lim_{x\\to\\pm\\infty}\\big[f(x)-mx\\big]$"
+  },
+  {
+   "id": "limite-si-asimptote-10",
+   "group": "Limite și asimptote",
+   "front": "Asimptota verticală",
+   "back": "$x=x_0$ este asimptotă verticală dacă cel puțin o limită laterală a lui $f$ în $x_0$ este infinită"
+  },
+  {
+   "id": "limite-si-asimptote-11",
+   "group": "Limite și asimptote",
+   "front": "Rezultate utile pentru limite",
+   "back": "$\\dfrac1{0_+}=+\\infty,\\quad \\dfrac1{0_-}=-\\infty,\\quad \\ln0=-\\infty,\\quad \\ln\\infty=\\infty,\\quad e^{-\\infty}=0,\\quad \\operatorname{arctg}\\infty=\\dfrac\\pi2$",
+   "prompt": "$\\dfrac1{0_+}=\\;?$ $\\dfrac1{0_-}=\\;?$ $\\ln0=\\;?$ $\\ln\\infty=\\;?$ $e^{-\\infty}=\\;?$ $\\operatorname{arctg}\\infty=\\;?$"
+  },
+  {
+   "id": "limite-si-asimptote-12",
+   "group": "Limite și asimptote",
+   "front": "Monotonia și convexitatea cu derivatele",
+   "back": "$f'\\ge0$ pe $I\\Rightarrow f$ crescătoare. $f'\\le0\\Rightarrow f$ descrescătoare. $f''\\ge0\\Rightarrow f$ convexă. $f''\\le0\\Rightarrow f$ concavă."
+  },
+  {
+   "id": "continuitate-si-derivabilitate-1",
+   "group": "Continuitate și derivabilitate",
+   "front": "Continuitatea într-un punct",
+   "back": "$f$ continuă în $x_0\\iff l_s(x_0)=l_d(x_0)=f(x_0)$"
+  },
+  {
+   "id": "continuitate-si-derivabilitate-2",
+   "group": "Continuitate și derivabilitate",
+   "front": "Proprietatea lui Cauchy–Bolzano",
+   "back": "$f$ continuă pe $[a,b]$ și $f(a)\\cdot f(b)<0\\Rightarrow$ ecuația $f(x)=0$ are cel puțin o soluție în $(a,b)$"
+  },
+  {
+   "id": "continuitate-si-derivabilitate-3",
+   "group": "Continuitate și derivabilitate",
+   "front": "Definiția derivatei într-un punct",
+   "back": "$f'(x_0)=\\lim_{x\\to x_0}\\dfrac{f(x)-f(x_0)}{x-x_0}$",
+   "prompt": "$f'(x_0)=\\;?$"
+  },
+  {
+   "id": "continuitate-si-derivabilitate-4",
+   "group": "Continuitate și derivabilitate",
+   "front": "Ecuația tangentei la graficul lui $f$ în $x_0$",
+   "back": "$y-f(x_0)=f'(x_0)\\,(x-x_0)$, cu panta $m_{tg}=f'(x_0)$"
+  },
+  {
+   "id": "continuitate-si-derivabilitate-5",
+   "group": "Continuitate și derivabilitate",
+   "front": "Teorema lui Fermat",
+   "back": "Dacă $x_0\\in(a,b)$ este punct de extrem al lui $f$ și $f$ este derivabilă în $x_0$, atunci $f'(x_0)=0$"
+  },
+  {
+   "id": "continuitate-si-derivabilitate-6",
+   "group": "Continuitate și derivabilitate",
+   "front": "Teorema lui Lagrange",
+   "back": "$f$ continuă pe $[a,b]$ și derivabilă pe $(a,b)\\Rightarrow\\exists\\,c\\in(a,b)$ cu $\\dfrac{f(b)-f(a)}{b-a}=f'(c)$"
+  },
+  {
+   "id": "continuitate-si-derivabilitate-7",
+   "group": "Continuitate și derivabilitate",
+   "front": "Teorema lui Rolle",
+   "back": "$f$ continuă pe $[a,b]$, derivabilă pe $(a,b)$ și $f(a)=f(b)\\Rightarrow\\exists\\,c\\in(a,b)$ cu $f'(c)=0$"
+  },
+  {
+   "id": "integrale-1",
+   "group": "Integrale",
+   "front": "Definiția primitivei",
+   "back": "$F$ este primitivă a lui $f$ pe $D$ dacă $F$ este derivabilă pe $D$ și $F'(x)=f(x)$"
+  },
+  {
+   "id": "integrale-2",
+   "group": "Integrale",
+   "front": "Integrarea prin părți (nedefinită)",
+   "back": "$\\displaystyle\\int f'(x)\\,g(x)\\,dx=f(x)\\,g(x)-\\int f(x)\\,g'(x)\\,dx$",
+   "prompt": "$\\displaystyle\\int f'(x)\\,g(x)\\,dx=\\;?$"
+  },
+  {
+   "id": "integrale-3",
+   "group": "Integrale",
+   "front": "Formula Leibniz–Newton",
+   "back": "$\\displaystyle\\int_a^bf(x)\\,dx=F(x)\\Big|_a^b=F(b)-F(a)$",
+   "prompt": "$\\displaystyle\\int_a^bf(x)\\,dx=\\;?$"
+  },
+  {
+   "id": "integrale-4",
+   "group": "Integrale",
+   "front": "Integrala unei funcții pare sau impare pe $[-a,a]$",
+   "back": "$f$ impară: $\\int_{-a}^af=0$. $f$ pară: $\\int_{-a}^af=2\\int_0^af$"
+  },
+  {
+   "id": "integrale-5",
+   "group": "Integrale",
+   "front": "Proprietatea de aditivitate la interval",
+   "back": "$\\displaystyle\\int_a^bf=\\int_a^cf+\\int_c^bf,\\quad c\\in[a,b]$"
+  },
+  {
+   "id": "integrale-6",
+   "group": "Integrale",
+   "front": "Teorema de medie",
+   "back": "$f$ continuă pe $[a,b]\\Rightarrow\\exists\\,\\xi\\in[a,b]$ cu $\\displaystyle\\int_a^bf(x)\\,dx=(b-a)\\,f(\\xi)$"
+  },
+  {
+   "id": "integrale-7",
+   "group": "Integrale",
+   "front": "Integrarea prin părți (definită)",
+   "back": "$\\displaystyle\\int_a^bf'(x)\\,g(x)\\,dx=f(x)\\,g(x)\\Big|_a^b-\\int_a^bf(x)\\,g'(x)\\,dx$",
+   "prompt": "$\\displaystyle\\int_a^bf'(x)\\,g(x)\\,dx=\\;?$"
+  },
+  {
+   "id": "integrale-8",
+   "group": "Integrale",
+   "front": "Primitivele lui $1$, $x^n$ și $\\frac1x$",
+   "back": "$\\int dx=x+C,\\qquad \\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}+C,\\qquad \\int\\dfrac1x\\,dx=\\ln|x|+C$",
+   "prompt": "$\\int dx=\\;?$ $\\int x^n\\,dx=\\;?$ $\\int\\dfrac1x\\,dx=\\;?$"
+  },
+  {
+   "id": "integrale-9",
+   "group": "Integrale",
+   "front": "Primitivele exponențialelor",
+   "back": "$\\int e^x\\,dx=e^x+C,\\qquad \\int a^x\\,dx=\\dfrac{a^x}{\\ln a}+C$",
+   "prompt": "$\\int e^x\\,dx=\\;?$ $\\int a^x\\,dx=\\;?$"
+  },
+  {
+   "id": "integrale-10",
+   "group": "Integrale",
+   "front": "Primitivele lui $\\sin$ și $\\cos$",
+   "back": "$\\int\\sin x\\,dx=-\\cos x+C,\\qquad \\int\\cos x\\,dx=\\sin x+C$",
+   "prompt": "$\\int\\sin x\\,dx=\\;?$ $\\int\\cos x\\,dx=\\;?$"
+  },
+  {
+   "id": "integrale-11",
+   "group": "Integrale",
+   "front": "Primitivele lui $\\operatorname{tg}$ și $\\operatorname{ctg}$",
+   "back": "$\\int\\operatorname{tg}x\\,dx=-\\ln|\\cos x|+C,\\qquad \\int\\operatorname{ctg}x\\,dx=\\ln|\\sin x|+C$",
+   "prompt": "$\\int\\operatorname{tg}x\\,dx=\\;?$ $\\int\\operatorname{ctg}x\\,dx=\\;?$"
+  },
+  {
+   "id": "integrale-12",
+   "group": "Integrale",
+   "front": "Primitivele lui $\\frac1{\\sin^2x}$ și $\\frac1{\\cos^2x}$",
+   "back": "$\\int\\dfrac1{\\sin^2x}\\,dx=-\\operatorname{ctg}x+C,\\qquad \\int\\dfrac1{\\cos^2x}\\,dx=\\operatorname{tg}x+C$",
+   "prompt": "$\\int\\dfrac1{\\sin^2x}\\,dx=\\;?$ $\\int\\dfrac1{\\cos^2x}\\,dx=\\;?$"
+  },
+  {
+   "id": "integrale-13",
+   "group": "Integrale",
+   "front": "Primitivele lui $\\frac1{x^2-a^2}$ și $\\frac1{x^2+a^2}$",
+   "back": "$\\int\\dfrac1{x^2-a^2}\\,dx=\\dfrac1{2a}\\ln\\left|\\dfrac{x-a}{x+a}\\right|+C,\\qquad \\int\\dfrac1{x^2+a^2}\\,dx=\\dfrac1a\\operatorname{arctg}\\dfrac xa+C$",
+   "prompt": "$\\int\\dfrac1{x^2-a^2}\\,dx=\\;?$ $\\int\\dfrac1{x^2+a^2}\\,dx=\\;?$"
+  },
+  {
+   "id": "integrale-14",
+   "group": "Integrale",
+   "front": "Primitivele cu radicali",
+   "back": "$\\int\\dfrac1{\\sqrt{x^2-a^2}}\\,dx=\\ln\\left|x+\\sqrt{x^2-a^2}\\right|+C,\\quad \\int\\dfrac1{\\sqrt{x^2+a^2}}\\,dx=\\ln\\left(x+\\sqrt{x^2+a^2}\\right)+C,\\quad \\int\\dfrac1{\\sqrt{a^2-x^2}}\\,dx=\\arcsin\\dfrac xa+C$",
+   "prompt": "$\\int\\dfrac1{\\sqrt{x^2-a^2}}\\,dx=\\;?$ $\\int\\dfrac1{\\sqrt{x^2+a^2}}\\,dx=\\;?$ $\\int\\dfrac1{\\sqrt{a^2-x^2}}\\,dx=\\;?$"
+  },
+  {
+   "id": "integrale-15",
+   "group": "Integrale",
+   "front": "Aria suprafeței dintre graficul lui $f$, axa $Ox$ și dreptele $x=a$, $x=b$",
+   "back": "$\\displaystyle\\mathcal A=\\int_a^b|f(x)|\\,dx$",
+   "prompt": "$\\displaystyle\\mathcal A=\\;?$"
+  },
+  {
+   "id": "integrale-16",
+   "group": "Integrale",
+   "front": "Aria suprafeței cuprinse între graficele a două funcții",
+   "back": "$\\displaystyle\\mathcal A=\\int_a^b|f(x)-g(x)|\\,dx$",
+   "prompt": "$\\displaystyle\\mathcal A=\\;?$"
+  },
+  {
+   "id": "integrale-17",
+   "group": "Integrale",
+   "front": "Volumul corpului de rotație determinat de $f:[a,b]\\to\\mathbb R$",
+   "back": "$\\displaystyle V=\\pi\\int_a^bf^2(x)\\,dx$",
+   "prompt": "$\\displaystyle V=\\;?$"
+  }
+ ]
+}

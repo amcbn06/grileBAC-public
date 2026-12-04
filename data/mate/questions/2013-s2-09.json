@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2013-s2-09-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2013, Sesiunea 2, varianta 9, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați rația progresiei geometrice $(b_n)_{n\\ge1}$ cu termeni reali, știind că $b_1=1$ și $b_4=27$.",
+  "options": [
+   "$\\frac{27}{4}$",
+   "$9$",
+   "$26$",
+   "$3$"
+  ],
+  "answer": 3,
+  "explanation": "$b_4=b_1q^3$, deci $q^3=27$ și $q=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s2-09-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2013, Sesiunea 2, varianta 9, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați coordonatele vârfului parabolei asociate funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-6x+8$.",
+  "options": [
+   "$V(3,1)$",
+   "$V(3,8)$",
+   "$V(-3,-1)$",
+   "$V(3,-1)$"
+  ],
+  "answer": 3,
+  "explanation": "$x_V=\\frac62=3$ și $y_V=f(3)=9-18+8=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s2-09-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2013, Sesiunea 2, varianta 9, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^{x+2}=9^{1-x}$.",
+  "options": [
+   "$1$",
+   "$0$",
+   "$2$",
+   "$\\frac43$"
+  ],
+  "answer": 1,
+  "explanation": "$3^{x+2}=3^{2-2x}$, deci $x+2=2-2x$ și $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s2-09-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2013, Sesiunea 2, varianta 9, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de două cifre, acesta să fie pătrat perfect.",
+  "options": [
+   "$\\frac19$",
+   "$\\frac1{15}$",
+   "$\\frac1{10}$",
+   "$\\frac1{18}$"
+  ],
+  "answer": 1,
+  "explanation": "Sunt 90 de cazuri posibile. Pătratele perfecte de două cifre sunt $16,25,36,49,64,81$: 6 cazuri favorabile. $p=\\frac6{90}=\\frac1{15}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s2-09-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2013, Sesiunea 2, varianta 9, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră punctele $A$, $B$ și $C$ astfel încât $\\overrightarrow{AB}=4\\vec i-3\\vec j$ și $\\overrightarrow{BC}=2\\vec i-5\\vec j$. Determinați lungimea vectorului $\\overrightarrow{AC}$.",
+  "options": [
+   "$10$",
+   "$\\sqrt{34}$",
+   "$5$",
+   "$14$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=6\\vec i-8\\vec j$, deci $AC=\\sqrt{36+64}=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s2-09-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2013, Sesiunea 2, varianta 9, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați sinusul unghiului $A$ al triunghiului $ABC$ în care $AB=4$, $BC=5$ și $\\sin C=\\frac45$.",
+  "options": [
+   "$\\frac35$",
+   "$\\frac12$",
+   "$1$",
+   "$\\frac45$"
+  ],
+  "answer": 2,
+  "explanation": "Din teorema sinusurilor, $\\frac{AB}{\\sin C}=\\frac{BC}{\\sin A}$, deci $\\frac{4}{4/5}=\\frac5{\\sin A}$, adică $5=\\frac5{\\sin A}$ și $\\sin A=1$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2025-sm-simulare-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2025, Simulare, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați termenul $b_1$ al progresiei geometrice $(b_n)_{n\\ge1}$, în care $b_3=40$ și $b_4=80$.",
+  "options": [
+   "$10$",
+   "$20$",
+   "$160$",
+   "$5$"
+  ],
+  "answer": 0,
+  "explanation": "Rația este $q=\\frac{b_4}{b_3}=2$, iar $b_1=\\frac{b_3}{q^2}=\\frac{40}{4}=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sm-simulare-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2025, Simulare, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați mulțimea numerelor reale $m$ pentru care graficul funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-2x+m$ intersectează axa $Ox$ în două puncte distincte.",
+  "options": [
+   "$(-\\infty,1]$",
+   "$(-\\infty,1)$",
+   "$[1,+\\infty)$",
+   "$(1,+\\infty)$"
+  ],
+  "answer": 1,
+  "explanation": "Ecuația $f(x)=0$ trebuie să aibă două soluții reale distincte, deci $\\Delta=4-4m>0$, adică $m<1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sm-simulare-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2025, Simulare, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^x+2\\cdot3^{x+1}=63$.",
+  "options": [
+   "$3$",
+   "$1$",
+   "$9$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$3^x+6\\cdot3^x=63$, deci $7\\cdot3^x=63$, $3^x=9$ și $x=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sm-simulare-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2025, Simulare, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, $n^2$ să fie număr natural de trei cifre.",
+  "options": [
+   "$\\frac{11}{45}$",
+   "$\\frac15$",
+   "$\\frac29$",
+   "$\\frac{7}{30}$"
+  ],
+  "answer": 0,
+  "explanation": "Sunt 90 de cazuri posibile. Din $100\\le n^2\\le999$ obținem $10\\le n\\le31$: 22 de cazuri favorabile. $p=\\frac{22}{90}=\\frac{11}{45}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sm-simulare-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2025, Simulare, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,2)$ și $B(7,4)$. Determinați coordonatele punctului $D$ pentru care $\\overrightarrow{OD}=\\overrightarrow{CB}$, unde $C$ este punctul astfel încât $\\overrightarrow{AB}=2\\overrightarrow{AC}$.",
+  "options": [
+   "$D(-3,-1)$",
+   "$D(6,2)$",
+   "$D(3,1)$",
+   "$D(4,3)$"
+  ],
+  "answer": 2,
+  "explanation": "$C$ este mijlocul lui $AB$, deci $C(4,3)$. $\\overrightarrow{CB}=3\\vec i+\\vec j$, deci $\\overrightarrow{OD}=3\\vec i+\\vec j$ și $D(3,1)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-sm-simulare-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2025, Simulare, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul ascuțitunghic $ABC$, cu $AB=10$, înălțimea $AD=8$ și distanța de la punctul $D$ la dreapta $AC$ egală cu $4\\sqrt2$. Calculați aria triunghiului $ABC$.",
+  "options": [
+   "$40$",
+   "$64$",
+   "$80$",
+   "$56$"
+  ],
+  "answer": 3,
+  "explanation": "$BD=\\sqrt{100-64}=6$. Din distanța de la $D$ la $AC$ rezultă $DC=8$. Deci $BC=14$ și aria este $\\frac{BC\\cdot AD}{2}=\\frac{14\\cdot8}{2}=56$.",
+  "review_status": "draft"
+ }
+]

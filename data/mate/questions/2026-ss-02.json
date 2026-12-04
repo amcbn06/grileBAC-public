@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2026-ss-02-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2026, Sesiune specială, varianta 2, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați termenul $a_2$ al progresiei aritmetice $(a_n)_{n\\ge1}$, în care $a_1=6$ și $a_3=30$.",
+  "options": [
+   "$12$",
+   "$36$",
+   "$18$",
+   "$24$"
+  ],
+  "answer": 2,
+  "explanation": "$a_2=\\frac{a_1+a_3}{2}=\\frac{36}{2}=18$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-ss-02-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2026, Sesiune specială, varianta 2, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=ax^2+2ax-1$, unde $a$ este număr real. Determinați numărul real $a$ pentru care $(f\\circ f)(0)=0$.",
+  "options": [
+   "$-2$",
+   "$0$",
+   "$1$",
+   "$-1$"
+  ],
+  "answer": 3,
+  "explanation": "$f(0)=-1$ și $(f\\circ f)(0)=f(-1)=-a-1$. Din $-a-1=0$ rezultă $a=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-ss-02-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2026, Sesiune specială, varianta 2, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(2x^2-4x+3)=2\\log_2x$.",
+  "options": [
+   "$\\{1,3\\}$",
+   "$\\{1\\}$",
+   "$\\{3\\}$",
+   "$\\{-3,-1\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$2x^2-4x+3=x^2$, deci $x^2-4x+3=0$ și $x\\in\\{1,3\\}$, care convin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-ss-02-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2026, Sesiune specială, varianta 2, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{2,4,5,6\\}$. Determinați câte numere naturale pare, de trei cifre distincte, se pot forma cu cifre din mulțimea $A$.",
+  "options": [
+   "$36$",
+   "$12$",
+   "$18$",
+   "$24$"
+  ],
+  "answer": 2,
+  "explanation": "Cifra unităților se alege în 3 moduri (2, 4 sau 6), cea a zecilor în 3 moduri, iar cea a sutelor în 2 moduri: $3\\cdot3\\cdot2=18$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-ss-02-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2026, Sesiune specială, varianta 2, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(6,4)$ și $B(1,3)$. Determinați coordonatele punctului $C$ pentru care $2\\overrightarrow{BC}=\\overrightarrow{OA}$.",
+  "options": [
+   "$C(2,1)$",
+   "$C(4,5)$",
+   "$C(7,7)$",
+   "$C(3,2)$"
+  ],
+  "answer": 1,
+  "explanation": "$\\overrightarrow{BC}=\\frac12\\overrightarrow{OA}=3\\vec i+2\\vec j$, deci $x_C-1=3$ și $y_C-3=2$, adică $C(4,5)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-ss-02-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2026, Sesiune specială, varianta 2, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AC=6$ și $\\operatorname{tg}C=\\frac13$. Calculați raza cercului circumscris triunghiului $ABC$.",
+  "options": [
+   "$2\\sqrt{10}$",
+   "$\\sqrt{10}$",
+   "$\\frac{\\sqrt{10}}{2}$",
+   "$3$"
+  ],
+  "answer": 1,
+  "explanation": "$\\operatorname{tg}C=\\frac{AB}{AC}$, deci $AB=2$. $BC=\\sqrt{4+36}=2\\sqrt{10}$, iar $R=\\frac{BC}{2}=\\sqrt{10}$.",
+  "review_status": "draft"
+ }
+]

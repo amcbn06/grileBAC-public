@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2025-ss-03-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2025, Sesiune specială, varianta 3, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați termenul $b_1$ al progresiei geometrice $(b_n)_{n\\ge1}$, în care $b_2=20$ și $b_3=100$.",
+  "options": [
+   "$15$",
+   "$4$",
+   "$5$",
+   "$100$"
+  ],
+  "answer": 1,
+  "explanation": "Rația este $q=\\frac{b_3}{b_2}=5$, deci $b_1=\\frac{b_2}{q}=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-ss-03-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2025, Sesiune specială, varianta 3, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=4x+3$ și $g(x)=x-3$. Determinați numărul real $a$ pentru care $f(a)=g(a)$.",
+  "options": [
+   "$0$",
+   "$2$",
+   "$-1$",
+   "$-2$"
+  ],
+  "answer": 3,
+  "explanation": "$4a+3=a-3$, deci $3a=-6$ și $a=-2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-ss-03-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2025, Sesiune specială, varianta 3, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $9^x\\cdot 3^3=3^{x+2}$.",
+  "options": [
+   "$-5$",
+   "$-1$",
+   "$1$",
+   "$5$"
+  ],
+  "answer": 1,
+  "explanation": "$3^{2x+3}=3^{x+2}$, deci $2x+3=x+2$ și $x=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-ss-03-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2025, Sesiune specială, varianta 3, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, $\\sqrt n$ să fie număr natural par.",
+  "options": [
+   "$\\frac{1}{30}$",
+   "$\\frac{1}{15}$",
+   "$\\frac{1}{45}$",
+   "$\\frac{1}{10}$"
+  ],
+  "answer": 0,
+  "explanation": "Sunt 90 de cazuri posibile. $\\sqrt n\\in\\{4,6,8\\}$, adică $n\\in\\{16,36,64\\}$: 3 cazuri favorabile. $p=\\frac{3}{90}=\\frac1{30}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-ss-03-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2025, Sesiune specială, varianta 3, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,3)$, $B(6,2)$ și $C(4,a)$, unde $a$ este număr real. Determinați numărul real $a$ pentru care dreptele $AC$ și $OB$ sunt paralele.",
+  "options": [
+   "$6$",
+   "$4$",
+   "$\\frac{10}{3}$",
+   "$1$"
+  ],
+  "answer": 1,
+  "explanation": "$m_{OB}=\\frac26=\\frac13$ și $m_{AC}=\\frac{a-3}{3}$. Din $m_{AC}=m_{OB}$ rezultă $a-3=1$, deci $a=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-ss-03-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2025, Sesiune specială, varianta 3, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu aria egală cu $32$ și $BC=AB\\sqrt2$. Determinați lungimea laturii $AC$.",
+  "options": [
+   "$8\\sqrt2$",
+   "$4$",
+   "$16$",
+   "$8$"
+  ],
+  "answer": 3,
+  "explanation": "$\\frac{AB}{BC}=\\frac{1}{\\sqrt2}$, deci $B=\\frac\\pi4$ și $AB=AC$. Aria $\\frac{AB\\cdot AC}{2}=32$ dă $AC=8$.",
+  "review_status": "draft"
+ }
+]

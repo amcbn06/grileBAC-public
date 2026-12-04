@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2024-ss-09-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2024, Sesiune specială, varianta 9, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați termenul $a_3$ al progresiei aritmetice $(a_n)_{n\\ge1}$, în care $a_1=2$ și $a_2=12$.",
+  "options": [
+   "$22$",
+   "$17$",
+   "$24$",
+   "$32$"
+  ],
+  "answer": 0,
+  "explanation": "Rația este $r=10$, deci $a_3=a_2+r=22$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-ss-09-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2024, Sesiune specială, varianta 9, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x-8$. Determinați numărul real $m$ pentru care $f(1+m)=1-m$.",
+  "options": [
+   "$3$",
+   "$4$",
+   "$-4$",
+   "$8$"
+  ],
+  "answer": 1,
+  "explanation": "$f(1+m)=m-7$. Din $m-7=1-m$ rezultă $m=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-ss-09-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2024, Sesiune specială, varianta 9, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\lg(x^2-3x+5)=\\lg5$.",
+  "options": [
+   "$\\{0\\}$",
+   "$\\{-3,0\\}$",
+   "$\\{0,3\\}$",
+   "$\\{3\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$x^2-3x+5=5$, deci $x^2-3x=0$ și $x\\in\\{0,3\\}$, care convin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-ss-09-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2024, Sesiune specială, varianta 9, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, numărul $\\sqrt{n+1}$ să fie natural.",
+  "options": [
+   "$\\frac19$",
+   "$\\frac1{10}$",
+   "$\\frac1{15}$",
+   "$\\frac7{90}$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt 90 de cazuri posibile. $n+1\\in\\{16,25,36,49,64,81,100\\}$: 7 cazuri favorabile. $p=\\frac7{90}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-ss-09-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2024, Sesiune specială, varianta 9, item 5"
+  },
+  "type": "single",
+  "statement": "În sistemul cartezian $xOy$ se consideră punctele $A(1,2)$, $B(3,0)$ și $C(5,a)$, unde $a$ este număr real. Determinați numărul real $a$, știind că dreptele $OA$ și $BC$ sunt paralele.",
+  "options": [
+   "$2$",
+   "$1$",
+   "$8$",
+   "$4$"
+  ],
+  "answer": 3,
+  "explanation": "$m_{OA}=2$ și $m_{BC}=\\frac a2$. Din $m_{OA}=m_{BC}$ rezultă $a=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2024-ss-09-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2024,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2024, Sesiune specială, varianta 9, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AC=9$ și $B=\\frac\\pi3$. Calculați lungimea laturii $AB$.",
+  "options": [
+   "$9\\sqrt3$",
+   "$6\\sqrt3$",
+   "$3$",
+   "$3\\sqrt3$"
+  ],
+  "answer": 3,
+  "explanation": "$\\operatorname{tg}B=\\frac{AC}{AB}$, deci $\\sqrt3=\\frac9{AB}$ și $AB=\\frac9{\\sqrt3}=3\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

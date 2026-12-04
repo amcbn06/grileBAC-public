@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2020-s2-03-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2020, Sesiunea 2, varianta 3, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numărul complex $z=2+i$. Calculați $z^2-4z+5$.",
+  "options": [
+   "$-2$",
+   "$10$",
+   "$0$",
+   "$2$"
+  ],
+  "answer": 2,
+  "explanation": "$z^2-4z+5=4+4i+i^2-8-4i+5=i^2+1=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-s2-03-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2020, Sesiunea 2, varianta 3, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+x+a$, unde $a$ este număr real. Determinați numărul real $a$, știind că punctul $M(0,2)$ aparține graficului funcției $f$.",
+  "options": [
+   "$0$",
+   "$2$",
+   "$4$",
+   "$1$"
+  ],
+  "answer": 1,
+  "explanation": "$f(0)=2$, deci $a=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-s2-03-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2020, Sesiunea 2, varianta 3, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $x=\\sqrt[3]{x^3+2x}$.",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$2$",
+   "$0$"
+  ],
+  "answer": 3,
+  "explanation": "$x^3=x^3+2x$, deci $2x=0$ și $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-s2-03-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2020, Sesiunea 2, varianta 3, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de cinci cifre distincte, formate cu cifre din mulțimea $\\{1,2,3,4,5\\}$, acesta să aibă cifra zecilor egală cu $2$ și cifra unităților egală cu $3$.",
+  "options": [
+   "$\\frac1{20}$",
+   "$\\frac1{24}$",
+   "$\\frac1{10}$",
+   "$\\frac1{12}$"
+  ],
+  "answer": 0,
+  "explanation": "Sunt $5!=120$ de cazuri posibile. Cu cifra zecilor 2 și a unităților 3, celelalte trei cifre se aranjează în $3!=6$ moduri. $p=\\frac6{120}=\\frac1{20}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-s2-03-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2020, Sesiunea 2, varianta 3, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,1)$, $B(2,3)$ și $C(4,a)$, unde $a$ este număr real. Determinați numărul real $a$, știind că punctul $C$ se află pe mediatoarea segmentului $AB$.",
+  "options": [
+   "$3$",
+   "$-1$",
+   "$1$",
+   "$-3$"
+  ],
+  "answer": 1,
+  "explanation": "$CA=CB$, deci $16+(a-1)^2=4+(a-3)^2$. Se obține $16+a^2-2a+1=4+a^2-6a+9$, adică $4a=-4$ și $a=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-s2-03-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2020, Sesiunea 2, varianta 3, item 6"
+  },
+  "type": "single",
+  "statement": "Măsurile unghiurilor $A$, $B$ și $C$ ale triunghiului $ABC$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice. Determinați măsura unghiului $B$.",
+  "options": [
+   "$\\frac\\pi3$",
+   "$\\frac\\pi2$",
+   "$\\frac\\pi4$",
+   "$\\frac\\pi6$"
+  ],
+  "answer": 0,
+  "explanation": "$2B=A+C$ și $A+B+C=\\pi$, deci $3B=\\pi$ și $B=\\frac\\pi3$.",
+  "review_status": "draft"
+ }
+]

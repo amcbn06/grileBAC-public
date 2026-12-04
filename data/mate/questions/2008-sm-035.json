@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-035-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 35, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Șirul $(a_n)_{n\\ge1}$ are proprietatea că $a_1+a_2+\\dots+a_n=n^2+n$, pentru orice $n\\in\\mathbb N^*$. Determinați termenul general $a_n$.",
+  "options": [
+   "$a_n=2n$",
+   "$a_n=n^2$",
+   "$a_n=2n+1$",
+   "$a_n=n+1$"
+  ],
+  "answer": 0,
+  "explanation": "$a_n=S_n-S_{n-1}=(n^2+n)-\\left((n-1)^2+(n-1)\\right)=2n$ (și $a_1=2$). Șirul este progresie aritmetică cu rația $2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-035-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 35, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x+2$. Rezolvați ecuația $f(f(x))=f^2(x)$, unde $f^2(x)=(f(x))^2$.",
+  "options": [
+   "$\\{-4,0\\}$",
+   "$\\{-3,0\\}$",
+   "$\\{0\\}$",
+   "$\\{-3\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$f(f(x))=x+4$ și $f^2(x)=(x+2)^2$. Din $x+4=x^2+4x+4$ rezultă $x^2+3x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-035-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 35, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $3\\cdot4^x-6^x=2\\cdot9^x$.",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$0$",
+   "$\\{0,1\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Împărțind la $9^x$ și notând $t=\\left(\\frac23\\right)^x$: $3t^2-t-2=0$, deci $t=1$ (a doua rădăcină, $-\\frac23$, este negativă). Rezultă $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-035-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 35, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{0,1,2,\\dots,1000\\}$. Determinați probabilitatea ca, alegând la întâmplare un element al lui $A$, acesta să fie divizibil cu $2$ sau cu $5$.",
+  "options": [
+   "$\\frac{501}{1001}$",
+   "$\\frac{602}{1001}$",
+   "$\\frac35$",
+   "$\\frac{601}{1001}$"
+  ],
+  "answer": 3,
+  "explanation": "$A$ are $1001$ elemente. Multipli de 2: $501$; de 5: $201$; de 10: $101$. Favorabile: $501+201-101=601$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-035-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 35, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În sistemul cartezian $xOy$ se consideră punctele $A(0,-3)$ și $B(4,0)$. Calculați distanța de la punctul $O$ la dreapta $AB$.",
+  "options": [
+   "$\\frac{12}7$",
+   "$\\frac{12}5$",
+   "$\\frac5{12}$",
+   "$3$"
+  ],
+  "answer": 1,
+  "explanation": "Dreapta $AB$: $\\frac x4+\\frac y{-3}=1$, adică $3x-4y-12=0$. $d(O,AB)=\\frac{12}{5}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-035-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 35, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Într-un paralelogram cu laturile $a$ și $b$ și diagonalele $d_1$, $d_2$, expresia $2(a^2+b^2)$ este egală cu:",
+  "options": [
+   "$d_1^2+d_2^2$",
+   "$(d_1+d_2)^2$",
+   "$\\frac{d_1^2+d_2^2}2$",
+   "$d_1d_2$"
+  ],
+  "answer": 0,
+  "explanation": "Cu $\\vec a,\\vec b$ laturile: $|\\vec a+\\vec b|^2+|\\vec a-\\vec b|^2=2|\\vec a|^2+2|\\vec b|^2$.",
+  "review_status": "draft"
+ }
+]

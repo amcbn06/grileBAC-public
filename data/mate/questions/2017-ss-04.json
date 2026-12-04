@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2017-ss-04-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "multimi-numere",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2017, Sesiune specială, varianta 4, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați suma numerelor întregi din intervalul $(-5,5)$.",
+  "options": [
+   "$0$",
+   "$5$",
+   "$10$",
+   "$-5$"
+  ],
+  "answer": 0,
+  "explanation": "Numerele sunt $-4,-3,\\dots,3,4$, iar suma lor este $0$ (termenii se reduc doi câte doi).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-ss-04-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2017, Sesiune specială, varianta 4, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-1$. Calculați $(f\\circ f)(1)$.",
+  "options": [
+   "$-1$",
+   "$0$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": 0,
+  "explanation": "$f(1)=0$, deci $(f\\circ f)(1)=f(0)=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-ss-04-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2017, Sesiune specială, varianta 4, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x+3}=x-3$.",
+  "options": [
+   "$\\{1,6\\}$",
+   "$3$",
+   "$1$",
+   "$6$"
+  ],
+  "answer": 3,
+  "explanation": "$x+3=x^2-6x+9$, deci $x^2-7x+6=0$. $x=1$ nu convine ($x-3<0$), iar $x=6$ convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-ss-04-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2017, Sesiune specială, varianta 4, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea $A=\\{1,2,3,\\dots,100\\}$, acesta să fie multiplu de $11$.",
+  "options": [
+   "$\\frac1{10}$",
+   "$\\frac1{11}$",
+   "$\\frac9{100}$",
+   "$\\frac2{25}$"
+  ],
+  "answer": 2,
+  "explanation": "$A$ are 100 de elemente, iar multiplii lui 11 sunt $11,22,\\dots,99$: 9 cazuri favorabile. $p=\\frac9{100}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-ss-04-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2017, Sesiune specială, varianta 4, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $M(2,2)$ și $N(4,2)$. Determinați coordonatele punctului $P$ situat pe axa $Ox$, astfel încât $PM=PN$.",
+  "options": [
+   "$P(4,0)$",
+   "$P(0,3)$",
+   "$P(2,0)$",
+   "$P(3,0)$"
+  ],
+  "answer": 3,
+  "explanation": "$P(x_P,0)$ și $PM=PN$ dau $(2-x_P)^2+4=(4-x_P)^2+4$, deci $x_P=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-ss-04-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2017, Sesiune specială, varianta 4, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea razei cercului circumscris unui triunghi $ABC$, în care $AB=6\\sqrt2$ și $C=\\frac\\pi4$.",
+  "options": [
+   "$6$",
+   "$3$",
+   "$12$",
+   "$6\\sqrt2$"
+  ],
+  "answer": 0,
+  "explanation": "$\\frac{AB}{\\sin C}=2R$, deci $R=\\frac{6\\sqrt2}{2\\cdot\\frac{\\sqrt2}2}=6$.",
+  "review_status": "draft"
+ }
+]

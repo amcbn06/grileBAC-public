@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-030-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 30, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\frac1{\\sqrt1+\\sqrt2}+\\frac1{\\sqrt2+\\sqrt3}+\\frac1{\\sqrt3+\\sqrt4}+\\dots+\\frac1{\\sqrt{99}+\\sqrt{100}}$.",
+  "options": [
+   "$\\frac9{10}$",
+   "$99$",
+   "$10$",
+   "$9$"
+  ],
+  "answer": 3,
+  "explanation": "Fiecare termen este $\\sqrt{k+1}-\\sqrt k$, deci suma telescopează: $\\sqrt{100}-\\sqrt1=9$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-030-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 30, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-mx+2$. Determinați mulțimea valorilor parametrului $m$ pentru care graficul funcției intersectează axa $Ox$ în două puncte distincte.",
+  "options": [
+   "$(-\\infty,-4)\\cup(4,\\infty)$",
+   "$\\left[-2\\sqrt2,2\\sqrt2\\right]$",
+   "$\\left(-\\infty,-2\\sqrt2\\right)\\cup\\left(2\\sqrt2,\\infty\\right)$",
+   "$\\left(-2\\sqrt2,2\\sqrt2\\right)$"
+  ],
+  "answer": 2,
+  "explanation": "$\\Delta=m^2-8>0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-030-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 30, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\log_3(x+1)+\\log_3(x+3)=1$.",
+  "options": [
+   "$3$",
+   "$0$",
+   "$\\{-4,0\\}$",
+   "$-4$"
+  ],
+  "answer": 1,
+  "explanation": "$(x+1)(x+3)=3$ dă $x^2+4x=0$, deci $x\\in\\{0,-4\\}$. Cum $x>-1$, convine doar $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-030-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 30, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,3,4,5,6,7\\}$. Alegem la întâmplare o submulțime a lui $A$. Calculați probabilitatea ca submulțimea aleasă să aibă trei elemente.",
+  "options": [
+   "$\\frac{21}{128}$",
+   "$\\frac7{32}$",
+   "$\\frac{35}{128}$",
+   "$\\frac{35}{64}$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt $2^7=128$ de submulțimi, dintre care $C_7^3=35$ au trei elemente.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-030-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 30, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În trapezul $ABCD$ ($AB\\parallel CD$) se notează cu $M$ și $N$ mijloacele bazelor și cu $O$ intersecția diagonalelor. Ce se poate afirma despre punctele $M$, $N$, $O$?",
+  "options": [
+   "sunt coliniare doar dacă trapezul este isoscel",
+   "sunt coliniare",
+   "$O$ este mijlocul lui $MN$",
+   "formează un triunghi echilateral"
+  ],
+  "answer": 1,
+  "explanation": "Omotetia cu centrul în $O$ care duce $AB$ în $CD$ (raport negativ) duce $M$ în $N$, deci $O$, $M$, $N$ sunt coliniare (în orice trapez).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-030-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 30, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin\\frac\\pi8$.",
+  "options": [
+   "$\\frac{\\sqrt{2-\\sqrt2}}2$",
+   "$\\frac{\\sqrt2}4$",
+   "$\\frac{\\sqrt{2+\\sqrt2}}2$",
+   "$\\frac{\\sqrt2-1}2$"
+  ],
+  "answer": 0,
+  "explanation": "$\\sin^2\\frac\\pi8=\\frac{1-\\cos\\frac\\pi4}2=\\frac{2-\\sqrt2}4$, iar $\\frac\\pi8$ este în primul cadran.",
+  "review_status": "draft"
+ }
+]

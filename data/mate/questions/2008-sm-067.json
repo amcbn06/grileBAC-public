@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-067-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 67, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați primul termen al progresiei geometrice cu termeni pozitivi $b_1,6,b_3,24,\\dots$",
+  "options": [
+   "$\\frac32$",
+   "$2$",
+   "$3$",
+   "$12$"
+  ],
+  "answer": 2,
+  "explanation": "$q^2=\\frac{b_4}{b_2}=4$, deci $q=2$ și $b_1=\\frac6q=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-067-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 67, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $m\\in\\mathbb R$ astfel încât funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=(3-m^2)x+3$ să fie strict crescătoare.",
+  "options": [
+   "$\\left(0,\\sqrt3\\right)$",
+   "$\\left(-\\infty,-\\sqrt3\\right)\\cup\\left(\\sqrt3,\\infty\\right)$",
+   "$\\left(-\\sqrt3,\\sqrt3\\right)$",
+   "$\\left[-\\sqrt3,\\sqrt3\\right]$"
+  ],
+  "answer": 2,
+  "explanation": "Trebuie $3-m^2>0$, adică $m\\in\\left(-\\sqrt3,\\sqrt3\\right)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-067-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 67, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin\\frac\\pi3+\\sin\\frac{2\\pi}3+\\sin\\frac{3\\pi}3+\\sin\\frac{4\\pi}3$.",
+  "options": [
+   "$\\sqrt3$",
+   "$\\frac{\\sqrt3}2$",
+   "$\\frac12$",
+   "$0$"
+  ],
+  "answer": 1,
+  "explanation": "$\\frac{\\sqrt3}2+\\frac{\\sqrt3}2+0-\\frac{\\sqrt3}2=\\frac{\\sqrt3}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-067-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 67, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $M$ a tuturor funcțiilor definite pe $A=\\{1,2,3,4\\}$ cu valori în $B=\\{5,6,7,8,9,10\\}$. Calculați probabilitatea ca, alegând o funcție din $M$, aceasta să fie injectivă.",
+  "options": [
+   "$\\frac14$",
+   "$\\frac5{36}$",
+   "$\\frac5{18}$",
+   "$\\frac13$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt $6^4=1296$ funcții, dintre care $6\\cdot5\\cdot4\\cdot3=360$ injective. $p=\\frac{360}{1296}=\\frac5{18}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-067-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 67, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $G$ centrul de greutate al triunghiului $ABC$. Prin $G$ se duce paralela la $AB$ care intersectează dreapta $BC$ în $P$. Determinați $m\\in\\mathbb R$ astfel încât $\\overrightarrow{GP}=m\\overrightarrow{BA}$.",
+  "options": [
+   "$-\\frac13$",
+   "$\\frac23$",
+   "$\\frac13$",
+   "$-\\frac23$"
+  ],
+  "answer": 0,
+  "explanation": "Cu originea în $A$: $G=\\frac{\\vec b+\\vec c}3$, $P=(1-t)\\vec b+t\\vec c$. $GP\\parallel AB$ impune $t=\\frac13$, deci $\\overrightarrow{GP}=\\frac13\\vec b=\\frac13\\overrightarrow{AB}=-\\frac13\\overrightarrow{BA}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-067-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 67, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\cos2\\alpha$, dacă se cunoaște $\\cos\\alpha=\\frac13$.",
+  "options": [
+   "$-\\frac29$",
+   "$-\\frac59$",
+   "$\\frac79$",
+   "$-\\frac79$"
+  ],
+  "answer": 3,
+  "explanation": "$\\cos2\\alpha=2\\cos^2\\alpha-1=\\frac29-1=-\\frac79$.",
+  "review_status": "draft"
+ }
+]

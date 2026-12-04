@@ -1,0 +1,255 @@
+=== 2008 SM 027 | Model 2008, varianta 27
+@ 1 numere-complexe
+Q: Calculați modulul numărului complex $1+i+i^2+i^3+\dots+i^{2008}$.
+A: $1$
+D: $0$ ;; $\sqrt2$ ;; $2009$
+S: Suma este $\frac{i^{2009}-1}{i-1}$. Cum $2009=4\cdot502+1$, $i^{2009}=i$, deci suma este $1$ și modulul $1$.
+@ 2 functii-ecuatii
+Q: Determinați valoarea maximă a funcției $f:\mathbb R\to\mathbb R$, $f(x)=-2x^2+x$.
+A: $\frac18$
+D: $\frac14$ ;; $-\frac18$ ;; $\frac12$
+S: Maximul este în $x=\frac14$: $f\left(\frac14\right)=-\frac18+\frac14=\frac18$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în intervalul $(0,\infty)$ ecuația $\lg^2x+5\lg x-6=0$.
+A: $\left\{10^{-6},\ 10\right\}$
+D: $\{1,\ -6\}$ ;; $\{10\}$ ;; $\left\{10^{-1},\ 10^6\right\}$
+S: Cu $t=\lg x$: $t^2+5t-6=0$, deci $t\in\{1,-6\}$ și $x\in\{10,10^{-6}\}$.
+@ 4 combinatorica
+Q: Determinați numărul funcțiilor $f:\{0,1,2,3\}\to\{0,1,2,3\}$ care au proprietatea $f(0)+f(1)=2$.
+A: $48$
+D: $64$ ;; $32$ ;; $24$
+S: Perechile $(f(0),f(1))$ cu suma 2 sunt $(0,2),(1,1),(2,0)$: 3 perechi. $f(2)$ și $f(3)$ au câte 4 valori: $3\cdot16=48$.
+@ 5 geometrie-analitica
+Q: În sistemul cartezian $xOy$ se consideră punctele $O(0,0)$, $A(1,2)$ și $B(3,1)$. Determinați măsura în radiani a unghiului $AOB$.
+A: $\frac\pi4$
+D: $\frac\pi3$ ;; $\frac\pi6$ ;; $\frac\pi2$
+S: $\overrightarrow{OA}\cdot\overrightarrow{OB}=3+2=5$, $OA=\sqrt5$, $OB=\sqrt{10}$, deci $\cos\angle AOB=\frac5{\sqrt{50}}=\frac{\sqrt2}2$.
+@ 6 trigonometrie
+Q: Știind că $\alpha\in\mathbb R$ și $\sin\alpha+\cos\alpha=\frac13$, calculați $\sin2\alpha$.
+A: $-\frac89$
+D: $\frac89$ ;; $-\frac19$ ;; $-\frac49$
+S: Ridicând la pătrat: $1+\sin2\alpha=\frac19$, deci $\sin2\alpha=-\frac89$.
+
+=== 2008 SM 028 | Model 2008, varianta 28
+@ 1 numere-complexe
+Q: Determinați partea imaginară a numărului $(1+i)^{10}+(1-i)^{10}$.
+A: $0$
+D: $32$ ;; $64$ ;; $-32$
+S: $(1+i)^{10}=(2i)^5=32i$ și $(1-i)^{10}=(-2i)^5=-32i$. Suma este $0$.
+@ 2 functii-ecuatii
+Q: Se consideră $f:\mathbb R\to\mathbb R$, $f(x)=6x-3x^2$. Ordonați crescător $f\left(\sqrt2\right)$, $f\left(\sqrt3\right)$ și $f\left(\sqrt\pi\right)$.
+A: $f\left(\sqrt\pi\right)<f\left(\sqrt3\right)<f\left(\sqrt2\right)$
+D: $f\left(\sqrt2\right)<f\left(\sqrt3\right)<f\left(\sqrt\pi\right)$ ;; $f\left(\sqrt3\right)<f\left(\sqrt\pi\right)<f\left(\sqrt2\right)$ ;; $f\left(\sqrt2\right)<f\left(\sqrt\pi\right)<f\left(\sqrt3\right)$
+S: $f$ este strict descrescătoare pe $[1,\infty)$ (vârful în $x=1$), iar $\sqrt2<\sqrt3<\sqrt\pi$, deci valorile scad.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\sqrt{x+3}+\sqrt{2x-1}=3$.
+A: $1$
+D: $2$ ;; $\frac12$ ;; $6$
+S: Membrul stâng este strict crescător pe $\left[\frac12,\infty\right)$, iar pentru $x=1$ se obține $2+1=3$. Soluția este unică.
+@ 4 combinatorica
+Q: Determinați numărul funcțiilor $f:\{0,1,2,3\}\to\{0,1,2,3\}$ care au proprietatea $f(0)\cdot f(1)=0$.
+A: $112$
+D: $128$ ;; $96$ ;; $64$
+S: Perechile $(f(0),f(1))$ cu produs nul: $4+4-1=7$. Pentru $f(2),f(3)$ sunt $16$ variante: $7\cdot16=112$.
+@ 5 vectori
+Q: Fie triunghiul $ABC$ și $M\in(BC)$ astfel încât $\frac{BM}{MC}=\frac12$. Determinați $a,b\in\mathbb R$ cu $\overrightarrow{AM}=a\overrightarrow{AB}+b\overrightarrow{AC}$.
+A: $a=\frac23,\ b=\frac13$
+D: $a=\frac13,\ b=\frac23$ ;; $a=\frac12,\ b=\frac12$ ;; $a=\frac23,\ b=-\frac13$
+S: $\overrightarrow{BM}=\frac13\overrightarrow{BC}$, deci $\overrightarrow{AM}=\overrightarrow{AB}+\frac13\left(\overrightarrow{AC}-\overrightarrow{AB}\right)=\frac23\overrightarrow{AB}+\frac13\overrightarrow{AC}$.
+@ 6 trigonometrie
+Q: Știind că $\alpha\in\left(\frac\pi2,\pi\right)$ și $\sin\alpha=\frac35$, calculați $\operatorname{tg}\alpha$.
+A: $-\frac34$
+D: $\frac34$ ;; $-\frac43$ ;; $\frac43$
+S: $\cos\alpha=-\frac45$, deci $\operatorname{tg}\alpha=\frac{3/5}{-4/5}=-\frac34$.
+
+=== 2008 SM 029 | Model 2008, varianta 29
+@ 1 exponentiale-radicali
+Q: Calculați $\sqrt{7-4\sqrt3}+\sqrt{4-2\sqrt3}$.
+A: $1$
+D: $3$ ;; $2$ ;; $2\sqrt3-3$
+S: $7-4\sqrt3=(2-\sqrt3)^2$ și $4-2\sqrt3=(\sqrt3-1)^2$. Suma este $(2-\sqrt3)+(\sqrt3-1)=1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=2x^2-5x+2$. Rezolvați în $\mathbb R$ inecuația $f(x)\le0$.
+A: $\left[\frac12,2\right]$
+D: $\left(\frac12,2\right)$ ;; $\left(-\infty,\frac12\right]\cup[2,\infty)$ ;; $\left[-2,-\frac12\right]$
+S: Rădăcinile sunt $\frac12$ și $2$, iar ramurile sunt în sus.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $x=\sqrt{2-x}$.
+A: $1$
+D: $-2$ ;; $\{-2,1\}$ ;; $2$
+S: Trebuie $x\ge0$. $x^2=2-x$ dă $x^2+x-2=0$, deci $x\in\{1,-2\}$; convine doar $x=1$.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\{1,2,3,4,5,6\}$. Alegem la întâmplare o submulțime nevidă a lui $A$. Calculați probabilitatea ca submulțimea aleasă să aibă toate elementele impare.
+A: $\frac19$
+D: $\frac18$ ;; $\frac7{64}$ ;; $\frac17$
+S: Submulțimi nevide: $2^6-1=63$. Cu toate elementele impare (din $\{1,3,5\}$): $2^3-1=7$. $p=\frac7{63}=\frac19$.
+@ 5 geometrie-plana
+Q: În trapezul $ABCD$ ($AB\parallel CD$) se notează cu $M$ și $N$ mijloacele bazelor și cu $P$ punctul de intersecție al laturilor neparalele. Ce se poate afirma despre punctele $M$, $N$, $P$?
+A: sunt coliniare
+D: formează un triunghi dreptunghic ;; formează un triunghi isoscel ;; $P$ este mijlocul segmentului $MN$
+S: Omotetia cu centrul în $P$ care duce $AB$ în $CD$ duce $M$ în $N$, deci $P$, $M$, $N$ sunt coliniare.
+@ 6 trigonometrie
+Q: Știind că $\alpha\in\left(0,\frac\pi2\right)$ și $\operatorname{tg}\alpha+\operatorname{ctg}\alpha=2$, calculați $\sin2\alpha$.
+A: $1$
+D: $\frac12$ ;; $\frac{\sqrt2}2$ ;; $0$
+S: $\operatorname{tg}\alpha+\frac1{\operatorname{tg}\alpha}=2$ dă $\operatorname{tg}\alpha=1$, deci $\alpha=\frac\pi4$ și $\sin2\alpha=1$.
+
+=== 2008 SM 030 | Model 2008, varianta 30
+@ 1 exponentiale-radicali
+Q: Calculați $\frac1{\sqrt1+\sqrt2}+\frac1{\sqrt2+\sqrt3}+\frac1{\sqrt3+\sqrt4}+\dots+\frac1{\sqrt{99}+\sqrt{100}}$.
+A: $9$
+D: $10$ ;; $99$ ;; $\frac9{10}$
+S: Fiecare termen este $\sqrt{k+1}-\sqrt k$, deci suma telescopează: $\sqrt{100}-\sqrt1=9$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-mx+2$. Determinați mulțimea valorilor parametrului $m$ pentru care graficul funcției intersectează axa $Ox$ în două puncte distincte.
+A: $\left(-\infty,-2\sqrt2\right)\cup\left(2\sqrt2,\infty\right)$
+D: $\left(-2\sqrt2,2\sqrt2\right)$ ;; $\left[-2\sqrt2,2\sqrt2\right]$ ;; $(-\infty,-4)\cup(4,\infty)$
+S: $\Delta=m^2-8>0$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\log_3(x+1)+\log_3(x+3)=1$.
+A: $0$
+D: $-4$ ;; $\{-4,0\}$ ;; $3$
+S: $(x+1)(x+3)=3$ dă $x^2+4x=0$, deci $x\in\{0,-4\}$. Cum $x>-1$, convine doar $x=0$.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\{1,2,3,4,5,6,7\}$. Alegem la întâmplare o submulțime a lui $A$. Calculați probabilitatea ca submulțimea aleasă să aibă trei elemente.
+A: $\frac{35}{128}$
+D: $\frac{35}{64}$ ;; $\frac{21}{128}$ ;; $\frac7{32}$
+S: Sunt $2^7=128$ de submulțimi, dintre care $C_7^3=35$ au trei elemente.
+@ 5 geometrie-plana
+Q: În trapezul $ABCD$ ($AB\parallel CD$) se notează cu $M$ și $N$ mijloacele bazelor și cu $O$ intersecția diagonalelor. Ce se poate afirma despre punctele $M$, $N$, $O$?
+A: sunt coliniare
+D: $O$ este mijlocul lui $MN$ ;; formează un triunghi echilateral ;; sunt coliniare doar dacă trapezul este isoscel
+S: Omotetia cu centrul în $O$ care duce $AB$ în $CD$ (raport negativ) duce $M$ în $N$, deci $O$, $M$, $N$ sunt coliniare (în orice trapez).
+@ 6 trigonometrie
+Q: Calculați $\sin\frac\pi8$.
+A: $\frac{\sqrt{2-\sqrt2}}2$
+D: $\frac{\sqrt{2+\sqrt2}}2$ ;; $\frac{\sqrt2-1}2$ ;; $\frac{\sqrt2}4$
+S: $\sin^2\frac\pi8=\frac{1-\cos\frac\pi4}2=\frac{2-\sqrt2}4$, iar $\frac\pi8$ este în primul cadran.
+
+=== 2008 SM 031 | Model 2008, varianta 31
+@ 1 exponentiale-radicali
+Q: Știind că $\log_32=a$, exprimați $\log_{16}24$ în funcție de $a$.
+A: $\frac{1+3a}{4a}$
+D: $\frac{3+a}4$ ;; $\frac{1+3a}4$ ;; $\frac{a+3}{4a}$
+S: $\log_{16}24=\frac{\log_224}4=\frac{3+\log_23}4$, iar $\log_23=\frac1a$. Rezultă $\frac{3+\frac1a}4=\frac{1+3a}{4a}$.
+@ 2 functii-ecuatii
+Q: Determinați două numere reale care au suma $1$ și produsul $-1$.
+A: $\frac{1-\sqrt5}2$ și $\frac{1+\sqrt5}2$
+D: $\frac{-1-\sqrt5}2$ și $\frac{-1+\sqrt5}2$ ;; $-1$ și $2$ ;; $\frac{1-\sqrt3}2$ și $\frac{1+\sqrt3}2$
+S: Numerele sunt rădăcinile ecuației $t^2-t-1=0$, adică $\frac{1\pm\sqrt5}2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $2^{2x+1}+2^{x+2}=160$.
+A: $3$
+D: $8$ ;; $2$ ;; $\log_210$
+S: Cu $t=2^x$: $2t^2+4t=160$, deci $t^2+2t-80=0$ și $t=8$, adică $x=3$.
+@ 4 combinatorica
+Q: Într-o clasă sunt $22$ de elevi, dintre care $12$ sunt fete. În câte moduri se poate alege comitetul reprezentativ al clasei format din $3$ fete și $2$ băieți?
+A: $9900$
+D: $4950$ ;; $19800$ ;; $9810$
+S: Sunt $12$ fete și $10$ băieți: $C_{12}^3\cdot C_{10}^2=220\cdot45=9900$.
+@ 5 geometrie-analitica
+Q: În sistemul cartezian $xOy$ se consideră punctele $A(2,-1)$, $B(-1,1)$ și $C(1,3)$. Determinați ecuația dreptei care trece prin $C$ și este paralelă cu dreapta $AB$.
+A: $y=-\frac23x+\frac{11}3$
+D: $y=\frac23x+\frac73$ ;; $y=-\frac32x+\frac92$ ;; $y=-\frac23x+\frac73$
+S: $m_{AB}=\frac{1+1}{-1-2}=-\frac23$, deci $y-3=-\frac23(x-1)$.
+@ 6 trigonometrie
+Q: Care număr este mai mare: $\sin6$ sau $\sin4$ (argumentele sunt în radiani)?
+A: $\sin6$
+D: $\sin4$ ;; sunt egale ;; nu se pot compara
+S: $4$ și $6$ radiani sunt în cadranele III, respectiv IV: $\sin4\approx-0{,}757$, $\sin6\approx-0{,}279$.
+
+=== 2008 SM 032 | Model 2008, varianta 32
+@ 1 progresii
+Q: Se consideră numărul real $s=1+\frac12+\frac1{2^2}+\frac1{2^3}+\dots+\frac1{2^{2008}}$. Calculați $s$.
+A: $2-\frac1{2^{2008}}$
+D: $2$ ;; $2-\frac1{2^{2009}}$ ;; $1+\frac1{2^{2008}}$
+S: Suma unei progresii geometrice cu $b_1=1$, $q=\frac12$, 2009 termeni: $\frac{1-\left(\frac12\right)^{2009}}{1-\frac12}=2-\frac1{2^{2008}}$, deci $s\in(1,2)$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=2x-1$ și $g(x)=-4x+1$. Determinați coordonatele punctului de intersecție al graficelor.
+A: $\left(\frac13,-\frac13\right)$
+D: $\left(\frac13,\frac13\right)$ ;; $\left(-\frac13,-\frac13\right)$ ;; $\left(\frac12,0\right)$
+S: $2x-1=-4x+1$ dă $x=\frac13$, iar $y=-\frac13$.
+@ 3 trigonometrie
+Q: Rezolvați ecuația $\sin x=1+\cos^2x$.
+A: $\left\{\frac\pi2+2k\pi\mid k\in\mathbb Z\right\}$
+D: $\left\{\frac\pi2+k\pi\mid k\in\mathbb Z\right\}$ ;; $\left\{(-1)^k\frac\pi6+k\pi\mid k\in\mathbb Z\right\}$ ;; $\{2k\pi\mid k\in\mathbb Z\}$
+S: $1+\cos^2x=2-\sin^2x$, deci $\sin^2x+\sin x-2=0$ și $\sin x=1$ (cealaltă soluție, $-2$, nu convine).
+@ 4 combinatorica
+Q: Fie mulțimea $A=\{-2,-1,0,1,2\}$. Determinați numărul funcțiilor impare $f:A\to A$.
+A: $25$
+D: $125$ ;; $50$ ;; $5$
+S: Funcția impară are $f(-x)=-f(x)$, deci $f(0)=0$, iar $f(1)$ și $f(2)$ se aleg liber (câte 5 valori), $f(-1)$ și $f(-2)$ fiind determinate: $5\cdot5=25$.
+@ 5 vectori
+Q: În sistemul cartezian se consideră punctele $A(2,-1)$, $B(-1,1)$ și $C(1,3)$. Determinați coordonatele punctului $D$, știind că patrulaterul $ABCD$ este paralelogram.
+A: $D(4,1)$
+D: $D(-2,5)$ ;; $D(0,3)$ ;; $D(4,3)$
+S: $D=A+C-B=(2+1+1,\ -1+3-1)=(4,1)$.
+@ 6 trigonometrie
+Q: Știind că $x\in\left(\frac\pi2,\pi\right)$ și $\sin x=\frac35$, calculați $\sin\frac x2$.
+A: $\frac{3\sqrt{10}}{10}$
+D: $\frac{\sqrt{10}}{10}$ ;; $\frac35$ ;; $\frac{3\sqrt{10}}5$
+S: $\cos x=-\frac45$, deci $\sin^2\frac x2=\frac{1-\cos x}2=\frac9{10}$. Cum $\frac x2\in\left(\frac\pi4,\frac\pi2\right)$, $\sin\frac x2=\frac3{\sqrt{10}}=\frac{3\sqrt{10}}{10}$.
+
+=== 2008 SM 033 | Model 2008, varianta 33
+@ 1 exponentiale-radicali
+Q: Fie $x_n=\left(\sqrt n+\sqrt{n+1}\right)^2$, $n\in\mathbb N$. Calculați partea întreagă a lui $x_3$.
+A: $13$
+D: $12$ ;; $14$ ;; $15$
+S: $x_3=(\sqrt3+2)^2=7+4\sqrt3\approx13{,}93$, deci $[x_3]=13=4\cdot3+1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=mx^2+2(m-1)x+m-1$. Determinați valorile lui $m\in\mathbb R$ astfel încât $f(x)>0$ pentru orice $x\in\mathbb R$.
+A: $(1,\infty)$
+D: $[1,\infty)$ ;; $(0,1)$ ;; $(0,\infty)$
+S: Trebuie $m>0$ și $\Delta'=(m-1)^2-m(m-1)=1-m<0$, deci $m>1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $16^x+3\cdot4^x=4$.
+A: $0$
+D: $1$ ;; $-1$ ;; $\frac12$
+S: Cu $t=4^x>0$: $t^2+3t-4=0$, deci $t=1$ și $x=0$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un element din mulțimea $\left\{\sqrt n\mid n\in\mathbb N,\ n<100\right\}$, acesta să fie număr rațional.
+A: $\frac1{10}$
+D: $\frac9{100}$ ;; $\frac19$ ;; $\frac{11}{100}$
+S: Mulțimea are $100$ de elemente ($n=0,\dots,99$). $\sqrt n$ este rațional dacă $n$ este pătrat perfect: $0,1,4,\dots,81$ (10 valori).
+@ 5 geometrie-analitica
+Q: Se consideră punctele $A(2,-1)$, $B(-1,1)$, $C(1,3)$ și $D(a,4)$, $a\in\mathbb R$. Determinați valoarea lui $a$ pentru care dreptele $AB$ și $CD$ sunt paralele.
+A: $-\frac12$
+D: $\frac12$ ;; $-\frac52$ ;; $\frac52$
+S: $\overrightarrow{AB}=(-3,2)$ și $\overrightarrow{CD}=(a-1,1)$ sunt coliniari: $\frac{a-1}{-3}=\frac12$, deci $a=-\frac12$.
+@ 6 trigonometrie
+Q: Știind că $x\in\mathbb R$ și $\operatorname{tg}x=\frac12$, calculați $\operatorname{tg}\left(x+\frac\pi3\right)$.
+A: $8+5\sqrt3$
+D: $8-5\sqrt3$ ;; $2+\sqrt3$ ;; $5+8\sqrt3$
+S: $\operatorname{tg}\left(x+\frac\pi3\right)=\frac{\frac12+\sqrt3}{1-\frac{\sqrt3}2}=\frac{1+2\sqrt3}{2-\sqrt3}=(1+2\sqrt3)(2+\sqrt3)=8+5\sqrt3$.
+
+=== 2008 SM 034 | Model 2008, varianta 34
+@ 1 numere-complexe
+Q: Calculați modulul numărului complex $z=(3+4i)^4$.
+A: $625$
+D: $25$ ;; $125$ ;; $256$
+S: $|z|=|3+4i|^4=5^4=625$.
+@ 2 functii-ecuatii
+Q: Se consideră $m\in\mathbb R^*$ și funcția $f:\mathbb R\to\mathbb R$, $f(x)=mx^2+2(m-1)x+m-1$. Calculați $x_V+y_V$, unde $V(x_V,y_V)$ este vârful parabolei asociate funcției $f$.
+A: $0$
+D: $1$ ;; $m$ ;; $-1$
+S: $x_V=\frac{1-m}m$ și $y_V=-\frac{\Delta}{4m}=\frac{m-1}m$. Suma este $0$, deci vârful se află pe dreapta $x+y=0$.
+@ 3 trigonometrie
+Q: Determinați numărul soluțiilor ecuației $\sin x=\sin2x$ din intervalul $[0,2\pi]$.
+A: $5$
+D: $3$ ;; $4$ ;; $6$
+S: $\sin x(1-2\cos x)=0$: $\sin x=0$ dă $0,\pi,2\pi$, iar $\cos x=\frac12$ dă $\frac\pi3,\frac{5\pi}3$. În total $5$.
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{1,2,3,4,5\}$. Determinați numărul funcțiilor surjective $f:A\to A$.
+A: $120$
+D: $3125$ ;; $625$ ;; $24$
+S: O funcție surjectivă de la o mulțime finită în ea însăși este bijectivă: $5!=120$.
+@ 5 geometrie-analitica
+Q: În sistemul cartezian se consideră punctele $A(2,-1)$, $B(-1,1)$, $C(1,3)$ și $D(a,4)$. Determinați $a\in\mathbb R$ pentru care dreptele $AB$ și $CD$ sunt perpendiculare.
+A: $\frac53$
+D: $\frac13$ ;; $-\frac53$ ;; $\frac35$
+S: $\overrightarrow{AB}\cdot\overrightarrow{CD}=(-3)(a-1)+2\cdot1=0$, deci $a=\frac53$.
+@ 6 trigonometrie
+Q: Într-un triunghi ascuțitunghic $ABC$ are loc relația $\sin B+\cos B=\sin C+\cos C$. Ce rezultă?
+A: $B=C$ (triunghiul este isoscel)
+D: $B+C=\frac\pi2$ ;; $A=B$ ;; $B=2C$
+S: $\sqrt2\sin\left(B+\frac\pi4\right)=\sqrt2\sin\left(C+\frac\pi4\right)$ dă $B=C$ sau $B+C=\frac\pi2$. Al doilea caz ar face $A=90^\circ$, imposibil într-un triunghi ascuțitunghic.

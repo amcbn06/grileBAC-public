@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2018-sm-simulare-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "multimi-numere",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2018, Simulare, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați partea întreagă a numărului real $a=\\sqrt[3]{125}+\\sqrt5$.",
+  "options": [
+   "$5$",
+   "$6$",
+   "$8$",
+   "$7$"
+  ],
+  "answer": 3,
+  "explanation": "$a=5+\\sqrt5$ și $2<\\sqrt5<3$, deci $[a]=5+[\\sqrt5]=5+2=7$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-sm-simulare-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2018, Simulare, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x+m$, unde $m$ este număr real. Determinați numărul real $m$, știind că $(f\\circ f)(x)=f(x+1)$, pentru orice număr real $x$.",
+  "options": [
+   "$1$",
+   "$-1$",
+   "$2$",
+   "$0$"
+  ],
+  "answer": 0,
+  "explanation": "$(f\\circ f)(x)=x+2m$ și $f(x+1)=x+1+m$. Din $2m=1+m$ rezultă $m=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-sm-simulare-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2018, Simulare, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale inecuația $\\left(\\frac23\\right)^{4x+1}\\le\\left(\\frac23\\right)^{3x+5}$.",
+  "options": [
+   "$[-4,+\\infty)$",
+   "$[4,+\\infty)$",
+   "$(-\\infty,4]$",
+   "$(4,+\\infty)$"
+  ],
+  "answer": 1,
+  "explanation": "Baza este subunitară, deci inegalitatea își schimbă sensul: $4x+1\\ge3x+5$, adică $x\\ge4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-sm-simulare-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2018, Simulare, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați numărul de submulțimi cu cel puțin trei elemente ale mulțimii $A=\\{0,1,2,\\dots,9\\}$.",
+  "options": [
+   "$969$",
+   "$968$",
+   "$1023$",
+   "$1013$"
+  ],
+  "answer": 1,
+  "explanation": "$2^{10}-C_{10}^0-C_{10}^1-C_{10}^2=1024-1-10-45=968$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-sm-simulare-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2018, Simulare, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $MNP$ cu $MN=6$, $MP=8$ și $m(\\angle M)=90^\\circ$. Calculați lungimea vectorului $\\vec u=\\overrightarrow{MN}+\\overrightarrow{MP}$.",
+  "options": [
+   "$10$",
+   "$2\\sqrt7$",
+   "$14$",
+   "$12$"
+  ],
+  "answer": 0,
+  "explanation": "$\\vec u=\\overrightarrow{MQ}$, unde $MNQP$ este dreptunghi, deci $MQ=NP=\\sqrt{36+64}=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-sm-simulare-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2018, Simulare, item 6"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $x$, știind că $\\operatorname{tg}x+\\operatorname{ctg}x+2=0$ și $x\\in\\left(\\frac\\pi2,\\pi\\right)$.",
+  "options": [
+   "$\\frac{3\\pi}4$",
+   "$\\frac{5\\pi}6$",
+   "$\\frac\\pi4$",
+   "$\\frac{2\\pi}3$"
+  ],
+  "answer": 0,
+  "explanation": "$\\operatorname{tg}x+\\frac1{\\operatorname{tg}x}+2=\\frac{(\\operatorname{tg}x+1)^2}{\\operatorname{tg}x}=0$, deci $\\operatorname{tg}x=-1$ și $x=\\frac{3\\pi}4$.",
+  "review_status": "draft"
+ }
+]

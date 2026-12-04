@@ -1,0 +1,255 @@
+=== 2026 S1R 07
+@ 1 numere-complexe
+Q: Calculați $3i(2+i)+2(2-3i)$, unde $i^2=-1$.
+A: $1$
+D: $-1$ ;; $7$ ;; $-3$
+S: $6i+3i^2+4-6i=-3+4=1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=2x-5$. Determinați numărul real $a$ pentru care $a+f(a-1)+f(a+1)=0$.
+A: $2$
+D: $-2$ ;; $1$ ;; $\frac{10}{3}$
+S: $f(a-1)=2a-7$ și $f(a+1)=2a-3$. Din $a+2a-7+2a-3=0$ rezultă $5a=10$, deci $a=2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\frac12\log_2(6x-8)=\log_2x$.
+A: $\{2,4\}$
+D: $\{2\}$ ;; $\{4\}$ ;; $\{-4,-2\}$
+S: $\log_2(6x-8)=\log_2x^2$, deci $x^2-6x+8=0$ și $x\in\{2,4\}$, care convin.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\{3,6,9,\dots,60\}$. Determinați probabilitatea ca, alegând un număr din $A$, acesta să fie divizibil cu $5$.
+A: $\frac15$
+D: $\frac14$ ;; $\frac1{10}$ ;; $\frac{3}{20}$
+S: $A$ are 20 de elemente. Cele divizibile cu 5 sunt $15,30,45,60$: 4 cazuri favorabile. $p=\frac4{20}=\frac15$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(2,2)$, $B(a,0)$ și $C(1,b)$, unde $a$ și $b$ sunt numere reale. Determinați numerele reale $a$ și $b$ pentru care $\overrightarrow{OB}+\overrightarrow{OC}=2\overrightarrow{OA}$.
+A: $a=3,\ b=4$
+D: $a=3,\ b=2$ ;; $a=5,\ b=4$ ;; $a=1,\ b=4$
+S: Relația înseamnă că $A$ este mijlocul lui $BC$: $\frac{a+1}{2}=2$ și $\frac{0+b}{2}=2$, deci $a=3$ și $b=4$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AC=6$ și $B=\frac\pi3$. Calculați aria triunghiului $ABC$.
+A: $6\sqrt3$
+D: $12\sqrt3$ ;; $6$ ;; $3\sqrt3$
+S: $\operatorname{tg}B=\frac{AC}{AB}$, deci $\sqrt3=\frac6{AB}$ și $AB=2\sqrt3$. Aria este $\frac{2\sqrt3\cdot6}{2}=6\sqrt3$.
+
+=== 2026 S2 04
+@ 1 progresii
+Q: Determinați termenul $b_3$ al progresiei geometrice $(b_n)_{n\ge1}$, în care $b_1=2$ și $b_2=10$.
+A: $50$
+D: $20$ ;; $30$ ;; $250$
+S: Rația este $q=\frac{b_2}{b_1}=5$, deci $b_3=b_1q^2=2\cdot25=50$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=x-5$ și $g(x)=ax-1$, unde $a$ este număr real. Determinați numărul real $a$ pentru care $(f\circ g)(2)=2$.
+A: $4$
+D: $2$ ;; $3$ ;; $-4$
+S: $g(2)=2a-1$ și $(f\circ g)(2)=2a-6$. Din $2a-6=2$ rezultă $a=4$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_8x+\log_8(8-x)=\log_8(6+x)$.
+A: $\{1,6\}$
+D: $\{1\}$ ;; $\{6\}$ ;; $\{-6,-1\}$
+S: $\log_8(8x-x^2)=\log_8(6+x)$, deci $x^2-7x+6=0$ și $x\in\{1,6\}$, care convin.
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{1,2,4,6,8\}$. Determinați câte numere naturale pare, de două cifre, se pot forma cu cifre din mulțimea $A$.
+A: $20$
+D: $16$ ;; $25$ ;; $10$
+S: Cifra unităților se alege în 4 moduri (2, 4, 6 sau 8), iar cifra zecilor în 5 moduri: $4\cdot5=20$ numere.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(1,3)$, $B(2,2)$ și $C(4,6)$. Determinați ecuația dreptei $d$ care trece prin $B$ și este paralelă cu dreapta $AC$.
+A: $y=x$
+D: $y=-x+4$ ;; $y=x+2$ ;; $y=3x-4$
+S: $m_{AC}=\frac{6-3}{4-1}=1$, deci $m_d=1$. Ecuația este $y-2=x-2$, adică $y=x$.
+@ 6 trigonometrie
+Q: Se consideră expresia $E(x)=3\operatorname{tg}\frac x3+\sin x-2\sin\frac{2x}{3}$. Calculați $E\left(\frac\pi2\right)$.
+A: $1$
+D: $\sqrt3$ ;; $1+\sqrt3$ ;; $0$
+S: $\operatorname{tg}\frac\pi6=\frac1{\sqrt3}$, $\sin\frac\pi2=1$, $\sin\frac\pi3=\frac{\sqrt3}{2}$. Deci $E\left(\frac\pi2\right)=\sqrt3+1-\sqrt3=1$.
+
+=== 2026 SS 02
+@ 1 progresii
+Q: Determinați termenul $a_2$ al progresiei aritmetice $(a_n)_{n\ge1}$, în care $a_1=6$ și $a_3=30$.
+A: $18$
+D: $12$ ;; $24$ ;; $36$
+S: $a_2=\frac{a_1+a_3}{2}=\frac{36}{2}=18$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=ax^2+2ax-1$, unde $a$ este număr real. Determinați numărul real $a$ pentru care $(f\circ f)(0)=0$.
+A: $-1$
+D: $1$ ;; $0$ ;; $-2$
+S: $f(0)=-1$ și $(f\circ f)(0)=f(-1)=-a-1$. Din $-a-1=0$ rezultă $a=-1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_2(2x^2-4x+3)=2\log_2x$.
+A: $\{1,3\}$
+D: $\{1\}$ ;; $\{3\}$ ;; $\{-3,-1\}$
+S: $2x^2-4x+3=x^2$, deci $x^2-4x+3=0$ și $x\in\{1,3\}$, care convin.
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{2,4,5,6\}$. Determinați câte numere naturale pare, de trei cifre distincte, se pot forma cu cifre din mulțimea $A$.
+A: $18$
+D: $24$ ;; $12$ ;; $36$
+S: Cifra unităților se alege în 3 moduri (2, 4 sau 6), cea a zecilor în 3 moduri, iar cea a sutelor în 2 moduri: $3\cdot3\cdot2=18$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(6,4)$ și $B(1,3)$. Determinați coordonatele punctului $C$ pentru care $2\overrightarrow{BC}=\overrightarrow{OA}$.
+A: $C(4,5)$
+D: $C(3,2)$ ;; $C(7,7)$ ;; $C(2,1)$
+S: $\overrightarrow{BC}=\frac12\overrightarrow{OA}=3\vec i+2\vec j$, deci $x_C-1=3$ și $y_C-3=2$, adică $C(4,5)$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AC=6$ și $\operatorname{tg}C=\frac13$. Calculați raza cercului circumscris triunghiului $ABC$.
+A: $\sqrt{10}$
+D: $2\sqrt{10}$ ;; $3$ ;; $\frac{\sqrt{10}}{2}$
+S: $\operatorname{tg}C=\frac{AB}{AC}$, deci $AB=2$. $BC=\sqrt{4+36}=2\sqrt{10}$, iar $R=\frac{BC}{2}=\sqrt{10}$.
+
+=== 2026 SM Model
+@ 1 progresii
+Q: Determinați numărul real $x$ pentru care numerele $x$, $8$ și $2x+1$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice.
+A: $5$
+D: $3$ ;; $7$ ;; $\frac{15}{2}$
+S: $2\cdot8=x+(2x+1)$, deci $3x=15$ și $x=5$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=2x+1$ și $g(x)=x+4$. Determinați numărul real $a$ pentru care $(f\circ g)(a)=-a$.
+A: $-3$
+D: $3$ ;; $-9$ ;; $-\frac92$
+S: $g(a)=a+4$ și $(f\circ g)(a)=2a+9$. Din $2a+9=-a$ rezultă $a=-3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $2\log_5x=\log_5(4x+5)$.
+A: $5$
+D: $-1$ ;; $\{-1,5\}$ ;; $1$
+S: $x^2=4x+5$, deci $x^2-4x-5=0$. $x=-1$ nu convine (nu are logaritm), iar $x=5$ convine.
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{1,3,5,7,8\}$. Determinați câte numere naturale de două cifre distincte, cu cifra zecilor impară, se pot forma cu elementele mulțimii $A$.
+A: $16$
+D: $20$ ;; $12$ ;; $25$
+S: Cifra zecilor se alege în 4 moduri (1, 3, 5 sau 7), iar cifra unităților, diferită de ea, în 4 moduri: $4\cdot4=16$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(0,5)$ și $B(3,4)$. Determinați coordonatele punctului $C$ pentru care $3\overrightarrow{OC}=\overrightarrow{OA}+\overrightarrow{OB}$.
+A: $C(1,3)$
+D: $C(3,9)$ ;; $C(1,9)$ ;; $C(3,3)$
+S: $\overrightarrow{OA}+\overrightarrow{OB}=3\vec i+9\vec j$, deci $\overrightarrow{OC}=\vec i+3\vec j$ și $C(1,3)$.
+@ 6 geometrie-plana
+Q: Se consideră triunghiul $ABC$, cu $A=\frac\pi2$, $C=\frac\pi3$ și $AE=2$, unde $E$ este punctul în care bisectoarea unghiului $C$ intersectează latura $AB$. Calculați distanța de la punctul $B$ la dreapta $CE$.
+A: $2\sqrt3$
+D: $\sqrt3$ ;; $4$ ;; $4\sqrt3$
+S: $\angle ECB=\angle EBC=\frac\pi6$, deci $EB=EC$ și $d(B,CE)=d(C,BE)=CA$. Din $\operatorname{tg}\frac\pi6=\frac{AE}{AC}$ rezultă $\frac1{\sqrt3}=\frac2{AC}$, deci $AC=2\sqrt3$.
+
+=== 2025 S1R 05
+@ 1 exponentiale-radicali
+Q: Calculați $2(\log_510-\log_52)+\log_525$.
+A: $4$
+D: $3$ ;; $6$ ;; $2$
+S: $2\log_55+\log_55^2=2\cdot1+2=4$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x-4$. Determinați numărul real $m$ pentru care $f(2+m)=2-m$.
+A: $2$
+D: $0$ ;; $4$ ;; $-2$
+S: $f(2+m)=m-2$. Din $m-2=2-m$ rezultă $m=2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $8^x\cdot2^{1-x}=2^7$.
+A: $3$
+D: $4$ ;; $2$ ;; $6$
+S: $2^{3x}\cdot2^{1-x}=2^{2x+1}=2^7$, deci $2x+1=7$ și $x=3$.
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{1,2,3,4,5,6\}$. Determinați câte dintre numerele naturale de trei cifre distincte, care se pot forma cu elemente din $A$, sunt divizibile cu $5$.
+A: $20$
+D: $25$ ;; $30$ ;; $120$
+S: Cifra unităților este 5 (un singur mod). Cifra sutelor se alege în 5 moduri, iar cea a zecilor în 4 moduri: $1\cdot5\cdot4=20$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(0,1)$, $B(2,0)$ și $C(4,6)$. Determinați ecuația dreptei $d$ care trece prin $A$ și este paralelă cu dreapta $BC$.
+A: $y=3x+1$
+D: $y=-3x+1$ ;; $y=3x-1$ ;; $y=\frac13x+1$
+S: $m_{BC}=\frac{6-0}{4-2}=3$, deci $m_d=3$. Ecuația este $y-1=3(x-0)$, adică $y=3x+1$.
+@ 6 trigonometrie
+Q: Se consideră expresia $E(x)=\operatorname{tg}x\cdot\left(\cos\frac{3x}{4}\right)^2-\cos\frac x2$, unde $x\in\left(0,\frac\pi2\right)$. Calculați $E\left(\frac\pi3\right)$.
+A: $0$
+D: $\sqrt3$ ;; $\frac{\sqrt3}{2}$ ;; $1$
+S: $\operatorname{tg}\frac\pi3=\sqrt3$, $\cos\frac\pi4=\frac{\sqrt2}{2}$, $\cos\frac\pi6=\frac{\sqrt3}{2}$. Deci $E\left(\frac\pi3\right)=\sqrt3\cdot\frac12-\frac{\sqrt3}{2}=0$.
+
+=== 2025 SM Model
+@ 1 numere-complexe
+Q: Se consideră numerele complexe $z_1=4+i$ și $z_2=2-4i$. Calculați $i\cdot z_1+z_2$.
+A: $1$
+D: $3$ ;; $-1$ ;; $1+8i$
+S: $i(4+i)+2-4i=4i+i^2+2-4i=-1+2=1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-3x+5$. Determinați numerele reale $a$ pentru care punctul $A(a,5)$ aparține graficului funcției $f$.
+A: $\{0,3\}$
+D: $\{0\}$ ;; $\{3\}$ ;; $\{-3,0\}$
+S: $f(a)=5$, deci $a^2-3a=0$ și $a\in\{0,3\}$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_6(7x-5)=\log_6(x+1)+\frac{1}{\log_x6}$.
+A: $5$
+D: $1$ ;; $\{1,5\}$ ;; $6$
+S: $\frac1{\log_x6}=\log_6x$, deci $7x-5=(x+1)x$ și $x^2-6x+5=0$. $x=1$ nu convine (baza logaritmului nu poate fi 1), iar $x=5$ convine.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie multiplu impar al lui $9$.
+A: $\frac1{18}$
+D: $\frac1{10}$ ;; $\frac19$ ;; $\frac1{15}$
+S: Sunt 90 de cazuri posibile. Multiplii impari ai lui 9 sunt $27, 45, 63, 81, 99$: 5 cazuri favorabile. $p=\frac5{90}=\frac1{18}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(2,0)$, $B(2,4)$ și $C(5,a)$, unde $a$ este număr real. Determinați numărul real $a$ pentru care dreptele $OB$ și $AC$ sunt paralele.
+A: $6$
+D: $3$ ;; $4$ ;; $\frac23$
+S: $m_{OB}=2$ și $m_{AC}=\frac a3$. Din $m_{OB}=m_{AC}$ rezultă $a=6$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$ cu $AB=6$, $BC=10$ și $\cos B=\frac45$. Calculați aria triunghiului $ABC$.
+A: $18$
+D: $24$ ;; $30$ ;; $36$
+S: $\sin B=\sqrt{1-\frac{16}{25}}=\frac35$. Aria este $\frac{AB\cdot BC\cdot\sin B}{2}=\frac{6\cdot10\cdot\frac35}{2}=18$.
+
+=== 2025 SM Simulare
+@ 1 progresii
+Q: Determinați termenul $b_1$ al progresiei geometrice $(b_n)_{n\ge1}$, în care $b_3=40$ și $b_4=80$.
+A: $10$
+D: $20$ ;; $5$ ;; $160$
+S: Rația este $q=\frac{b_4}{b_3}=2$, iar $b_1=\frac{b_3}{q^2}=\frac{40}{4}=10$.
+@ 2 functii-ecuatii
+Q: Determinați mulțimea numerelor reale $m$ pentru care graficul funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2-2x+m$ intersectează axa $Ox$ în două puncte distincte.
+A: $(-\infty,1)$
+D: $(-\infty,1]$ ;; $(1,+\infty)$ ;; $[1,+\infty)$
+S: Ecuația $f(x)=0$ trebuie să aibă două soluții reale distincte, deci $\Delta=4-4m>0$, adică $m<1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $3^x+2\cdot3^{x+1}=63$.
+A: $2$
+D: $3$ ;; $1$ ;; $9$
+S: $3^x+6\cdot3^x=63$, deci $7\cdot3^x=63$, $3^x=9$ și $x=2$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, $n^2$ să fie număr natural de trei cifre.
+A: $\frac{11}{45}$
+D: $\frac15$ ;; $\frac{7}{30}$ ;; $\frac29$
+S: Sunt 90 de cazuri posibile. Din $100\le n^2\le999$ obținem $10\le n\le31$: 22 de cazuri favorabile. $p=\frac{22}{90}=\frac{11}{45}$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(1,2)$ și $B(7,4)$. Determinați coordonatele punctului $D$ pentru care $\overrightarrow{OD}=\overrightarrow{CB}$, unde $C$ este punctul astfel încât $\overrightarrow{AB}=2\overrightarrow{AC}$.
+A: $D(3,1)$
+D: $D(4,3)$ ;; $D(-3,-1)$ ;; $D(6,2)$
+S: $C$ este mijlocul lui $AB$, deci $C(4,3)$. $\overrightarrow{CB}=3\vec i+\vec j$, deci $\overrightarrow{OD}=3\vec i+\vec j$ și $D(3,1)$.
+@ 6 geometrie-plana
+Q: Se consideră triunghiul ascuțitunghic $ABC$, cu $AB=10$, înălțimea $AD=8$ și distanța de la punctul $D$ la dreapta $AC$ egală cu $4\sqrt2$. Calculați aria triunghiului $ABC$.
+A: $56$
+D: $80$ ;; $40$ ;; $64$
+S: $BD=\sqrt{100-64}=6$. Din distanța de la $D$ la $AC$ rezultă $DC=8$. Deci $BC=14$ și aria este $\frac{BC\cdot AD}{2}=\frac{14\cdot8}{2}=56$.
+
+=== 2024 SS 09
+@ 1 progresii
+Q: Determinați termenul $a_3$ al progresiei aritmetice $(a_n)_{n\ge1}$, în care $a_1=2$ și $a_2=12$.
+A: $22$
+D: $32$ ;; $24$ ;; $17$
+S: Rația este $r=10$, deci $a_3=a_2+r=22$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x-8$. Determinați numărul real $m$ pentru care $f(1+m)=1-m$.
+A: $4$
+D: $-4$ ;; $8$ ;; $3$
+S: $f(1+m)=m-7$. Din $m-7=1-m$ rezultă $m=4$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\lg(x^2-3x+5)=\lg5$.
+A: $\{0,3\}$
+D: $\{0\}$ ;; $\{3\}$ ;; $\{-3,0\}$
+S: $x^2-3x+5=5$, deci $x^2-3x=0$ și $x\in\{0,3\}$, care convin.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr $n$ din mulțimea numerelor naturale de două cifre, numărul $\sqrt{n+1}$ să fie natural.
+A: $\frac7{90}$
+D: $\frac1{10}$ ;; $\frac19$ ;; $\frac1{15}$
+S: Sunt 90 de cazuri posibile. $n+1\in\{16,25,36,49,64,81,100\}$: 7 cazuri favorabile. $p=\frac7{90}$.
+@ 5 geometrie-analitica
+Q: În sistemul cartezian $xOy$ se consideră punctele $A(1,2)$, $B(3,0)$ și $C(5,a)$, unde $a$ este număr real. Determinați numărul real $a$, știind că dreptele $OA$ și $BC$ sunt paralele.
+A: $4$
+D: $2$ ;; $8$ ;; $1$
+S: $m_{OA}=2$ și $m_{BC}=\frac a2$. Din $m_{OA}=m_{BC}$ rezultă $a=4$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AC=9$ și $B=\frac\pi3$. Calculați lungimea laturii $AB$.
+A: $3\sqrt3$
+D: $9\sqrt3$ ;; $3$ ;; $6\sqrt3$
+S: $\operatorname{tg}B=\frac{AC}{AB}$, deci $\sqrt3=\frac9{AB}$ și $AB=\frac9{\sqrt3}=3\sqrt3$.

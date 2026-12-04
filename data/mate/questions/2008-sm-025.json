@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-025-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 25, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $(1-i)(1+2i)-3(2-i)$.",
+  "options": [
+   "$-3+2i$",
+   "$3+4i$",
+   "$-3+4i$",
+   "$-3-4i$"
+  ],
+  "answer": 2,
+  "explanation": "$(1-i)(1+2i)=3+i$, iar $3(2-i)=6-3i$. Diferența este $-3+4i$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-025-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 25, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valorile lui $a\\in\\mathbb R$ pentru care parabola $y=(a+1)x^2+ax+3$ și dreapta $y=x+1$ au două puncte comune distincte.",
+  "options": [
+   "$(-\\infty,-1)\\cup(-1,5-4\\sqrt2)\\cup(5+4\\sqrt2,\\infty)$",
+   "$(5-4\\sqrt2,5+4\\sqrt2)$",
+   "$(-\\infty,-1)\\cup(5+4\\sqrt2,\\infty)$",
+   "$(-\\infty,5-4\\sqrt2)\\cup(5+4\\sqrt2,\\infty)$"
+  ],
+  "answer": 0,
+  "explanation": "$(a+1)x^2+(a-1)x+2=0$ cu $a\\ne-1$ și $\\Delta=a^2-10a-7>0$, adică $a<5-4\\sqrt2$ sau $a>5+4\\sqrt2$, cu $a\\ne-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-025-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 25, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $2^{2x}-3\\cdot2^{x+1}+8=0$.",
+  "options": [
+   "$\\{1\\}$",
+   "$\\{1,2\\}$",
+   "$\\{2,4\\}$",
+   "$\\{0,1\\}$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $t=2^x$: $t^2-6t+8=0$, deci $t\\in\\{2,4\\}$ și $x\\in\\{1,2\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-025-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 25, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un număr din mulțimea $\\{1,2,3,\\dots,100\\}$, acesta să nu conțină cifra $3$.",
+  "options": [
+   "$\\frac45$",
+   "$\\frac9{10}$",
+   "$\\frac{19}{100}$",
+   "$\\frac{81}{100}$"
+  ],
+  "answer": 3,
+  "explanation": "Conțin cifra 3: $3,13,\\dots,93$ (10) și $30,\\dots,39$ (10), cu $33$ numărat o dată: $19$. Rămân $81$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-025-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 25, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $M,N,P$ puncte astfel încât $\\overrightarrow{AM}=\\overrightarrow{MB}$, $\\overrightarrow{BN}=\\overrightarrow{NC}$, $\\overrightarrow{CP}=\\overrightarrow{PA}$ (mijloacele laturilor triunghiului $ABC$). Cu ce punct al triunghiului $ABC$ coincide ortocentrul $H$ al triunghiului $MNP$?",
+  "options": [
+   "cu centrul cercului circumscris triunghiului $ABC$",
+   "cu centrul cercului înscris în $ABC$",
+   "cu ortocentrul triunghiului $ABC$",
+   "cu centrul de greutate al triunghiului $ABC$"
+  ],
+  "answer": 0,
+  "explanation": "Înălțimile triunghiului $MNP$ sunt mediatoarele laturilor lui $ABC$ ($MN\\parallel AC$ etc.), deci $H$ este centrul cercului circumscris: $HA=HB=HC$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-025-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 25, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați perimetrul triunghiului $ABC$, știind că $A(2,3)$ și că ecuațiile înălțimilor duse din $B$ și $C$ sunt $2x+y-3=0$, respectiv $x-y+2=0$.",
+  "options": [
+   "$4\\sqrt2+\\sqrt5+\\sqrt{26}$",
+   "$2\\sqrt2+\\sqrt5+\\sqrt{29}$",
+   "$4+\\sqrt5+\\sqrt{29}$",
+   "$4\\sqrt2+\\sqrt5+\\sqrt{29}$"
+  ],
+  "answer": 3,
+  "explanation": "$AC:\\ x-2y+4=0$, $AB:\\ x+y-5=0$. Rezultă $B(-2,7)$ și $C(0,2)$. $AB=4\\sqrt2$, $AC=\\sqrt5$, $BC=\\sqrt{29}$.",
+  "review_status": "draft"
+ }
+]

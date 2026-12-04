@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2017-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2017, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numerele complexe $z_1=2+3i$ și $z_2=4-6i$. Calculați $z_1z_2+2z_1+z_2$.",
+  "options": [
+   "$26$",
+   "$8$",
+   "$34+12i$",
+   "$34$"
+  ],
+  "answer": 3,
+  "explanation": "$(2+3i)(4-6i)=8-12i+12i+18=26$. Atunci $26+4+6i+4-6i=34$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2017, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=2x-1$ și $g(x)=x^2+x+1$. Calculați $(f\\circ g)(0)$.",
+  "options": [
+   "$1$",
+   "$2$",
+   "$0$",
+   "$-1$"
+  ],
+  "answer": 0,
+  "explanation": "$g(0)=1$, deci $(f\\circ g)(0)=f(1)=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2017, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_5(x^2-4)=\\log_5(5x-8)$.",
+  "options": [
+   "$5$",
+   "$4$",
+   "$1$",
+   "$\\{1,4\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$x^2-4=5x-8$, deci $x^2-5x+4=0$. $x=1$ nu verifică ecuația, iar $x=4$ o verifică.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2017, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie multiplu de $7$.",
+  "options": [
+   "$\\frac7{45}$",
+   "$\\frac17$",
+   "$\\frac{13}{90}$",
+   "$\\frac2{15}$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt 90 de cazuri posibile și 13 multipli de 7 de două cifre ($14,21,\\dots,98$). $p=\\frac{13}{90}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2017, Model, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră dreapta $d$ de ecuație $y=3x-2017$ și punctul $A(1,0)$. Determinați ecuația paralelei duse prin $A$ la dreapta $d$.",
+  "options": [
+   "$y=3x+3$",
+   "$y=3x-2017$",
+   "$y=3x-3$",
+   "$y=-\\frac13x+\\frac13$"
+  ],
+  "answer": 2,
+  "explanation": "Paralela are panta $3$, deci ecuația este $y-0=3(x-1)$, adică $y=3x-3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2017, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin\\left(\\frac\\pi2+x\\right)\\sin x+\\cos\\left(\\frac\\pi2+x\\right)\\cos x$, pentru orice număr real $x$.",
+  "options": [
+   "$\\sin2x$",
+   "$\\cos2x$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin\\left(\\frac\\pi2+x\\right)=\\cos x$ și $\\cos\\left(\\frac\\pi2+x\\right)=-\\sin x$. Expresia este $\\cos x\\sin x-\\sin x\\cos x=0$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2023-sm-simulare-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2023, Simulare, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numerele complexe $z_1=1+2i$ și $z_2=1-i$. Calculați $z_1^2+4z_2$.",
+  "options": [
+   "$-7$",
+   "$5$",
+   "$1$",
+   "$-3$"
+  ],
+  "answer": 2,
+  "explanation": "$z_1^2=1+4i+4i^2=-3+4i$ și $4z_2=4-4i$. Suma este $1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sm-simulare-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2023, Simulare, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=3x+1$ și $g(x)=x^2+x+m$, unde $m$ este număr real. Determinați numărul real $m$ pentru care graficele funcțiilor $f$ și $g$ au exact un punct comun.",
+  "options": [
+   "$3$",
+   "$2$",
+   "$1$",
+   "$-2$"
+  ],
+  "answer": 1,
+  "explanation": "$f(x)=g(x)$ dă $x^2-2x+m-1=0$, care trebuie să aibă o singură soluție: $\\Delta=4-4(m-1)=8-4m=0$, deci $m=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sm-simulare-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2023, Simulare, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\lg(x^2+9)=2\\lg\\left(x\\sqrt{10}\\right)$.",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$\\{-1,1\\}$",
+   "$3$"
+  ],
+  "answer": 1,
+  "explanation": "$x^2+9=10x^2$, deci $x^2=1$. $x=-1$ nu convine, iar $x=1$ convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sm-simulare-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2023, Simulare, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A$ a numerelor naturale de cel mult două cifre. Determinați probabilitatea ca, alegând un număr din mulțimea $A$, acesta să fie divizibil cu $9$.",
+  "options": [
+   "$\\frac19$",
+   "$\\frac{11}{100}$",
+   "$\\frac1{10}$",
+   "$\\frac3{25}$"
+  ],
+  "answer": 3,
+  "explanation": "$A=\\{0,1,\\dots,99\\}$ are 100 de elemente. Multiplii lui 9 sunt $9\\cdot0,9\\cdot1,\\dots,9\\cdot11$: 12 cazuri favorabile. $p=\\frac{12}{100}=\\frac3{25}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sm-simulare-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2023, Simulare, item 5"
+  },
+  "type": "single",
+  "statement": "În triunghiul $ABC$, punctul $M$ este mijlocul laturii $AC$, iar punctele $D$ și $E$ aparțin segmentului $AB$, astfel încât $AD=BE$. Exprimați $\\overrightarrow{MD}+\\overrightarrow{ME}$ în funcție de $\\overrightarrow{CB}$.",
+  "options": [
+   "$2\\overrightarrow{CB}$",
+   "$\\vec0$",
+   "$\\overrightarrow{CB}$",
+   "$\\overrightarrow{BC}$"
+  ],
+  "answer": 2,
+  "explanation": "$\\overrightarrow{MD}=\\overrightarrow{MA}+\\overrightarrow{AD}$ și $\\overrightarrow{ME}=\\overrightarrow{MC}+\\overrightarrow{CB}+\\overrightarrow{BE}$. Cum $\\overrightarrow{MA}+\\overrightarrow{MC}=\\vec0$ și $\\overrightarrow{AD}+\\overrightarrow{BE}=\\vec0$, suma este $\\overrightarrow{CB}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2023-sm-simulare-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2023,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2023, Simulare, item 6"
+  },
+  "type": "single",
+  "statement": "Determinați $x\\in[0,\\pi]$ pentru care $\\sin2x=1+\\cos2x$.",
+  "options": [
+   "$\\left\\{\\frac\\pi4\\right\\}$",
+   "$\\left\\{0,\\frac\\pi4\\right\\}$",
+   "$\\left\\{\\frac\\pi2\\right\\}$",
+   "$\\left\\{\\frac\\pi4,\\frac\\pi2\\right\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$2\\sin x\\cos x=2\\cos^2x$, deci $\\cos x(\\sin x-\\cos x)=0$. Pentru $x\\in[0,\\pi]$ obținem $x=\\frac\\pi2$ sau $x=\\frac\\pi4$.",
+  "review_status": "draft"
+ }
+]

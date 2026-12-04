@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2014-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2014, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați numerele reale $a$ și $b$, știind că $a+ib$ este conjugatul numărului complex $z=\\frac{1+i}{1-i}$.",
+  "options": [
+   "$a=-1,\\ b=0$",
+   "$a=0,\\ b=1$",
+   "$a=0,\\ b=-1$",
+   "$a=1,\\ b=-1$"
+  ],
+  "answer": 2,
+  "explanation": "$z=\\frac{(1+i)^2}{2}=i$, iar conjugatul este $-i$. Deci $a=0$ și $b=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2014, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați coordonatele vârfului parabolei asociate funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+4x-12$.",
+  "options": [
+   "$V(-2,-16)$",
+   "$V(-2,-12)$",
+   "$V(2,-16)$",
+   "$V(-4,-12)$"
+  ],
+  "answer": 0,
+  "explanation": "$x_V=-\\frac42=-2$ și $y_V=f(-2)=4-8-12=-16$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2014, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3(x^2-4)=\\log_3(6x-12)$.",
+  "options": [
+   "$\\{2,4\\}$",
+   "$2$",
+   "$4$",
+   "$6$"
+  ],
+  "answer": 2,
+  "explanation": "$x^2-6x+8=0$, deci $x\\in\\{2,4\\}$. $x=2$ nu convine ($x^2-4=0$), iar $x=4$ verifică ecuația.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2014, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de trei cifre, acesta să fie divizibil cu $100$.",
+  "options": [
+   "$\\frac1{100}$",
+   "$\\frac1{90}$",
+   "$\\frac19$",
+   "$\\frac1{10}$"
+  ],
+  "answer": 0,
+  "explanation": "Sunt 900 de cazuri posibile. Multiplii lui 100 sunt $100,200,\\dots,900$: 9 cazuri favorabile. $p=\\frac9{900}=\\frac1{100}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2014, Model, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră punctele $A$, $B$ și $C$ astfel încât $\\overrightarrow{AB}=4\\vec i-3\\vec j$ și $\\overrightarrow{BC}=2\\vec i-5\\vec j$. Determinați lungimea vectorului $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{BC}$.",
+  "options": [
+   "$14$",
+   "$5\\sqrt2$",
+   "$20$",
+   "$10$"
+  ],
+  "answer": 2,
+  "explanation": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=6\\vec i-8\\vec j$, deci $\\left|\\overrightarrow{AC}\\right|=10$. Suma este $2\\overrightarrow{AC}$, de lungime $20$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2014, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea laturii $AC$ a triunghiului $ABC$, știind că $BC=8$, $A=\\frac\\pi4$ și $C=\\frac{7\\pi}{12}$.",
+  "options": [
+   "$4\\sqrt3$",
+   "$4$",
+   "$4\\sqrt2$",
+   "$8\\sqrt2$"
+  ],
+  "answer": 2,
+  "explanation": "$B=\\pi-\\frac\\pi4-\\frac{7\\pi}{12}=\\frac\\pi6$. Din teorema sinusurilor, $\\frac{BC}{\\sin A}=\\frac{AC}{\\sin B}$, deci $AC=\\frac{8\\cdot\\frac12}{\\frac{\\sqrt2}2}=4\\sqrt2$.",
+  "review_status": "draft"
+ }
+]

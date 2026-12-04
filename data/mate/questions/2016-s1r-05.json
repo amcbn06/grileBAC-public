@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2016-s1r-05-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1R",
+   "item": "1",
+   "label": "BAC 2016, Sesiunea 1, rezervă, varianta 5, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $a$, știind că numerele $24$, $1020$ și $a$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice.",
+  "options": [
+   "$2040$",
+   "$2016$",
+   "$1044$",
+   "$996$"
+  ],
+  "answer": 1,
+  "explanation": "$24+a=2\\cdot1020$, deci $a=2016$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s1r-05-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1R",
+   "item": "2",
+   "label": "BAC 2016, Sesiunea 1, rezervă, varianta 5, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $m$, știind că parabola asociată funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+4x+m$ este tangentă axei $Ox$.",
+  "options": [
+   "$16$",
+   "$-4$",
+   "$4$",
+   "$2$"
+  ],
+  "answer": 2,
+  "explanation": "$\\Delta=16-4m=0$, deci $m=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s1r-05-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1R",
+   "item": "3",
+   "label": "BAC 2016, Sesiunea 1, rezervă, varianta 5, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\left(\\frac13\\right)^{2x-3}=27$.",
+  "options": [
+   "$-3$",
+   "$3$",
+   "$\\frac32$",
+   "$0$"
+  ],
+  "answer": 3,
+  "explanation": "$3^{-2x+3}=3^3$, deci $-2x+3=3$ și $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s1r-05-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1R",
+   "item": "4",
+   "label": "BAC 2016, Sesiunea 1, rezervă, varianta 5, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\left\\{\\sqrt1,\\sqrt2,\\sqrt3,\\dots,\\sqrt{25}\\right\\}$. Calculați probabilitatea ca, alegând un număr din $A$, acesta să fie număr rațional.",
+  "options": [
+   "$\\frac1{25}$",
+   "$\\frac25$",
+   "$\\frac14$",
+   "$\\frac15$"
+  ],
+  "answer": 3,
+  "explanation": "$A$ are 25 de elemente. Numerele raționale sunt $\\sqrt1,\\sqrt4,\\sqrt9,\\sqrt{16},\\sqrt{25}$: 5 cazuri favorabile. $p=\\frac5{25}=\\frac15$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s1r-05-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1R",
+   "item": "5",
+   "label": "BAC 2016, Sesiunea 1, rezervă, varianta 5, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,1)$, $B(-2,-1)$ și $C(2,3)$. Determinați ecuația dreptei care trece prin $A$ și este perpendiculară pe dreapta $BC$.",
+  "options": [
+   "$y=x+1$",
+   "$y=-x-1$",
+   "$y=-x+3$",
+   "$y=-x+1$"
+  ],
+  "answer": 3,
+  "explanation": "$m_{BC}=1$, deci panta perpendicularei este $-1$. Ecuația $y-1=-x$ este $y=-x+1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s1r-05-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S1R",
+   "item": "6",
+   "label": "BAC 2016, Sesiunea 1, rezervă, varianta 5, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea razei cercului circumscris unui triunghi $ABC$, în care $m(\\angle A)=45^\\circ$ și $BC=2\\sqrt2$.",
+  "options": [
+   "$4$",
+   "$\\sqrt2$",
+   "$2\\sqrt2$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$2R=\\frac{BC}{\\sin A}=\\frac{2\\sqrt2}{\\sqrt2/2}=4$, deci $R=2$.",
+  "review_status": "draft"
+ }
+]

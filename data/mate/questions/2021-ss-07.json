@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2021-ss-07-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2021, Sesiune specială, varianta 7, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați modulul numărului complex $z=(2+3i)(2-3i)-(9-3i)$.",
+  "options": [
+   "$\\sqrt7$",
+   "$25$",
+   "$7$",
+   "$5$"
+  ],
+  "answer": 3,
+  "explanation": "$z=4+9-9+3i=4+3i$, deci $|z|=\\sqrt{4^2+3^2}=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-ss-07-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2021, Sesiune specială, varianta 7, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=x-2$ și $g(x)=5x+20$. Calculați $(g\\circ f)(2)$.",
+  "options": [
+   "$0$",
+   "$20$",
+   "$30$",
+   "$10$"
+  ],
+  "answer": 1,
+  "explanation": "$f(2)=0$, deci $(g\\circ f)(2)=g(0)=20$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-ss-07-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2021, Sesiune specială, varianta 7, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $4^{x-5}=\\frac1{16}$.",
+  "options": [
+   "$-3$",
+   "$3$",
+   "$1$",
+   "$7$"
+  ],
+  "answer": 1,
+  "explanation": "$4^{x-5}=4^{-2}$, deci $x-5=-2$ și $x=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-ss-07-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2021, Sesiune specială, varianta 7, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de trei cifre, acesta să aibă produsul cifrelor egal cu $8$.",
+  "options": [
+   "$\\frac1{30}$",
+   "$\\frac1{90}$",
+   "$\\frac1{100}$",
+   "$\\frac1{45}$"
+  ],
+  "answer": 1,
+  "explanation": "Sunt 900 de cazuri posibile. Numerele cu produsul cifrelor 8 sunt $118,181,811,124,142,214,241,412,421,222$: 10 cazuri favorabile. $p=\\frac{10}{900}=\\frac1{90}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-ss-07-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2021, Sesiune specială, varianta 7, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră paralelogramul $ABCD$ cu $AB=4$, $BC=6$ și măsura unghiului $ABC$ de $120^\\circ$. Determinați modulul vectorului $\\overrightarrow{AM}$, unde punctul $M$ este mijlocul segmentului $BD$.",
+  "options": [
+   "$\\sqrt{13}$",
+   "$2\\sqrt{19}$",
+   "$\\sqrt7$",
+   "$\\sqrt{19}$"
+  ],
+  "answer": 3,
+  "explanation": "$M$ este mijlocul diagonalei $AC$, deci $AM=\\frac{AC}{2}$. $AC^2=16+36-2\\cdot4\\cdot6\\cos120^\\circ=76$, deci $AC=2\\sqrt{19}$ și $AM=\\sqrt{19}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-ss-07-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2021, Sesiune specială, varianta 7, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ cu $AB=12$, $AC=16$ și $BC=20$. Notăm cu $r$ raza cercului înscris și cu $R$ raza cercului circumscris. Calculați raportul $\\frac rR$.",
+  "options": [
+   "$\\frac45$",
+   "$\\frac25$",
+   "$\\frac12$",
+   "$\\frac35$"
+  ],
+  "answer": 1,
+  "explanation": "$BC^2=AB^2+AC^2$, deci triunghiul este dreptunghic în $A$ și $R=\\frac{BC}{2}=10$. Aria este $96$ și semiperimetrul $24$, deci $r=\\frac{96}{24}=4$. Raportul este $\\frac4{10}=\\frac25$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2017-s1r-09-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1R",
+   "item": "1",
+   "label": "BAC 2017, Sesiunea 1, rezervă, varianta 9, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numerele complexe $z_1=5+2i$ și $z_2=3-3i$. Calculați $3z_1+2z_2$.",
+  "options": [
+   "$21$",
+   "$9$",
+   "$15$",
+   "$21+12i$"
+  ],
+  "answer": 0,
+  "explanation": "$3(5+2i)+2(3-3i)=15+6i+6-6i=21$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s1r-09-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1R",
+   "item": "2",
+   "label": "BAC 2017, Sesiunea 1, rezervă, varianta 9, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=x+1$ și $g(x)=x^2-x+2$. Determinați abscisa punctului de intersecție a graficelor celor două funcții.",
+  "options": [
+   "$2$",
+   "$1$",
+   "$-1$",
+   "$\\{1,2\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$x+1=x^2-x+2\\iff x^2-2x+1=0$, deci $x=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s1r-09-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1R",
+   "item": "3",
+   "label": "BAC 2017, Sesiunea 1, rezervă, varianta 9, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^{x^2+3}=3\\cdot3^{3x}$.",
+  "options": [
+   "$\\{2\\}$",
+   "$\\{1\\}$",
+   "$\\{-2,-1\\}$",
+   "$\\{1,2\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$x^2+3=1+3x$, deci $x^2-3x+2=0$ și $x\\in\\{1,2\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s1r-09-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1R",
+   "item": "4",
+   "label": "BAC 2017, Sesiunea 1, rezervă, varianta 9, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie divizibil cu $3$ și cu $5$.",
+  "options": [
+   "$\\frac1{10}$",
+   "$\\frac1{30}$",
+   "$\\frac1{18}$",
+   "$\\frac1{15}$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt 90 de cazuri posibile. Numerele divizibile cu 15 sunt $15,30,45,60,75,90$: 6 cazuri favorabile. $p=\\frac6{90}=\\frac1{15}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s1r-09-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1R",
+   "item": "5",
+   "label": "BAC 2017, Sesiunea 1, rezervă, varianta 9, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,2)$, $B(2,4)$ și $C(m,0)$, unde $m$ este număr real. Determinați numărul real $m$, știind că punctele $A$, $B$ și $C$ sunt coliniare.",
+  "options": [
+   "$-2$",
+   "$2$",
+   "$-4$",
+   "$0$"
+  ],
+  "answer": 0,
+  "explanation": "Ecuația dreptei $AB$ este $y=x+2$. $C\\in AB$ înseamnă $0=m+2$, deci $m=-2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s1r-09-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S1R",
+   "item": "6",
+   "label": "BAC 2017, Sesiunea 1, rezervă, varianta 9, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea laturii $BC$ a triunghiului $ABC$, știind că $AB=4$, $AC=8$ și $A=\\frac\\pi3$.",
+  "options": [
+   "$4\\sqrt5$",
+   "$4\\sqrt7$",
+   "$12$",
+   "$4\\sqrt3$"
+  ],
+  "answer": 3,
+  "explanation": "$BC^2=AB^2+AC^2-2\\cdot AB\\cdot AC\\cdot\\cos A=16+64-2\\cdot4\\cdot8\\cdot\\frac12=48$, deci $BC=4\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

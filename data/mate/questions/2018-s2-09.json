@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2018-s2-09-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2018, Sesiunea 2, varianta 9, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $\\left|1-\\sqrt2\\right|+\\left|2-\\sqrt2\\right|$.",
+  "options": [
+   "$3$",
+   "$1$",
+   "$3-2\\sqrt2$",
+   "$2\\sqrt2-3$"
+  ],
+  "answer": 1,
+  "explanation": "$|1-\\sqrt2|=\\sqrt2-1$ și $|2-\\sqrt2|=2-\\sqrt2$. Suma este $\\sqrt2-1+2-\\sqrt2=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-s2-09-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2018, Sesiunea 2, varianta 9, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=11-x$ și $g(x)=1-11x$. Rezolvați în mulțimea numerelor reale inecuația $f(x)\\ge g(x)$.",
+  "options": [
+   "$(-\\infty,-1]$",
+   "$[1,+\\infty)$",
+   "$(-1,+\\infty)$",
+   "$[-1,+\\infty)$"
+  ],
+  "answer": 3,
+  "explanation": "$11-x\\ge1-11x\\iff10x\\ge-10\\iff x\\ge-1$, deci $x\\in[-1,+\\infty)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-s2-09-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2018, Sesiunea 2, varianta 9, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^x\\cdot2^{x+1}=72$.",
+  "options": [
+   "$2$",
+   "$3$",
+   "$6$",
+   "$1$"
+  ],
+  "answer": 0,
+  "explanation": "$3^x\\cdot2^x\\cdot2=72$, deci $6^x=36$ și $x=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-s2-09-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2018, Sesiunea 2, varianta 9, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați câte numere naturale de trei cifre distincte se pot forma folosind doar cifre impare.",
+  "options": [
+   "$120$",
+   "$125$",
+   "$30$",
+   "$60$"
+  ],
+  "answer": 3,
+  "explanation": "Cifra sutelor se alege în 5 moduri, cea a zecilor în 4 moduri, iar cea a unităților în 3 moduri: $5\\cdot4\\cdot3=60$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-s2-09-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2018, Sesiunea 2, varianta 9, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-3,3)$, $B(1,3)$ și $C(1,5)$. Calculați aria triunghiului $ABC$.",
+  "options": [
+   "$6$",
+   "$2$",
+   "$8$",
+   "$4$"
+  ],
+  "answer": 3,
+  "explanation": "$AB=4$ și $BC=2$, iar triunghiul $ABC$ este dreptunghic în $B$. Aria este $\\frac{4\\cdot2}{2}=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-s2-09-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2018, Sesiunea 2, varianta 9, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea razei cercului circumscris triunghiului $ABC$, știind că $BC=4$, $B=\\frac\\pi3$ și $C=\\frac\\pi6$.",
+  "options": [
+   "$4$",
+   "$2\\sqrt3$",
+   "$2$",
+   "$\\frac{4\\sqrt3}{3}$"
+  ],
+  "answer": 2,
+  "explanation": "$A=\\pi-\\left(\\frac\\pi3+\\frac\\pi6\\right)=\\frac\\pi2$, deci $BC$ este diametru și $R=\\frac{BC}{2}=2$.",
+  "review_status": "draft"
+ }
+]

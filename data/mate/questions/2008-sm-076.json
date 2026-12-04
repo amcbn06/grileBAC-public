@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-076-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 76, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Exprimați numărul $\\sqrt{3-2\\sqrt2}$ sub forma $a+b\\sqrt2$, cu $a,b\\in\\mathbb Z$.",
+  "options": [
+   "$1+\\sqrt2$",
+   "$-1+\\sqrt2$",
+   "$1-\\sqrt2$",
+   "$-1-\\sqrt2$"
+  ],
+  "answer": 1,
+  "explanation": "$3-2\\sqrt2=\\left(\\sqrt2-1\\right)^2$ și $\\sqrt2-1>0$, deci $\\sqrt{3-2\\sqrt2}=-1+\\sqrt2$ (cu $a=-1$, $b=1$).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-076-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 76, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră ecuația $x^2-3x+1=0$ cu rădăcinile $x_1$ și $x_2$. Calculați $x_1^2+x_2^2$.",
+  "options": [
+   "$11$",
+   "$5$",
+   "$9$",
+   "$7$"
+  ],
+  "answer": 3,
+  "explanation": "$x_1^2+x_2^2=S^2-2P=9-2=7$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-076-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 76, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $\\operatorname{arctg}\\sqrt3+\\operatorname{arctg}x=\\frac\\pi2$.",
+  "options": [
+   "$1$",
+   "$\\sqrt3$",
+   "$\\frac{\\sqrt3}3$",
+   "$\\frac12$"
+  ],
+  "answer": 2,
+  "explanation": "$\\operatorname{arctg}\\sqrt3=\\frac\\pi3$, deci $\\operatorname{arctg}x=\\frac\\pi6$ și $x=\\frac1{\\sqrt3}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-076-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 76, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați raportul $\\frac{C_{2n}^n}{C_{2n-1}^n}$, pentru $n\\ge1$.",
+  "options": [
+   "$\\frac12$",
+   "$1$",
+   "$2$",
+   "$n$"
+  ],
+  "answer": 2,
+  "explanation": "$C_{2n}^n=\\frac{2n}n C_{2n-1}^{n-1}$ și $C_{2n-1}^{n-1}=C_{2n-1}^n$, deci raportul este $2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-076-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 76, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră vectorii $\\vec u=\\vec i-\\vec j$ și $\\vec v=2\\vec i+4\\vec j$. Calculați modulul vectorului $\\vec u+\\vec v$.",
+  "options": [
+   "$\\sqrt{10}$",
+   "$3$",
+   "$6$",
+   "$3\\sqrt2$"
+  ],
+  "answer": 3,
+  "explanation": "$\\vec u+\\vec v=3\\vec i+3\\vec j$, de modul $\\sqrt{9+9}=3\\sqrt2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-076-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 76, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $\\alpha\\in\\left(\\frac\\pi2,\\pi\\right)$ astfel încât $\\sin\\alpha=\\frac35$. Calculați $\\operatorname{tg}\\frac\\alpha2$.",
+  "options": [
+   "$-3$",
+   "$3$",
+   "$\\frac13$",
+   "$\\frac12$"
+  ],
+  "answer": 1,
+  "explanation": "$\\cos\\alpha=-\\frac45$, deci $\\operatorname{tg}\\frac\\alpha2=\\frac{\\sin\\alpha}{1+\\cos\\alpha}=\\frac{3/5}{1/5}=3$.",
+  "review_status": "draft"
+ }
+]

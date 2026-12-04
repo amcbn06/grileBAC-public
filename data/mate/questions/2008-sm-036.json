@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-036-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 36, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $\\frac17=0{,}a_1a_2a_3\\dots$ scrierea zecimală a numărului $\\frac17$. Calculați $a_1+a_2+\\dots+a_{2008}$.",
+  "options": [
+   "$9030$",
+   "$9033$",
+   "$9018$",
+   "$9042$"
+  ],
+  "answer": 1,
+  "explanation": "$\\frac17=0{,}(142857)$, perioadă cu suma $27$. $2008=6\\cdot334+4$: $334\\cdot27+(1+4+2+8)=9018+15=9033$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-036-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 36, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=2-x$ și $g(x)=3x+2$. Calculați $(f\\circ g)(x)-(g\\circ f)(x)$.",
+  "options": [
+   "$-8$",
+   "$8$",
+   "$-8x$",
+   "$0$"
+  ],
+  "answer": 0,
+  "explanation": "$(f\\circ g)(x)=2-(3x+2)=-3x$ și $(g\\circ f)(x)=3(2-x)+2=8-3x$. Diferența este $-8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-036-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 36, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^3+x+1$ este injectivă deoarece este:",
+  "options": [
+   "periodică",
+   "pară",
+   "strict descrescătoare",
+   "strict crescătoare"
+  ],
+  "answer": 3,
+  "explanation": "Pentru $x_1<x_2$: $x_1^3<x_2^3$ și $x_1<x_2$, deci $f(x_1)<f(x_2)$. Funcția este strict crescătoare, deci injectivă.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-036-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 36, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr natural de trei cifre, acesta să fie pătrat perfect.",
+  "options": [
+   "$\\frac1{45}$",
+   "$\\frac{11}{450}$",
+   "$\\frac7{300}$",
+   "$\\frac{11}{500}$"
+  ],
+  "answer": 1,
+  "explanation": "Pătratele de trei cifre sunt $10^2,\\dots,31^2$: $22$ de numere din $900$, adică $\\frac{22}{900}=\\frac{11}{450}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-036-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 36, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $a\\in\\mathbb R$ pentru care punctele $A(1,-2)$, $B(4,1)$ și $C(-1,a)$ sunt coliniare.",
+  "options": [
+   "$4$",
+   "$-4$",
+   "$-3$",
+   "$-2$"
+  ],
+  "answer": 1,
+  "explanation": "Dreapta $AB$ are panta $1$: $y=x-3$. Pentru $x=-1$ rezultă $a=-4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-036-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 36, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie triunghiul $ABC$ cu $AB=3$, $AC=5$ și $BC=7$. Calculați $\\cos A$.",
+  "options": [
+   "$\\frac12$",
+   "$-\\frac35$",
+   "$-\\frac12$",
+   "$-\\frac15$"
+  ],
+  "answer": 2,
+  "explanation": "$\\cos A=\\frac{9+25-49}{2\\cdot3\\cdot5}=-\\frac{15}{30}=-\\frac12$.",
+  "review_status": "draft"
+ }
+]

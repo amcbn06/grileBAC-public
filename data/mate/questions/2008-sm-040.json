@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-040-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 40, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră $a\\in\\mathbb R$ și numărul complex $z=\\frac{a+2i}{2+ai}$. Determinați valorile lui $a$ pentru care $z\\in\\mathbb R$.",
+  "options": [
+   "$\\{2\\}$",
+   "$\\{-4,4\\}$",
+   "$\\{-2,2\\}$",
+   "$\\{-2\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$z=\\frac{(a+2i)(2-ai)}{4+a^2}=\\frac{4a+i(4-a^2)}{4+a^2}$. Partea imaginară este nulă pentru $a^2=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-040-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 40, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Dreapta $y=2x+3$ este tangentă parabolei $y=x^2-4x+12$. Determinați abscisa punctului de tangență.",
+  "options": [
+   "$6$",
+   "$2$",
+   "$3$",
+   "$-3$"
+  ],
+  "answer": 2,
+  "explanation": "$x^2-4x+12=2x+3$ dă $x^2-6x+9=0$, adică $(x-3)^2=0$ ($\\Delta=0$, deci tangență).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-040-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 40, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\sqrt{x+2\\sqrt{x-1}}+\\sqrt{x-2\\sqrt{x-1}}=4$.",
+  "options": [
+   "$4$",
+   "$5$",
+   "$\\{1,5\\}$",
+   "$3$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $t=\\sqrt{x-1}$ radicalii sunt $|t+1|$ și $|t-1|$. Pentru $t\\ge1$: $2t=4$, $t=2$, $x=5$. Pentru $t<1$ suma este $2\\ne4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-040-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 40, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,3,4,5,6\\}$. Determinați probabilitatea ca, alegând o pereche $(a,b)$ din produsul cartezian $A\\times A$, să avem $a+b=6$.",
+  "options": [
+   "$\\frac5{36}$",
+   "$\\frac19$",
+   "$\\frac16$",
+   "$\\frac7{36}$"
+  ],
+  "answer": 0,
+  "explanation": "Perechile sunt $(1,5),(2,4),(3,3),(4,2),(5,1)$: 5 din $36$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-040-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 40, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În sistemul cartezian se consideră punctele $M(2,-1)$, $A(1,2)$ și $B(4,1)$. Determinați lungimea vectorului $\\overrightarrow{MA}+\\overrightarrow{MB}$.",
+  "options": [
+   "$\\sqrt{26}$",
+   "$\\sqrt{17}$",
+   "$6$",
+   "$\\sqrt{10}$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{MA}=(-1,3)$ și $\\overrightarrow{MB}=(2,2)$. Suma este $(1,5)$, de lungime $\\sqrt{26}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-040-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 40, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Pentru $a,b\\in\\mathbb R$, expresia $\\sin(a+b)\\sin(a-b)$ este egală cu:",
+  "options": [
+   "$\\sin a\\sin b$",
+   "$\\sin^2b-\\sin^2a$",
+   "$\\sin^2a-\\cos^2b$",
+   "$\\sin^2a-\\sin^2b$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin(a+b)\\sin(a-b)=\\sin^2a\\cos^2b-\\cos^2a\\sin^2b=\\sin^2a(1-\\sin^2b)-(1-\\sin^2a)\\sin^2b=\\sin^2a-\\sin^2b$.",
+  "review_status": "draft"
+ }
+]

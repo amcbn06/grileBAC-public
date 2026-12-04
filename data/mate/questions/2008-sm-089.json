@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-089-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 89, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numerele complexe $z$ care verifică relația $z+3i=6\\overline z$.",
+  "options": [
+   "$\\frac{3i}7$",
+   "$-\\frac{3i}7$",
+   "$-3i$",
+   "$-\\frac35i$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $z=a+bi$: $a+(b+3)i=6a-6bi$, deci $a=0$ și $b+3=-6b$, adică $b=-\\frac37$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-089-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 89, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $|1-2x|=|x+4|$.",
+  "options": [
+   "$\\{-1,5\\}$",
+   "$\\{-1\\}$",
+   "$\\{5\\}$",
+   "$\\{-5,1\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$1-2x=x+4$ dă $x=-1$, iar $1-2x=-x-4$ dă $x=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-089-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 89, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați imaginea funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=\\frac x{1+4x^2}$.",
+  "options": [
+   "$\\left(-\\frac14,\\frac14\\right)$",
+   "$\\left[-\\frac14,\\frac14\\right]$",
+   "$\\left[0,\\frac14\\right]$",
+   "$\\left[-\\frac12,\\frac12\\right]$"
+  ],
+  "answer": 1,
+  "explanation": "Din $y(1+4x^2)=x$: $4yx^2-x+y=0$, cu $\\Delta=1-16y^2\\ge0$, adică $y\\in\\left[-\\frac14,\\frac14\\right]$ ($y=0$ pentru $x=0$).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-089-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 89, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul funcțiilor strict monotone $f:\\{1,2,3\\}\\to\\{5,6,7,8\\}$.",
+  "options": [
+   "$4$",
+   "$24$",
+   "$16$",
+   "$8$"
+  ],
+  "answer": 3,
+  "explanation": "Strict crescătoare: $C_4^3=4$. Strict descrescătoare: $4$. Total $8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-089-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 89, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $M$ un punct din planul paralelogramului $ABCD$. Calculați $\\overrightarrow{MA}+\\overrightarrow{MC}-\\overrightarrow{MB}-\\overrightarrow{MD}$.",
+  "options": [
+   "$\\overrightarrow{AC}$",
+   "$\\vec0$",
+   "$\\overrightarrow{BD}$",
+   "$2\\overrightarrow{MA}$"
+  ],
+  "answer": 1,
+  "explanation": "Diagonalele au același mijloc $O$, deci $\\overrightarrow{MA}+\\overrightarrow{MC}=2\\overrightarrow{MO}=\\overrightarrow{MB}+\\overrightarrow{MD}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-089-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 89, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $a,b$ numere reale astfel încât $a+b=\\frac\\pi3$. Calculați $\\sin2a-\\sin2b-\\sin(a-b)$.",
+  "options": [
+   "$\\sin(a-b)$",
+   "$2\\sin(a-b)$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": 2,
+  "explanation": "$\\sin2a-\\sin2b=2\\cos(a+b)\\sin(a-b)=\\sin(a-b)$ (deoarece $\\cos\\frac\\pi3=\\frac12$), deci diferența este $0$.",
+  "review_status": "draft"
+ }
+]

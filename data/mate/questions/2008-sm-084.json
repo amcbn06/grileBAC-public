@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-084-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 84, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $z=a+bi\\in\\mathbb C$. Calculați partea imaginară a numărului $2z+3\\overline z$ (aceasta arată că $2z+3\\overline z\\in\\mathbb R$ implică $z\\in\\mathbb R$).",
+  "options": [
+   "$5b$",
+   "$b$",
+   "$0$",
+   "$-b$"
+  ],
+  "answer": 3,
+  "explanation": "$2z+3\\overline z=5a-bi$, cu partea imaginară $-b$. Dacă este număr real, $b=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-084-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 84, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați funcția de gradul al doilea al cărei grafic conține punctele $(0,4)$, $(1,-2)$ și $(-1,1)$.",
+  "options": [
+   "$f(x)=\\frac92x^2+\\frac32x+4$",
+   "$f(x)=-\\frac92x^2+\\frac32x+4$",
+   "$f(x)=-\\frac92x^2-\\frac32x+4$",
+   "$f(x)=-3x^2-3x+4$"
+  ],
+  "answer": 2,
+  "explanation": "$f=ax^2+bx+4$: $a+b=-6$ și $a-b=-3$, deci $a=-\\frac92$, $b=-\\frac32$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-084-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 84, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră o funcție bijectivă $f:\\mathbb R\\to\\mathbb R$ cu $f(1)=2$ și $f(f(1))=4$. Calculați $f^{-1}(4)$.",
+  "options": [
+   "$2$",
+   "$3$",
+   "$1$",
+   "$4$"
+  ],
+  "answer": 0,
+  "explanation": "$f(f(1))=f(2)=4$, deci $f^{-1}(4)=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-084-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 84, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numerele naturale $n$ astfel încât $C_n^2=C_n^8$.",
+  "options": [
+   "$6$",
+   "$12$",
+   "$10$",
+   "$8$"
+  ],
+  "answer": 2,
+  "explanation": "$C_n^2=C_n^8$ implică $2+8=n$, deci $n=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-084-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 84, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră punctele $A,B,C,D$ astfel încât $\\overrightarrow{AB}=\\overrightarrow{CD}$. Calculați $\\overrightarrow{AC}+\\overrightarrow{DB}$.",
+  "options": [
+   "$\\vec0$",
+   "$2\\overrightarrow{AB}$",
+   "$\\overrightarrow{AD}$",
+   "$\\overrightarrow{CB}$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{AC}+\\overrightarrow{DB}=(\\overrightarrow{AB}+\\overrightarrow{BC})+(\\overrightarrow{DC}+\\overrightarrow{CB})=\\overrightarrow{AB}+\\overrightarrow{DC}=\\overrightarrow{AB}-\\overrightarrow{CD}=\\vec0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-084-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 84, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $a,b\\in\\mathbb R$ cu $a-b=\\pi$. Exprimați $\\cos a\\cdot\\cos b$ în funcție de $b$.",
+  "options": [
+   "$-\\cos^2b$",
+   "$\\cos^2b$",
+   "$-\\sin^2b$",
+   "$\\sin^2b$"
+  ],
+  "answer": 0,
+  "explanation": "$a=b+\\pi$, deci $\\cos a=-\\cos b$ și $\\cos a\\cos b=-\\cos^2b\\le0$.",
+  "review_status": "draft"
+ }
+]

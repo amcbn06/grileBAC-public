@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-046-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 46, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $(a_n)_{n\\ge1}$ o progresie aritmetică. Știind că $a_3+a_{19}=10$, calculați $a_6+a_{16}$.",
+  "options": [
+   "$20$",
+   "$10$",
+   "$5$",
+   "$12$"
+  ],
+  "answer": 1,
+  "explanation": "Într-o progresie aritmetică $a_p+a_q$ depinde doar de $p+q$. Cum $3+19=6+16=22$, $a_6+a_{16}=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-046-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 46, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valorile parametrului real $m$ pentru care ecuația $x^2-mx+1-m=0$ are două rădăcini reale, distincte și strict pozitive.",
+  "options": [
+   "$(-\\infty,1)$",
+   "$(0,1)$",
+   "$\\left(2\\sqrt2-2,\\ \\infty\\right)$",
+   "$\\left(2\\sqrt2-2,\\ 1\\right)$"
+  ],
+  "answer": 3,
+  "explanation": "$\\Delta=m^2+4m-4>0$ (adică $m>2\\sqrt2-2$ sau $m<-2-2\\sqrt2$), suma $m>0$ și produsul $1-m>0$. Rămâne $m\\in(2\\sqrt2-2,1)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-046-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 46, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\lg^2x+\\lg x=6$.",
+  "options": [
+   "$\\{2,\\ -3\\}$",
+   "$\\left\\{10^{-2},\\ 10^3\\right\\}$",
+   "$\\{100\\}$",
+   "$\\left\\{10^{-3},\\ 100\\right\\}$"
+  ],
+  "answer": 3,
+  "explanation": "Cu $t=\\lg x$: $t^2+t-6=0$, deci $t\\in\\{2,-3\\}$ și $x\\in\\{100,10^{-3}\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-046-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 46, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimile $A=\\{1,2,3\\}$ și $B=\\{1,2,3,4,5\\}$. Determinați numărul funcțiilor strict descrescătoare $f:A\\to B$.",
+  "options": [
+   "$60$",
+   "$10$",
+   "$15$",
+   "$6$"
+  ],
+  "answer": 1,
+  "explanation": "Funcția este determinată de imaginea ei, o submulțime cu 3 elemente a lui $B$: $C_5^3=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-046-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 46, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În sistemul cartezian se consideră punctele $M(2,-1)$, $N(-1,1)$ și $P(0,3)$. Determinați coordonatele punctului $Q$ astfel încât $MNPQ$ să fie paralelogram.",
+  "options": [
+   "$Q(3,3)$",
+   "$Q(1,-3)$",
+   "$Q(-3,5)$",
+   "$Q(3,1)$"
+  ],
+  "answer": 3,
+  "explanation": "$Q=M+P-N=(2+0+1,\\ -1+3-1)=(3,1)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-046-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 46, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea medianei duse din $A$ în triunghiul $ABC$, știind că $AB=2$, $AC=3$ și $BC=4$.",
+  "options": [
+   "$\\sqrt{10}$",
+   "$\\frac{\\sqrt{13}}2$",
+   "$\\frac{\\sqrt{10}}2$",
+   "$\\frac52$"
+  ],
+  "answer": 2,
+  "explanation": "$m_a^2=\\frac{2AB^2+2AC^2-BC^2}4=\\frac{8+18-16}4=\\frac52$, deci $m_a=\\sqrt{\\frac52}=\\frac{\\sqrt{10}}2$.",
+  "review_status": "draft"
+ }
+]

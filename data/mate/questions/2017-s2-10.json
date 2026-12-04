@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2017-s2-10-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2017, Sesiunea 2, varianta 10, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numerele complexe $z_1=2+3i$ și $z_2=1+2i$. Calculați $2z_1-3z_2$.",
+  "options": [
+   "$1+12i$",
+   "$7$",
+   "$1$",
+   "$-1$"
+  ],
+  "answer": 2,
+  "explanation": "$2(2+3i)-3(1+2i)=4+6i-3-6i=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s2-10-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2017, Sesiunea 2, varianta 10, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră $x_1$ și $x_2$ soluțiile ecuației $x^2-3mx+2=0$, unde $m$ este număr real. Determinați numărul real $m$, știind că $x_1+x_2+x_1x_2+1=0$.",
+  "options": [
+   "$-\\frac13$",
+   "$1$",
+   "$-3$",
+   "$-1$"
+  ],
+  "answer": 3,
+  "explanation": "$x_1+x_2=3m$ și $x_1x_2=2$, deci $3m+2+1=0$ și $m=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s2-10-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2017, Sesiunea 2, varianta 10, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_4(x+3)+\\log_4(x-3)=2$.",
+  "options": [
+   "$\\sqrt7$",
+   "$5$",
+   "$-5$",
+   "$\\{-5,5\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$x^2-9=4^2$, deci $x^2=25$. $x=-5$ nu convine, iar $x=5$ convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s2-10-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2017, Sesiunea 2, varianta 10, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă produsul cifrelor egal cu $6$.",
+  "options": [
+   "$\\frac1{30}$",
+   "$\\frac1{18}$",
+   "$\\frac2{45}$",
+   "$\\frac1{15}$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt 90 de cazuri posibile. Numerele cu produsul cifrelor 6 sunt $16$, $23$, $32$ și $61$: 4 cazuri favorabile. $p=\\frac4{90}=\\frac2{45}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s2-10-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2017, Sesiunea 2, varianta 10, item 5"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $a$, pentru care vectorii $\\vec u=a\\vec i+2\\vec j$ și $\\vec v=3\\vec i-3\\vec j$ sunt coliniari.",
+  "options": [
+   "$\\frac92$",
+   "$-3$",
+   "$-2$",
+   "$2$"
+  ],
+  "answer": 2,
+  "explanation": "Vectorii sunt coliniari dacă $\\frac a3=\\frac2{-3}$, deci $a=-2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s2-10-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2017, Sesiunea 2, varianta 10, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați $(\\sin x-\\cos x)^2+\\sin2x$, pentru orice număr real $x$.",
+  "options": [
+   "$0$",
+   "$2$",
+   "$1$",
+   "$1-\\sin2x$"
+  ],
+  "answer": 2,
+  "explanation": "$\\sin^2x-2\\sin x\\cos x+\\cos^2x+2\\sin x\\cos x=\\sin^2x+\\cos^2x=1$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2017-s2r-07-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2R",
+   "item": "1",
+   "label": "BAC 2017, Sesiunea 2, rezervă, varianta 7, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $(5-4i)^2+(5+4i)^2$, unde $i^2=-1$.",
+  "options": [
+   "$-14$",
+   "$18$",
+   "$82$",
+   "$50$"
+  ],
+  "answer": 1,
+  "explanation": "$25-40i+16i^2+25+40i+16i^2=50+32i^2=50-32=18$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s2r-07-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2R",
+   "item": "2",
+   "label": "BAC 2017, Sesiunea 2, rezervă, varianta 7, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-6x+8$. Determinați abscisele punctelor de intersecție a graficului funcției $f$ cu axa $Ox$.",
+  "options": [
+   "$\\{-4,-2\\}$",
+   "$\\{2,4\\}$",
+   "$\\{2\\}$",
+   "$\\{1,8\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$f(x)=0\\iff x^2-6x+8=0$, deci $x\\in\\{2,4\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s2r-07-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2R",
+   "item": "3",
+   "label": "BAC 2017, Sesiunea 2, rezervă, varianta 7, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x^2-x-2}=x-2$.",
+  "options": [
+   "$\\{2,4\\}$",
+   "$4$",
+   "$-2$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$x^2-x-2=x^2-4x+4$, deci $3x=6$ și $x=2$, care convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s2r-07-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2R",
+   "item": "4",
+   "label": "BAC 2017, Sesiunea 2, rezervă, varianta 7, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă produsul cifrelor egal cu $9$.",
+  "options": [
+   "$\\frac1{30}$",
+   "$\\frac1{45}$",
+   "$\\frac1{10}$",
+   "$\\frac1{15}$"
+  ],
+  "answer": 0,
+  "explanation": "Sunt 90 de cazuri posibile. Numerele cu produsul cifrelor 9 sunt $19$, $33$ și $91$: 3 cazuri favorabile. $p=\\frac3{90}=\\frac1{30}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s2r-07-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2R",
+   "item": "5",
+   "label": "BAC 2017, Sesiunea 2, rezervă, varianta 7, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(2,1)$ și $B(2,3)$. Determinați coordonatele punctului $M$, știind că punctul $B$ este mijlocul segmentului $AM$.",
+  "options": [
+   "$M(2,4)$",
+   "$M(2,2)$",
+   "$M(2,5)$",
+   "$M(4,5)$"
+  ],
+  "answer": 2,
+  "explanation": "$x_B=\\frac{x_A+x_M}2$ dă $x_M=2$, iar $y_B=\\frac{y_A+y_M}2$ dă $y_M=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2017-s2r-07-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2017,
+   "session": "S2R",
+   "item": "6",
+   "label": "BAC 2017, Sesiunea 2, rezervă, varianta 7, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați aria paralelogramului $ABCD$, știind că $AB=6$, $BC=3$ și $m(\\angle ABC)=30^\\circ$.",
+  "options": [
+   "$9$",
+   "$9\\sqrt3$",
+   "$18$",
+   "$\\frac92$"
+  ],
+  "answer": 0,
+  "explanation": "$A_{ABCD}=AB\\cdot BC\\cdot\\sin\\angle ABC=6\\cdot3\\cdot\\frac12=9$.",
+  "review_status": "draft"
+ }
+]

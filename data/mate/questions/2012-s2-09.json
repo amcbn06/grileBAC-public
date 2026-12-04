@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2012-s2-09-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2012, August, varianta 9, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $\\log_2\\left(\\sqrt7+\\sqrt3\\right)+\\log_2\\left(\\sqrt7-\\sqrt3\\right)$.",
+  "options": [
+   "$4$",
+   "$1$",
+   "$\\log_27$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$\\log_2\\left[(\\sqrt7+\\sqrt3)(\\sqrt7-\\sqrt3)\\right]=\\log_2(7-3)=\\log_24=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-s2-09-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2012, August, varianta 9, item 2"
+  },
+  "type": "single",
+  "statement": "Calculați distanța dintre punctele de intersecție cu axa $Ox$ a graficului funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+5x+4$.",
+  "options": [
+   "$5$",
+   "$3$",
+   "$1$",
+   "$4$"
+  ],
+  "answer": 1,
+  "explanation": "$f(x)=0$ dă $x\\in\\{-4,-1\\}$, deci punctele sunt $A(-4,0)$ și $B(-1,0)$, iar distanța dintre ele este $3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-s2-09-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2012, August, varianta 9, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^x+3^{x+1}=4$.",
+  "options": [
+   "$\\log_32$",
+   "$-1$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": 2,
+  "explanation": "$3^x+3\\cdot3^x=4$, deci $3^x=1$ și $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-s2-09-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2012, August, varianta 9, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați rangul termenului care conține $x^{14}$ în dezvoltarea binomului $\\left(x+\\frac1{\\sqrt x}\\right)^{20}$, $x>0$.",
+  "options": [
+   "$6$",
+   "$4$",
+   "$5$",
+   "$7$"
+  ],
+  "answer": 2,
+  "explanation": "$T_{k+1}=C_{20}^kx^{20-\\frac{3k}2}$. Din $20-\\frac{3k}2=14$ rezultă $k=4$, deci termenul căutat este $T_5$, de rang $5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-s2-09-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2012, August, varianta 9, item 5"
+  },
+  "type": "single",
+  "statement": "Determinați ecuația dreptei care trece prin punctul $A(3,3)$ și este paralelă cu dreapta $d:\\ 3x+2y-1=0$.",
+  "options": [
+   "$y=-\\frac23x+5$",
+   "$y=\\frac32x-\\frac32$",
+   "$y=-\\frac32x+\\frac{15}2$",
+   "$y=-\\frac32x+\\frac12$"
+  ],
+  "answer": 2,
+  "explanation": "$m_d=-\\frac32$, deci paralela are aceeași pantă: $y-3=-\\frac32(x-3)$, adică $y=-\\frac32x+\\frac{15}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-s2-09-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2012, August, varianta 9, item 6"
+  },
+  "type": "single",
+  "statement": "Determinați măsura unghiului $C$ al triunghiului $ABC$, știind că $BC=2$, $AB=\\sqrt2$ și măsura unghiului $BAC$ este egală cu $45^\\circ$.",
+  "options": [
+   "$30^\\circ$",
+   "$150^\\circ$",
+   "$45^\\circ$",
+   "$60^\\circ$"
+  ],
+  "answer": 0,
+  "explanation": "Din teorema sinusurilor, $\\sin C=\\frac{AB\\cdot\\sin A}{BC}=\\frac{\\sqrt2\\cdot\\frac{\\sqrt2}2}2=\\frac12$. Cum $AB<BC$, unghiul $C$ este mai mic decât $A$, deci $C=30^\\circ$.",
+  "review_status": "draft"
+ }
+]

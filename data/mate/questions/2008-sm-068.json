@@ -1,0 +1,127 @@
+[
+ {
+  "id": "2008-sm-068-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 68, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\frac{25}{4+3i}+\\frac{25}{4-3i}$.",
+  "options": [
+   "$50$",
+   "$8$",
+   "$4$",
+   "$0$"
+  ],
+  "answer": 1,
+  "explanation": "$\\frac{25(4-3i)+25(4+3i)}{16+9}=\\frac{200}{25}=8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-068-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 68, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $m\\in\\mathbb R$ astfel încât funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=(m^2-2)x-3$ să fie strict descrescătoare.",
+  "options": [
+   "$\\left(-\\infty,-\\sqrt2\\right)\\cup\\left(\\sqrt2,\\infty\\right)$",
+   "$\\left[-\\sqrt2,\\sqrt2\\right]$",
+   "$(-2,2)$",
+   "$\\left(-\\sqrt2,\\sqrt2\\right)$"
+  ],
+  "answer": 3,
+  "explanation": "Trebuie $m^2-2<0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-068-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 68, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\operatorname{arctg}\\frac x3+\\operatorname{arctg}\\frac1{\\sqrt3}=\\frac\\pi3$.",
+  "options": [
+   "$3$",
+   "$\\sqrt3$",
+   "$\\frac{\\sqrt3}3$",
+   "$1$"
+  ],
+  "answer": 1,
+  "explanation": "$\\operatorname{arctg}\\frac1{\\sqrt3}=\\frac\\pi6$, deci $\\operatorname{arctg}\\frac x3=\\frac\\pi6$, adică $\\frac x3=\\frac1{\\sqrt3}$ și $x=\\sqrt3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-068-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 68, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un număr din mulțimea numerelor naturale pare de două cifre, acesta să fie divizibil cu $4$.",
+  "options": [
+   "$\\frac14$",
+   "$\\frac{23}{45}$",
+   "$\\frac12$",
+   "$\\frac{22}{45}$"
+  ],
+  "answer": 3,
+  "explanation": "Numerele pare de două cifre sunt $45$ ($10,12,\\dots,98$). Multiplii lui 4 de două cifre: $12,16,\\dots,96$, adică $22$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-068-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 68, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Pe laturile $AB$ și $AC$ ale triunghiului $ABC$ se consideră punctele $M$ și $N$ astfel încât $\\overrightarrow{AM}=3\\overrightarrow{MB}$ și $\\overrightarrow{AN}=\\frac34\\overrightarrow{AC}$. Determinați $k$ cu $\\overrightarrow{MN}=k\\,\\overrightarrow{BC}$.",
+  "options": [
+   "$\\frac32$",
+   "$\\frac43$",
+   "$\\frac14$",
+   "$\\frac34$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{AM}=\\frac34\\overrightarrow{AB}$, deci $\\overrightarrow{MN}=\\overrightarrow{AN}-\\overrightarrow{AM}=\\frac34\\left(\\overrightarrow{AC}-\\overrightarrow{AB}\\right)=\\frac34\\overrightarrow{BC}$ (vectorii sunt coliniari).",
+  "review_status": "draft"
+ }
+]

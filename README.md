@@ -18,7 +18,7 @@ Dezvoltare cu reîncărcare: `npm run dev`. La prima pornire, cu baza de date go
 - **Exersare**: pe capitol (întâi grilele nevăzute, apoi greșelile), din toată materia, sau doar grilele de recuperat. Tastele 1–4 aleg varianta, A/F la adevărat-fals, Enter trece mai departe. Răspunsul corect nu ajunge în browser înainte să răspunzi.
 - **Examen**: o variantă oficială întreagă de la Subiectul I (C + D), cu cronometru și notare ca la BAC (2p pe item, plus corecturile afirmațiilor false, pe care elevul și le notează singur). Maximum 20p (A și B nu sunt incluși).
 - **Explicații**: fiecare grilă are o explicație scurtă; la afirmațiile false, forma adevărată.
-- **Genetică moleculară**: 48 de probleme generate din cod (`pipeline/genetics.py`), cu răspunsul calculat și rezolvarea pas cu pas.
+- **Genetică moleculară**: 48 de probleme generate din cod (`pipeline/bio/genetics.py`), cu răspunsul calculat și rezolvarea pas cu pas.
 - **Grile de recuperat**: o grilă greșită iese din listă după 2 răspunsuri corecte la rând, în zile diferite.
 - **Resetare capitol**: șterge progresul și greșelile capitolului; clasamentul rămâne neschimbat.
 - **Clasament**: răspunsurile corecte din prima încercare, pe săptămână (de luni, ora României) și de la început.
@@ -27,7 +27,7 @@ Dezvoltare cu reîncărcare: `npm run dev`. La prima pornire, cu baza de date go
 
 ## Date
 
-Banca de întrebări e în `data/questions/*.json`, generată din `data/src/*.txt` cu `npm run data`. Cum adaugi grile noi: [docs/ADAUGARE-GRILE.md](docs/ADAUGARE-GRILE.md). Detalii: `CLAUDE.md`, `PLAN.md`, `data/sources.md`. Toate grilele sunt `draft`: cheile vin din bareme; capitolele, explicațiile și corecturile sunt scrise de noi. A doua verificare și ce e de decis: [docs/VERIFICARE.md](docs/VERIFICARE.md). Aprobare: `python3 pipeline/approve.py <id sau prefix>`.
+Banca de întrebări e în `data/bio/questions/*.json`, generată din `data/bio/src/*.txt` cu `npm run data`. Cum adaugi grile noi: [docs/ADAUGARE-GRILE.md](docs/ADAUGARE-GRILE.md). Detalii: `CLAUDE.md`, `PLAN.md`, `data/bio/sources.md`. Toate grilele sunt `draft`: cheile vin din bareme; capitolele, explicațiile și corecturile sunt scrise de noi. A doua verificare și ce e de decis: [docs/VERIFICARE.md](docs/VERIFICARE.md). Aprobare: `python3 pipeline/bio/approve.py <id sau prefix>`.
 
 ## Tehnic
 

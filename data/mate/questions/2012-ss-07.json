@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2012-ss-07-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2012, Sesiune specială (olimpici), varianta 7, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $m$, știind că mulțimile $A=\\{2\\}$ și $B=\\{x\\in\\mathbb R\\mid x^2+mx+4=0\\}$ sunt egale.",
+  "options": [
+   "$-2$",
+   "$-4$",
+   "$4$",
+   "$-5$"
+  ],
+  "answer": 1,
+  "explanation": "$2\\in B$ dă $4+2m+4=0$, deci $m=-4$. Pentru $m=-4$, $x^2-4x+4=0$ are doar soluția $2$, deci $B=\\{2\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-ss-07-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2012, Sesiune specială (olimpici), varianta 7, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați coordonatele vârfului parabolei asociate funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-3x+2$.",
+  "options": [
+   "$V\\left(-\\frac32,-\\frac14\\right)$",
+   "$V\\left(\\frac32,\\frac14\\right)$",
+   "$V\\left(\\frac32,-\\frac14\\right)$",
+   "$V(3,2)$"
+  ],
+  "answer": 2,
+  "explanation": "$x_V=-\\frac b{2a}=\\frac32$ și $\\Delta=9-8=1$, deci $y_V=-\\frac\\Delta{4a}=-\\frac14$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-ss-07-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2012, Sesiune specială (olimpici), varianta 7, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale inecuația $3^{\\log_3x}<1$.",
+  "options": [
+   "$(0,1)$",
+   "$(1,+\\infty)$",
+   "$(0,1]$",
+   "$(-\\infty,1)$"
+  ],
+  "answer": 0,
+  "explanation": "Condiția de existență: $x>0$. $3^{\\log_3x}=x$, deci inecuația devine $x<1$. Soluția este $x\\in(0,1)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-ss-07-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2012, Sesiune specială (olimpici), varianta 7, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând la întâmplare unul dintre numerele naturale de 2 cifre, acesta să fie format doar din cifre impare.",
+  "options": [
+   "$\\frac29$",
+   "$\\frac12$",
+   "$\\frac14$",
+   "$\\frac5{18}$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt 90 de cazuri posibile. Ambele cifre sunt impare (5 variante fiecare): $5\\cdot5=25$ cazuri favorabile. $p=\\frac{25}{90}=\\frac5{18}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-ss-07-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2012, Sesiune specială (olimpici), varianta 7, item 5"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $a$ pentru care vectorii $\\vec u=3\\vec i+a\\vec j$ și $\\vec v=a\\vec i+(2a-3)\\vec j$ sunt coliniari.",
+  "options": [
+   "$-3$",
+   "$6$",
+   "$3$",
+   "$0$"
+  ],
+  "answer": 2,
+  "explanation": "Coliniaritatea impune $\\frac3a=\\frac a{2a-3}$, deci $a^2=6a-9$, adică $(a-3)^2=0$ și $a=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-ss-07-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2012, Sesiune specială (olimpici), varianta 7, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați raza cercului circumscris triunghiului $ABC$, știind că $AB=AC=5$ și $BC=6$.",
+  "options": [
+   "$5$",
+   "$\\frac{15}4$",
+   "$\\frac{25}8$",
+   "$\\frac{25}4$"
+  ],
+  "answer": 2,
+  "explanation": "Înălțimea din $A$ este $\\sqrt{25-9}=4$, deci aria este $\\frac{6\\cdot4}2=12$. Atunci $R=\\frac{AB\\cdot AC\\cdot BC}{4\\cdot A}=\\frac{5\\cdot5\\cdot6}{48}=\\frac{25}8$.",
+  "review_status": "draft"
+ }
+]

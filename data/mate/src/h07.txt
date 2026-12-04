@@ -1,0 +1,245 @@
+=== 2008 SM 059 | Model 2008, varianta 59
+@ 1 progresii
+Q: Calculați suma $1+4+7+\dots+31$.
+A: $176$
+D: $165$ ;; $187$ ;; $352$
+S: Progresie aritmetică cu $r=3$ și $11$ termeni ($1+3\cdot10=31$). Suma este $\frac{11(1+31)}2=176$.
+@ 2 functii-ecuatii
+Q: Rezolvați în $\mathbb R$ ecuația $|x-3|+|4-x|=1$.
+A: $[3,4]$
+D: $\{3,4\}$ ;; $(3,4)$ ;; $[2,5]$
+S: Pentru $x\in[3,4]$: $(x-3)+(4-x)=1$ (adevărat). În afara intervalului suma este $>1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $\log_3x+\frac1{\log_3x}=\frac52$.
+A: $\left\{\sqrt3,\ 9\right\}$
+D: $\{3,\ 9\}$ ;; $\{9\}$ ;; $\left\{\frac13,\ 3\right\}$
+S: Cu $t=\log_3x$: $t+\frac1t=\frac52$, deci $t\in\left\{2,\frac12\right\}$ și $x\in\{9,\sqrt3\}$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un element al mulțimii $A=\{2,4,6,\dots,2008\}$, acesta să fie divizibil cu $4$, dar să nu fie divizibil cu $8$.
+A: $\frac14$
+D: $\frac12$ ;; $\frac18$ ;; $\frac38$
+S: $A$ are $1004$ elemente. Multipli de 4: $502$; de 8: $251$. Divizibili cu 4 dar nu cu 8: $251$. $p=\frac{251}{1004}=\frac14$.
+@ 6 trigonometrie
+Q: Într-un triunghi $ABC$ (cu $a=BC$, $b=AC$, $c=AB$) are loc relația $\sin\frac C2=\frac c{a+b}$. Triunghiul este:
+A: isoscel, cu $a=b$
+D: dreptunghic în $C$ ;; echilateral ;; dreptunghic isoscel
+S: $\frac{a+b}c=\frac{\cos\frac{A-B}2}{\sin\frac C2}$. Din relația dată, $\cos\frac{A-B}2=1$, deci $A=B$ și $a=b$.
+
+=== 2008 SM 060 | Model 2008, varianta 60
+@ 1 progresii
+Q: Calculați $2\left(1+3+3^2+\dots+3^8\right)$.
+A: $3^9-1$
+D: $3^9$ ;; $3^9+1$ ;; $3^8-1$
+S: $1+3+\dots+3^8=\frac{3^9-1}{3-1}$, deci dublul este $3^9-1<3^9$.
+@ 2 functii-ecuatii
+Q: Fie $x_1,x_2$ rădăcinile ecuației $x^2+5x-7=0$. Calculați $x_1^3+x_2^3$.
+A: $-230$
+D: $230$ ;; $-20$ ;; $-125$
+S: $S=-5$, $P=-7$. $x_1^3+x_2^3=S^3-3PS=-125-3\cdot(-7)\cdot(-5)=-125-105=-230$ (număr întreg).
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $\log_5x+\log_x5=\frac52$.
+A: $\left\{\sqrt5,\ 25\right\}$
+D: $\{5,\ 25\}$ ;; $\{25\}$ ;; $\left\{\frac15,\ 5\right\}$
+S: Cu $t=\log_5x$: $t+\frac1t=\frac52$, deci $t\in\left\{2,\frac12\right\}$ și $x\in\{25,\sqrt5\}$.
+@ 4 combinatorica
+Q: Determinați $x\in\mathbb N$ astfel încât $C_{2x-3}^{11-x^2}=3$.
+A: $3$
+D: $2$ ;; $4$ ;; $5$
+S: $C_n^k=3$ implică $n=3$ și $k\in\{1,2\}$. Din $2x-3=3$ rezultă $x=3$, iar $k=11-9=2$ convine.
+@ 5 geometrie-analitica
+Q: Se consideră punctele $A(2,3)$ și $B(-3,-2)$. Determinați ecuația dreptei $AB$.
+A: $y=x+1$
+D: $y=x-1$ ;; $y=-x+5$ ;; $y=2x-1$
+S: Panta este $\frac{-2-3}{-3-2}=1$, deci $y-3=x-2$.
+@ 6 vectori
+Q: Fie vectorii $\vec u$ și $\vec v$ cu $\vec u\cdot\vec v=5$, $|\vec u|=2$ și $|\vec v|=3$. Calculați $\cos\left(\angle(\vec u,\vec v)\right)$.
+A: $\frac56$
+D: $\frac65$ ;; $\frac5{12}$ ;; $\frac12$
+S: $\cos\angle(\vec u,\vec v)=\frac{\vec u\cdot\vec v}{|\vec u||\vec v|}=\frac5{6}$.
+
+=== 2008 SM 061 | Model 2008, varianta 61
+@ 1 progresii
+Q: Determinați numărul real $x$ știind că numerele $x+1$, $1-x$ și $4$ sunt, în această ordine, în progresie aritmetică.
+A: $-1$
+D: $1$ ;; $-3$ ;; $\frac13$
+S: $2(1-x)=(x+1)+4$ dă $2-2x=x+5$, deci $x=-1$.
+@ 2 functii-ecuatii
+Q: Determinați punctele de intersecție ale parabolei $y=x^2+5x-6$ cu axele de coordonate.
+A: $(1,0),\ (-6,0),\ (0,-6)$
+D: $(1,0),\ (6,0),\ (0,-6)$ ;; $(1,0),\ (-6,0),\ (0,6)$ ;; $(-1,0),\ (6,0),\ (0,-6)$
+S: Cu $Ox$: $x^2+5x-6=0$, deci $x\in\{1,-6\}$. Cu $Oy$: $y=f(0)=-6$.
+@ 4 probabilitati
+Q: Se consideră mulțimea $M=\{1,2,3,4,5,6\}$. Determinați probabilitatea ca, alegând o submulțime a lui $M$, aceasta să aibă cel puțin $2$ elemente.
+A: $\frac{57}{64}$
+D: $\frac{29}{32}$ ;; $\frac78$ ;; $\frac{63}{64}$
+S: Sunt $64$ de submulțimi. Cu cel mult un element: $1+6=7$. Favorabile: $64-7=57$.
+@ 5 vectori
+Q: Punctele $A$, $B$ și $G$ au vectorii de poziție $\vec r_A=4\vec i+7\vec j$, $\vec r_B=2\vec i-\vec j$, $\vec r_G=4\vec i+4\vec j$. Determinați vectorul de poziție al punctului $C$ astfel încât $G$ să fie centrul de greutate al triunghiului $ABC$.
+A: $6\vec i+6\vec j$
+D: $2\vec i+2\vec j$ ;; $6\vec i+4\vec j$ ;; $10\vec i+8\vec j$
+S: $\vec r_C=3\vec r_G-\vec r_A-\vec r_B=(12-4-2)\vec i+(12-7+1)\vec j=6\vec i+6\vec j$.
+@ 6 vectori
+Q: Fie vectorii $\vec u$ și $\vec v$ cu $|\vec u|=1$, $|\vec v|=2$ și unghiul dintre ei de $\frac\pi3$. Calculați $(2\vec u+\vec v)\cdot(2\vec v-\vec u)$.
+A: $9$
+D: $7$ ;; $11$ ;; $5$
+S: $\vec u\cdot\vec v=1\cdot2\cdot\frac12=1$. Produsul este $4\vec u\cdot\vec v-2|\vec u|^2+2|\vec v|^2-\vec u\cdot\vec v=3\cdot1-2+8=9$.
+
+=== 2008 SM 062 | Model 2008, varianta 62
+@ 1 progresii
+Q: Determinați $x>0$ știind că numerele $x$, $6$ și $x-5$ sunt, în această ordine, în progresie geometrică.
+A: $9$
+D: $-4$ ;; $\{-4,9\}$ ;; $12$
+S: $6^2=x(x-5)$ dă $x^2-5x-36=0$, deci $x\in\{9,-4\}$. Cum $x>0$, $x=9$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2+x-2$. Calculați $f(2\cdot f(-1))$.
+A: $10$
+D: $-2$ ;; $4$ ;; $18$
+S: $f(-1)=1-1-2=-2$, deci $f(2\cdot(-2))=f(-4)=16-4-2=10$.
+@ 3 trigonometrie
+Q: Rezolvați în $[0,2\pi]$ ecuația $\cos\left(2x+\frac\pi2\right)=\cos\left(x-\frac\pi2\right)$.
+A: $\left\{0,\frac{2\pi}3,\pi,\frac{4\pi}3,2\pi\right\}$
+D: $\{0,\pi,2\pi\}$ ;; $\left\{\frac{2\pi}3,\frac{4\pi}3\right\}$ ;; $\left\{0,\frac\pi3,\pi,\frac{5\pi}3,2\pi\right\}$
+S: $-\sin2x=\sin x$ dă $\sin x(2\cos x+1)=0$. $\sin x=0$: $0,\pi,2\pi$; $\cos x=-\frac12$: $\frac{2\pi}3,\frac{4\pi}3$.
+@ 4 combinatorica
+Q: Determinați $k\in\mathbb N$ astfel încât $C_{48}^{4k}=C_{48}^{3k^2+9}$.
+A: $3$
+D: $1$ ;; $2$ ;; $4$
+S: Fie $4k=3k^2+9$ (fără soluții reale), fie $4k+3k^2+9=48$, adică $3k^2+4k-39=0$, cu $k=3$.
+@ 5 geometrie-analitica
+Q: Se consideră punctele $A(3,2)$ și $B(6,5)$. Determinați coordonatele punctelor $M$ și $N$ care împart segmentul $[AB]$ în trei segmente congruente, ordinea punctelor fiind $A,M,N,B$.
+A: $M(4,3),\ N(5,4)$
+D: $M(5,4),\ N(4,3)$ ;; $M(4,4),\ N(5,5)$ ;; $M(3,3),\ N(6,6)$
+S: $\overrightarrow{AB}=(3,3)$, deci $M=A+\frac13\overrightarrow{AB}=(4,3)$ și $N=A+\frac23\overrightarrow{AB}=(5,4)$.
+@ 6 geometrie-plana
+Q: Determinați valoarea parametrului $a\in\mathbb Z$ pentru care numerele $a$, $a+1$ și $a+2$ sunt lungimile laturilor unui triunghi obtuzunghic.
+A: $2$
+D: $1$ ;; $3$ ;; $4$
+S: Existența triunghiului: $a+(a+1)>a+2$, adică $a>1$. Obtuz: $a^2+(a+1)^2<(a+2)^2$, adică $a^2-2a-3<0$, deci $a<3$. Singura valoare întreagă este $a=2$.
+
+=== 2008 SM 063 | Model 2008, varianta 63
+@ 1 progresii
+Q: Se consideră șirul $a_n=\frac{4n}{n+3}$. Calculați $a_{n+1}-a_n$ (semnul ei arată că șirul este crescător).
+A: $\frac{12}{(n+3)(n+4)}$
+D: $\frac4{(n+3)(n+4)}$ ;; $\frac{12}{n+4}$ ;; $-\frac{12}{(n+3)(n+4)}$
+S: $a_{n+1}-a_n=\frac{4(n+1)}{n+4}-\frac{4n}{n+3}=\frac{4[(n+1)(n+3)-n(n+4)]}{(n+3)(n+4)}=\frac{12}{(n+3)(n+4)}>0$.
+@ 2 functii-ecuatii
+Q: Determinați punctele de intersecție ale parabolelor $y=x^2+x+1$ și $y=-x^2-2x+6$.
+A: $\left\{(1,3),\ \left(-\frac52,\frac{19}4\right)\right\}$
+D: $\left\{(1,3),\ \left(\frac52,\frac{35}4\right)\right\}$ ;; $\{(1,3)\}$ ;; $\left\{(-1,1),\ \left(-\frac52,\frac{19}4\right)\right\}$
+S: $x^2+x+1=-x^2-2x+6$ dă $2x^2+3x-5=0$, deci $x\in\left\{1,-\frac52\right\}$, cu $y=3$, respectiv $y=\frac{19}4$.
+@ 3 trigonometrie
+Q: Rezolvați în $[0,2\pi]$ ecuația $\sin\left(x-\frac\pi4\right)=\sin\left(3x+\frac\pi4\right)$.
+A: $\left\{\frac\pi4,\frac{3\pi}4,\frac{5\pi}4,\frac{7\pi}4\right\}$
+D: $\left\{\frac{3\pi}4,\frac{7\pi}4\right\}$ ;; $\left\{\frac\pi4,\frac{5\pi}4\right\}$ ;; $\left\{\frac\pi2,\pi,\frac{3\pi}2\right\}$
+S: Prima serie: $x-\frac\pi4=3x+\frac\pi4+2k\pi$ dă $x=-\frac\pi4-k\pi$, adică $\frac{3\pi}4,\frac{7\pi}4$. A doua: $x-\frac\pi4=\pi-3x-\frac\pi4+2k\pi$ dă $x=\frac\pi4+\frac{k\pi}2$.
+@ 4 combinatorica
+Q: Suma coeficienților binomiali ai dezvoltării $\left(2x^2-5y\right)^n$ este $32$. Determinați termenul de rang patru.
+A: $-5000x^4y^3$
+D: $5000x^4y^3$ ;; $-2500x^4y^3$ ;; $-1000x^4y^3$
+S: $2^n=32$ dă $n=5$. $T_4=C_5^3\left(2x^2\right)^2(-5y)^3=10\cdot4x^4\cdot(-125)y^3=-5000x^4y^3$.
+@ 5 geometrie-analitica
+Q: Determinați $m,n\in\mathbb R$ astfel încât dreptele $d_1:\ mx+3y+2=0$ și $d_2:\ 2x+ny-8=0$ să coincidă.
+A: $m=-\frac12,\ n=-12$
+D: $m=\frac12,\ n=12$ ;; $m=-\frac12,\ n=12$ ;; $m=-2,\ n=-12$
+S: Coincidența impune $\frac m2=\frac3n=\frac2{-8}=-\frac14$, deci $m=-\frac12$ și $n=-12$.
+@ 6 geometrie-plana
+Q: Un patrulater $ABCD$ are diagonalele perpendiculare dacă și numai dacă:
+A: $AB^2+CD^2=AD^2+BC^2$
+D: $AB^2+BC^2=CD^2+DA^2$ ;; $AB\cdot CD=AD\cdot BC$ ;; $AC=BD$
+S: $\overrightarrow{AC}\cdot\overrightarrow{BD}=0$ este echivalent cu $AB^2+CD^2=AD^2+BC^2$ (relația se obține din teorema lui Pitagora generalizată).
+
+=== 2008 SM 064 | Model 2008, varianta 64
+@ 1 progresii
+Q: Se consideră șirul $a_n=n^2-n$, $n\ge1$. Calculați $a_{n+1}-a_n$ (semnul ei arată că șirul este strict crescător).
+A: $2n$
+D: $2n+1$ ;; $2n-1$ ;; $n$
+S: $a_{n+1}-a_n=(n+1)^2-(n+1)-n^2+n=2n>0$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=x^2+2x+1$ și $g(x)=x-2008$. Calculați $(f\circ g)(x)$.
+A: $(x-2007)^2$
+D: $(x-2008)^2$ ;; $(x-2009)^2$ ;; $x^2-2007$
+S: $(f\circ g)(x)=(g(x)+1)^2=(x-2007)^2\ge0$.
+@ 3 trigonometrie
+Q: Rezolvați în $(0,\pi)$ ecuația $\operatorname{tg}\left(x+\frac\pi3\right)=\operatorname{tg}\left(\frac\pi2-x\right)$.
+A: $\left\{\frac\pi{12},\frac{7\pi}{12}\right\}$
+D: $\left\{\frac\pi{12},\frac{5\pi}{12}\right\}$ ;; $\left\{\frac\pi6,\frac{2\pi}3\right\}$ ;; $\left\{\frac\pi{12}\right\}$
+S: $x+\frac\pi3=\frac\pi2-x+k\pi$ dă $x=\frac\pi{12}+\frac{k\pi}2$. În $(0,\pi)$: $\frac\pi{12}$ și $\frac{7\pi}{12}$.
+@ 4 combinatorica
+Q: Determinați $x\in\mathbb N$ știind că $C_x^{x-1}+C_{x-1}^{x-3}\le9$.
+A: $\{3,4\}$
+D: $\{3,4,5\}$ ;; $\{4\}$ ;; $\{2,3,4\}$
+S: Trebuie $x\ge3$. $C_x^{x-1}=x$ și $C_{x-1}^{x-3}=\frac{(x-1)(x-2)}2$. Inegalitatea devine $x^2-x-16\le0$, deci $x\le4{,}5$.
+@ 5 geometrie-analitica
+Q: Se consideră dreptele $d_1:\ mx+(m+2)y-1=0$ și $d_2:\ (m+2)x+4my-8=0$. Determinați $m\in\mathbb R$ astfel încât dreptele să fie paralele.
+A: $\left\{-\frac23,\ 2\right\}$
+D: $\{2\}$ ;; $\left\{-\frac23\right\}$ ;; $\{-2,\ 2\}$
+S: Paralelismul: $m\cdot4m=(m+2)^2$, adică $2m=\pm(m+2)$, deci $m=2$ sau $m=-\frac23$ (dreptele nu coincid).
+@ 6 trigonometrie
+Q: Fie $ABC$ un triunghi cu $\operatorname{tg}A=2$ și $\operatorname{tg}B=3$. Determinați măsura unghiului $C$.
+A: $45^\circ$
+D: $30^\circ$ ;; $60^\circ$ ;; $135^\circ$
+S: $\operatorname{tg}C=-\operatorname{tg}(A+B)=-\frac{2+3}{1-6}=1$, deci $C=45^\circ$.
+
+=== 2008 SM 065 | Model 2008, varianta 65
+@ 1 progresii
+Q: Determinați primul termen al progresiei aritmetice $a_1,a_2,13,17,\dots$
+A: $5$
+D: $9$ ;; $4$ ;; $1$
+S: Rația este $17-13=4$, deci $a_2=9$ și $a_1=5$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^3+2$. Calculați $f(x)+f(-x)$ (rezultatul arată că punctul $(0,2)$ este centru de simetrie al graficului).
+A: $4$
+D: $2$ ;; $0$ ;; $2x^3+4$
+S: $f(x)+f(-x)=x^3+2-x^3+2=4=2\cdot2$, deci graficul este simetric față de $(0,2)$.
+@ 3 trigonometrie
+Q: Rezolvați în $[0,2\pi]$ ecuația $3\sin x+\sqrt3\cos x=0$.
+A: $\left\{\frac{5\pi}6,\frac{11\pi}6\right\}$
+D: $\left\{\frac\pi6,\frac{7\pi}6\right\}$ ;; $\left\{\frac{2\pi}3,\frac{5\pi}3\right\}$ ;; $\left\{\frac{5\pi}6,\frac{7\pi}6\right\}$
+S: $\operatorname{tg}x=-\frac{\sqrt3}3$, deci $x=\frac{5\pi}6$ sau $x=\frac{11\pi}6$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de trei cifre, acesta să aibă suma cifrelor egală cu $23$.
+A: $\frac1{60}$
+D: $\frac1{90}$ ;; $\frac1{50}$ ;; $\frac1{45}$
+S: Tripletele de cifre cu suma 23: $\{9,9,5\}$ (3 numere), $\{9,8,6\}$ (6), $\{9,7,7\}$ (3), $\{8,8,7\}$ (3): $15$ numere din $900$, adică $\frac1{60}$.
+@ 5 geometrie-analitica
+Q: Determinați $m\in\mathbb R$, știind că dreptele $d_1:\ mx+3y-2=0$ și $d_2:\ 12x+2y+1=0$ sunt perpendiculare.
+A: $-\frac12$
+D: $\frac12$ ;; $-2$ ;; $2$
+S: Pantele sunt $-\frac m3$ și $-6$, iar produsul lor este $-1$: $2m=-1$.
+@ 6 trigonometrie
+Q: Știind că $\operatorname{tg}\frac\alpha2=\frac1{\sqrt3}$, calculați $\sin\alpha$.
+A: $\frac{\sqrt3}2$
+D: $\frac12$ ;; $\frac{\sqrt3}3$ ;; $\frac{\sqrt2}2$
+S: $\sin\alpha=\frac{2\operatorname{tg}\frac\alpha2}{1+\operatorname{tg}^2\frac\alpha2}=\frac{\frac2{\sqrt3}}{\frac43}=\frac{\sqrt3}2$.
+
+=== 2008 SM 066 | Model 2008, varianta 66
+@ 1 numere-complexe
+Q: Calculați $(2+i)(3-2i)-(1-2i)(2-i)$.
+A: $8+4i$
+D: $8-4i$ ;; $8-6i$ ;; $4+8i$
+S: $(2+i)(3-2i)=8-i$ și $(1-2i)(2-i)=-5i$. Diferența este $8-i+5i=8+4i$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=\{3x\}$. Determinați o perioadă $T\in(1,2)$ a funcției $f$.
+A: $T=\frac43$ (la fel și $T=\frac53$)
+D: $T=\frac32$ ;; $T=\frac54$ ;; $T=\frac74$
+S: $\{3(x+T)\}=\{3x+3T\}=\{3x\}$ dacă $3T\in\mathbb Z$, deci $T=\frac k3$. În $(1,2)$: $\frac43$ și $\frac53$.
+@ 3 trigonometrie
+Q: Rezolvați în $[0,2\pi]$ ecuația $\sqrt3\sin x-\cos x=1$.
+A: $\left\{\frac\pi3,\pi\right\}$
+D: $\left\{\frac\pi6,\pi\right\}$ ;; $\left\{\frac\pi3,\frac{5\pi}3\right\}$ ;; $\left\{\frac\pi3\right\}$
+S: $2\sin\left(x-\frac\pi6\right)=1$ dă $x-\frac\pi6\in\left\{\frac\pi6,\frac{5\pi}6\right\}$, adică $x=\frac\pi3$ sau $x=\pi$.
+@ 4 combinatorica
+Q: Determinați rangul celui mai mare termen al dezvoltării $\left(\frac15+\frac45\right)^{100}$.
+A: $81$
+D: $80$ ;; $82$ ;; $41$
+S: $\frac{T_{k+2}}{T_{k+1}}=\frac{4(100-k)}{k+1}\ge1$ pentru $k\le79{,}8$, deci termenii cresc până la $T_{81}$ ($k=80$) și apoi scad.
+@ 5 vectori
+Q: Se consideră punctele $A(2,3)$, $B(4,5)$, $C(2,2)$ și $D(m,n)$. Determinați $m,n$ astfel încât $ABCD$ să fie paralelogram.
+A: $m=0,\ n=0$
+D: $m=0,\ n=1$ ;; $m=-4,\ n=0$ ;; $m=4,\ n=4$
+S: $D=A+C-B=(2+2-4,\ 3+2-5)=(0,0)$.
+@ 6 geometrie-plana
+Q: Fie $ABCD$ un patrulater cu $AC\cap BD=\{O\}$, iar $S_1,S_2,S_3,S_4$ ariile triunghiurilor $AOB$, $BOC$, $COD$, respectiv $DOA$. Produsul $S_1S_3$ este egal cu:
+A: $S_2S_4$
+D: $S_1S_2$ ;; $S_2+S_4$ ;; $\frac{S_2S_4}2$
+S: $\frac{S_1}{S_2}=\frac{AO}{OC}=\frac{S_4}{S_3}$, deci $S_1S_3=S_2S_4$.

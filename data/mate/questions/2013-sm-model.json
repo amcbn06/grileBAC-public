@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2013-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2013, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $n=\\left(\\sqrt5-1\\right)^2+2\\sqrt5$.",
+  "options": [
+   "$5$",
+   "$6-4\\sqrt5$",
+   "$4$",
+   "$6$"
+  ],
+  "answer": 3,
+  "explanation": "$\\left(\\sqrt5-1\\right)^2=6-2\\sqrt5$, deci $n=6-2\\sqrt5+2\\sqrt5=6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2013, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați valorile reale ale lui $m$ pentru care graficul funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+mx+4$ intersectează axa $Ox$ în două puncte distincte.",
+  "options": [
+   "$[4,+\\infty)$",
+   "$(-\\infty,-4)\\cup(4,+\\infty)$",
+   "$(-4,4)$",
+   "$(-\\infty,-4]\\cup[4,+\\infty)$"
+  ],
+  "answer": 1,
+  "explanation": "Trebuie ca $\\Delta=m^2-16>0$, deci $m\\in(-\\infty,-4)\\cup(4,+\\infty)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2013, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2\\left(2-x^2\\right)=\\log_2x$.",
+  "options": [
+   "$\\{-2,1\\}$",
+   "$1$",
+   "$2$",
+   "$-2$"
+  ],
+  "answer": 1,
+  "explanation": "$2-x^2=x$, deci $x^2+x-2=0$ și $x\\in\\{-2,1\\}$. $x=1$ convine, iar $x=-2$ nu convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2013, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,3,4,5,6,7\\}$. Calculați probabilitatea ca, alegând la întâmplare una dintre submulțimile mulțimii $A$, aceasta să aibă cel mult un element.",
+  "options": [
+   "$\\frac18$",
+   "$\\frac1{32}$",
+   "$\\frac1{16}$",
+   "$\\frac7{128}$"
+  ],
+  "answer": 2,
+  "explanation": "$A$ are $2^7=128$ de submulțimi. Cu cel mult un element sunt $C_7^0+C_7^1=8$. $p=\\frac8{128}=\\frac1{16}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2013, Model, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră punctele $A$, $B$ și $C$ astfel încât $\\overrightarrow{AB}=\\vec i+6\\vec j$ și $\\overrightarrow{BC}=4\\vec i+6\\vec j$. Determinați lungimea segmentului $[AC]$.",
+  "options": [
+   "$13$",
+   "$17$",
+   "$\\sqrt{119}$",
+   "$5$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=5\\vec i+12\\vec j$, deci $AC=\\sqrt{25+144}=13$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2013, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră numerele reale $a$ și $b$ astfel încât $a+b=\\frac\\pi3$. Exprimați $2\\cos b$ în funcție de $\\sin a$ și $\\cos a$.",
+  "options": [
+   "$\\cos a+\\sqrt3\\sin a$",
+   "$\\cos a-\\sqrt3\\sin a$",
+   "$\\sqrt3\\cos a+\\sin a$",
+   "$\\cos a+\\sin a$"
+  ],
+  "answer": 0,
+  "explanation": "$b=\\frac\\pi3-a$, deci $2\\cos b=2\\cos\\left(\\frac\\pi3-a\\right)=2\\left(\\frac12\\cos a+\\frac{\\sqrt3}2\\sin a\\right)=\\cos a+\\sqrt3\\sin a$.",
+  "review_status": "draft"
+ }
+]

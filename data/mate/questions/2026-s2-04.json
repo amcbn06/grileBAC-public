@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2026-s2-04-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2026, Sesiunea 2, varianta 4, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați termenul $b_3$ al progresiei geometrice $(b_n)_{n\\ge1}$, în care $b_1=2$ și $b_2=10$.",
+  "options": [
+   "$20$",
+   "$50$",
+   "$250$",
+   "$30$"
+  ],
+  "answer": 1,
+  "explanation": "Rația este $q=\\frac{b_2}{b_1}=5$, deci $b_3=b_1q^2=2\\cdot25=50$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-s2-04-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2026, Sesiunea 2, varianta 4, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=x-5$ și $g(x)=ax-1$, unde $a$ este număr real. Determinați numărul real $a$ pentru care $(f\\circ g)(2)=2$.",
+  "options": [
+   "$3$",
+   "$4$",
+   "$2$",
+   "$-4$"
+  ],
+  "answer": 1,
+  "explanation": "$g(2)=2a-1$ și $(f\\circ g)(2)=2a-6$. Din $2a-6=2$ rezultă $a=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-s2-04-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2026, Sesiunea 2, varianta 4, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_8x+\\log_8(8-x)=\\log_8(6+x)$.",
+  "options": [
+   "$\\{-6,-1\\}$",
+   "$\\{6\\}$",
+   "$\\{1\\}$",
+   "$\\{1,6\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$\\log_8(8x-x^2)=\\log_8(6+x)$, deci $x^2-7x+6=0$ și $x\\in\\{1,6\\}$, care convin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-s2-04-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2026, Sesiunea 2, varianta 4, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,4,6,8\\}$. Determinați câte numere naturale pare, de două cifre, se pot forma cu cifre din mulțimea $A$.",
+  "options": [
+   "$25$",
+   "$20$",
+   "$16$",
+   "$10$"
+  ],
+  "answer": 1,
+  "explanation": "Cifra unităților se alege în 4 moduri (2, 4, 6 sau 8), iar cifra zecilor în 5 moduri: $4\\cdot5=20$ numere.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-s2-04-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2026, Sesiunea 2, varianta 4, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,3)$, $B(2,2)$ și $C(4,6)$. Determinați ecuația dreptei $d$ care trece prin $B$ și este paralelă cu dreapta $AC$.",
+  "options": [
+   "$y=x$",
+   "$y=x+2$",
+   "$y=-x+4$",
+   "$y=3x-4$"
+  ],
+  "answer": 0,
+  "explanation": "$m_{AC}=\\frac{6-3}{4-1}=1$, deci $m_d=1$. Ecuația este $y-2=x-2$, adică $y=x$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2026-s2-04-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2026,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2026, Sesiunea 2, varianta 4, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră expresia $E(x)=3\\operatorname{tg}\\frac x3+\\sin x-2\\sin\\frac{2x}{3}$. Calculați $E\\left(\\frac\\pi2\\right)$.",
+  "options": [
+   "$\\sqrt3$",
+   "$1+\\sqrt3$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "$\\operatorname{tg}\\frac\\pi6=\\frac1{\\sqrt3}$, $\\sin\\frac\\pi2=1$, $\\sin\\frac\\pi3=\\frac{\\sqrt3}{2}$. Deci $E\\left(\\frac\\pi2\\right)=\\sqrt3+1-\\sqrt3=1$.",
+  "review_status": "draft"
+ }
+]

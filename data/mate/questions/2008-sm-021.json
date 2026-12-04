@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-021-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 21, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor complexe ecuația $x^2-8x+25=0$.",
+  "options": [
+   "$\\{3-4i,\\ 3+4i\\}$",
+   "$\\{4-3i,\\ 4+3i\\}$",
+   "$\\{-4-3i,\\ -4+3i\\}$",
+   "$\\{4-i,\\ 4+i\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$\\Delta=64-100=-36$, deci $x=\\frac{8\\pm6i}2=4\\pm3i$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-021-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 21, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valorile lui $a\\in\\mathbb R$ pentru care axa $Ox$ intersectează graficul funcției $f(x)=(a+1)x^2+3(a-1)x+a-1$ în două puncte distincte.",
+  "options": [
+   "$\\left(1,\\frac{13}5\\right)$",
+   "$(-\\infty,-1)\\cup\\left(\\frac{13}5,\\infty\\right)$",
+   "$(-\\infty,1)\\cup\\left(\\frac{13}5,\\infty\\right)$",
+   "$(-\\infty,-1)\\cup(-1,1)\\cup\\left(\\frac{13}5,\\infty\\right)$"
+  ],
+  "answer": 3,
+  "explanation": "Trebuie $a\\ne-1$ și $\\Delta=(a-1)(5a-13)>0$, adică $a<1$ sau $a>\\frac{13}5$, cu $a\\ne-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-021-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 21, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\sqrt{x+8-6\\sqrt{x-1}}+\\sqrt{4x-3-4\\sqrt{x-1}}=3$.",
+  "options": [
+   "$\\{1,\\ 2\\}$",
+   "$\\left\\{\\frac{10}9,\\ 2\\right\\}$",
+   "$\\left\\{\\frac{10}9\\right\\}$",
+   "$\\{2\\}$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $t=\\sqrt{x-1}$ expresiile devin $(t-3)^2$ și $(2t-1)^2$, deci $|t-3|+|2t-1|=3$. Soluțiile sunt $t=1$ și $t=\\frac13$, adică $x=2$ și $x=\\frac{10}9$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-021-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 21, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Care eveniment are probabilitatea mai mare: să se obțină suma $7$ aruncând două zaruri, sau să se obțină suma $10$ aruncând trei zaruri?",
+  "options": [
+   "nu se poate decide",
+   "au aceeași probabilitate",
+   "suma $7$ cu două zaruri ($\\frac16>\\frac18$)",
+   "suma $10$ cu trei zaruri"
+  ],
+  "answer": 2,
+  "explanation": "Pentru două zaruri: $\\frac6{36}=\\frac16$. Pentru trei zaruri, suma $10$ se obține în $27$ de moduri din $216$: $\\frac{27}{216}=\\frac18$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-021-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 21, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați ecuația perpendicularei duse din punctul $A(1,2)$ pe dreapta $d:\\ x+y-1=0$.",
+  "options": [
+   "$y=-x+1$",
+   "$y=x+1$",
+   "$y=x-1$",
+   "$y=-x+3$"
+  ],
+  "answer": 1,
+  "explanation": "$m_d=-1$, deci panta perpendicularei este $1$: $y-2=x-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-021-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 21, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Într-un triunghi $ABC$ are loc relația $a^2+b^2=2c^2$. Calculați $\\cos^2A+\\cos^2B-2\\cos^2C$.",
+  "options": [
+   "$0$",
+   "$-1$",
+   "$1$",
+   "$\\cos^2C$"
+  ],
+  "answer": 0,
+  "explanation": "Din teorema cosinusului și relația dată rezultă $\\cos^2A+\\cos^2B=2\\cos^2C$. (Verificare: triunghi echilateral, $\\frac14+\\frac14=2\\cdot\\frac14$.)",
+  "review_status": "draft"
+ }
+]

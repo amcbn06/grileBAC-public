@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-052-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 52, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=|4x-8|-2|4-2x|$. Calculați $f(x)$.",
+  "options": [
+   "$-4|x-2|$",
+   "$4|x-2|$",
+   "$0$",
+   "$8|x-2|$"
+  ],
+  "answer": 2,
+  "explanation": "$|4x-8|=4|x-2|$ și $2|4-2x|=4|x-2|$, deci $f(x)=0$ pentru orice $x$ (funcție constantă).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-052-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 52, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valorile lui $a\\in\\mathbb R^*$ pentru care parabola $y=ax^2-2(a+1)x+a-1$ și dreapta $y=2x+3$ au două puncte distincte comune.",
+  "options": [
+   "$\\left(-\\frac12,\\infty\\right)$",
+   "$\\left[-\\frac12,0\\right)\\cup(0,\\infty)$",
+   "$\\left(-\\frac12,0\\right)\\cup(0,\\infty)$",
+   "$\\left(-\\infty,-\\frac12\\right)$"
+  ],
+  "answer": 2,
+  "explanation": "$ax^2-(2a+4)x+a-4=0$ cu $\\Delta'=(a+2)^2-a(a-4)=8a+4>0$, deci $a>-\\frac12$; cum $a\\ne0$, $a\\in\\left(-\\frac12,0\\right)\\cup(0,\\infty)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-052-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 52, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\sqrt[3]{x-1}+1=x$.",
+  "options": [
+   "$\\{0,1\\}$",
+   "$\\{-1,0,1\\}$",
+   "$\\{1,2\\}$",
+   "$\\{0,1,2\\}$"
+  ],
+  "answer": 3,
+  "explanation": "Cu $t=\\sqrt[3]{x-1}$: $t+1=t^3+1$, deci $t^3=t$ și $t\\in\\{0,1,-1\\}$, adică $x\\in\\{1,2,0\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-052-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 52, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul termenilor iraționali ai dezvoltării $\\left(\\sqrt[3]5+1\\right)^{144}$.",
+  "options": [
+   "$95$",
+   "$96$",
+   "$97$",
+   "$49$"
+  ],
+  "answer": 1,
+  "explanation": "$T_{k+1}=C_{144}^k\\,5^{\\frac{144-k}3}$ este rațional dacă $3\\mid k$ ($49$ termeni). Dezvoltarea are $145$ de termeni, deci $145-49=96$ sunt iraționali.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-052-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 52, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $m\\in\\mathbb R$ astfel încât vectorii $\\vec u=(m+1)\\vec i+8\\vec j$ și $\\vec v=(m-1)\\vec i-4\\vec j$ să fie coliniari.",
+  "options": [
+   "$-\\frac13$",
+   "$3$",
+   "$\\frac13$",
+   "$\\frac12$"
+  ],
+  "answer": 2,
+  "explanation": "$(m+1)(-4)-8(m-1)=0$ dă $-12m+4=0$, deci $m=\\frac13$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-052-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 52, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Triunghiul $ABC$ are lungimile laturilor $AB=5$, $BC=7$ și $AC=8$. Calculați $m(\\angle A)$.",
+  "options": [
+   "$30^\\circ$",
+   "$45^\\circ$",
+   "$120^\\circ$",
+   "$60^\\circ$"
+  ],
+  "answer": 3,
+  "explanation": "$\\cos A=\\frac{25+64-49}{2\\cdot5\\cdot8}=\\frac12$, deci $A=60^\\circ$.",
+  "review_status": "draft"
+ }
+]

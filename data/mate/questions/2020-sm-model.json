@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2020-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2020, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Suma primilor trei termeni ai progresiei aritmetice $(a_n)_{n\\ge1}$ este egală cu $30$. Determinați $a_2$.",
+  "options": [
+   "$10$",
+   "$15$",
+   "$5$",
+   "$30$"
+  ],
+  "answer": 0,
+  "explanation": "$a_1+a_2+a_3=3a_2$, deoarece $2a_2=a_1+a_3$. Din $3a_2=30$ rezultă $a_2=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2020, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-6x+9$. Calculați $(f\\circ f)(3)$.",
+  "options": [
+   "$3$",
+   "$0$",
+   "$81$",
+   "$9$"
+  ],
+  "answer": 3,
+  "explanation": "$f(3)=0$, deci $(f\\circ f)(3)=f(0)=9$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2020, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(x-6)=6-\\log_2(x+6)$.",
+  "options": [
+   "$10$",
+   "$8$",
+   "$\\{-10,10\\}$",
+   "$-10$"
+  ],
+  "answer": 0,
+  "explanation": "$\\log_2\\left((x-6)(x+6)\\right)=6$, deci $x^2-36=64$ și $x^2=100$. $x=-10$ nu convine, iar $x=10$ convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2020, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați câte numere naturale de două cifre distincte se pot forma cu elementele mulțimii $\\{0,1,2,3,4,5\\}$.",
+  "options": [
+   "$30$",
+   "$36$",
+   "$20$",
+   "$25$"
+  ],
+  "answer": 3,
+  "explanation": "Cifra zecilor, fiind nenulă, se alege în 5 moduri, iar cifra unităților, diferită de ea, în 5 moduri: $5\\cdot5=25$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2020, Model, item 5"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, punctul $D$ mijlocul laturii $AC$ și punctul $E$ mijlocul segmentului $BD$. Exprimați vectorul $\\overrightarrow{CE}$ în funcție de $\\overrightarrow{CA}$ și $\\overrightarrow{BC}$.",
+  "options": [
+   "$\\frac14\\overrightarrow{CA}-\\frac12\\overrightarrow{BC}$",
+   "$\\frac14\\overrightarrow{CA}+\\frac12\\overrightarrow{BC}$",
+   "$\\frac12\\overrightarrow{CA}-\\frac14\\overrightarrow{BC}$",
+   "$\\frac14\\overrightarrow{CA}-\\frac14\\overrightarrow{BC}$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{CE}=\\frac12\\left(\\overrightarrow{CD}+\\overrightarrow{CB}\\right)$, cu $\\overrightarrow{CD}=\\frac12\\overrightarrow{CA}$ și $\\overrightarrow{CB}=-\\overrightarrow{BC}$. Rezultă $\\overrightarrow{CE}=\\frac14\\overrightarrow{CA}-\\frac12\\overrightarrow{BC}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2020, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ cu $AB=2\\sqrt3$, $A=\\frac\\pi4$ și $B=\\frac{5\\pi}{12}$. Determinați raza cercului circumscris triunghiului $ABC$.",
+  "options": [
+   "$2$",
+   "$4$",
+   "$\\sqrt3$",
+   "$2\\sqrt3$"
+  ],
+  "answer": 0,
+  "explanation": "$C=\\pi-(A+B)=\\frac\\pi3$, deci $\\sin C=\\frac{\\sqrt3}2$. Din $\\frac{AB}{\\sin C}=2R$ rezultă $R=\\frac{2\\sqrt3}{\\sqrt3}=2$.",
+  "review_status": "draft"
+ }
+]

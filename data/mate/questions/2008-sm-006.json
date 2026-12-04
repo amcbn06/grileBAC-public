@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-006-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 6, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați suma tuturor numerelor naturale de trei cifre care se divid cu $13$.",
+  "options": [
+   "$37128$",
+   "$75348$",
+   "$37674$",
+   "$38766$"
+  ],
+  "answer": 2,
+  "explanation": "Termenii sunt $104,117,\\dots,988$ (progresie cu 69 de termeni). Suma este $\\frac{(104+988)\\cdot69}2=37674$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-006-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 6, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați funcția $f$ de gradul al doilea, dacă $f(-1)=1$, $f(0)=1$, $f(1)=3$.",
+  "options": [
+   "$f(x)=x^2+2x+1$",
+   "$f(x)=x^2+x+1$",
+   "$f(x)=x^2-x+1$",
+   "$f(x)=2x^2+x+1$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $f=ax^2+bx+c$: $c=1$, $a-b=0$, $a+b=2$, deci $a=b=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-006-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 6, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea $[0,2\\pi)$ ecuația $\\cos\\left(\\frac\\pi2-3x\\right)=\\sin x$.",
+  "options": [
+   "$\\left\\{0,\\frac\\pi2,\\pi,\\frac{3\\pi}2\\right\\}$",
+   "$\\left\\{\\frac\\pi4,\\frac{3\\pi}4,\\frac{5\\pi}4,\\frac{7\\pi}4\\right\\}$",
+   "$\\left\\{0,\\frac\\pi4,\\frac{3\\pi}4,\\pi,\\frac{5\\pi}4,\\frac{7\\pi}4\\right\\}$",
+   "$\\{0,\\pi\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$\\sin3x=\\sin x$ dă $2\\cos2x\\sin x=0$. $\\sin x=0$ dă $0,\\pi$; $\\cos2x=0$ dă $x=\\frac\\pi4+\\frac{k\\pi}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-006-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 6, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Câte numere de trei cifre distincte se pot forma cu cifrele $0,2,4,6$ sau $8$?",
+  "options": [
+   "$48$",
+   "$60$",
+   "$64$",
+   "$100$"
+  ],
+  "answer": 0,
+  "explanation": "Cifra sutelor în 4 moduri (nenulă), a zecilor în 4 moduri, a unităților în 3: $4\\cdot4\\cdot3=48$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-006-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 6, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ cu vârfurile $A(1,2)$, $B(2,-2)$ și $C(4,6)$. Calculați $\\operatorname{tg}B$.",
+  "options": [
+   "$-\\frac8{15}$",
+   "$\\frac{15}8$",
+   "$\\frac45$",
+   "$\\frac8{15}$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{BA}=(-1,4)$ și $\\overrightarrow{BC}=(2,8)$. Produsul scalar este $30$, iar determinantul în modul $16$, deci $\\operatorname{tg}B=\\frac{16}{30}=\\frac8{15}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-006-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 6, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea razei cercului circumscris triunghiului $ABC$, știind că $AB=6$ și $C=\\frac\\pi6$.",
+  "options": [
+   "$6\\sqrt3$",
+   "$3$",
+   "$12$",
+   "$6$"
+  ],
+  "answer": 3,
+  "explanation": "$2R=\\frac{AB}{\\sin C}=12$, deci $R=6$.",
+  "review_status": "draft"
+ }
+]

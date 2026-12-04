@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-024-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 24, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați produsul $\\left(z+z^{-1}\\right)\\left(z^2+z^{-2}\\right)\\cdots\\left(z^{2008}+z^{-2008}\\right)$, pentru $z=\\frac{-1+i\\sqrt3}2$.",
+  "options": [
+   "$2^{669}$",
+   "$2^{1339}$",
+   "$-2^{1339}$",
+   "$-2^{669}$"
+  ],
+  "answer": 3,
+  "explanation": "$z^3=1$. Dacă $3\\mid k$: $z^k+z^{-k}=2$ (669 factori). Altfel $z^k+z^{-k}=-1$ (1339 factori). Produsul este $2^{669}\\cdot(-1)^{1339}=-2^{669}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-024-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 24, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați funcția de gradul al doilea $f:\\mathbb R\\to\\mathbb R$, știind că $f(-1)=4$, $f(1)=2$, $f(2)=7$.",
+  "options": [
+   "$f(x)=2x^2-x+1$",
+   "$f(x)=x^2-x+3$",
+   "$f(x)=2x^2+x+1$",
+   "$f(x)=2x^2-x+3$"
+  ],
+  "answer": 0,
+  "explanation": "Din $f(-1)$ și $f(1)$: $b=-1$ și $a+c=3$. Din $f(2)=4a-2+c=7$ rezultă $a=2$, $c=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-024-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 24, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\log_2x+\\log_4x+\\log_8x=\\frac{11}6$.",
+  "options": [
+   "$4$",
+   "$\\frac12$",
+   "$2$",
+   "$8$"
+  ],
+  "answer": 2,
+  "explanation": "$\\log_2x\\left(1+\\frac12+\\frac13\\right)=\\frac{11}6\\log_2x=\\frac{11}6$, deci $\\log_2x=1$ și $x=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-024-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 24, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Dezvoltați și simplificați $(1+x)^5+(1-x)^5$. (Pentru $|x|\\ge1$, rezultatul este cel puțin $32$.)",
+  "options": [
+   "$2+20x^2+5x^4$",
+   "$2+20x^2+10x^4$",
+   "$2+20x+10x^4$",
+   "$2+10x^2+10x^4$"
+  ],
+  "answer": 1,
+  "explanation": "Termenii cu $x$ la putere impară se anulează: $2\\left(C_5^0+C_5^2x^2+C_5^4x^4\\right)=2+20x^2+10x^4$. Pentru $|x|\\ge1$ valoarea este $\\ge32$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-024-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 24, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați ecuația înălțimii duse din $B$ în triunghiul $ABC$, știind că $A(0,9)$, $B(2,-1)$, $C(5,-3)$.",
+  "options": [
+   "$12x+5y-19=0$",
+   "$5x+12y+2=0$",
+   "$5x-12y-22=0$",
+   "$5x-12y+22=0$"
+  ],
+  "answer": 2,
+  "explanation": "$\\overrightarrow{AC}=(5,-12)$ este normal la înălțime: $5(x-2)-12(y+1)=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-024-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 24, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\left(2\\vec i+5\\vec j\\right)\\cdot\\left(3\\vec i-4\\vec j\\right)-\\left(5\\vec i-3\\vec j\\right)\\cdot\\left(2\\vec i+4\\vec j\\right)$.",
+  "options": [
+   "$-12$",
+   "$-14$",
+   "$12$",
+   "$-16$"
+  ],
+  "answer": 0,
+  "explanation": "Primul produs este $6-20=-14$, al doilea $10-12=-2$. Diferența este $-14+2=-12$.",
+  "review_status": "draft"
+ }
+]

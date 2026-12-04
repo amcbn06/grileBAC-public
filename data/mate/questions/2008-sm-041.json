@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-041-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 41, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $a=\\lg2$ și $b=\\lg3$. Exprimați $(2-2a)\\log_{25}12$ în funcție de $a$ și $b$.",
+  "options": [
+   "$2a+b$",
+   "$a+2b$",
+   "$\\frac{2a+b}2$",
+   "$2a+2b$"
+  ],
+  "answer": 0,
+  "explanation": "$\\log_{25}12=\\frac{\\lg12}{\\lg25}=\\frac{2a+b}{2(1-a)}$ (deoarece $\\lg5=1-a$). Înmulțind cu $2-2a$ se obține $2a+b$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-041-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 41, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați imaginea funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=\\frac{2x}{x^2+1}$.",
+  "options": [
+   "$[-1,1]$",
+   "$[-2,2]$",
+   "$[0,1]$",
+   "$(-1,1)$"
+  ],
+  "answer": 0,
+  "explanation": "Din $y(x^2+1)=2x$: $yx^2-2x+y=0$, cu $\\Delta=4-4y^2\\ge0$, adică $y\\in[-1,1]$ (pentru $y=0$, $x=0$).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-041-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 41, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $3^{x+1}=-3x-2$.",
+  "options": [
+   "$-2$",
+   "$1$",
+   "$0$",
+   "$-1$"
+  ],
+  "answer": 3,
+  "explanation": "Membrul stâng este strict crescător, cel drept strict descrescător, deci soluția este unică. Pentru $x=-1$: $3^0=1=-3(-1)-2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-041-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 41, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul funcțiilor $f:\\{1,2,3\\}\\to\\{1,2,3,4\\}$ care nu sunt injective.",
+  "options": [
+   "$40$",
+   "$64$",
+   "$24$",
+   "$48$"
+  ],
+  "answer": 0,
+  "explanation": "Total $4^3=64$, injective $4\\cdot3\\cdot2=24$. Neinjective: $64-24=40$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-041-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 41, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră punctele $A(2,-1)$ și $B(-1,1)$. Determinați ecuația dreptei care trece prin originea axelor și este paralelă cu dreapta $AB$.",
+  "options": [
+   "$y=-\\frac32x$",
+   "$y=-\\frac23x+1$",
+   "$y=-\\frac23x$",
+   "$y=\\frac23x$"
+  ],
+  "answer": 2,
+  "explanation": "$m_{AB}=\\frac{1+1}{-1-2}=-\\frac23$, iar dreapta trece prin origine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-041-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 41, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $a$ și $b$ numere reale astfel încât $\\sin a+\\sin b=1$ și $\\cos a+\\cos b=\\frac12$. Calculați $\\cos(a-b)$.",
+  "options": [
+   "$-\\frac38$",
+   "$\\frac38$",
+   "$-\\frac34$",
+   "$-\\frac58$"
+  ],
+  "answer": 0,
+  "explanation": "Ridicând la pătrat și adunând: $2+2(\\cos a\\cos b+\\sin a\\sin b)=1+\\frac14$, deci $2\\cos(a-b)=-\\frac34$ și $\\cos(a-b)=-\\frac38$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2016-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2016, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $x$, știind că numerele $7$, $3x$ și $x^2+2$ sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice.",
+  "options": [
+   "$\\{3,6\\}$",
+   "$-3$",
+   "$6$",
+   "$3$"
+  ],
+  "answer": 3,
+  "explanation": "$7+x^2+2=2\\cdot3x$, deci $x^2-6x+9=0$ și $x=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2016, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $m$, știind că parabola asociată funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-2x+m$ este tangentă axei $Ox$.",
+  "options": [
+   "$1$",
+   "$2$",
+   "$-1$",
+   "$0$"
+  ],
+  "answer": 0,
+  "explanation": "Tangența înseamnă $\\Delta=0$, adică $4-4m=0$, deci $m=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2016, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\left(\\frac12\\right)^{4x-9}=32^x$.",
+  "options": [
+   "$1$",
+   "$\\frac94$",
+   "$-1$",
+   "$9$"
+  ],
+  "answer": 0,
+  "explanation": "$2^{-4x+9}=2^{5x}$, deci $-4x+9=5x$ și $x=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2016, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\left\\{\\sqrt1,\\sqrt2,\\sqrt3,\\sqrt4,\\sqrt5,\\sqrt6\\right\\}$. Calculați probabilitatea ca, alegând o submulțime a mulțimii $A$, aceasta să aibă cel mult două elemente.",
+  "options": [
+   "$\\frac{13}{32}$",
+   "$\\frac{11}{64}$",
+   "$\\frac7{32}$",
+   "$\\frac{11}{32}$"
+  ],
+  "answer": 3,
+  "explanation": "$A$ are $2^6=64$ de submulțimi. Cu cel mult două elemente sunt $C_6^0+C_6^1+C_6^2=1+6+15=22$. $p=\\frac{22}{64}=\\frac{11}{32}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2016, Model, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-1,0)$, $B(1,0)$ și $C(1,4)$. Determinați ecuația dreptei care trece prin $B$ și este paralelă cu mediana din $A$ a triunghiului $ABC$.",
+  "options": [
+   "$y=x+1$",
+   "$y=2x-2$",
+   "$y=x-1$",
+   "$y=-x+1$"
+  ],
+  "answer": 2,
+  "explanation": "Mijlocul lui $BC$ este $M(1,2)$ și $m_{AM}=\\frac{2-0}{1-(-1)}=1$. Dreapta prin $B$ cu panta 1 este $y=x-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2016, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea razei cercului circumscris triunghiului $ABC$, în care $A=\\frac{3\\pi}4$ și $BC=\\sqrt2$.",
+  "options": [
+   "$2$",
+   "$1$",
+   "$\\sqrt2$",
+   "$\\frac12$"
+  ],
+  "answer": 1,
+  "explanation": "$2R=\\frac{BC}{\\sin A}=\\frac{\\sqrt2}{\\sqrt2/2}=2$, deci $R=1$.",
+  "review_status": "draft"
+ }
+]

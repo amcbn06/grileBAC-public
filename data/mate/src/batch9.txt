@@ -1,0 +1,255 @@
+=== 2015 SM Model
+@ 1 numere-complexe
+Q: Se consideră numărul complex $z=1+i$. Calculați $(z-1)^2$.
+A: $-1$
+D: $1$ ;; $2i$ ;; $-2$
+S: $(z-1)^2=i^2=-1$.
+@ 2 functii-ecuatii
+Q: Se consideră $x_1$ și $x_2$ soluțiile ecuației $x^2-5x+3=0$. Calculați $3(x_1+x_2)-4x_1x_2$.
+A: $3$
+D: $27$ ;; $-3$ ;; $15$
+S: $x_1+x_2=5$ și $x_1x_2=3$, deci $3\cdot5-4\cdot3=3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $4^x-3\cdot2^x+2=0$.
+A: $\{0,1\}$
+D: $\{0\}$ ;; $\{1\}$ ;; $\{1,2\}$
+S: Cu $t=2^x$: $t^2-3t+2=0$, deci $(t-1)(t-2)=0$ și $2^x\in\{1,2\}$, adică $x\in\{0,1\}$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie divizibil cu $13$.
+A: $\frac7{90}$
+D: $\frac17$ ;; $\frac1{13}$ ;; $\frac1{10}$
+S: Sunt 90 de cazuri posibile și 7 numere de două cifre divizibile cu 13 ($13,26,\dots,91$). $p=\frac7{90}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră dreapta $d$ de ecuație $y=3x+4$ și punctul $A(1,0)$. Determinați ecuația paralelei duse prin $A$ la dreapta $d$.
+A: $y=3x-3$
+D: $y=3x+4$ ;; $y=-\frac13x+\frac13$ ;; $y=3x+3$
+S: Paralela are panta 3, deci ecuația este $y-0=3(x-1)$, adică $y=3x-3$.
+@ 6 trigonometrie
+Q: Calculați raza cercului circumscris triunghiului $ABC$, știind că $AB=12$ și $C=\frac\pi6$.
+A: $12$
+D: $6$ ;; $24$ ;; $12\sqrt3$
+S: $\sin C=\frac12$ și $\frac{AB}{\sin C}=2R$, deci $2R=24$ și $R=12$.
+
+=== 2015 SM Simulare
+@ 1 numere-complexe
+Q: Calculați partea reală a numărului complex $z=\frac{3+2i}{2-3i}$.
+A: $0$
+D: $1$ ;; $\frac{12}{13}$ ;; $\frac6{13}$
+S: $z=\frac{(3+2i)(2+3i)}{4+9}=\frac{13i}{13}=i$, deci partea reală este $0$.
+@ 2 functii-ecuatii
+Q: Determinați numărul real $a$, știind că funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2+x-a$ are graficul tangent axei $Ox$.
+A: $-\frac14$
+D: $\frac14$ ;; $-4$ ;; $-\frac12$
+S: Tangența înseamnă $\Delta=0$. $\Delta=1+4a$, deci $a=-\frac14$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $2^{2x}+3\cdot4^x-16=0$.
+A: $1$
+D: $2$ ;; $0$ ;; $\frac12$
+S: $4^x+3\cdot4^x=16$, deci $4\cdot4^x=16$, $4^x=4$ și $x=1$.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\{1,2,3,4,5,6,7\}$. Calculați probabilitatea ca, alegând una dintre submulțimile cu două elemente ale lui $A$, aceasta să aibă un singur element par.
+A: $\frac47$
+D: $\frac37$ ;; $\frac12$ ;; $\frac57$
+S: Sunt $C_7^2=21$ de cazuri posibile. Un element par (3 variante) și unul impar (4 variante): $3\cdot4=12$ cazuri favorabile. $p=\frac{12}{21}=\frac47$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $M(2,3)$ și $N(4,1)$. Determinați ecuația mediatoarei segmentului $MN$.
+A: $y=x-1$
+D: $y=x+1$ ;; $y=-x+4$ ;; $y=x-2$
+S: Mijlocul lui $MN$ este $P(3,2)$ și $m_{MN}=-1$, deci panta mediatoarei este $1$. Ecuația este $y-2=x-3$, adică $y=x-1$.
+@ 6 trigonometrie
+Q: Calculați $\left(\sin x+\sin(\pi-x)\right)^2+\left(\cos x+\cos(2\pi-x)\right)^2$, pentru orice număr real $x$.
+A: $4$
+D: $2$ ;; $1$ ;; $8$
+S: $\sin(\pi-x)=\sin x$ și $\cos(2\pi-x)=\cos x$. Expresia este $(2\sin x)^2+(2\cos x)^2=4$.
+
+=== 2015 SS 09
+@ 1 numere-complexe
+Q: Se consideră numerele complexe $z_1=2+3i$ și $z_2=1-3i$. Calculați $z_1+z_2$.
+A: $3$
+D: $3+6i$ ;; $1$ ;; $-3$
+S: $z_1+z_2=(2+1)+(3-3)i=3$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=x-1$ și $g(x)=3x$. Calculați $(f\circ g)(1)$.
+A: $2$
+D: $0$ ;; $3$ ;; $4$
+S: $g(1)=3$, deci $(f\circ g)(1)=f(3)=2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $4^x-64=0$.
+A: $3$
+D: $4$ ;; $2$ ;; $16$
+S: $4^x=64=4^3$, deci $x=3$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie divizibil cu $7$.
+A: $\frac{13}{90}$
+D: $\frac17$ ;; $\frac7{45}$ ;; $\frac2{15}$
+S: Sunt 90 de cazuri posibile și 13 numere de două cifre divizibile cu 7. $p=\frac{13}{90}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră dreapta $d$ de ecuație $y=4x+1$ și punctul $A(2,0)$. Determinați ecuația paralelei duse prin $A$ la dreapta $d$.
+A: $y=4x-8$
+D: $y=4x+1$ ;; $y=4x+8$ ;; $y=-\frac14x+\frac12$
+S: Paralela are panta 4, deci ecuația este $y=4(x-2)$, adică $y=4x-8$.
+@ 6 trigonometrie
+Q: Calculați $\sin(\pi-x)\sin x-\cos(\pi-x)\cos x$, pentru orice număr real $x$.
+A: $1$
+D: $0$ ;; $-1$ ;; $\cos2x$
+S: $\sin(\pi-x)=\sin x$ și $\cos(\pi-x)=-\cos x$. Expresia este $\sin^2x+\cos^2x=1$.
+
+=== 2014 S1 01
+@ 1 progresii
+Q: Se consideră progresia aritmetică $(a_n)_{n\ge1}$ cu $a_1=6$ și $a_2=12$. Calculați suma primilor trei termeni ai progresiei.
+A: $36$
+D: $24$ ;; $30$ ;; $42$
+S: Rația este $6$, deci $a_3=18$ și $a_1+a_2+a_3=6+12+18=36$.
+@ 2 functii-ecuatii
+Q: Determinați coordonatele vârfului parabolei asociate funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2+2x+4$.
+A: $V(-1,3)$
+D: $V(1,3)$ ;; $V(-1,4)$ ;; $V(-2,4)$
+S: $x_V=-\frac{2}{2}=-1$ și $y_V=f(-1)=1-2+4=3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\left(3^x-1\right)\left(3^x-3\right)=0$.
+A: $\{0,1\}$
+D: $\{1\}$ ;; $\{1,3\}$ ;; $\{0,3\}$
+S: $3^x=1$ sau $3^x=3$, deci $x\in\{0,1\}$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de două cifre, acesta să conțină cifra $1$.
+A: $\frac15$
+D: $\frac19$ ;; $\frac1{10}$ ;; $\frac29$
+S: Sunt 90 de cazuri posibile. Numerele cu cifra 1 sunt $10,\dots,19$ (10 numere) și $21,31,\dots,91$ (8 numere): 18 cazuri favorabile. $p=\frac{18}{90}=\frac15$.
+@ 5 vectori
+Q: Se consideră triunghiul echilateral $ABC$ cu $AB=2$. Calculați lungimea vectorului $\overrightarrow{AB}+\overrightarrow{BC}$.
+A: $2$
+D: $4$ ;; $2\sqrt3$ ;; $1$
+S: $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$, iar $AC=2$.
+@ 6 geometrie-plana
+Q: Calculați aria triunghiului isoscel $ABC$, știind că $A=\frac\pi2$ și $AC=4$.
+A: $8$
+D: $16$ ;; $4$ ;; $4\sqrt2$
+S: Triunghiul este dreptunghic isoscel, deci $AB=AC=4$ și aria este $\frac{4\cdot4}{2}=8$.
+
+=== 2014 S1R 05
+@ 1 progresii
+Q: Determinați numărul real $x$, știind că numerele $2$, $4$ și $x+5$ sunt termeni consecutivi ai unei progresii geometrice.
+A: $3$
+D: $5$ ;; $11$ ;; $-3$
+S: $4^2=2(x+5)$, deci $x+5=8$ și $x=3$.
+@ 2 functii-ecuatii
+Q: Determinați numărul punctelor de intersecție ale parabolei asociate funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2+x+4$ cu axa $Ox$.
+A: $0$
+D: $1$ ;; $2$ ;; $4$
+S: $\Delta=1-16=-15<0$, iar parabola este situată deasupra axei $Ox$, deci nu o intersectează.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\sqrt[3]{x^2-1}=2$.
+A: $\{-3,3\}$
+D: $\{3\}$ ;; $\{-3\}$ ;; $\{-9,9\}$
+S: $x^2-1=8$, deci $x^2=9$ și $x\in\{-3,3\}$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă suma cifrelor egală cu $7$.
+A: $\frac7{90}$
+D: $\frac1{10}$ ;; $\frac1{15}$ ;; $\frac4{45}$
+S: Sunt 90 de cazuri posibile. Numerele cu suma cifrelor 7 sunt $16,25,34,43,52,61,70$: 7 cazuri favorabile. $p=\frac7{90}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(-1,4)$ și $B(1,2)$. Calculați lungimea segmentului $OM$, unde $M$ este mijlocul segmentului $AB$.
+A: $3$
+D: $\sqrt{10}$ ;; $\sqrt{13}$ ;; $5$
+S: $M(0,3)$, deci $OM=3$.
+@ 6 trigonometrie
+Q: Știind că $x\in\left(0,\frac\pi2\right)$ și $\cos x=\frac{\sqrt3}2$, calculați $\sin2x$.
+A: $\frac{\sqrt3}2$
+D: $\frac12$ ;; $\frac{\sqrt3}4$ ;; $1$
+S: $x=\frac\pi6$, deci $\sin2x=\sin\frac\pi3=\frac{\sqrt3}2$.
+
+=== 2014 S2 07
+@ 1 numere-complexe
+Q: Determinați partea reală a numărului complex $z=1+2i+3i^2$.
+A: $-2$
+D: $2$ ;; $1$ ;; $-1$
+S: $z=1+2i-3=-2+2i$, deci partea reală este $-2$.
+@ 2 functii-ecuatii
+Q: Determinați coordonatele punctului de intersecție a graficelor funcțiilor $f,g:\mathbb R\to\mathbb R$, $f(x)=x-1$ și $g(x)=3x-5$.
+A: $(2,1)$
+D: $(1,2)$ ;; $(2,-1)$ ;; $(-2,-3)$
+S: $x-1=3x-5$, deci $x=2$ și $y=f(2)=1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $3^{x^2-x}=3^{2x}$.
+A: $\{0,3\}$
+D: $\{0\}$ ;; $\{3\}$ ;; $\{-3,0\}$
+S: $x^2-x=2x$, deci $x^2-3x=0$ și $x\in\{0,3\}$.
+@ 4 combinatorica
+Q: Determinați câte numere naturale pare, de două cifre, se pot forma cu cifrele $0$, $1$, $2$ și $3$.
+A: $6$
+D: $8$ ;; $9$ ;; $12$
+S: Cifra unităților este 0 sau 2 (2 moduri), iar cifra zecilor se alege în 3 moduri (1, 2 sau 3): $3\cdot2=6$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră vectorii $\overrightarrow{AB}=3\vec i+2\vec j$ și $\overrightarrow{AC}=(m+1)\vec i+4\vec j$, unde $m$ este număr real. Determinați numărul real $m$ știind că $\overrightarrow{AC}=2\overrightarrow{AB}$.
+A: $5$
+D: $3$ ;; $4$ ;; $7$
+S: $2\overrightarrow{AB}=6\vec i+4\vec j$, deci $m+1=6$ și $m=5$.
+@ 6 trigonometrie
+Q: Se consideră triunghiul $ABC$ cu $AB=AC=3$ și $BC=3\sqrt2$. Determinați $\cos C$.
+A: $\frac{\sqrt2}2$
+D: $\frac12$ ;; $\frac{\sqrt3}2$ ;; $\frac{\sqrt2}3$
+S: $BC^2=AB^2+AC^2$, deci triunghiul este dreptunghic isoscel în $A$ și $C=\frac\pi4$, adică $\cos C=\frac{\sqrt2}2$.
+
+=== 2014 S2R 03
+@ 1 numere-complexe
+Q: Se consideră numărul complex $z=1+i$. Calculați $z^2$.
+A: $2i$
+D: $2$ ;; $1+2i$ ;; $-2i$
+S: $z^2=1+2i+i^2=2i$.
+@ 2 functii-ecuatii
+Q: Determinați numărul punctelor de intersecție ale parabolei asociate funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2-4x+6$ cu axa $Ox$.
+A: $0$
+D: $1$ ;; $2$ ;; $6$
+S: $\Delta=16-24=-8<0$, deci parabola nu intersectează axa $Ox$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_2(2x-3)=\log_2(x+1)$.
+A: $4$
+D: $2$ ;; $3$ ;; $\frac23$
+S: $2x-3=x+1$, deci $x=4$, care verifică ecuația.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie impar.
+A: $\frac12$
+D: $\frac13$ ;; $\frac49$ ;; $\frac59$
+S: Sunt 90 de cazuri posibile și 45 de numere impare de două cifre. $p=\frac{45}{90}=\frac12$.
+@ 5 vectori
+Q: Se consideră triunghiul $ABC$ și punctele $M$, $N$ și $P$, mijloacele laturilor $AB$, $BC$, respectiv $AC$. Calculați $\overrightarrow{AM}+\overrightarrow{BN}+\overrightarrow{CP}$.
+A: $\vec0$
+D: $\overrightarrow{AB}$ ;; $\frac12\overrightarrow{AC}$ ;; $\overrightarrow{BC}$
+S: $\overrightarrow{AM}+\overrightarrow{BN}+\overrightarrow{CP}=\frac12\overrightarrow{AB}+\frac12\overrightarrow{BC}+\frac12\overrightarrow{CA}=\frac12\left(\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CA}\right)=\vec0$.
+@ 6 trigonometrie
+Q: Știind că $\operatorname{tg}a=\sqrt3$, calculați $\frac{\sin a-\cos a}{\cos a+\sin a}$.
+A: $2-\sqrt3$
+D: $\sqrt3-2$ ;; $\frac{\sqrt3-1}2$ ;; $2+\sqrt3$
+S: Împărțind la $\cos a$: $\frac{\operatorname{tg}a-1}{1+\operatorname{tg}a}=\frac{\sqrt3-1}{\sqrt3+1}=2-\sqrt3$.
+
+=== 2014 SM Model
+@ 1 numere-complexe
+Q: Determinați numerele reale $a$ și $b$, știind că $a+ib$ este conjugatul numărului complex $z=\frac{1+i}{1-i}$.
+A: $a=0,\ b=-1$
+D: $a=0,\ b=1$ ;; $a=1,\ b=-1$ ;; $a=-1,\ b=0$
+S: $z=\frac{(1+i)^2}{2}=i$, iar conjugatul este $-i$. Deci $a=0$ și $b=-1$.
+@ 2 functii-ecuatii
+Q: Determinați coordonatele vârfului parabolei asociate funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2+4x-12$.
+A: $V(-2,-16)$
+D: $V(2,-16)$ ;; $V(-2,-12)$ ;; $V(-4,-12)$
+S: $x_V=-\frac42=-2$ și $y_V=f(-2)=4-8-12=-16$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_3(x^2-4)=\log_3(6x-12)$.
+A: $4$
+D: $2$ ;; $\{2,4\}$ ;; $6$
+S: $x^2-6x+8=0$, deci $x\in\{2,4\}$. $x=2$ nu convine ($x^2-4=0$), iar $x=4$ verifică ecuația.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de trei cifre, acesta să fie divizibil cu $100$.
+A: $\frac1{100}$
+D: $\frac19$ ;; $\frac1{90}$ ;; $\frac1{10}$
+S: Sunt 900 de cazuri posibile. Multiplii lui 100 sunt $100,200,\dots,900$: 9 cazuri favorabile. $p=\frac9{900}=\frac1{100}$.
+@ 5 vectori
+Q: Se consideră punctele $A$, $B$ și $C$ astfel încât $\overrightarrow{AB}=4\vec i-3\vec j$ și $\overrightarrow{BC}=2\vec i-5\vec j$. Determinați lungimea vectorului $\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{BC}$.
+A: $20$
+D: $10$ ;; $5\sqrt2$ ;; $14$
+S: $\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{BC}=6\vec i-8\vec j$, deci $\left|\overrightarrow{AC}\right|=10$. Suma este $2\overrightarrow{AC}$, de lungime $20$.
+@ 6 trigonometrie
+Q: Calculați lungimea laturii $AC$ a triunghiului $ABC$, știind că $BC=8$, $A=\frac\pi4$ și $C=\frac{7\pi}{12}$.
+A: $4\sqrt2$
+D: $4$ ;; $8\sqrt2$ ;; $4\sqrt3$
+S: $B=\pi-\frac\pi4-\frac{7\pi}{12}=\frac\pi6$. Din teorema sinusurilor, $\frac{BC}{\sin A}=\frac{AC}{\sin B}$, deci $AC=\frac{8\cdot\frac12}{\frac{\sqrt2}2}=4\sqrt2$.

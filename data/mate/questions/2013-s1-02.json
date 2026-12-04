@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2013-s1-02-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2013, Sesiunea 1, varianta 2, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați numărul $a=3(3-2i)+2(5+3i)$.",
+  "options": [
+   "$19+12i$",
+   "$19-12i$",
+   "$19$",
+   "$4$"
+  ],
+  "answer": 2,
+  "explanation": "$3(3-2i)=9-6i$ și $2(5+3i)=10+6i$. Suma este $19$, număr real.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s1-02-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2013, Sesiunea 1, varianta 2, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=4x-1$. Calculați $f(1)+f(2)+\\dots+f(10)$.",
+  "options": [
+   "$230$",
+   "$210$",
+   "$40$",
+   "$220$"
+  ],
+  "answer": 1,
+  "explanation": "Suma este $4(1+2+\\dots+10)-10=4\\cdot55-10=210$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s1-02-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2013, Sesiunea 1, varianta 2, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(2x)=\\log_2(1+x)$.",
+  "options": [
+   "$2$",
+   "$\\frac13$",
+   "$0$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "$2x=1+x$, deci $x=1$, care verifică ecuația.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s1-02-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "multimi-numere",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2013, Sesiunea 1, varianta 2, item 4"
+  },
+  "type": "single",
+  "statement": "După o scumpire cu $10\\%$, prețul unui produs este de $2200$ de lei. Calculați prețul produsului înainte de scumpire.",
+  "options": [
+   "$2000$",
+   "$2020$",
+   "$1980$",
+   "$2100$"
+  ],
+  "answer": 0,
+  "explanation": "Dacă $x$ este prețul inițial, $x+10\\%\\cdot x=2200$, deci $1{,}1x=2200$ și $x=2000$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s1-02-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2013, Sesiunea 1, varianta 2, item 5"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $a$ pentru care vectorii $\\vec u=\\vec i+4\\vec j$ și $\\vec v=2\\vec i+(a+1)\\vec j$ sunt coliniari.",
+  "options": [
+   "$3$",
+   "$9$",
+   "$8$",
+   "$7$"
+  ],
+  "answer": 3,
+  "explanation": "Coliniaritatea impune $\\frac21=\\frac{a+1}4$, deci $a+1=8$ și $a=7$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2013-s1-02-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2013,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2013, Sesiunea 1, varianta 2, item 6"
+  },
+  "type": "single",
+  "statement": "Determinați $x\\in\\left(0,\\frac\\pi2\\right)$, știind că $\\frac{3\\sin x+\\cos x}{\\sin x}=4$.",
+  "options": [
+   "$\\frac\\pi3$",
+   "$\\frac\\pi4$",
+   "$\\frac\\pi6$",
+   "$\\frac\\pi8$"
+  ],
+  "answer": 1,
+  "explanation": "$3\\sin x+\\cos x=4\\sin x$, deci $\\sin x=\\cos x$ și $x=\\frac\\pi4$.",
+  "review_status": "draft"
+ }
+]

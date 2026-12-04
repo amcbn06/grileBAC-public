@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2016-s2-02-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2016, Sesiunea 2, varianta 2, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați al treilea termen al progresiei aritmetice $(a_n)_{n\\ge1}$, știind că $a_1=2016$ și rația $r=2$.",
+  "options": [
+   "$2020$",
+   "$2018$",
+   "$2022$",
+   "$4032$"
+  ],
+  "answer": 0,
+  "explanation": "$a_3=a_1+2r=2016+4=2020$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s2-02-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2016, Sesiunea 2, varianta 2, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $m$, știind că punctul $A(1,2)$ aparține graficului funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x+m$.",
+  "options": [
+   "$-1$",
+   "$2$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": 3,
+  "explanation": "$f(1)=2$, deci $1+m=2$ și $m=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s2-02-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2016, Sesiunea 2, varianta 2, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $2^{4x-6}=4^{3x-4}$.",
+  "options": [
+   "$1$",
+   "$-1$",
+   "$-7$",
+   "$2$"
+  ],
+  "answer": 0,
+  "explanation": "$2^{4x-6}=2^{6x-8}$, deci $4x-6=6x-8$ și $x=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s2-02-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2016, Sesiunea 2, varianta 2, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea $A=\\{1,2,3,\\dots,40\\}$, acesta să conțină cifra $4$.",
+  "options": [
+   "$\\frac14$",
+   "$\\frac1{10}$",
+   "$\\frac18$",
+   "$\\frac15$"
+  ],
+  "answer": 2,
+  "explanation": "$A$ are 40 de elemente. Numerele cu cifra 4 sunt $4,14,24,34,40$: 5 cazuri favorabile. $p=\\frac5{40}=\\frac18$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s2-02-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2016, Sesiunea 2, varianta 2, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(1,2)$ și $B(4,5)$. Determinați ecuația dreptei $AB$.",
+  "options": [
+   "$y=x-1$",
+   "$y=x+1$",
+   "$y=2x$",
+   "$y=-x+3$"
+  ],
+  "answer": 1,
+  "explanation": "$y-2=\\frac{5-2}{4-1}(x-1)$, deci $y=x+1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2016-s2-02-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2016,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2016, Sesiunea 2, varianta 2, item 6"
+  },
+  "type": "single",
+  "statement": "Se știe că $x\\in\\left(0,\\frac\\pi2\\right)$ și $\\sin x=\\frac45$. Calculați $\\sin2x$.",
+  "options": [
+   "$\\frac{24}{25}$",
+   "$\\frac7{25}$",
+   "$\\frac{12}{25}$",
+   "$\\frac85$"
+  ],
+  "answer": 0,
+  "explanation": "$\\cos x=\\sqrt{1-\\sin^2x}=\\frac35$, deci $\\sin2x=2\\sin x\\cos x=2\\cdot\\frac45\\cdot\\frac35=\\frac{24}{25}$.",
+  "review_status": "draft"
+ }
+]

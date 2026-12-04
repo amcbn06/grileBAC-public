@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2019-s2-07-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "multimi-numere",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2019, Sesiunea 2, varianta 7, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați suma elementelor mulțimii $A=\\{n\\in\\mathbb N\\mid |n-1|\\le4\\}$.",
+  "options": [
+   "$10$",
+   "$21$",
+   "$15$",
+   "$9$"
+  ],
+  "answer": 2,
+  "explanation": "$|n-1|\\le4$ și $n\\in\\mathbb N$ dau $n\\le5$, deci $A=\\{0,1,2,3,4,5\\}$. Suma este $0+1+2+3+4+5=15$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-s2-07-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2019, Sesiunea 2, varianta 7, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-2x+m$, unde $m$ este număr real. Determinați numărul real $m$, știind că vârful parabolei asociate funcției $f$ are ordonata egală cu $2$.",
+  "options": [
+   "$-3$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ],
+  "answer": 3,
+  "explanation": "$\\Delta=4-4m$, iar ordonata vârfului este $-\\frac{\\Delta}{4}=\\frac{4m-4}{4}=m-1$. Din $m-1=2$ rezultă $m=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-s2-07-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2019, Sesiunea 2, varianta 7, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{x+3}=\\sqrt{9-x}$.",
+  "options": [
+   "$-3$",
+   "$\\frac92$",
+   "$6$",
+   "$3$"
+  ],
+  "answer": 3,
+  "explanation": "$x+3=9-x$, deci $2x=6$ și $x=3$, care convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-s2-07-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2019, Sesiunea 2, varianta 7, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați numărul submulțimilor cu cel puțin $8$ elemente ale unei mulțimi cu exact $10$ elemente.",
+  "options": [
+   "$55$",
+   "$100$",
+   "$46$",
+   "$56$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt $C_{10}^8+C_{10}^9+C_{10}^{10}=45+10+1=56$ submulțimi.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-s2-07-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2019, Sesiunea 2, varianta 7, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(5,1)$, $B(-1,3)$ și $C(8,10)$. Determinați lungimea segmentului $CD$, unde punctul $D$ este mijlocul segmentului $AB$.",
+  "options": [
+   "$2\\sqrt5$",
+   "$5$",
+   "$\\sqrt{10}$",
+   "$10$"
+  ],
+  "answer": 3,
+  "explanation": "$D(2,2)$, iar $CD=\\sqrt{(8-2)^2+(10-2)^2}=\\sqrt{100}=10$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-s2-07-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2019, Sesiunea 2, varianta 7, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați $1+\\cos\\pi+\\cos2\\pi+\\cos3\\pi+\\dots+\\cos2019\\pi$.",
+  "options": [
+   "$0$",
+   "$2019$",
+   "$1$",
+   "$-1$"
+  ],
+  "answer": 0,
+  "explanation": "$\\cos2k\\pi=1$ și $\\cos(2k+1)\\pi=-1$, deci suma este $1+(-1)+1+(-1)+\\dots+1+(-1)=0$.",
+  "review_status": "draft"
+ }
+]

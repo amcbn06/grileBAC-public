@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-057-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 57, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $a=\\frac7{11}$. Calculați $\\left[\\frac{10}a+10a\\right]$, unde $[x]$ este partea întreagă a lui $x$.",
+  "options": [
+   "$22$",
+   "$21$",
+   "$15$",
+   "$23$"
+  ],
+  "answer": 0,
+  "explanation": "$\\frac{10}a+10a=\\frac{110}7+\\frac{70}{11}\\approx15{,}714+6{,}364=22{,}08$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-057-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 57, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați valoarea maximă a expresiei $\\frac1{x^2+2x+2}$, pentru $x\\in\\mathbb R$. (Ea este mai mică sau egală cu valoarea minimă a lui $x^2+4x+5$.)",
+  "options": [
+   "$2$",
+   "$1$",
+   "$\\frac14$",
+   "$\\frac12$"
+  ],
+  "answer": 1,
+  "explanation": "$x^2+2x+2=(x+1)^2+1\\ge1$, deci expresia este cel mult $1$ (atinsă pentru $x=-1$), iar $x^2+4x+5=(x+2)^2+1\\ge1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-057-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 57, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $\\log_2^2x+\\log_2(4x)=4$.",
+  "options": [
+   "$\\{2\\}$",
+   "$\\{-2,\\ 1\\}$",
+   "$\\left\\{\\frac14,\\ 2\\right\\}$",
+   "$\\left\\{\\frac14\\right\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Cu $t=\\log_2x$: $t^2+2+t=4$, deci $t\\in\\{1,-2\\}$ și $x\\in\\left\\{2,\\frac14\\right\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-057-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 57, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În dezvoltarea $\\left(\\sqrt[3]x+\\frac2{\\sqrt x}\\right)^{200}$, $x>0$, determinați termenul care nu îl conține pe $x$.",
+  "options": [
+   "$C_{200}^{120}\\cdot2^{120}$",
+   "$C_{200}^{80}\\cdot2^{120}$",
+   "$C_{200}^{80}\\cdot2^{80}$",
+   "$C_{200}^{80}$"
+  ],
+  "answer": 2,
+  "explanation": "Exponentul lui $x$ în $T_{k+1}$ este $\\frac{200-k}3-\\frac k2=0$, deci $k=80$ și termenul este $C_{200}^{80}\\cdot2^{80}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-057-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 57, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați ecuația dreptei care trece prin punctul $A(2,1)$ și este paralelă cu dreapta $d:\\ 4x-8y+1=0$.",
+  "options": [
+   "$y=\\frac12x$",
+   "$y=-\\frac12x+2$",
+   "$y=2x-3$",
+   "$y=\\frac12x+\\frac12$"
+  ],
+  "answer": 0,
+  "explanation": "$m_d=\\frac12$, deci $y-1=\\frac12(x-2)$, adică $y=\\frac12x$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-057-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 57, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie triunghiul $ABC$ cu $AB=2$, $AC=4$ și $m(\\angle A)=60^\\circ$. Calculați lungimea medianei duse din $A$.",
+  "options": [
+   "$3$",
+   "$\\sqrt3$",
+   "$2\\sqrt3$",
+   "$\\sqrt7$"
+  ],
+  "answer": 3,
+  "explanation": "$BC^2=4+16-2\\cdot2\\cdot4\\cdot\\frac12=12$. $m_a^2=\\frac{2\\cdot16+2\\cdot4-12}4=7$.",
+  "review_status": "draft"
+ }
+]

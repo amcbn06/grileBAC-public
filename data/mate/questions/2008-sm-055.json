@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-055-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 55, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $[-\\sqrt8]+[\\sqrt{18}]+[\\sqrt{28}]-\\{-2{,}8\\}$, unde $[x]$ este partea întreagă, iar $\\{x\\}$ partea fracționară a lui $x$.",
+  "options": [
+   "$\\frac{27}5$",
+   "$\\frac{28}5$",
+   "$\\frac{29}5$",
+   "$6$"
+  ],
+  "answer": 2,
+  "explanation": "$[-\\sqrt8]=-3$, $[\\sqrt{18}]=4$, $[\\sqrt{28}]=5$ și $\\{-2{,}8\\}=0{,}2$. Rezultat: $-3+4+5-0{,}2=5{,}8=\\frac{29}5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-055-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 55, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul soluțiilor $(x,y)\\in\\mathbb C\\times\\mathbb C$ ale sistemului $\\begin{cases}x^2+y^2=13\\\\x^3+y^3=35\\end{cases}$.",
+  "options": [
+   "$8$",
+   "$4$",
+   "$6$",
+   "$2$"
+  ],
+  "answer": 2,
+  "explanation": "Cu $s=x+y$, $p=xy$: $s^2-2p=13$ și $s^3-3sp=35$, deci $s^3-39s+70=0$, adică $s\\in\\{5,2,-7\\}$. Fiecare $s$ dă o pereche $\\{x,y\\}$ (ordonată în 2 moduri): $2+2+2=6$ soluții.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-055-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 55, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $4^x-5\\cdot2^{x+1}+16=0$.",
+  "options": [
+   "$\\{1,3\\}$",
+   "$\\{2,8\\}$",
+   "$\\{0,3\\}$",
+   "$\\{1\\}$"
+  ],
+  "answer": 0,
+  "explanation": "Cu $t=2^x$: $t^2-10t+16=0$, deci $t\\in\\{2,8\\}$ și $x\\in\\{1,3\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-055-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 55, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $x\\in\\mathbb N$ astfel încât $C_x^2+A_x^2=30$.",
+  "options": [
+   "$6$",
+   "$5$",
+   "$4$",
+   "$10$"
+  ],
+  "answer": 1,
+  "explanation": "$\\frac{x(x-1)}2+x(x-1)=\\frac32x(x-1)=30$, deci $x(x-1)=20$ și $x=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-055-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 55, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie punctele $O(0,0)$, $A(2,1)$ și $B(-2,1)$. Determinați cosinusul unghiului format de vectorii $\\overrightarrow{OA}$ și $\\overrightarrow{OB}$.",
+  "options": [
+   "$-\\frac35$",
+   "$\\frac45$",
+   "$\\frac35$",
+   "$-\\frac45$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=-4+1=-3$ și $OA\\cdot OB=5$, deci $\\cos=-\\frac35$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-055-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 55, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați coordonatele centrului de greutate al triunghiului determinat de dreptele $x-2y-1=0$, $3x-y+7=0$ și $x+3y-11=0$.",
+  "options": [
+   "$\\left(\\frac23,\\frac43\\right)$",
+   "$\\left(\\frac13,\\frac43\\right)$",
+   "$\\left(1,\\frac43\\right)$",
+   "$\\left(\\frac13,\\frac83\\right)$"
+  ],
+  "answer": 1,
+  "explanation": "Vârfurile sunt $(-3,-2)$, $(5,2)$ și $(-1,4)$. Centrul de greutate: $\\left(\\frac{-3+5-1}3,\\frac{-2+2+4}3\\right)=\\left(\\frac13,\\frac43\\right)$.",
+  "review_status": "draft"
+ }
+]

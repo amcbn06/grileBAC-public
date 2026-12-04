@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2009-s2-august-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2009, August, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $\\left(1+i\\sqrt3\\right)^3$.",
+  "options": [
+   "$-8i$",
+   "$2$",
+   "$8$",
+   "$-8$"
+  ],
+  "answer": 3,
+  "explanation": "$1+i\\sqrt3=2\\left(\\cos\\frac\\pi3+i\\sin\\frac\\pi3\\right)$, deci $\\left(1+i\\sqrt3\\right)^3=8(\\cos\\pi+i\\sin\\pi)=-8$, număr întreg.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2009-s2-august-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2009, August, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați imaginea funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-x+2$.",
+  "options": [
+   "$[2,+\\infty)$",
+   "$\\left[\\frac12,+\\infty\\right)$",
+   "$\\left[\\frac74,+\\infty\\right)$",
+   "$\\left(-\\infty,\\frac74\\right]$"
+  ],
+  "answer": 2,
+  "explanation": "$\\Delta=1-8=-7$, iar $a>0$, deci $\\operatorname{Im}f=\\left[-\\frac\\Delta{4a},+\\infty\\right)=\\left[\\frac74,+\\infty\\right)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2009-s2-august-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2009, August, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt{-2x+1}=5$.",
+  "options": [
+   "$-13$",
+   "$-12$",
+   "$-2$",
+   "$12$"
+  ],
+  "answer": 1,
+  "explanation": "Condiția: $-2x+1\\ge0$. Ridicând la pătrat: $-2x+1=25$, deci $x=-12$, care convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2009-s2-august-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2009, August, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un număr $\\overline{ab}$ din mulțimea numerelor naturale de două cifre, să avem $a+b=4$.",
+  "options": [
+   "$\\frac1{15}$",
+   "$\\frac1{45}$",
+   "$\\frac1{18}$",
+   "$\\frac2{45}$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt 90 de cazuri posibile. Suma cifrelor 4 o au numerele $13,31,22,40$: 4 cazuri favorabile. $p=\\frac4{90}=\\frac2{45}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2009-s2-august-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2009, August, item 5"
+  },
+  "type": "single",
+  "statement": "Determinați ecuația dreptei care trece prin punctul $A(-1,1)$ și este perpendiculară pe dreapta $d:\\ 5x-4y+1=0$.",
+  "options": [
+   "$y=-\\frac54x-\\frac14$",
+   "$y=-\\frac45x+\\frac15$",
+   "$y=\\frac54x+\\frac94$",
+   "$y=-\\frac45x+\\frac95$"
+  ],
+  "answer": 1,
+  "explanation": "$m_d=\\frac54$, deci panta perpendicularei este $-\\frac45$. Ecuația este $y-1=-\\frac45(x+1)$, adică $y=-\\frac45x+\\frac15$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2009-s2-august-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2009, August, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați perimetrul triunghiului $ABC$, știind că $AB=6$, $B=\\frac\\pi4$ și $C=\\frac\\pi6$.",
+  "options": [
+   "$6+9\\sqrt2$",
+   "$6+9\\sqrt2+3\\sqrt6$",
+   "$12+3\\sqrt6$",
+   "$6+6\\sqrt2+3\\sqrt6$"
+  ],
+  "answer": 1,
+  "explanation": "$A=\\frac{7\\pi}{12}$. Din teorema sinusurilor: $AC=\\frac{6\\sin\\frac\\pi4}{\\sin\\frac\\pi6}=6\\sqrt2$ și $BC=\\frac{6\\sin\\frac{7\\pi}{12}}{\\sin\\frac\\pi6}=12\\cdot\\frac{\\sqrt6+\\sqrt2}4=3\\sqrt6+3\\sqrt2$. Perimetrul este $6+6\\sqrt2+3\\sqrt6+3\\sqrt2=6+9\\sqrt2+3\\sqrt6$.",
+  "review_status": "draft"
+ }
+]

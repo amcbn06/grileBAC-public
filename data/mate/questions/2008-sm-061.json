@@ -1,0 +1,127 @@
+[
+ {
+  "id": "2008-sm-061-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 61, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $x$ știind că numerele $x+1$, $1-x$ și $4$ sunt, în această ordine, în progresie aritmetică.",
+  "options": [
+   "$-3$",
+   "$\\frac13$",
+   "$1$",
+   "$-1$"
+  ],
+  "answer": 3,
+  "explanation": "$2(1-x)=(x+1)+4$ dă $2-2x=x+5$, deci $x=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-061-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 61, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați punctele de intersecție ale parabolei $y=x^2+5x-6$ cu axele de coordonate.",
+  "options": [
+   "$(1,0),\\ (-6,0),\\ (0,-6)$",
+   "$(1,0),\\ (-6,0),\\ (0,6)$",
+   "$(1,0),\\ (6,0),\\ (0,-6)$",
+   "$(-1,0),\\ (6,0),\\ (0,-6)$"
+  ],
+  "answer": 0,
+  "explanation": "Cu $Ox$: $x^2+5x-6=0$, deci $x\\in\\{1,-6\\}$. Cu $Oy$: $y=f(0)=-6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-061-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 61, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $M=\\{1,2,3,4,5,6\\}$. Determinați probabilitatea ca, alegând o submulțime a lui $M$, aceasta să aibă cel puțin $2$ elemente.",
+  "options": [
+   "$\\frac{63}{64}$",
+   "$\\frac78$",
+   "$\\frac{57}{64}$",
+   "$\\frac{29}{32}$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt $64$ de submulțimi. Cu cel mult un element: $1+6=7$. Favorabile: $64-7=57$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-061-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 61, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Punctele $A$, $B$ și $G$ au vectorii de poziție $\\vec r_A=4\\vec i+7\\vec j$, $\\vec r_B=2\\vec i-\\vec j$, $\\vec r_G=4\\vec i+4\\vec j$. Determinați vectorul de poziție al punctului $C$ astfel încât $G$ să fie centrul de greutate al triunghiului $ABC$.",
+  "options": [
+   "$2\\vec i+2\\vec j$",
+   "$6\\vec i+4\\vec j$",
+   "$6\\vec i+6\\vec j$",
+   "$10\\vec i+8\\vec j$"
+  ],
+  "answer": 2,
+  "explanation": "$\\vec r_C=3\\vec r_G-\\vec r_A-\\vec r_B=(12-4-2)\\vec i+(12-7+1)\\vec j=6\\vec i+6\\vec j$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-061-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 61, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie vectorii $\\vec u$ și $\\vec v$ cu $|\\vec u|=1$, $|\\vec v|=2$ și unghiul dintre ei de $\\frac\\pi3$. Calculați $(2\\vec u+\\vec v)\\cdot(2\\vec v-\\vec u)$.",
+  "options": [
+   "$9$",
+   "$5$",
+   "$11$",
+   "$7$"
+  ],
+  "answer": 0,
+  "explanation": "$\\vec u\\cdot\\vec v=1\\cdot2\\cdot\\frac12=1$. Produsul este $4\\vec u\\cdot\\vec v-2|\\vec u|^2+2|\\vec v|^2-\\vec u\\cdot\\vec v=3\\cdot1-2+8=9$.",
+  "review_status": "draft"
+ }
+]

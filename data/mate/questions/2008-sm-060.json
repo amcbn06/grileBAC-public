@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-060-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 60, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $2\\left(1+3+3^2+\\dots+3^8\\right)$.",
+  "options": [
+   "$3^9-1$",
+   "$3^9$",
+   "$3^8-1$",
+   "$3^9+1$"
+  ],
+  "answer": 0,
+  "explanation": "$1+3+\\dots+3^8=\\frac{3^9-1}{3-1}$, deci dublul este $3^9-1<3^9$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-060-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 60, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $x_1,x_2$ rădăcinile ecuației $x^2+5x-7=0$. Calculați $x_1^3+x_2^3$.",
+  "options": [
+   "$230$",
+   "$-125$",
+   "$-20$",
+   "$-230$"
+  ],
+  "answer": 3,
+  "explanation": "$S=-5$, $P=-7$. $x_1^3+x_2^3=S^3-3PS=-125-3\\cdot(-7)\\cdot(-5)=-125-105=-230$ (număr întreg).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-060-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 60, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $\\log_5x+\\log_x5=\\frac52$.",
+  "options": [
+   "$\\left\\{\\sqrt5,\\ 25\\right\\}$",
+   "$\\{5,\\ 25\\}$",
+   "$\\left\\{\\frac15,\\ 5\\right\\}$",
+   "$\\{25\\}$"
+  ],
+  "answer": 0,
+  "explanation": "Cu $t=\\log_5x$: $t+\\frac1t=\\frac52$, deci $t\\in\\left\\{2,\\frac12\\right\\}$ și $x\\in\\{25,\\sqrt5\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-060-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 60, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $x\\in\\mathbb N$ astfel încât $C_{2x-3}^{11-x^2}=3$.",
+  "options": [
+   "$3$",
+   "$4$",
+   "$2$",
+   "$5$"
+  ],
+  "answer": 0,
+  "explanation": "$C_n^k=3$ implică $n=3$ și $k\\in\\{1,2\\}$. Din $2x-3=3$ rezultă $x=3$, iar $k=11-9=2$ convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-060-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 60, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră punctele $A(2,3)$ și $B(-3,-2)$. Determinați ecuația dreptei $AB$.",
+  "options": [
+   "$y=-x+5$",
+   "$y=x-1$",
+   "$y=2x-1$",
+   "$y=x+1$"
+  ],
+  "answer": 3,
+  "explanation": "Panta este $\\frac{-2-3}{-3-2}=1$, deci $y-3=x-2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-060-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 60, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie vectorii $\\vec u$ și $\\vec v$ cu $\\vec u\\cdot\\vec v=5$, $|\\vec u|=2$ și $|\\vec v|=3$. Calculați $\\cos\\left(\\angle(\\vec u,\\vec v)\\right)$.",
+  "options": [
+   "$\\frac12$",
+   "$\\frac56$",
+   "$\\frac5{12}$",
+   "$\\frac65$"
+  ],
+  "answer": 1,
+  "explanation": "$\\cos\\angle(\\vec u,\\vec v)=\\frac{\\vec u\\cdot\\vec v}{|\\vec u||\\vec v|}=\\frac5{6}$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2015-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2015, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numărul complex $z=1+i$. Calculați $(z-1)^2$.",
+  "options": [
+   "$1$",
+   "$-2$",
+   "$2i$",
+   "$-1$"
+  ],
+  "answer": 3,
+  "explanation": "$(z-1)^2=i^2=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2015, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră $x_1$ și $x_2$ soluțiile ecuației $x^2-5x+3=0$. Calculați $3(x_1+x_2)-4x_1x_2$.",
+  "options": [
+   "$15$",
+   "$27$",
+   "$3$",
+   "$-3$"
+  ],
+  "answer": 2,
+  "explanation": "$x_1+x_2=5$ și $x_1x_2=3$, deci $3\\cdot5-4\\cdot3=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2015, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $4^x-3\\cdot2^x+2=0$.",
+  "options": [
+   "$\\{1\\}$",
+   "$\\{0,1\\}$",
+   "$\\{0\\}$",
+   "$\\{1,2\\}$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $t=2^x$: $t^2-3t+2=0$, deci $(t-1)(t-2)=0$ și $2^x\\in\\{1,2\\}$, adică $x\\in\\{0,1\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2015, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie divizibil cu $13$.",
+  "options": [
+   "$\\frac7{90}$",
+   "$\\frac17$",
+   "$\\frac1{10}$",
+   "$\\frac1{13}$"
+  ],
+  "answer": 0,
+  "explanation": "Sunt 90 de cazuri posibile și 7 numere de două cifre divizibile cu 13 ($13,26,\\dots,91$). $p=\\frac7{90}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2015, Model, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră dreapta $d$ de ecuație $y=3x+4$ și punctul $A(1,0)$. Determinați ecuația paralelei duse prin $A$ la dreapta $d$.",
+  "options": [
+   "$y=3x-3$",
+   "$y=3x+4$",
+   "$y=3x+3$",
+   "$y=-\\frac13x+\\frac13$"
+  ],
+  "answer": 0,
+  "explanation": "Paralela are panta 3, deci ecuația este $y-0=3(x-1)$, adică $y=3x-3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2015, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați raza cercului circumscris triunghiului $ABC$, știind că $AB=12$ și $C=\\frac\\pi6$.",
+  "options": [
+   "$6$",
+   "$12$",
+   "$24$",
+   "$12\\sqrt3$"
+  ],
+  "answer": 1,
+  "explanation": "$\\sin C=\\frac12$ și $\\frac{AB}{\\sin C}=2R$, deci $2R=24$ și $R=12$.",
+  "review_status": "draft"
+ }
+]

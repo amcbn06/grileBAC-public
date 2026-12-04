@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-092-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 92, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Numerele reale pozitive $a,b,c,d$ sunt în progresie geometrică. Știind că $d-a=7$ și $c-b=2$, aflați rația progresiei.",
+  "options": [
+   "$\\frac12$",
+   "$4$",
+   "$3$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$a(q^3-1)=7$ și $aq(q-1)=2$ dau $\\frac{q^2+q+1}q=\\frac72$, adică $2q^2-5q+2=0$, deci $q\\in\\left\\{2,\\frac12\\right\\}$. Pentru $q=\\frac12$ rezultă $a<0$, deci $q=2$ (și $a=1$).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-092-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 92, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valorile reale ale lui $m$ știind că $\\frac{mx^2+x-2}{x^2+1}\\le0$, oricare ar fi $x\\in\\mathbb R$.",
+  "options": [
+   "$(-\\infty,0)$",
+   "$\\left[-\\frac18,0\\right)$",
+   "$\\left(-\\infty,-\\frac18\\right)$",
+   "$\\left(-\\infty,-\\frac18\\right]$"
+  ],
+  "answer": 3,
+  "explanation": "Trebuie $mx^2+x-2\\le0$ pentru orice $x$: $m<0$ și $\\Delta=1+8m\\le0$, adică $m\\le-\\frac18$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-092-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 92, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în intervalul $(0,5)$ ecuația $\\sin\\left(2x+\\frac\\pi6\\right)=-\\frac12$.",
+  "options": [
+   "$\\left\\{\\frac\\pi2,\\frac{3\\pi}2\\right\\}$",
+   "$\\left\\{\\frac{5\\pi}6,\\frac{3\\pi}2\\right\\}$",
+   "$\\left\\{\\frac\\pi2,\\frac{5\\pi}6\\right\\}$",
+   "$\\left\\{\\frac\\pi2,\\frac{5\\pi}6,\\frac{3\\pi}2\\right\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$2x+\\frac\\pi6\\in\\left\\{\\frac{7\\pi}6,\\frac{11\\pi}6,\\frac{19\\pi}6\\right\\}$ (valorile care dau $x<5$), adică $x\\in\\left\\{\\frac\\pi2,\\frac{5\\pi}6,\\frac{3\\pi}2\\right\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-092-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 92, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $n=C_{10}^0-C_{10}^2+C_{10}^4-C_{10}^6+C_{10}^8$.",
+  "options": [
+   "$0$",
+   "$1$",
+   "$45$",
+   "$211$"
+  ],
+  "answer": 1,
+  "explanation": "$1-45+210-210+45=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-092-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 92, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $a\\in\\mathbb R$ pentru care vectorii $\\vec u=(a-1)\\vec i-(2a+2)\\vec j$ și $\\vec v=(a+1)\\vec i-\\vec j$ sunt perpendiculari.",
+  "options": [
+   "$-2$",
+   "$0$",
+   "$1$",
+   "$-1$"
+  ],
+  "answer": 3,
+  "explanation": "$\\vec u\\cdot\\vec v=(a-1)(a+1)+(2a+2)=a^2+2a+1=0$, deci $a=-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-092-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 92, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $\\alpha\\in\\left(\\pi,\\frac{3\\pi}2\\right)$ astfel încât $\\cos\\alpha=-\\frac13$. Calculați $\\sin2\\alpha$.",
+  "options": [
+   "$\\frac49$",
+   "$\\frac{4\\sqrt2}9$",
+   "$-\\frac{4\\sqrt2}9$",
+   "$\\frac{2\\sqrt2}9$"
+  ],
+  "answer": 1,
+  "explanation": "$\\sin\\alpha=-\\frac{2\\sqrt2}3$, deci $\\sin2\\alpha=2\\cdot\\left(-\\frac{2\\sqrt2}3\\right)\\left(-\\frac13\\right)=\\frac{4\\sqrt2}9$.",
+  "review_status": "draft"
+ }
+]

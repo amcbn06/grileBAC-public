@@ -1,0 +1,127 @@
+[
+ {
+  "id": "2008-sm-059-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 59, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați suma $1+4+7+\\dots+31$.",
+  "options": [
+   "$187$",
+   "$176$",
+   "$165$",
+   "$352$"
+  ],
+  "answer": 1,
+  "explanation": "Progresie aritmetică cu $r=3$ și $11$ termeni ($1+3\\cdot10=31$). Suma este $\\frac{11(1+31)}2=176$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-059-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 59, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $|x-3|+|4-x|=1$.",
+  "options": [
+   "$[2,5]$",
+   "$\\{3,4\\}$",
+   "$(3,4)$",
+   "$[3,4]$"
+  ],
+  "answer": 3,
+  "explanation": "Pentru $x\\in[3,4]$: $(x-3)+(4-x)=1$ (adevărat). În afara intervalului suma este $>1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-059-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 59, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $\\log_3x+\\frac1{\\log_3x}=\\frac52$.",
+  "options": [
+   "$\\{9\\}$",
+   "$\\left\\{\\sqrt3,\\ 9\\right\\}$",
+   "$\\{3,\\ 9\\}$",
+   "$\\left\\{\\frac13,\\ 3\\right\\}$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $t=\\log_3x$: $t+\\frac1t=\\frac52$, deci $t\\in\\left\\{2,\\frac12\\right\\}$ și $x\\in\\{9,\\sqrt3\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-059-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 59, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un element al mulțimii $A=\\{2,4,6,\\dots,2008\\}$, acesta să fie divizibil cu $4$, dar să nu fie divizibil cu $8$.",
+  "options": [
+   "$\\frac14$",
+   "$\\frac38$",
+   "$\\frac18$",
+   "$\\frac12$"
+  ],
+  "answer": 0,
+  "explanation": "$A$ are $1004$ elemente. Multipli de 4: $502$; de 8: $251$. Divizibili cu 4 dar nu cu 8: $251$. $p=\\frac{251}{1004}=\\frac14$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-059-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 59, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Într-un triunghi $ABC$ (cu $a=BC$, $b=AC$, $c=AB$) are loc relația $\\sin\\frac C2=\\frac c{a+b}$. Triunghiul este:",
+  "options": [
+   "isoscel, cu $a=b$",
+   "dreptunghic în $C$",
+   "dreptunghic isoscel",
+   "echilateral"
+  ],
+  "answer": 0,
+  "explanation": "$\\frac{a+b}c=\\frac{\\cos\\frac{A-B}2}{\\sin\\frac C2}$. Din relația dată, $\\cos\\frac{A-B}2=1$, deci $A=B$ și $a=b$.",
+  "review_status": "draft"
+ }
+]

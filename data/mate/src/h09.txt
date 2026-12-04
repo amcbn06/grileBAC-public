@@ -1,0 +1,245 @@
+=== 2008 SM 075 | Model 2008, varianta 75
+@ 1 numere-complexe
+Q: Determinați $x,y\in\mathbb R$, știind că $x(1+2i)+y(2-i)=4+3i$.
+A: $x=2,\ y=1$
+D: $x=1,\ y=2$ ;; $x=-2,\ y=1$ ;; $x=2,\ y=-1$
+S: $(x+2y)+(2x-y)i=4+3i$ dă $x+2y=4$ și $2x-y=3$, deci $x=2$, $y=1$.
+@ 2 functii-ecuatii
+Q: Determinați $m\in\mathbb R$ astfel încât punctul $A\left(m-1,\ m^2-3m\right)$ să se afle în cadranul II.
+A: $(-\infty,0)$
+D: $(0,1)$ ;; $(3,\infty)$ ;; $(-\infty,1)$
+S: Cadranul II: $m-1<0$ și $m^2-3m>0$. Rezultă $m<1$ și ($m<0$ sau $m>3$), adică $m<0$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $\log_3\left(\log_4\left(x^2-17\right)\right)=1$.
+A: $\{-9,9\}$
+D: $\{9\}$ ;; $\{-9\}$ ;; $\{-3,3\}$
+S: $\log_4(x^2-17)=3$, deci $x^2-17=64$ și $x^2=81$.
+@ 5 geometrie-analitica
+Q: Se consideră punctele $A(4,-2)$, $B(2,4)$ și $C(m,n)$. Determinați $m,n\in\mathbb R$ astfel încât $C$ să fie centrul cercului circumscris triunghiului $AOB$.
+A: $m=3,\ n=1$
+D: $m=1,\ n=3$ ;; $m=3,\ n=-1$ ;; $m=2,\ n=1$
+S: $CO=CA=CB$ dă $2m-n=5$ și $m+2n=5$, deci $m=3$, $n=1$ (raza $\sqrt{10}$).
+@ 6 geometrie-plana
+Q: Fie triunghiul $ABC$ dreptunghic în $A$, cu $AB=5$ și $BC=13$. Calculați lungimea segmentului $BM$, unde $M$ este mijlocul segmentului $AC$.
+A: $\sqrt{61}$
+D: $\sqrt{37}$ ;; $\sqrt{73}$ ;; $13$
+S: $AC=\sqrt{169-25}=12$, deci $AM=6$. $BM=\sqrt{25+36}=\sqrt{61}$.
+
+=== 2008 SM 076 | Model 2008, varianta 76
+@ 1 exponentiale-radicali
+Q: Exprimați numărul $\sqrt{3-2\sqrt2}$ sub forma $a+b\sqrt2$, cu $a,b\in\mathbb Z$.
+A: $-1+\sqrt2$
+D: $1+\sqrt2$ ;; $1-\sqrt2$ ;; $-1-\sqrt2$
+S: $3-2\sqrt2=\left(\sqrt2-1\right)^2$ și $\sqrt2-1>0$, deci $\sqrt{3-2\sqrt2}=-1+\sqrt2$ (cu $a=-1$, $b=1$).
+@ 2 functii-ecuatii
+Q: Se consideră ecuația $x^2-3x+1=0$ cu rădăcinile $x_1$ și $x_2$. Calculați $x_1^2+x_2^2$.
+A: $7$
+D: $5$ ;; $9$ ;; $11$
+S: $x_1^2+x_2^2=S^2-2P=9-2=7$.
+@ 3 trigonometrie
+Q: Rezolvați în $\mathbb R$ ecuația $\operatorname{arctg}\sqrt3+\operatorname{arctg}x=\frac\pi2$.
+A: $\frac{\sqrt3}3$
+D: $\sqrt3$ ;; $1$ ;; $\frac12$
+S: $\operatorname{arctg}\sqrt3=\frac\pi3$, deci $\operatorname{arctg}x=\frac\pi6$ și $x=\frac1{\sqrt3}$.
+@ 4 combinatorica
+Q: Calculați raportul $\frac{C_{2n}^n}{C_{2n-1}^n}$, pentru $n\ge1$.
+A: $2$
+D: $1$ ;; $n$ ;; $\frac12$
+S: $C_{2n}^n=\frac{2n}n C_{2n-1}^{n-1}$ și $C_{2n-1}^{n-1}=C_{2n-1}^n$, deci raportul este $2$.
+@ 5 vectori
+Q: Se consideră vectorii $\vec u=\vec i-\vec j$ și $\vec v=2\vec i+4\vec j$. Calculați modulul vectorului $\vec u+\vec v$.
+A: $3\sqrt2$
+D: $3$ ;; $\sqrt{10}$ ;; $6$
+S: $\vec u+\vec v=3\vec i+3\vec j$, de modul $\sqrt{9+9}=3\sqrt2$.
+@ 6 trigonometrie
+Q: Fie $\alpha\in\left(\frac\pi2,\pi\right)$ astfel încât $\sin\alpha=\frac35$. Calculați $\operatorname{tg}\frac\alpha2$.
+A: $3$
+D: $\frac13$ ;; $-3$ ;; $\frac12$
+S: $\cos\alpha=-\frac45$, deci $\operatorname{tg}\frac\alpha2=\frac{\sin\alpha}{1+\cos\alpha}=\frac{3/5}{1/5}=3$.
+
+=== 2008 SM 077 | Model 2008, varianta 77
+@ 1 progresii
+Q: Se consideră progresia aritmetică de rație $2$ cu $a_3+a_4=8$. Determinați $a_1$.
+A: $-1$
+D: $1$ ;; $-2$ ;; $0$
+S: $a_3+a_4=(a_1+4)+(a_1+6)=2a_1+10=8$, deci $a_1=-1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=1+x$. Calculați $f(-1)+f(-2)+\dots+f(-10)$.
+A: $-45$
+D: $-55$ ;; $-35$ ;; $-10$
+S: $\sum_{k=1}^{10}(1-k)=10-55=-45$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $4^x-2^x=56$.
+A: $3$
+D: $8$ ;; $2$ ;; $\log_27$
+S: Cu $t=2^x$: $t^2-t-56=0$, deci $t=8$ (rădăcina $-7$ nu convine) și $x=3$.
+@ 4 combinatorica
+Q: Calculați $A_4^3-A_3^2-C_4^2$.
+A: $12$
+D: $18$ ;; $6$ ;; $24$
+S: $A_4^3=24$, $A_3^2=6$, $C_4^2=6$. Rezultat: $24-6-6=12$.
+@ 5 vectori
+Q: Fie $G$ centrul de greutate al triunghiului $ABC$ și $M$ punctul cu $\overrightarrow{MB}=-2\overrightarrow{MC}$. Determinați $k$ cu $\overrightarrow{GM}=k\,\overrightarrow{AC}$.
+A: $\frac13$
+D: $\frac12$ ;; $\frac23$ ;; $-\frac13$
+S: Din $\overrightarrow{MB}=-2\overrightarrow{MC}$ rezultă $M=\frac{B+2C}3$. Cum $G=\frac{A+B+C}3$, $\overrightarrow{GM}=\frac{C-A}3=\frac13\overrightarrow{AC}$.
+@ 6 trigonometrie
+Q: Fie $\alpha\in\left(0,\frac\pi2\right)$ astfel încât $\sin\alpha=\frac34$. Calculați $\operatorname{tg}\alpha$.
+A: $\frac{3\sqrt7}7$
+D: $\frac34$ ;; $\frac{\sqrt7}3$ ;; $\frac{4\sqrt7}7$
+S: $\cos\alpha=\frac{\sqrt7}4$, deci $\operatorname{tg}\alpha=\frac3{\sqrt7}=\frac{3\sqrt7}7$.
+
+=== 2008 SM 078 | Model 2008, varianta 78
+@ 1 exponentiale-radicali
+Q: Calculați $10^{\lg7}-\sqrt[3]{343}$.
+A: $0$
+D: $14$ ;; $7$ ;; $1$
+S: $10^{\lg7}=7$ și $\sqrt[3]{343}=7$.
+@ 2 functii-ecuatii
+Q: Rezolvați în $\mathbb R$ inecuația $2x^2-3x+1\le0$.
+A: $\left[\frac12,1\right]$
+D: $\left(\frac12,1\right)$ ;; $\left(-\infty,\frac12\right]\cup[1,\infty)$ ;; $\left[-1,-\frac12\right]$
+S: Rădăcinile sunt $\frac12$ și $1$, iar ramurile sunt în sus.
+@ 3 functii-ecuatii
+Q: Funcția $f:\mathbb R\to\mathbb R$, $f(x)=\log_32^x-x$ se scrie $f(x)=x\left(\log_32-1\right)$. Coeficientul lui $x$ este:
+A: $\log_32-1<0$ (deci funcția este strict descrescătoare, injectivă)
+D: $\log_32+1$ ;; $\log_23-1$ ;; $0$
+S: $\log_32^x=x\log_32$, iar $\log_32<1$, deci coeficientul este nenul (negativ) și funcția este injectivă.
+@ 4 combinatorica
+Q: Calculați numărul diagonalelor unui poligon convex cu $8$ laturi.
+A: $20$
+D: $28$ ;; $16$ ;; $24$
+S: $C_8^2-8=28-8=20$.
+@ 5 vectori
+Q: Fie $ABCD$ un paralelogram și $P$ un punct astfel încât $\overrightarrow{BP}=2\overrightarrow{PD}$. Determinați $k$ cu $\overrightarrow{BP}=k\left(\overrightarrow{BA}+\overrightarrow{BC}\right)$.
+A: $\frac23$
+D: $\frac13$ ;; $\frac12$ ;; $\frac32$
+S: $P$ este pe $BD$, cu $BP=\frac23BD$, iar $\overrightarrow{BD}=\overrightarrow{BA}+\overrightarrow{BC}$.
+@ 6 trigonometrie
+Q: Fie $a,b\in\left(-\frac\pi2,\frac\pi2\right)$ astfel încât $a+b=\frac\pi4$. Calculați $\operatorname{tg}a\operatorname{tg}b+\operatorname{tg}a+\operatorname{tg}b$.
+A: $1$
+D: $0$ ;; $2$ ;; $\frac12$
+S: $1=\operatorname{tg}(a+b)=\frac{\operatorname{tg}a+\operatorname{tg}b}{1-\operatorname{tg}a\operatorname{tg}b}$, deci $\operatorname{tg}a+\operatorname{tg}b=1-\operatorname{tg}a\operatorname{tg}b$.
+
+=== 2008 SM 079 | Model 2008, varianta 79
+@ 1 exponentiale-radicali
+Q: Care număr este mai mare: $\sqrt2$ sau $\log_23$?
+A: $\log_23$
+D: $\sqrt2$ ;; sunt egale ;; nu se pot compara
+S: $\log_23>\sqrt2\iff3>2^{\sqrt2}\approx2{,}665$, adevărat. Deci $\left(-\infty,\sqrt2\right)\cap\left(\log_23,\infty\right)=\varnothing$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-4x+3$. Determinați punctele de intersecție ale graficului funcției cu axa $Ox$.
+A: $\{(1,0),(3,0)\}$
+D: $\{(1,0),(-3,0)\}$ ;; $\{(-1,0),(3,0)\}$ ;; $\{(0,1),(0,3)\}$
+S: $x^2-4x+3=0$ dă $x\in\{1,3\}$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $\sqrt x+\sqrt{1-x}=1$.
+A: $\{0,1\}$
+D: $\{0\}$ ;; $\{1\}$ ;; $\left\{\frac12\right\}$
+S: Pe $[0,1]$, prin ridicare la pătrat: $1+2\sqrt{x(1-x)}=1$, deci $x(1-x)=0$.
+@ 4 combinatorica
+Q: Determinați suma termenilor raționali ai dezvoltării $\left(1+\sqrt2\right)^5$.
+A: $41$
+D: $29$ ;; $31$ ;; $70$
+S: Termenii raționali conțin puteri pare ale lui $\sqrt2$: $C_5^0+C_5^2\cdot2+C_5^4\cdot4=1+20+20=41$.
+@ 5 geometrie-plana
+Q: Calculați lungimea înălțimii duse din $A$ a triunghiului cu vârfurile $A(1,2)$, $B(-1,3)$, $C(0,4)$.
+A: $\frac{3\sqrt2}2$
+D: $\frac32$ ;; $\frac{3\sqrt2}4$ ;; $3\sqrt2$
+S: Aria este $\frac12|1(3-4)-1(4-2)|=\frac32$, iar $BC=\sqrt2$. $h=\frac{2\cdot\frac32}{\sqrt2}=\frac{3\sqrt2}2$.
+@ 6 trigonometrie
+Q: Fie $x\in\mathbb R$ astfel încât $\operatorname{tg}^2x=6$. Calculați $\cos^2x$.
+A: $\frac17$
+D: $\frac16$ ;; $\frac67$ ;; $\frac15$
+S: $\cos^2x=\frac1{1+\operatorname{tg}^2x}=\frac17$.
+
+=== 2008 SM 080 | Model 2008, varianta 80
+@ 1 numere-complexe
+Q: Calculați produsul $(1-i)\left(1-i^2\right)\left(1-i^3\right)\cdots\left(1-i^{2008}\right)$.
+A: $0$
+D: $1$ ;; $2$ ;; $-2$
+S: Factorul pentru $k=4$ este $1-i^4=0$, deci tot produsul este $0$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=1-x$ și $g(x)=2x-1$. Calculați $(f\circ g)(x)$.
+A: $2-2x$
+D: $2x$ ;; $2x-2$ ;; $-2x$
+S: $(f\circ g)(x)=1-(2x-1)=2-2x$, funcție strict descrescătoare.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ inecuația $\sqrt[3]{2-x^2}\ge1$.
+A: $[-1,1]$
+D: $(-1,1)$ ;; $(-\infty,-1]\cup[1,\infty)$ ;; $[0,1]$
+S: $2-x^2\ge1$ înseamnă $x^2\le1$.
+@ 4 probabilitati
+Q: Într-o urnă sunt $8$ bile, dintre care $4$ albe și $4$ roșii. Se extrage pe rând câte o bilă din urnă (fără întoarcere). Calculați probabilitatea ca primele două bile extrase să fie albe.
+A: $\frac3{14}$
+D: $\frac14$ ;; $\frac17$ ;; $\frac37$
+S: $\frac48\cdot\frac37=\frac{12}{56}=\frac3{14}$.
+@ 5 geometrie-analitica
+Q: Se consideră dreptele $d_1:\ x-2y+1=0$ și $d_2:\ x+y-3=0$. Determinați ecuația paralelei la $d_1$ duse prin punctul $P\in d_2$, știind că abscisa lui $P$ este $4$.
+A: $x-2y-6=0$
+D: $x-2y+6=0$ ;; $x+2y-2=0$ ;; $2x-y-9=0$
+S: $P(4,-1)$. Paralela are panta $\frac12$: $y+1=\frac12(x-4)$, adică $x-2y-6=0$.
+@ 6 trigonometrie
+Q: Fie $x\in\mathbb R$ astfel încât $\sin x=\frac12+\cos x$. Calculați $\sin2x$.
+A: $\frac34$
+D: $-\frac34$ ;; $\frac14$ ;; $\frac12$
+S: $\sin x-\cos x=\frac12$. Ridicând la pătrat: $1-\sin2x=\frac14$, deci $\sin2x=\frac34$.
+
+=== 2008 SM 081 | Model 2008, varianta 81
+@ 1 exponentiale-radicali
+Q: Calculați partea întreagă a numărului $\log_2500$.
+A: $8$
+D: $9$ ;; $7$ ;; $5$
+S: $2^8=256<500<512=2^9$, deci $8<\log_2500<9$.
+@ 2 functii-ecuatii
+Q: Se consideră ecuația $x^2-2x+m=0$, $m\in\mathbb R$, cu rădăcinile reale $x_1$ și $x_2$. Știind că $|x_1-x_2|=1$, determinați $m$.
+A: $\frac34$
+D: $\frac14$ ;; $1$ ;; $\frac32$
+S: $(x_1-x_2)^2=S^2-4P=4-4m=1$, deci $m=\frac34$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $\sqrt x+\sqrt[3]{1-x}=1$.
+A: $\{0,1,9\}$
+D: $\{0,1\}$ ;; $\{1,9\}$ ;; $\{0,9\}$
+S: Cu $a=\sqrt x$: $1-a^2=(1-a)^3$, deci $(1-a)\left[(1+a)-(1-a)^2\right]=0$, adică $a\in\{1,0,3\}$ și $x\in\{1,0,9\}$.
+@ 4 combinatorica
+Q: Calculați $C_{16}^0+C_{16}^2+C_{16}^4+\dots+C_{16}^{16}$.
+A: $2^{15}$
+D: $2^{16}$ ;; $2^{14}$ ;; $2^{15}-1$
+S: Suma coeficienților binomiali de rang par este $2^{n-1}=2^{15}$.
+@ 5 geometrie-analitica
+Q: Dreptele de ecuații $x+y=1$ și $3x-ay=2$, $a\in\mathbb R$, sunt paralele. Determinați $a$.
+A: $-3$
+D: $3$ ;; $-\frac13$ ;; $\frac13$
+S: Pantele $-1$ și $\frac3a$ sunt egale pentru $a=-3$ (dreptele nu coincid: $3x+3y=2\ne3$).
+@ 6 trigonometrie
+Q: Fie $a,b\in\mathbb R$ astfel încât $a+b=\frac\pi2$. Exprimați $\sin2a+\sin2b$ în funcție de $a-b$.
+A: $2\cos(a-b)$
+D: $2\sin(a-b)$ ;; $\cos(a-b)$ ;; $2\cos(a+b)$
+S: $\sin2a+\sin2b=2\sin(a+b)\cos(a-b)=2\cos(a-b)$, deoarece $\sin\frac\pi2=1$.
+
+=== 2008 SM 082 | Model 2008, varianta 82
+@ 1 numere-complexe
+Q: Calculați $(1+i)^4$ (pentru a verifica dacă $1+i$ este rădăcină a ecuației $z^4+4=0$).
+A: $-4$
+D: $4$ ;; $0$ ;; $-4i$
+S: $(1+i)^2=2i$, deci $(1+i)^4=-4$ și $(1+i)^4+4=0$.
+@ 2 functii-ecuatii
+Q: Se consideră o funcție $f$ de gradul al doilea. Știind că $f(-1)=3$ și că vârful parabolei asociate funcției este $V(1,2)$, calculați $f(5)$.
+A: $6$
+D: $8$ ;; $4$ ;; $10$
+S: $f(x)=a(x-1)^2+2$ și $f(-1)=4a+2=3$ dă $a=\frac14$. $f(5)=\frac14\cdot16+2=6$.
+@ 3 combinatorica
+Q: Dacă $f:\{1,2,3\}\to\{4,5,6\}$ este o funcție injectivă, calculați $f(1)+f(2)+f(3)$.
+A: $15$
+D: $12$ ;; $14$ ;; $18$
+S: O funcție injectivă între mulțimi cu același număr de elemente este bijectivă, deci valorile sunt $4,5,6$ în altă ordine, cu suma $15$.
+@ 5 vectori
+Q: Se consideră punctele $A(1,0)$, $B(2,3)$ și $C(-1,4)$. Calculați produsul scalar $\overrightarrow{AB}\cdot\overrightarrow{AC}$.
+A: $10$
+D: $-10$ ;; $14$ ;; $2$
+S: $\overrightarrow{AB}=(1,3)$ și $\overrightarrow{AC}=(-2,4)$. Produsul este $-2+12=10$.
+@ 6 trigonometrie
+Q: Fie $a\in\mathbb R$ astfel încât $\sin a=\frac14$. Calculați $\sin3a$.
+A: $\frac{11}{16}$
+D: $\frac34$ ;; $\frac5{16}$ ;; $\frac{13}{16}$
+S: $\sin3a=3\sin a-4\sin^3a=\frac34-\frac4{64}=\frac{11}{16}$.

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-097-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 97, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Ordonați crescător numerele $3!$, $\\sqrt[3]{100}$ și $\\log_232$.",
+  "options": [
+   "$\\log_232<\\sqrt[3]{100}<3!$",
+   "$\\sqrt[3]{100}<\\log_232<3!$",
+   "$3!<\\log_232<\\sqrt[3]{100}$",
+   "$\\sqrt[3]{100}<3!<\\log_232$"
+  ],
+  "answer": 1,
+  "explanation": "$3!=6$, $\\sqrt[3]{100}\\approx4{,}64$, $\\log_232=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-097-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 97, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați discriminantul trinomului $x^2+3xy+4y^2$ privit ca polinom în $x$ (el este negativ, deci trinomul este pozitiv pentru $(x,y)\\ne(0,0)$).",
+  "options": [
+   "$9y^2$",
+   "$-7$",
+   "$-7y^2$",
+   "$7y^2$"
+  ],
+  "answer": 2,
+  "explanation": "$\\Delta=(3y)^2-4\\cdot1\\cdot4y^2=9y^2-16y^2=-7y^2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-097-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 97, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sin2x=\\cos x$.",
+  "options": [
+   "$\\left\\{\\frac\\pi2+2k\\pi\\right\\}\\cup\\left\\{(-1)^k\\frac\\pi6+k\\pi\\right\\}$, $k\\in\\mathbb Z$",
+   "$\\left\\{\\frac\\pi2+k\\pi\\right\\}$, $k\\in\\mathbb Z$",
+   "$\\left\\{\\frac\\pi6+2k\\pi\\right\\}\\cup\\left\\{\\frac{5\\pi}6+2k\\pi\\right\\}$, $k\\in\\mathbb Z$",
+   "$\\left\\{\\frac\\pi2+k\\pi\\right\\}\\cup\\left\\{\\frac\\pi6+2k\\pi\\right\\}\\cup\\left\\{\\frac{5\\pi}6+2k\\pi\\right\\}$, $k\\in\\mathbb Z$"
+  ],
+  "answer": 3,
+  "explanation": "$\\cos x(2\\sin x-1)=0$: $\\cos x=0$ dă $x=\\frac\\pi2+k\\pi$, iar $\\sin x=\\frac12$ dă $x=\\frac\\pi6+2k\\pi$ sau $x=\\frac{5\\pi}6+2k\\pi$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-097-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 97, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $A_5^3-4C_6^2$.",
+  "options": [
+   "$60$",
+   "$120$",
+   "$0$",
+   "$15$"
+  ],
+  "answer": 2,
+  "explanation": "$A_5^3=60$ și $C_6^2=15$, deci $60-60=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-097-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 97, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În sistemul de coordonate $xOy$ se consideră punctele $A(1,3)$, $B(2,5)$ și $C$ astfel încât $\\overrightarrow{AC}=2\\overrightarrow{AB}$. Determinați coordonatele lui $C$.",
+  "options": [
+   "$C(3,7)$",
+   "$C(5,11)$",
+   "$C(4,9)$",
+   "$C(2,5)$"
+  ],
+  "answer": 0,
+  "explanation": "$\\overrightarrow{AB}=(1,2)$, deci $\\overrightarrow{AC}=(2,4)$ și $C=(1+2,3+4)=(3,7)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-097-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 97, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABC$ un triunghi cu $AB=5$, $AC=6$ și $\\cos A=\\frac35$. Calculați lungimea razei cercului circumscris triunghiului $ABC$.",
+  "options": [
+   "$\\frac{25}{16}$",
+   "$\\frac52$",
+   "$\\frac{25}8$",
+   "$\\frac{25}4$"
+  ],
+  "answer": 2,
+  "explanation": "$BC^2=25+36-2\\cdot5\\cdot6\\cdot\\frac35=25$, deci $BC=5$. $\\sin A=\\frac45$, iar $R=\\frac{BC}{2\\sin A}=\\frac{25}8$.",
+  "review_status": "draft"
+ }
+]

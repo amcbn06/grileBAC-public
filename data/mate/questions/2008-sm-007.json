@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-007-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 7, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $a\\in\\mathbb R$, știind că $\\left\\{x\\in\\mathbb R\\mid x^2-(a+3)x+2a=0\\right\\}=\\{1,a^2\\}$.",
+  "options": [
+   "$-1$",
+   "$\\{0,2\\}$",
+   "$0$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "Suma rădăcinilor $a+3=1+a^2$ și produsul $2a=a^2$ dau $a\\in\\{-1,2\\}\\cap\\{0,2\\}=\\{2\\}$. Pentru $a=2$, mulțimea este $\\{1,4\\}=\\{1,a^2\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-007-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 7, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valoarea maximă a funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=-x^2+6x-9$.",
+  "options": [
+   "$-9$",
+   "$0$",
+   "$3$",
+   "$9$"
+  ],
+  "answer": 1,
+  "explanation": "$f(x)=-(x-3)^2$, deci valoarea maximă este $0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-007-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 7, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea $[0,2\\pi)$ ecuația $\\sin x=-\\frac12$.",
+  "options": [
+   "$\\left\\{\\frac{4\\pi}3,\\frac{5\\pi}3\\right\\}$",
+   "$\\left\\{\\frac{5\\pi}6,\\frac{7\\pi}6\\right\\}$",
+   "$\\left\\{\\frac{7\\pi}6,\\frac{11\\pi}6\\right\\}$",
+   "$\\left\\{\\frac\\pi6,\\frac{5\\pi}6\\right\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Sinusul este negativ în cadranele III și IV: $x=\\pi+\\frac\\pi6=\\frac{7\\pi}6$ și $x=2\\pi-\\frac\\pi6=\\frac{11\\pi}6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-007-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 7, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $n\\in\\mathbb N^*$ pentru care mulțimea $\\{1,2,\\dots,n\\}$ are exact $120$ de submulțimi cu două elemente.",
+  "options": [
+   "$15$",
+   "$16$",
+   "$17$",
+   "$24$"
+  ],
+  "answer": 1,
+  "explanation": "$C_n^2=\\frac{n(n-1)}2=120$, deci $n(n-1)=240$ și $n=16$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-007-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 7, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În triunghiul $ABC$, vectorii $\\overrightarrow{AB}+\\overrightarrow{AC}$ și $\\overrightarrow{AB}-\\overrightarrow{AC}$ au același modul. Triunghiul este:",
+  "options": [
+   "dreptunghic în $A$",
+   "dreptunghic în $B$",
+   "dreptunghic în $C$",
+   "isoscel cu $AB=AC$"
+  ],
+  "answer": 0,
+  "explanation": "Egalitatea modulelor dă $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=0$, deci $AB\\perp AC$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-007-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 7, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea razei cercului înscris în triunghiul $ABC$ care are laturile de lungimi $3$, $4$ și $5$.",
+  "options": [
+   "$\\frac{12}5$",
+   "$1$",
+   "$\\frac12$",
+   "$2$"
+  ],
+  "answer": 1,
+  "explanation": "Triunghiul este dreptunghic, deci $r=\\frac{3+4-5}2=1$ (sau $\\frac{A}{p}=\\frac66=1$).",
+  "review_status": "draft"
+ }
+]

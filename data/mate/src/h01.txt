@@ -1,0 +1,575 @@
+=== 2008 SM 001 | Model 2008, varianta 1
+@ 1 progresii
+Q: Determinați numărul natural $n$ din egalitatea $1+5+9+\dots+n=231$.
+A: $41$
+D: $11$ ;; $45$ ;; $39$
+S: Progresie aritmetică cu $a_1=1$, $r=4$. Suma a $k$ termeni este $k(2k-1)=231$, deci $k=11$ și $n=1+4\cdot10=41$.
+@ 2 functii-ecuatii
+Q: Rezolvați inecuația $2x^2-5x+3\le0$.
+A: $\left[1,\frac32\right]$
+D: $\left(1,\frac32\right)$ ;; $(-\infty,1]\cup\left[\frac32,\infty\right)$ ;; $\left[-\frac32,-1\right]$
+S: Rădăcinile sunt $1$ și $\frac32$, iar parabola are ramurile în sus, deci $x\in\left[1,\frac32\right]$.
+@ 3 functii-ecuatii
+Q: Determinați inversa funcției $f:(0,\infty)\to(1,\infty)$, $f(x)=x^2+x+1$.
+A: $f^{-1}(x)=\frac{-1+\sqrt{4x-3}}2$
+D: $f^{-1}(x)=\frac{1+\sqrt{4x-3}}2$ ;; $f^{-1}(x)=\frac{-1+\sqrt{4x+3}}2$ ;; $f^{-1}(x)=\sqrt{x-1}$
+S: Din $y=x^2+x+1$ rezultă $x^2+x+1-y=0$, cu rădăcina pozitivă $x=\frac{-1+\sqrt{4y-3}}2$.
+@ 4 combinatorica
+Q: Se consideră mulțimea $A=\{1,2,3,\dots,10\}$. Determinați numărul submulțimilor lui $A$ care au trei elemente, iar suma lor este număr par.
+A: $60$
+D: $120$ ;; $50$ ;; $55$
+S: Suma e pară dacă toate trei sunt pare ($C_5^3=10$) sau unul par și două impare ($5\cdot C_5^2=50$). Total $60$.
+@ 5 geometrie-analitica
+Q: Determinați $m\in\mathbb R$, astfel încât distanța dintre punctele $A(2,m)$ și $B(m,-2)$ să fie $4$.
+A: $\{-2,2\}$
+D: $\{2\}$ ;; $\{-2\}$ ;; $\{-4,4\}$
+S: $(m-2)^2+(m+2)^2=16$, deci $2m^2+8=16$ și $m=\pm2$.
+@ 6 geometrie-plana
+Q: Într-un triunghi $ABC$ are loc relația $\cos^2A-\cos^2B+\cos^2C=1$. Triunghiul este:
+A: dreptunghic în $B$
+D: dreptunghic în $A$ ;; dreptunghic în $C$ ;; ascuțitunghic
+S: Dacă $B=90^\circ$, $\cos B=0$ și $\cos^2A+\cos^2C=\cos^2A+\sin^2A=1$, deci relația se verifică. Triunghiul este dreptunghic în $B$.
+
+=== 2008 SM 002 | Model 2008, varianta 2
+@ 1 numere-complexe
+Q: Determinați numerele complexe $z$, știind că $|z|=1$ și $(z-1)(\overline z+i)\in\mathbb R$.
+A: $\{1,i\}$
+D: $\{1\}$ ;; $\{i\}$ ;; $\{1,-i\}$
+S: Cu $z=a+bi$, partea imaginară a produsului este $a+b-1=0$. Împreună cu $a^2+b^2=1$ se obține $ab=0$, deci $z=1$ sau $z=i$.
+@ 2 functii-ecuatii
+Q: Rezolvați ecuația $\frac{3x-1}{x+1}+\frac{x+1}{2x-1}=3$.
+A: $\{1,5\}$
+D: $\{1\}$ ;; $\{5\}$ ;; $\{-1,5\}$
+S: După eliminarea numitorilor: $x^2-6x+5=0$, deci $x\in\{1,5\}$, care convin.
+@ 3 functii-ecuatii
+Q: Determinați inversa funcției bijective $f:(0,\infty)\to\mathbb R$, $f(x)=x-\frac1x$.
+A: $f^{-1}(x)=\frac{x+\sqrt{x^2+4}}2$
+D: $f^{-1}(x)=\frac{x-\sqrt{x^2+4}}2$ ;; $f^{-1}(x)=\frac{x+\sqrt{x^2-4}}2$ ;; $f^{-1}(x)=x+\frac1x$
+S: Din $y=x-\frac1x$ rezultă $x^2-yx-1=0$, iar rădăcina pozitivă este $x=\frac{y+\sqrt{y^2+4}}2$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un număr $\overline{abc}$ din mulțimea numerelor de trei cifre, să avem $a>b$.
+A: $\frac12$
+D: $\frac9{20}$ ;; $\frac25$ ;; $\frac13$
+S: Pentru $a$ fixat există $a$ valori pentru $b<a$, iar $c$ are 10 valori. Total $45\cdot10=450$ din $900$, deci $\frac12$.
+@ 5 geometrie-analitica
+Q: Calculați lungimea medianei din $A$ a triunghiului $ABC$, unde $A(-2,-1)$, $B(2,0)$, $C(0,6)$.
+A: $5$
+D: $\sqrt{26}$ ;; $\sqrt{17}$ ;; $7$
+S: Mijlocul lui $BC$ este $M(1,3)$, iar $AM=\sqrt{3^2+4^2}=5$.
+@ 6 vectori
+Q: Fie vectorii $\vec u=m\vec i+3\vec j$ și $\vec v=(m-2)\vec i-\vec j$. Determinați $m>0$ astfel încât $\vec u\perp\vec v$.
+A: $3$
+D: $-1$ ;; $1$ ;; $\{-1,3\}$
+S: $\vec u\cdot\vec v=m(m-2)-3=0$, deci $m\in\{-1,3\}$; cum $m>0$, $m=3$.
+
+=== 2008 SM 003 | Model 2008, varianta 3
+@ 1 exponentiale-radicali
+Q: Ordonați crescător numerele $\sqrt2$, $\sqrt[3]4$, $\sqrt[4]5$.
+A: $\sqrt2<\sqrt[4]5<\sqrt[3]4$
+D: $\sqrt2<\sqrt[3]4<\sqrt[4]5$ ;; $\sqrt[4]5<\sqrt2<\sqrt[3]4$ ;; $\sqrt[3]4<\sqrt[4]5<\sqrt2$
+S: $\sqrt2\approx1{,}414$, $\sqrt[4]5\approx1{,}495$, $\sqrt[3]4\approx1{,}587$. (Cu exponent comun 12: $2^6=64<5^3=125<4^4=256$.)
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=4x^2-8x+1$. Determinați valoarea minimă a funcției $f$.
+A: $-3$
+D: $3$ ;; $-4$ ;; $1$
+S: Minimul este în $x=1$: $f(1)=4-8+1=-3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\lg(x-1)+\lg(6x-5)=2$.
+A: $5$
+D: $-\frac{19}6$ ;; $\left\{-\frac{19}6,5\right\}$ ;; $10$
+S: $(x-1)(6x-5)=100$ dă $6x^2-11x-95=0$, cu $x\in\left\{5,-\frac{19}6\right\}$. Doar $x=5$ convine ($x>1$).
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de trei cifre, acesta să aibă cifrele distincte.
+A: $\frac{18}{25}$
+D: $\frac45$ ;; $\frac9{10}$ ;; $\frac{16}{25}$
+S: Sunt $9\cdot9\cdot8=648$ numere cu cifre distincte din $900$, deci $\frac{648}{900}=\frac{18}{25}$.
+@ 5 geometrie-analitica
+Q: Determinați coordonatele proiecției punctului $A(6,4)$ pe dreapta $d:\ 2x-3y+1=0$.
+A: $\left(\frac{76}{13},\frac{55}{13}\right)$
+D: $\left(\frac{80}{13},\frac{49}{13}\right)$ ;; $\left(\frac{74}{13},\frac{55}{13}\right)$ ;; $\left(\frac{76}{13},\frac{49}{13}\right)$
+S: Valoarea la $A$ este $2\cdot6-3\cdot4+1=1$. Proiecția este $A-\frac1{13}(2,-3)=\left(\frac{76}{13},\frac{55}{13}\right)$.
+@ 6 trigonometrie
+Q: Pentru $a,b\in\left(-\frac\pi4,\frac\pi4\right)$, expresia $\operatorname{tg}a\operatorname{tg}b+1-\operatorname{tg}a-\operatorname{tg}b$ este egală cu:
+A: $(1-\operatorname{tg}a)(1-\operatorname{tg}b)$, deci este pozitivă
+D: $(1+\operatorname{tg}a)(1+\operatorname{tg}b)$ ;; $(1-\operatorname{tg}a)(1+\operatorname{tg}b)$ ;; $(\operatorname{tg}a-1)(\operatorname{tg}b+1)$
+S: $\operatorname{tg}a\operatorname{tg}b+1-\operatorname{tg}a-\operatorname{tg}b=(1-\operatorname{tg}a)(1-\operatorname{tg}b)$. Cum $|\operatorname{tg}|<1$ pe interval, ambii factori sunt pozitivi.
+
+=== 2008 SM 004 | Model 2008, varianta 4
+@ 1 numere-complexe
+Q: Rezolvați în mulțimea numerelor complexe ecuația $z^3=\overline z$.
+A: $\{0,1,-1,i,-i\}$
+D: $\{1,-1,i,-i\}$ ;; $\{0,1,-1\}$ ;; $\{0,1,i\}$
+S: $|z|^3=|z|$ dă $z=0$ sau $|z|=1$. Atunci $z^4=z\overline z=1$, deci $z\in\{1,-1,i,-i\}$.
+@ 2 functii-ecuatii
+Q: Determinați coordonatele vârfului parabolei $y=x^2+5x+1$.
+A: $V\left(-\frac52,-\frac{21}4\right)$ (în cadranul III)
+D: $V\left(\frac52,-\frac{21}4\right)$ ;; $V\left(-\frac52,\frac{21}4\right)$ ;; $V(-5,1)$
+S: $x_V=-\frac52$ și $y_V=1-\frac{25}4=-\frac{21}4$; ambele negative, deci vârful este în cadranul III.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $(2+\sqrt3)^x+(2-\sqrt3)^x=14$.
+A: $\{-2,2\}$
+D: $\{2\}$ ;; $\{-2\}$ ;; $\{-1,1\}$
+S: Cu $t=(2+\sqrt3)^x$ și $(2-\sqrt3)^x=\frac1t$: $t+\frac1t=14$, adică $t=7\pm4\sqrt3=(2\pm\sqrt3)^2$. Deci $x=\pm2$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de trei cifre, acesta să aibă exact două cifre egale.
+A: $\frac{27}{100}$
+D: $\frac14$ ;; $\frac3{10}$ ;; $\frac9{25}$
+S: Numerele sunt de forma $aab$, $aba$, $baa$ cu $a\ne b$, câte 81 din fiecare: $243$ din $900$, adică $\frac{27}{100}$.
+@ 5 vectori
+Q: Determinați valorile lui $a\in\mathbb R$ pentru care vectorii $\vec u=(3-2a)\vec i+(a+1)\vec j$ și $\vec v=(2a+1)\vec i+2\vec j$ sunt perpendiculari.
+A: $\left\{\frac{3-\sqrt{29}}4,\frac{3+\sqrt{29}}4\right\}$
+D: $\left\{\frac{-3-\sqrt{29}}4,\frac{-3+\sqrt{29}}4\right\}$ ;; $\left\{\frac{3-\sqrt{11}}4,\frac{3+\sqrt{11}}4\right\}$ ;; $\left\{-\frac12,\frac52\right\}$
+S: $\vec u\cdot\vec v=(3-2a)(2a+1)+2(a+1)=-4a^2+6a+5=0$, deci $a=\frac{3\pm\sqrt{29}}4$.
+@ 6 geometrie-plana
+Q: Calculați lungimea laturii $BC$ a triunghiului ascuțitunghic $ABC$, știind că $AB=6$, $AC=10$ și aria triunghiului este $15\sqrt3$.
+A: $2\sqrt{19}$
+D: $14$ ;; $2\sqrt{34}$ ;; $4\sqrt{19}$
+S: $\frac12\cdot6\cdot10\sin A=15\sqrt3$ dă $\sin A=\frac{\sqrt3}2$ și $A=60^\circ$. $BC^2=36+100-60=76$.
+
+=== 2008 SM 005 | Model 2008, varianta 5
+@ 1 numere-complexe
+Q: Știind că $\frac47=0{,}a_1a_2a_3\dots$ (fracție zecimală periodică), calculați $a_1+a_2+\dots+a_{61}$.
+A: $275$
+D: $270$ ;; $277$ ;; $283$
+S: $\frac47=0{,}(571428)$, perioadă de 6 cifre cu suma $27$. În 61 de cifre: 10 perioade ($270$) și $a_{61}=5$. Suma este $275$.
+@ 2 functii-ecuatii
+Q: Rezolvați în $\mathbb Z$ inecuația $x^2-10x+12\le0$.
+A: $\{2,3,\dots,8\}$
+D: $\{1,2,\dots,9\}$ ;; $\{2,3,\dots,7\}$ ;; $\{1,2,\dots,8\}$
+S: Rădăcinile sunt $5\pm\sqrt{13}\approx1{,}39$ și $8{,}61$. Soluțiile întregi sunt $2,3,\dots,8$.
+@ 3 functii-ecuatii
+Q: Determinați inversa funcției bijective $f:(1,\infty)\to(0,\infty)$, $f(x)=\ln\frac{x+1}{x-1}$.
+A: $f^{-1}(x)=\frac{e^x+1}{e^x-1}$
+D: $f^{-1}(x)=\frac{e^x-1}{e^x+1}$ ;; $f^{-1}(x)=\ln\frac{x-1}{x+1}$ ;; $f^{-1}(x)=\frac{e^x+1}{e^x}$
+S: $e^y=\frac{x+1}{x-1}$ dă $x=\frac{e^y+1}{e^y-1}$.
+@ 4 combinatorica
+Q: Determinați numărul funcțiilor $f:\{1,2,3,4\}\to\{1,2,3,4\}$ cu proprietatea că $f(1)=f(4)$.
+A: $64$
+D: $256$ ;; $16$ ;; $48$
+S: $f(1)$ are 4 valori, $f(4)$ este determinat, iar $f(2)$ și $f(3)$ au câte 4 valori: $4\cdot4\cdot4=64$.
+@ 5 vectori
+Q: Determinați coordonatele vârfului $D$ al paralelogramului $ABCD$, dacă $A(-2,9)$, $B(7,-4)$, $C(8,-3)$.
+A: $D(-1,10)$
+D: $D(17,-16)$ ;; $D(-1,-10)$ ;; $D(1,10)$
+S: Diagonalele au același mijloc: $D=A+C-B=(-2+8-7,\ 9-3+4)=(-1,10)$.
+@ 6 trigonometrie
+Q: Triunghiul $ABC$ are $B=\frac\pi3$ și raza cercului circumscris egală cu $1$. Calculați lungimea laturii $AC$.
+A: $\sqrt3$
+D: $2$ ;; $1$ ;; $\frac{\sqrt3}2$
+S: $AC=2R\sin B=2\cdot1\cdot\frac{\sqrt3}2=\sqrt3$.
+
+=== 2008 SM 006 | Model 2008, varianta 6
+@ 1 progresii
+Q: Calculați suma tuturor numerelor naturale de trei cifre care se divid cu $13$.
+A: $37674$
+D: $37128$ ;; $38766$ ;; $75348$
+S: Termenii sunt $104,117,\dots,988$ (progresie cu 69 de termeni). Suma este $\frac{(104+988)\cdot69}2=37674$.
+@ 2 functii-ecuatii
+Q: Determinați funcția $f$ de gradul al doilea, dacă $f(-1)=1$, $f(0)=1$, $f(1)=3$.
+A: $f(x)=x^2+x+1$
+D: $f(x)=x^2-x+1$ ;; $f(x)=x^2+2x+1$ ;; $f(x)=2x^2+x+1$
+S: Cu $f=ax^2+bx+c$: $c=1$, $a-b=0$, $a+b=2$, deci $a=b=1$.
+@ 3 trigonometrie
+Q: Rezolvați în mulțimea $[0,2\pi)$ ecuația $\cos\left(\frac\pi2-3x\right)=\sin x$.
+A: $\left\{0,\frac\pi4,\frac{3\pi}4,\pi,\frac{5\pi}4,\frac{7\pi}4\right\}$
+D: $\{0,\pi\}$ ;; $\left\{\frac\pi4,\frac{3\pi}4,\frac{5\pi}4,\frac{7\pi}4\right\}$ ;; $\left\{0,\frac\pi2,\pi,\frac{3\pi}2\right\}$
+S: $\sin3x=\sin x$ dă $2\cos2x\sin x=0$. $\sin x=0$ dă $0,\pi$; $\cos2x=0$ dă $x=\frac\pi4+\frac{k\pi}2$.
+@ 4 combinatorica
+Q: Câte numere de trei cifre distincte se pot forma cu cifrele $0,2,4,6$ sau $8$?
+A: $48$
+D: $60$ ;; $64$ ;; $100$
+S: Cifra sutelor în 4 moduri (nenulă), a zecilor în 4 moduri, a unităților în 3: $4\cdot4\cdot3=48$.
+@ 5 trigonometrie
+Q: Se consideră triunghiul $ABC$ cu vârfurile $A(1,2)$, $B(2,-2)$ și $C(4,6)$. Calculați $\operatorname{tg}B$.
+A: $\frac8{15}$
+D: $\frac{15}8$ ;; $-\frac8{15}$ ;; $\frac45$
+S: $\overrightarrow{BA}=(-1,4)$ și $\overrightarrow{BC}=(2,8)$. Produsul scalar este $30$, iar determinantul în modul $16$, deci $\operatorname{tg}B=\frac{16}{30}=\frac8{15}$.
+@ 6 trigonometrie
+Q: Calculați lungimea razei cercului circumscris triunghiului $ABC$, știind că $AB=6$ și $C=\frac\pi6$.
+A: $6$
+D: $3$ ;; $12$ ;; $6\sqrt3$
+S: $2R=\frac{AB}{\sin C}=12$, deci $R=6$.
+
+=== 2008 SM 007 | Model 2008, varianta 7
+@ 1 functii-ecuatii
+Q: Determinați $a\in\mathbb R$, știind că $\left\{x\in\mathbb R\mid x^2-(a+3)x+2a=0\right\}=\{1,a^2\}$.
+A: $2$
+D: $-1$ ;; $0$ ;; $\{0,2\}$
+S: Suma rădăcinilor $a+3=1+a^2$ și produsul $2a=a^2$ dau $a\in\{-1,2\}\cap\{0,2\}=\{2\}$. Pentru $a=2$, mulțimea este $\{1,4\}=\{1,a^2\}$.
+@ 2 functii-ecuatii
+Q: Determinați valoarea maximă a funcției $f:\mathbb R\to\mathbb R$, $f(x)=-x^2+6x-9$.
+A: $0$
+D: $9$ ;; $-9$ ;; $3$
+S: $f(x)=-(x-3)^2$, deci valoarea maximă este $0$.
+@ 3 trigonometrie
+Q: Rezolvați în mulțimea $[0,2\pi)$ ecuația $\sin x=-\frac12$.
+A: $\left\{\frac{7\pi}6,\frac{11\pi}6\right\}$
+D: $\left\{\frac\pi6,\frac{5\pi}6\right\}$ ;; $\left\{\frac{5\pi}6,\frac{7\pi}6\right\}$ ;; $\left\{\frac{4\pi}3,\frac{5\pi}3\right\}$
+S: Sinusul este negativ în cadranele III și IV: $x=\pi+\frac\pi6=\frac{7\pi}6$ și $x=2\pi-\frac\pi6=\frac{11\pi}6$.
+@ 4 combinatorica
+Q: Determinați $n\in\mathbb N^*$ pentru care mulțimea $\{1,2,\dots,n\}$ are exact $120$ de submulțimi cu două elemente.
+A: $16$
+D: $15$ ;; $17$ ;; $24$
+S: $C_n^2=\frac{n(n-1)}2=120$, deci $n(n-1)=240$ și $n=16$.
+@ 5 vectori
+Q: În triunghiul $ABC$, vectorii $\overrightarrow{AB}+\overrightarrow{AC}$ și $\overrightarrow{AB}-\overrightarrow{AC}$ au același modul. Triunghiul este:
+A: dreptunghic în $A$
+D: dreptunghic în $B$ ;; dreptunghic în $C$ ;; isoscel cu $AB=AC$
+S: Egalitatea modulelor dă $\overrightarrow{AB}\cdot\overrightarrow{AC}=0$, deci $AB\perp AC$.
+@ 6 geometrie-plana
+Q: Calculați lungimea razei cercului înscris în triunghiul $ABC$ care are laturile de lungimi $3$, $4$ și $5$.
+A: $1$
+D: $2$ ;; $\frac12$ ;; $\frac{12}5$
+S: Triunghiul este dreptunghic, deci $r=\frac{3+4-5}2=1$ (sau $\frac{A}{p}=\frac66=1$).
+
+=== 2008 SM 008 | Model 2008, varianta 8
+@ 1 numere-complexe
+Q: Știind că $z\in\mathbb C$ și $z^2+z+1=0$, calculați $z^{2008}+\frac1{z^{2008}}$.
+A: $-1$
+D: $1$ ;; $2$ ;; $0$
+S: $z^3=1$ și $2008=3\cdot669+1$, deci $z^{2008}=z$ și $\frac1{z^{2008}}=\frac1z=z^2$. Suma este $z+z^2=-1$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=ax^2+x+c$. Știind că punctele $A(1,2)$ și $B(0,3)$ aparțin graficului, determinați $a$ și $c$.
+A: $a=-2,\ c=3$
+D: $a=2,\ c=3$ ;; $a=-2,\ c=-3$ ;; $a=-1,\ c=3$
+S: $f(0)=3$ dă $c=3$, iar $f(1)=a+1+3=2$ dă $a=-2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\sqrt[3]{7x+1}-x=1$.
+A: $\{-4,0,1\}$
+D: $\{0,1\}$ ;; $\{-4,1\}$ ;; $\{-4,0\}$
+S: $7x+1=(x+1)^3$ dă $x^3+3x^2-4x=0$, adică $x(x-1)(x+4)=0$.
+@ 4 combinatorica
+Q: Câte numere de patru cifre distincte se pot forma cu cifre din mulțimea $\{1,3,5,7,9\}$?
+A: $120$
+D: $625$ ;; $100$ ;; $60$
+S: $5\cdot4\cdot3\cdot2=120$.
+@ 5 vectori
+Q: Se consideră paralelogramul $ABCD$ și punctele $E$ și $F$ astfel încât $\overrightarrow{AE}=\overrightarrow{EB}$ și $\overrightarrow{DF}=2\overrightarrow{FE}$. Determinați numărul real $k$ pentru care $\overrightarrow{AF}=k\,\overrightarrow{AC}$.
+A: $\frac13$
+D: $\frac12$ ;; $\frac23$ ;; $\frac14$
+S: Cu $\overrightarrow{AB}=\vec b$, $\overrightarrow{AD}=\vec d$: $E$ este mijlocul lui $AB$ și $\overrightarrow{AF}=\vec d+\frac23\left(\frac{\vec b}2-\vec d\right)=\frac{\vec b+\vec d}3=\frac13\overrightarrow{AC}$.
+@ 6 geometrie-plana
+Q: Calculați lungimile înălțimilor unui triunghi cu laturile $13$, $14$ și $15$.
+A: $\frac{168}{13},\ 12,\ \frac{56}5$
+D: $\frac{84}{13},\ 6,\ \frac{28}5$ ;; $\frac{168}{13},\ 14,\ \frac{56}5$ ;; $13,\ 14,\ 15$
+S: Aria este $84$ (Heron), iar $h=\frac{2\cdot84}{\text{latura}}$: $\frac{168}{13}$, $12$, $\frac{56}5$.
+
+=== 2008 SM 009 | Model 2008, varianta 9
+@ 1 numere-complexe
+Q: Determinați numerele complexe $z$ pentru care $z-1$, $2i$ și $z+1$ sunt afixele vârfurilor unui triunghi echilateral.
+A: $\left\{(2+\sqrt3)i,\ (2-\sqrt3)i\right\}$
+D: $\left\{(2+\sqrt3)i\right\}$ ;; $\left\{(\sqrt3+1)i,\ (\sqrt3-1)i\right\}$ ;; $\left\{1+i\sqrt3,\ 1-i\sqrt3\right\}$
+S: Distanța dintre $z-1$ și $z+1$ este $2$. Cu $u=z-2i$: $|u-1|=|u+1|=2$, deci $u=\pm i\sqrt3$ și $z=2i\pm i\sqrt3$.
+@ 2 functii-ecuatii
+Q: Determinați $a\in\mathbb R$ pentru care ecuația $ax^2+(3a-1)x+a+3=0$ are rădăcini reale.
+A: $\left(-\infty,\frac{9-2\sqrt{19}}5\right]\cup\left[\frac{9+2\sqrt{19}}5,\infty\right)$
+D: $\left(\frac{9-2\sqrt{19}}5,\frac{9+2\sqrt{19}}5\right)$ ;; $\left(-\infty,\frac{9-2\sqrt{19}}5\right)\cup\left(\frac{9+2\sqrt{19}}5,\infty\right)$ ;; $\left[\frac{9-2\sqrt{19}}5,\frac{9+2\sqrt{19}}5\right]$
+S: Pentru $a=0$ ecuația este de gradul I (rădăcină reală). Pentru $a\ne0$: $\Delta=5a^2-18a+1\ge0$ dă $a\le\frac{9-2\sqrt{19}}5$ sau $a\ge\frac{9+2\sqrt{19}}5$; valoarea $a=0$ este inclusă în primul interval.
+@ 3 trigonometrie
+Q: Rezolvați în mulțimea $[0,2\pi]$ ecuația $\cos4x=1$.
+A: $\left\{0,\frac\pi2,\pi,\frac{3\pi}2,2\pi\right\}$
+D: $\{0,\pi,2\pi\}$ ;; $\left\{\frac\pi4,\frac{3\pi}4,\frac{5\pi}4,\frac{7\pi}4\right\}$ ;; $\left\{0,\frac\pi2,\pi,\frac{3\pi}2\right\}$
+S: $4x=2k\pi$, deci $x=\frac{k\pi}2$, cu $k\in\{0,1,2,3,4\}$.
+@ 4 combinatorica
+Q: Determinați numărul funcțiilor $f:\{1,2,3,4,5\}\to\{1,2,3,4,5\}$ cu proprietatea că $f(1)=f(2)$.
+A: $625$
+D: $3125$ ;; $500$ ;; $120$
+S: $f(1)$ are 5 valori, $f(2)$ este determinat, iar $f(3),f(4),f(5)$ au câte 5: $5\cdot5^3=625$.
+@ 5 geometrie-plana
+Q: Calculați lungimea razei cercului înscris într-un triunghi care are laturile de lungimi $13$, $14$ și $15$.
+A: $4$
+D: $3$ ;; $5$ ;; $\frac{65}8$
+S: Aria este $84$ și semiperimetrul $21$, deci $r=\frac{84}{21}=4$.
+@ 6 trigonometrie
+Q: Triunghiul $ABC$ are $B=\frac\pi6$ și $C=\frac\pi4$. Calculați raportul $\frac{AB}{AC}$.
+A: $\sqrt2$
+D: $\frac{\sqrt2}2$ ;; $\sqrt3$ ;; $\frac12$
+S: $\frac{AB}{AC}=\frac{\sin C}{\sin B}=\frac{\sqrt2/2}{1/2}=\sqrt2$.
+
+=== 2008 SM 010 | Model 2008, varianta 10
+@ 1 numere-complexe
+Q: Rezolvați în mulțimea numerelor complexe ecuația $z^5=\overline z$.
+A: $\{0\}\cup\{z\in\mathbb C\mid z^6=1\}$
+D: $\{z\in\mathbb C\mid z^6=1\}$ ;; $\{0,1,-1\}$ ;; $\{0\}\cup\{z\in\mathbb C\mid z^4=1\}$
+S: $|z|^5=|z|$ dă $z=0$ sau $|z|=1$. În al doilea caz $z^6=z\overline z=1$, deci $z$ este rădăcină de ordinul 6 a unității.
+@ 2 functii-ecuatii
+Q: Determinați funcția $f$ de gradul întâi pentru care $f(f(x))=2f(x)+1$, oricare ar fi $x\in\mathbb R$.
+A: $f(x)=2x+1$
+D: $f(x)=x+1$ ;; $f(x)=2x-1$ ;; $f(x)=-2x+1$
+S: Cu $f=ax+b$: $a^2x+ab+b=2ax+2b+1$. Rezultă $a^2=2a$, adică $a=2$, iar $3b=2b+1$ dă $b=1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\lg(x+1)-\lg9=1-\lg x$.
+A: $9$
+D: $-10$ ;; $\{-10,9\}$ ;; $10$
+S: $\lg\frac{x+1}9=\lg\frac{10}x$ dă $x(x+1)=90$, adică $x\in\{9,-10\}$. Convine doar $x=9$.
+@ 4 combinatorica
+Q: Determinați numărul termenilor iraționali din dezvoltarea $\left(3+\sqrt[3]3\right)^{2008}$.
+A: $1339$
+D: $670$ ;; $1338$ ;; $1340$
+S: $T_{k+1}=C_{2008}^k\,3^{2008-k}\,3^{k/3}$ este rațional dacă $3\mid k$ ($k=0,3,\dots,2007$): $670$ termeni. Dezvoltarea are $2009$ termeni, deci $2009-670=1339$ iraționali.
+@ 5 vectori
+Q: Determinați valorile lui $a\in\mathbb R$ pentru care vectorii $\vec u=(a-2)\vec i+3\vec j$ și $\vec v=8\vec i-(20-2a)\vec j$ sunt coliniari.
+A: $\left\{6-2\sqrt7,\ 6+2\sqrt7\right\}$
+D: $\left\{6-\sqrt7,\ 6+\sqrt7\right\}$ ;; $\left\{-6-2\sqrt7,\ -6+2\sqrt7\right\}$ ;; $\{2,10\}$
+S: $\frac{a-2}8=\frac3{-(20-2a)}$ dă $a^2-12a+8=0$, deci $a=6\pm2\sqrt7$.
+@ 6 vectori
+Q: Calculați produsul scalar al vectorilor $\vec u=5\vec i-4\vec j$ și $\vec v=2\vec i+3\vec j$ (semnul lui arată dacă unghiul este ascuțit sau obtuz).
+A: $-2$
+D: $22$ ;; $2$ ;; $-22$
+S: $\vec u\cdot\vec v=5\cdot2+(-4)\cdot3=-2<0$, deci vectorii formează un unghi obtuz.
+
+=== 2008 SM 011 | Model 2008, varianta 11
+@ 1 progresii
+Q: Determinați $a,b\in\mathbb R$, știind că numerele $2,a,b$ sunt în progresie geometrică, iar $2,17,a$ sunt în progresie aritmetică.
+A: $a=32,\ b=512$
+D: $a=32,\ b=256$ ;; $a=-32,\ b=512$ ;; $a=16,\ b=128$
+S: $2\cdot17=2+a$ dă $a=32$. Din $a^2=2b$ rezultă $b=512$.
+@ 2 functii-ecuatii
+Q: Rezolvați ecuația $f(f(x))=0$, știind că $f:\mathbb R\to\mathbb R$, $f(x)=x^2-3x+2$.
+A: $\left\{0,3,\frac{3-\sqrt5}2,\frac{3+\sqrt5}2\right\}$
+D: $\{1,2\}$ ;; $\{0,3\}$ ;; $\{0,1,2,3\}$
+S: $f(x)\in\{1,2\}$. $f(x)=2$ dă $x\in\{0,3\}$, iar $f(x)=1$ dă $x^2-3x+1=0$, adică $x=\frac{3\pm\sqrt5}2$.
+@ 3 trigonometrie
+Q: Rezolvați în mulțimea $[0,2\pi)$ ecuația $\operatorname{tg}(-x)=1-2\operatorname{tg}x$.
+A: $\left\{\frac\pi4,\frac{5\pi}4\right\}$
+D: $\left\{\frac{3\pi}4,\frac{7\pi}4\right\}$ ;; $\left\{\frac\pi4,\frac{3\pi}4\right\}$ ;; $\left\{\frac\pi4,\frac{7\pi}4\right\}$
+S: $-\operatorname{tg}x=1-2\operatorname{tg}x$ dă $\operatorname{tg}x=1$, deci $x\in\left\{\frac\pi4,\frac{5\pi}4\right\}$.
+@ 4 combinatorica
+Q: Determinați numărul funcțiilor $f:\{0,1,2\}\to\{0,1,2\}$ care verifică relația $f(0)f(1)f(2)=0$.
+A: $19$
+D: $8$ ;; $18$ ;; $20$
+S: Din cele $27$ de funcții, cele cu produs nenul au valorile în $\{1,2\}$: $2^3=8$. Rămân $27-8=19$.
+@ 5 vectori
+Q: Se consideră triunghiul $ABC$ și punctele $D,E$ astfel încât $\overrightarrow{AD}=2\overrightarrow{DB}$ și $\overrightarrow{AE}=2\overrightarrow{EC}$. Determinați numărul real $k$ pentru care $\overrightarrow{DE}=k\,\overrightarrow{BC}$.
+A: $\frac23$
+D: $\frac13$ ;; $\frac32$ ;; $\frac12$
+S: $\overrightarrow{AD}=\frac23\overrightarrow{AB}$ și $\overrightarrow{AE}=\frac23\overrightarrow{AC}$, deci $\overrightarrow{DE}=\frac23\overrightarrow{BC}$.
+@ 6 trigonometrie
+Q: Calculați lungimea razei cercului circumscris triunghiului $ABC$, știind că $A=\frac\pi4$, $B=\frac\pi6$ și $AB=6$.
+A: $3\left(\sqrt6-\sqrt2\right)$
+D: $3\left(\sqrt6+\sqrt2\right)$ ;; $6\left(\sqrt6-\sqrt2\right)$ ;; $\frac{3\left(\sqrt6-\sqrt2\right)}2$
+S: $C=\frac{7\pi}{12}$, $\sin C=\frac{\sqrt6+\sqrt2}4$. $R=\frac{AB}{2\sin C}=\frac{12}{\sqrt6+\sqrt2}=3\left(\sqrt6-\sqrt2\right)$.
+
+=== 2008 SM 012 | Model 2008, varianta 12
+@ 1 progresii
+Q: Calculați suma primilor $20$ de termeni ai progresiei aritmetice $(a_n)_{n\ge1}$, știind că $a_4-a_2=4$ și $a_1+a_3+a_5+a_6=30$.
+A: $420$
+D: $400$ ;; $440$ ;; $210$
+S: $2r=4$ dă $r=2$. $4a_1+22=30$ dă $a_1=2$. $S_{20}=\frac{20(2\cdot2+19\cdot2)}2=420$.
+@ 2 functii-ecuatii
+Q: Rezolvați ecuația $\frac{x+1}{x+2}+\frac{x+2}{x+3}=\frac76$.
+A: $\left\{-\frac{13}5,0\right\}$
+D: $\{0\}$ ;; $\left\{\frac{13}5,0\right\}$ ;; $\left\{-\frac{13}5\right\}$
+S: Eliminând numitorii: $12x^2+48x+42=7x^2+35x+42$, adică $5x^2+13x=0$.
+@ 3 trigonometrie
+Q: Rezolvați în mulțimea $[0,2\pi)$ ecuația $\cos2x=\frac12$.
+A: $\left\{\frac\pi6,\frac{5\pi}6,\frac{7\pi}6,\frac{11\pi}6\right\}$
+D: $\left\{\frac\pi3,\frac{5\pi}3\right\}$ ;; $\left\{\frac\pi6,\frac{11\pi}6\right\}$ ;; $\left\{\frac\pi3,\frac{2\pi}3,\frac{4\pi}3,\frac{5\pi}3\right\}$
+S: $2x=\pm\frac\pi3+2k\pi$, deci $x=\pm\frac\pi6+k\pi$.
+@ 4 combinatorica
+Q: Determinați $a>0$, știind că termenul din mijloc al dezvoltării $\left(\sqrt[3]a+\frac1{\sqrt[4]a}\right)^{12}$ este egal cu $1848$.
+A: $4$
+D: $2$ ;; $16$ ;; $8$
+S: Termenul din mijloc este $T_7=C_{12}^6\,a^{2}\,a^{-3/2}=924\sqrt a=1848$, deci $\sqrt a=2$ și $a=4$.
+@ 5 geometrie-analitica
+Q: Determinați ecuația simetricei dreptei $d:\ 2x-3y+1=0$ față de punctul $A(-3,4)$.
+A: $2x-3y+35=0$
+D: $2x-3y-35=0$ ;; $2x-3y+1=0$ ;; $3x+2y+35=0$
+S: Simetricul lui $(x,y)$ este $(-6-x,\ 8-y)$. Substituind: $2(-6-x)-3(8-y)+1=0$, adică $2x-3y+35=0$.
+@ 6 geometrie-plana
+Q: Fie $ABCD$ trapez cu $AB\parallel CD$ și $AC\cap BD=\{O\}$. Notăm cu $S_1,S_2,S_3$ ariile triunghiurilor $AOB$, $BOC$, respectiv $COD$. Exprimați $S_2$ în funcție de $S_1$ și $S_3$.
+A: $S_2=\sqrt{S_1S_3}$
+D: $S_2=S_1+S_3$ ;; $S_2=\frac{S_1+S_3}2$ ;; $S_2=S_1S_3$
+S: Triunghiurile $BOC$ și $AOD$ au arii egale, iar $\frac{S_1}{S_2}=\frac{AO}{OC}=\frac{S_2}{S_3}$. Deci $S_2^2=S_1S_3$.
+
+=== 2008 SM 013 | Model 2008, varianta 13
+@ 1 numere-complexe
+Q: Determinați $n\in\mathbb Z$ pentru care $\left(1+i\sqrt3\right)^n+\left(1-i\sqrt3\right)^n=2^n$.
+A: $n\in\{6k\pm1\mid k\in\mathbb Z\}$
+D: $n\in\{6k+1\mid k\in\mathbb Z\}$ ;; $n\in\{3k\pm1\mid k\in\mathbb Z\}$ ;; $n\in\{6k\mid k\in\mathbb Z\}$
+S: Suma este $2^{n+1}\cos\frac{n\pi}3=2^n$, deci $\cos\frac{n\pi}3=\frac12$ și $n=6k\pm1$.
+@ 2 functii-ecuatii
+Q: Rezolvați în $\mathbb R\times\mathbb R$ sistemul de ecuații $\begin{cases}x+y=4\\xy=3\end{cases}$.
+A: $\{(1,3),(3,1)\}$
+D: $\{(1,3)\}$ ;; $\{(2,2)\}$ ;; $\{(-1,-3),(-3,-1)\}$
+S: $x$ și $y$ sunt rădăcinile ecuației $t^2-4t+3=0$, adică $1$ și $3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $x=6\left(\sqrt{x-2}-1\right)$.
+A: $\{6,18\}$
+D: $\{6\}$ ;; $\{18\}$ ;; $\{2,6\}$
+S: Cu $t=\sqrt{x-2}$: $t^2+2=6t-6$, deci $t\in\{2,4\}$ și $x\in\{6,18\}$. Ambele verifică.
+@ 4 combinatorica
+Q: Determinați termenul care nu conține pe $x$ din dezvoltarea $\left(x^2+\frac1x\right)^9$.
+A: $84$
+D: $126$ ;; $36$ ;; $504$
+S: $T_{k+1}=C_9^k\,x^{18-3k}$. Termenul liber apare pentru $k=6$: $C_9^6=84$.
+@ 5 geometrie-analitica
+Q: Calculați distanța de la punctul $A(3,0)$ la dreapta $d:\ 3x-4y+1=0$.
+A: $2$
+D: $\frac{10}3$ ;; $5$ ;; $\frac85$
+S: $d(A,d)=\frac{|9+1|}{\sqrt{9+16}}=2$.
+@ 6 trigonometrie
+Q: Triunghiul $ABC$ are $AB=4$, $BC=5$, $CA=6$. Calculați $\cos B-\cos2C$.
+A: $0$
+D: $\frac14$ ;; $-\frac18$ ;; $\frac58$
+S: $\cos B=\frac{16+25-36}{40}=\frac18$ și $\cos C=\frac{25+36-16}{60}=\frac34$, deci $\cos2C=2\cdot\frac9{16}-1=\frac18$. Diferența este $0$ (adică $B=2C$).
+
+=== 2008 SM 014 | Model 2008, varianta 14
+@ 1 exponentiale-radicali
+Q: Calculați $\lg\frac12+\lg\frac23+\lg\frac34+\dots+\lg\frac{99}{100}$.
+A: $-2$
+D: $2$ ;; $-1$ ;; $\lg\frac{99}{100}$
+S: Produsul telescopează: $\lg\left(\frac12\cdot\frac23\cdots\frac{99}{100}\right)=\lg\frac1{100}=-2$.
+@ 2 functii-ecuatii
+Q: Determinați $a\in\mathbb R$ pentru care inecuația $ax^2+2(a+1)x+2a-1\ge0$ nu are soluții în mulțimea numerelor reale.
+A: $\left(-\infty,\frac{3-\sqrt{13}}2\right)$
+D: $\left(-\infty,\frac{3+\sqrt{13}}2\right)$ ;; $\left(\frac{3-\sqrt{13}}2,0\right)$ ;; $\left(-\infty,\frac{3-\sqrt{13}}2\right]$
+S: Trebuie $ax^2+2(a+1)x+2a-1<0$ pentru orice $x$: $a<0$ și $\Delta'=-a^2+3a+1<0$, adică $a<\frac{3-\sqrt{13}}2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\sqrt[3]{1-3x}+\sqrt[3]{8-x}=\sqrt[3]{9-4x}$.
+A: $\left\{\frac13,\ \frac94,\ 8\right\}$
+D: $\left\{\frac13,\ 8\right\}$ ;; $\left\{\frac94\right\}$ ;; $\left\{\frac13,\ \frac94\right\}$
+S: Cu $a=\sqrt[3]{1-3x}$, $b=\sqrt[3]{8-x}$, $c=\sqrt[3]{9-4x}$ avem $a^3+b^3=c^3$. Ridicând $a+b=c$ la cub rămâne $3abc=0$, deci $x=\frac13$, $x=8$ sau $x=\frac94$.
+@ 4 combinatorica
+Q: Determinați numărul elementelor unei mulțimi, știind că aceasta are exact $121$ de submulțimi cu cel mult două elemente.
+A: $15$
+D: $14$ ;; $16$ ;; $120$
+S: $1+n+\frac{n(n-1)}2=121$, deci $n^2+n=240$ și $n=15$.
+@ 5 geometrie-analitica
+Q: Determinați ecuația dreptei $AB$, știind că $A(2,3)$ și $B(-5,4)$.
+A: $x+7y-23=0$
+D: $x-7y+19=0$ ;; $x+7y-19=0$ ;; $7x+y-17=0$
+S: Panta este $\frac{4-3}{-5-2}=-\frac17$, deci $y-3=-\frac17(x-2)$, adică $x+7y-23=0$.
+@ 6 trigonometrie
+Q: Triunghiul ascuțitunghic $ABC$ are $AC=2\sqrt3$ și raza cercului circumscris egală cu $2$. Calculați $m(\angle B)$.
+A: $60^\circ$
+D: $30^\circ$ ;; $45^\circ$ ;; $120^\circ$
+S: $\sin B=\frac{AC}{2R}=\frac{\sqrt3}2$ și triunghiul este ascuțitunghic, deci $B=60^\circ$.
+
+=== 2008 SM 015 | Model 2008, varianta 15
+@ 1 exponentiale-radicali
+Q: Calculați $\log_3\left(5-\sqrt7\right)+\log_3\left(5+\sqrt7\right)-\log_32$.
+A: $2$
+D: $1$ ;; $3$ ;; $\log_318$
+S: $\log_3\frac{(5-\sqrt7)(5+\sqrt7)}2=\log_3\frac{18}2=\log_39=2$.
+@ 2 functii-ecuatii
+Q: Determinați funcția de gradul al doilea al cărei grafic este tangent axei $Ox$ în punctul $(1,0)$ și trece prin punctul $(0,2)$.
+A: $f(x)=2x^2-4x+2$
+D: $f(x)=x^2-2x+1$ ;; $f(x)=2x^2+4x+2$ ;; $f(x)=-2x^2+4x-2$
+S: $f(x)=a(x-1)^2$ și $f(0)=a=2$, deci $f(x)=2(x-1)^2$.
+@ 3 trigonometrie
+Q: Rezolvați în mulțimea $[0,2\pi)$ ecuația $\sin x+\cos x=1$.
+A: $\left\{0,\frac\pi2\right\}$
+D: $\left\{\frac\pi2\right\}$ ;; $\{0,\pi\}$ ;; $\left\{0,\frac\pi2,\pi\right\}$
+S: $\sqrt2\sin\left(x+\frac\pi4\right)=1$ dă $x+\frac\pi4\in\left\{\frac\pi4,\frac{3\pi}4\right\}$, deci $x\in\left\{0,\frac\pi2\right\}$.
+@ 4 combinatorica
+Q: Câte numere de patru cifre, nu neapărat distincte, se pot forma cu cifre din mulțimea $\{1,3,5,7,9\}$?
+A: $625$
+D: $120$ ;; $3125$ ;; $500$
+S: Fiecare cifră se alege în 5 moduri: $5^4=625$.
+@ 5 geometrie-analitica
+Q: Determinați ecuația dreptei care conține punctul $A(-2,2)$ și este paralelă cu dreapta determinată de punctele $C(2,1)$ și $D(-1,-3)$.
+A: $y=\frac43x+\frac{14}3$
+D: $y=\frac34x+\frac72$ ;; $y=\frac43x+\frac23$ ;; $y=-\frac43x-\frac23$
+S: $m_{CD}=\frac{-3-1}{-1-2}=\frac43$, deci $y-2=\frac43(x+2)$, adică $y=\frac43x+\frac{14}3$.
+@ 6 trigonometrie
+Q: Fie $\alpha\in\left(\pi,\frac{3\pi}2\right)$ astfel încât $\cos\alpha=-\frac5{13}$. Calculați $\sin\alpha$.
+A: $-\frac{12}{13}$
+D: $\frac{12}{13}$ ;; $-\frac5{12}$ ;; $-\frac8{13}$
+S: $\sin^2\alpha=1-\frac{25}{169}=\frac{144}{169}$, iar în cadranul III sinusul este negativ: $-\frac{12}{13}$.
+
+=== 2008 SM 016 | Model 2008, varianta 16
+@ 1 progresii
+Q: Șirul $(a_n)_{n\ge1}$ este dat de $a_1=2$ și $a_n=a_{n-1}+n^2+n$, $n\ge2$. Se știe că $a_n=\frac{n(n+1)(n+2)}3$. Calculați $a_{10}$.
+A: $440$
+D: $330$ ;; $220$ ;; $660$
+S: $a_{10}=\frac{10\cdot11\cdot12}3=440$.
+@ 2 functii-ecuatii
+Q: Determinați valorile lui $a\in\mathbb R$ pentru care $\frac{x^2+ax+2}{x^2+1}\ge0$, pentru orice $x\in\mathbb R$.
+A: $\left[-2\sqrt2,2\sqrt2\right]$
+D: $\left(-2\sqrt2,2\sqrt2\right)$ ;; $\left(-\infty,-2\sqrt2\right]\cup\left[2\sqrt2,\infty\right)$ ;; $[-4,4]$
+S: Cum $x^2+1>0$, trebuie $x^2+ax+2\ge0$ pentru orice $x$: $\Delta=a^2-8\le0$.
+@ 3 trigonometrie
+Q: Rezolvați ecuația $\arcsin\frac{2-x}{1+x^2}=\frac\pi2$.
+A: $\left\{\frac{-1-\sqrt5}2,\frac{-1+\sqrt5}2\right\}$
+D: $\left\{\frac{1-\sqrt5}2,\frac{1+\sqrt5}2\right\}$ ;; $\left\{\frac{-1+\sqrt5}2\right\}$ ;; $\{-1,1\}$
+S: $\frac{2-x}{1+x^2}=1$ dă $x^2+x-1=0$, deci $x=\frac{-1\pm\sqrt5}2$.
+@ 4 combinatorica
+Q: Rezolvați ecuația $C_n^8=C_n^{10}$.
+A: $18$
+D: $9$ ;; $17$ ;; $20$
+S: $C_n^8=C_n^{10}$ implică $8+10=n$, deci $n=18$.
+@ 5 geometrie-analitica
+Q: Determinați cel mai mare unghi al triunghiului $ABC$, știind că $A(2,-2)$, $B(2,3)$, $C(-2,3)$.
+A: unghiul $B$, de $90^\circ$
+D: unghiul $A$ ;; unghiul $C$ ;; $120^\circ$
+S: $AB=5$ (vertical) și $BC=4$ (orizontal), deci unghiul $B$ este drept, iar $AC=\sqrt{41}$ este latura cea mai mare.
+@ 6 trigonometrie
+Q: Fie $\alpha\in\left(\frac\pi2,\pi\right)$ astfel încât $\sin\alpha=\frac35$. Calculați $\sin2\alpha$.
+A: $-\frac{24}{25}$
+D: $\frac{24}{25}$ ;; $-\frac{12}{25}$ ;; $-\frac7{25}$
+S: $\cos\alpha=-\frac45$, deci $\sin2\alpha=2\cdot\frac35\cdot\left(-\frac45\right)=-\frac{24}{25}$.
+
+=== 2008 SM 017 | Model 2008, varianta 17
+@ 1 numere-complexe
+Q: Determinați partea imaginară a numărului $\left(1+i\sqrt3\right)^3$.
+A: $0$
+D: $8$ ;; $-8$ ;; $3\sqrt3$
+S: $1+i\sqrt3=2\left(\cos\frac\pi3+i\sin\frac\pi3\right)$, deci $\left(1+i\sqrt3\right)^3=8(\cos\pi+i\sin\pi)=-8$.
+@ 2 functii-ecuatii
+Q: Determinați imaginea funcției $f:\mathbb R\to\mathbb R$, $f(x)=\frac{x^2-x+2}{x^2+1}$.
+A: $\left[\frac{3-\sqrt2}2,\frac{3+\sqrt2}2\right]$
+D: $\left[\frac{3-\sqrt2}2,\infty\right)$ ;; $\left(\frac{3-\sqrt2}2,\frac{3+\sqrt2}2\right)$ ;; $[1,2]$
+S: Din $y(x^2+1)=x^2-x+2$ rezultă $(y-1)x^2+x+y-2=0$, cu $\Delta=1-4(y-1)(y-2)\ge0$, adică $4y^2-12y+7\le0$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\sqrt[3]x+\sqrt{x+1}=5$.
+A: $8$
+D: $27$ ;; $1$ ;; $64$
+S: Membrul stâng este strict crescător, iar $x=8$ dă $2+3=5$; este soluția unică.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un număr $\overline{abc}$ din mulțimea numerelor de trei cifre, să avem $a<b<c$.
+A: $\frac7{75}$
+D: $\frac1{10}$ ;; $\frac{14}{75}$ ;; $\frac4{45}$
+S: Cifrele sunt o submulțime de 3 elemente din $\{1,\dots,9\}$: $C_9^3=84$ numere din $900$, adică $\frac{84}{900}=\frac7{75}$.
+@ 5 geometrie-analitica
+Q: Determinați ecuația dreptei care trece prin punctul $A(-1,1)$ și este perpendiculară pe dreapta $d:\ 5x-4y+1=0$.
+A: $y=-\frac45x+\frac15$
+D: $y=\frac54x+\frac94$ ;; $y=-\frac54x-\frac14$ ;; $y=-\frac45x+\frac95$
+S: $m_d=\frac54$, deci panta perpendicularei este $-\frac45$: $y-1=-\frac45(x+1)$.
+@ 6 trigonometrie
+Q: Calculați perimetrul triunghiului $ABC$, știind că $AB=6$, $B=\frac\pi4$ și $C=\frac\pi6$.
+A: $6+9\sqrt2+3\sqrt6$
+D: $6+6\sqrt2+3\sqrt6$ ;; $6+9\sqrt2$ ;; $12+3\sqrt6$
+S: $AC=6\sqrt2$ și $BC=12\sin75^\circ=3\sqrt6+3\sqrt2$. Perimetrul este $6+9\sqrt2+3\sqrt6$.
+
+=== 2008 SM 018 | Model 2008, varianta 18
+@ 1 numere-complexe
+Q: Rezolvați în mulțimea numerelor complexe ecuația $x^6-9x^3+8=0$.
+A: $\left\{1,\ 2,\ \frac{-1\pm i\sqrt3}2,\ -1\pm i\sqrt3\right\}$
+D: $\{1,\ 2\}$ ;; $\left\{1,\ 2,\ \frac{-1\pm i\sqrt3}2\right\}$ ;; $\{\pm1,\ \pm2\}$
+S: Cu $t=x^3$: $t^2-9t+8=0$, deci $t\in\{1,8\}$. $x^3=1$ dă $1,\frac{-1\pm i\sqrt3}2$, iar $x^3=8$ dă $2,-1\pm i\sqrt3$.
+@ 2 functii-ecuatii
+Q: Determinați $a,b\in\mathbb R$, știind că funcția $f:[-2,2]\to[a,b]$, $f(x)=x^2-3x+2$ este surjectivă.
+A: $a=-\frac14,\ b=12$
+D: $a=-\frac14,\ b=0$ ;; $a=0,\ b=12$ ;; $a=-\frac14,\ b=6$
+S: Pe $[-2,2]$: minimul este în vârf, $f\left(\frac32\right)=-\frac14$, iar maximul $f(-2)=12$. Imaginea este $\left[-\frac14,12\right]$.
+@ 3 trigonometrie
+Q: Rezolvați ecuația $\arcsin x+\arccos\frac1{\sqrt2}=\frac\pi2$.
+A: $\frac{\sqrt2}2$
+D: $\frac12$ ;; $\frac{\sqrt3}2$ ;; $1$
+S: $\arccos\frac1{\sqrt2}=\frac\pi4$, deci $\arcsin x=\frac\pi4$ și $x=\frac{\sqrt2}2$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând două numere din mulțimea $\{0,1,2,\dots,9\}$, cel puțin un număr să fie prim.
+A: $\frac23$
+D: $\frac13$ ;; $\frac35$ ;; $\frac45$
+S: Perechi: $C_{10}^2=45$. Fără număr prim (din $\{0,1,4,6,8,9\}$): $C_6^2=15$. Favorabile $30$, deci $\frac{30}{45}=\frac23$.
+@ 5 geometrie-analitica
+Q: Determinați coordonatele ortocentrului triunghiului $ABC$, știind că $A(1,0)$, $B(0,2)$, $C(2,-1)$.
+A: $H(-8,-6)$
+D: $H(8,6)$ ;; $H(-6,-8)$ ;; $H(-8,6)$
+S: Înălțimea din $A$: $2x-3y-2=0$; din $B$: $x-y+2=0$. Intersecția este $(-8,-6)$ (verificat și pe înălțimea din $C$).
+@ 6 vectori
+Q: Calculați $\overrightarrow{AB}\cdot\left(\overrightarrow{AC}+\overrightarrow{BC}\right)$, știind că $A(-3,4)$, $B(4,-3)$ și $C(1,2)$.
+A: $-14$
+D: $14$ ;; $-7$ ;; $-28$
+S: $\overrightarrow{AB}=(7,-7)$, $\overrightarrow{AC}=(4,-2)$, $\overrightarrow{BC}=(-3,5)$. Suma este $(1,3)$, iar produsul scalar $7-21=-14$.

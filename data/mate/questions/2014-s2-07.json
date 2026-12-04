@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2014-s2-07-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2014, Sesiunea 2, varianta 7, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați partea reală a numărului complex $z=1+2i+3i^2$.",
+  "options": [
+   "$-1$",
+   "$-2$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 1,
+  "explanation": "$z=1+2i-3=-2+2i$, deci partea reală este $-2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s2-07-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2014, Sesiunea 2, varianta 7, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați coordonatele punctului de intersecție a graficelor funcțiilor $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=x-1$ și $g(x)=3x-5$.",
+  "options": [
+   "$(1,2)$",
+   "$(-2,-3)$",
+   "$(2,-1)$",
+   "$(2,1)$"
+  ],
+  "answer": 3,
+  "explanation": "$x-1=3x-5$, deci $x=2$ și $y=f(2)=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s2-07-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2014, Sesiunea 2, varianta 7, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $3^{x^2-x}=3^{2x}$.",
+  "options": [
+   "$\\{3\\}$",
+   "$\\{-3,0\\}$",
+   "$\\{0\\}$",
+   "$\\{0,3\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$x^2-x=2x$, deci $x^2-3x=0$ și $x\\in\\{0,3\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s2-07-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2014, Sesiunea 2, varianta 7, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați câte numere naturale pare, de două cifre, se pot forma cu cifrele $0$, $1$, $2$ și $3$.",
+  "options": [
+   "$6$",
+   "$12$",
+   "$8$",
+   "$9$"
+  ],
+  "answer": 0,
+  "explanation": "Cifra unităților este 0 sau 2 (2 moduri), iar cifra zecilor se alege în 3 moduri (1, 2 sau 3): $3\\cdot2=6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s2-07-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2014, Sesiunea 2, varianta 7, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră vectorii $\\overrightarrow{AB}=3\\vec i+2\\vec j$ și $\\overrightarrow{AC}=(m+1)\\vec i+4\\vec j$, unde $m$ este număr real. Determinați numărul real $m$ știind că $\\overrightarrow{AC}=2\\overrightarrow{AB}$.",
+  "options": [
+   "$5$",
+   "$7$",
+   "$3$",
+   "$4$"
+  ],
+  "answer": 0,
+  "explanation": "$2\\overrightarrow{AB}=6\\vec i+4\\vec j$, deci $m+1=6$ și $m=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s2-07-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2014, Sesiunea 2, varianta 7, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ cu $AB=AC=3$ și $BC=3\\sqrt2$. Determinați $\\cos C$.",
+  "options": [
+   "$\\frac{\\sqrt2}3$",
+   "$\\frac{\\sqrt2}2$",
+   "$\\frac12$",
+   "$\\frac{\\sqrt3}2$"
+  ],
+  "answer": 1,
+  "explanation": "$BC^2=AB^2+AC^2$, deci triunghiul este dreptunghic isoscel în $A$ și $C=\\frac\\pi4$, adică $\\cos C=\\frac{\\sqrt2}2$.",
+  "review_status": "draft"
+ }
+]

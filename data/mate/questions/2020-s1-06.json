@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2020-s1-06-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2020, Sesiunea 1, varianta 6, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați numărul $z=(1-i\\sqrt2)(1+i\\sqrt2)$, unde $i^2=-1$.",
+  "options": [
+   "$5$",
+   "$3$",
+   "$1$",
+   "$-1$"
+  ],
+  "answer": 1,
+  "explanation": "$z=1-i^2\\cdot2=1+2=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-s1-06-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2020, Sesiunea 1, varianta 6, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=3x+a$, unde $a$ este număr real. Determinați numărul real $a$, știind că $f(x)+f(1-x)=7$, pentru orice număr real $x$.",
+  "options": [
+   "$\\frac72$",
+   "$1$",
+   "$4$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$f(x)+f(1-x)=3x+a+3(1-x)+a=2a+3$. Din $2a+3=7$ rezultă $a=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-s1-06-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2020, Sesiunea 1, varianta 6, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $5^x+5^{-x}=2$.",
+  "options": [
+   "$0$",
+   "$-1$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": 0,
+  "explanation": "$5^x+5^{-x}-2=\\left(5^{x/2}-5^{-x/2}\\right)^2=0$, deci $5^x=1$ și $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-s1-06-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2020, Sesiunea 1, varianta 6, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{1,2,3,4,5\\}$. Determinați numărul submulțimilor cu trei elemente ale lui $A$, care îl conțin pe $1$.",
+  "options": [
+   "$10$",
+   "$12$",
+   "$4$",
+   "$6$"
+  ],
+  "answer": 3,
+  "explanation": "Submulțimile căutate sunt formate din $1$ și două elemente din $\\{2,3,4,5\\}$: $C_4^2=\\frac{4!}{2!\\,2!}=6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-s1-06-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2020, Sesiunea 1, varianta 6, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctul $M(-4,4)$. Determinați ecuația dreptei $d$ care trece prin $M$ și este perpendiculară pe dreapta $OM$.",
+  "options": [
+   "$y=x-8$",
+   "$y=-x$",
+   "$y=-x+8$",
+   "$y=x+8$"
+  ],
+  "answer": 3,
+  "explanation": "$m_{OM}=-1$ și $m_{OM}\\cdot m_d=-1$, deci $m_d=1$. Ecuația este $y-4=x+4$, adică $y=x+8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-s1-06-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2020, Sesiunea 1, varianta 6, item 6"
+  },
+  "type": "single",
+  "statement": "Triunghiul $ABC$ este dreptunghic în $A$ și $\\sin B=\\cos B$. Determinați măsura unghiului $B$.",
+  "options": [
+   "$\\frac\\pi6$",
+   "$\\frac\\pi2$",
+   "$\\frac\\pi3$",
+   "$\\frac\\pi4$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin B=\\frac{AC}{BC}$ și $\\cos B=\\frac{AB}{BC}$, deci $AB=AC$ și triunghiul este isoscel dreptunghic. Rezultă $B=\\frac\\pi4$.",
+  "review_status": "draft"
+ }
+]

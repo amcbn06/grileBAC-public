@@ -1,0 +1,255 @@
+=== 2014 SM Simulare
+@ 1 numere-complexe
+Q: Determinați numerele reale $a$ și $b$, știind că $\frac{1+i}{1-i}=a+ib$, unde $i^2=-1$.
+A: $a=0,\ b=1$
+D: $a=0,\ b=-1$ ;; $a=1,\ b=0$ ;; $a=1,\ b=1$
+S: $\frac{1+i}{1-i}=\frac{(1+i)^2}{2}=\frac{2i}{2}=i$, deci $a=0$ și $b=1$.
+@ 2 functii-ecuatii
+Q: Determinați numărul punctelor de intersecție cu axele de coordonate ale graficului funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2-6x+8$.
+A: $3$
+D: $2$ ;; $4$ ;; $1$
+S: $f(x)=0$ dă $x\in\{2,4\}$, deci 2 puncte pe $Ox$. $f(0)=8$ dă un punct pe $Oy$. În total sunt 3 puncte.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $9^{\frac{x+2}{2}}+3^{x+1}=36$.
+A: $1$
+D: $2$ ;; $0$ ;; $3$
+S: $3^{x+2}+3^{x+1}=3^{x+1}(3+1)=36$, deci $3^{x+1}=9$, $x+1=2$ și $x=1$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de două cifre, acesta să nu conțină cifra $6$.
+A: $\frac45$
+D: $\frac15$ ;; $\frac35$ ;; $\frac89$
+S: Sunt 90 de cazuri posibile și 72 de numere care nu conțin cifra 6 ($8\cdot9$). $p=\frac{72}{90}=\frac45$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(-1,2)$, $B(2,3)$ și $C(0,-2)$. Determinați ecuația paralelei duse prin $C$ la dreapta $AB$.
+A: $y=\frac13x-2$
+D: $y=3x-2$ ;; $y=-\frac13x-2$ ;; $y=\frac13x+2$
+S: $m_{AB}=\frac{3-2}{2+1}=\frac13$, deci paralela are panta $\frac13$ și trece prin $C(0,-2)$: $y=\frac13x-2$.
+@ 6 trigonometrie
+Q: Determinați $x\in\left(0,\frac\pi2\right)$ pentru care $\frac{1+\sin x}{\sin x}=\frac{1+\cos x}{\cos x}$.
+A: $\frac\pi4$
+D: $\frac\pi6$ ;; $\frac\pi3$ ;; $\frac\pi8$
+S: Eliminând numitorii: $\cos x+\sin x\cos x=\sin x+\sin x\cos x$, deci $\cos x=\sin x$ și $x=\frac\pi4$.
+
+=== 2014 SS 09
+@ 1 numere-complexe
+Q: Calculați $3(2+4i)+2(1-6i)$, unde $i^2=-1$.
+A: $8$
+D: $4$ ;; $12$ ;; $8-24i$
+S: $6+12i+2-12i=8$.
+@ 2 functii-ecuatii
+Q: Determinați numărul punctelor de intersecție ale parabolei asociate funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2+2x+1$ cu axa $Ox$.
+A: $1$
+D: $0$ ;; $2$ ;; $4$
+S: $\Delta=4-4=0$, deci parabola este tangentă axei $Ox$ și are un singur punct comun cu ea.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $5^{x^2+4}=5^{4x}$.
+A: $2$
+D: $4$ ;; $-2$ ;; $\{0,4\}$
+S: $x^2+4=4x$, deci $x^2-4x+4=0$ și $x=2$.
+@ 4 combinatorica
+Q: Determinați câte numere naturale de două cifre distincte se pot forma cu cifrele $1$, $3$, $5$ și $7$.
+A: $12$
+D: $16$ ;; $8$ ;; $24$
+S: Cifra unităților se alege în 4 moduri, iar cea a zecilor, diferită de ea, în 3: $4\cdot3=12$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(-2,2)$, $B(-4,-2)$ și $C(4,2)$. Determinați ecuația dreptei $d$ care trece prin $A$ și este perpendiculară pe dreapta $BC$.
+A: $y=-2x-2$
+D: $y=2x+6$ ;; $y=-2x+2$ ;; $y=-\frac12x+1$
+S: $m_{BC}=\frac{2+2}{4+4}=\frac12$, deci $m_d=-2$. Ecuația $y-2=-2(x+2)$ este $y=-2x-2$.
+@ 6 trigonometrie
+Q: Calculați $\sin\frac\pi4+\cos\frac{3\pi}4$.
+A: $0$
+D: $\sqrt2$ ;; $1$ ;; $-\sqrt2$
+S: $\sin\frac\pi4=\frac{\sqrt2}2$ și $\cos\frac{3\pi}4=-\frac{\sqrt2}2$, deci suma este $0$.
+
+=== 2013 S1 02
+@ 1 numere-complexe
+Q: Calculați numărul $a=3(3-2i)+2(5+3i)$.
+A: $19$
+D: $4$ ;; $19-12i$ ;; $19+12i$
+S: $3(3-2i)=9-6i$ și $2(5+3i)=10+6i$. Suma este $19$, număr real.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=4x-1$. Calculați $f(1)+f(2)+\dots+f(10)$.
+A: $210$
+D: $220$ ;; $230$ ;; $40$
+S: Suma este $4(1+2+\dots+10)-10=4\cdot55-10=210$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_2(2x)=\log_2(1+x)$.
+A: $1$
+D: $0$ ;; $2$ ;; $\frac13$
+S: $2x=1+x$, deci $x=1$, care verifică ecuația.
+@ 4 multimi-numere
+Q: După o scumpire cu $10\%$, prețul unui produs este de $2200$ de lei. Calculați prețul produsului înainte de scumpire.
+A: $2000$
+D: $1980$ ;; $2020$ ;; $2100$
+S: Dacă $x$ este prețul inițial, $x+10\%\cdot x=2200$, deci $1{,}1x=2200$ și $x=2000$.
+@ 5 vectori
+Q: Determinați numărul real $a$ pentru care vectorii $\vec u=\vec i+4\vec j$ și $\vec v=2\vec i+(a+1)\vec j$ sunt coliniari.
+A: $7$
+D: $3$ ;; $8$ ;; $9$
+S: Coliniaritatea impune $\frac21=\frac{a+1}4$, deci $a+1=8$ și $a=7$.
+@ 6 trigonometrie
+Q: Determinați $x\in\left(0,\frac\pi2\right)$, știind că $\frac{3\sin x+\cos x}{\sin x}=4$.
+A: $\frac\pi4$
+D: $\frac\pi6$ ;; $\frac\pi3$ ;; $\frac\pi8$
+S: $3\sin x+\cos x=4\sin x$, deci $\sin x=\cos x$ și $x=\frac\pi4$.
+
+=== 2013 S1R 06
+@ 1 exponentiale-radicali
+Q: Calculați $n=\left(\sqrt3-1\right)^2+2\sqrt3$.
+A: $4$
+D: $2$ ;; $6$ ;; $4-4\sqrt3$
+S: $\left(\sqrt3-1\right)^2=4-2\sqrt3$, deci $n=4$.
+@ 2 functii-ecuatii
+Q: Se consideră funcțiile $f,g:\mathbb R\to\mathbb R$, $f(x)=x+1$ și $g(x)=2x-1$. Determinați coordonatele punctului de intersecție a graficelor celor două funcții.
+A: $(2,3)$
+D: $(1,2)$ ;; $(2,1)$ ;; $(0,-1)$
+S: $x+1=2x-1$, deci $x=2$ și $y=3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $2^{6-x^2}=2^x$.
+A: $\{-3,2\}$
+D: $\{2\}$ ;; $\{-3\}$ ;; $\{-2,3\}$
+S: $6-x^2=x$, deci $x^2+x-6=0$ și $x\in\{-3,2\}$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de trei cifre, acesta să aibă suma cifrelor egală cu $2$.
+A: $\frac1{300}$
+D: $\frac1{100}$ ;; $\frac1{150}$ ;; $\frac1{450}$
+S: Sunt 900 de cazuri posibile. Numerele cu suma cifrelor 2 sunt $101$, $110$ și $200$: 3 cazuri favorabile. $p=\frac3{900}=\frac1{300}$.
+@ 5 geometrie-analitica
+Q: În reperul cartezian $xOy$ se consideră punctele $A(1,3)$ și $B(3,1)$. Determinați ecuația mediatoarei segmentului $AB$.
+A: $y=x$
+D: $y=-x+4$ ;; $y=x+2$ ;; $y=2x-2$
+S: Mijlocul lui $AB$ este $M(2,2)$ și $m_{AB}=-1$, deci mediatoarea are panta $1$ și trece prin $M$: $y=x$.
+@ 6 geometrie-plana
+Q: Calculați raza cercului circumscris triunghiului $ABC$ dreptunghic în $A$, știind că $BC=8$.
+A: $4$
+D: $8$ ;; $2$ ;; $4\sqrt2$
+S: Ipotenuza este diametru, deci $R=\frac{BC}2=4$.
+
+=== 2013 S2 09
+@ 1 progresii
+Q: Determinați rația progresiei geometrice $(b_n)_{n\ge1}$ cu termeni reali, știind că $b_1=1$ și $b_4=27$.
+A: $3$
+D: $9$ ;; $\frac{27}{4}$ ;; $26$
+S: $b_4=b_1q^3$, deci $q^3=27$ și $q=3$.
+@ 2 functii-ecuatii
+Q: Determinați coordonatele vârfului parabolei asociate funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2-6x+8$.
+A: $V(3,-1)$
+D: $V(-3,-1)$ ;; $V(3,1)$ ;; $V(3,8)$
+S: $x_V=\frac62=3$ și $y_V=f(3)=9-18+8=-1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $3^{x+2}=9^{1-x}$.
+A: $0$
+D: $1$ ;; $2$ ;; $\frac43$
+S: $3^{x+2}=3^{2-2x}$, deci $x+2=2-2x$ și $x=0$.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de două cifre, acesta să fie pătrat perfect.
+A: $\frac1{15}$
+D: $\frac1{10}$ ;; $\frac19$ ;; $\frac1{18}$
+S: Sunt 90 de cazuri posibile. Pătratele perfecte de două cifre sunt $16,25,36,49,64,81$: 6 cazuri favorabile. $p=\frac6{90}=\frac1{15}$.
+@ 5 vectori
+Q: Se consideră punctele $A$, $B$ și $C$ astfel încât $\overrightarrow{AB}=4\vec i-3\vec j$ și $\overrightarrow{BC}=2\vec i-5\vec j$. Determinați lungimea vectorului $\overrightarrow{AC}$.
+A: $10$
+D: $14$ ;; $5$ ;; $\sqrt{34}$
+S: $\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{BC}=6\vec i-8\vec j$, deci $AC=\sqrt{36+64}=10$.
+@ 6 trigonometrie
+Q: Calculați sinusul unghiului $A$ al triunghiului $ABC$ în care $AB=4$, $BC=5$ și $\sin C=\frac45$.
+A: $1$
+D: $\frac45$ ;; $\frac35$ ;; $\frac12$
+S: Din teorema sinusurilor, $\frac{AB}{\sin C}=\frac{BC}{\sin A}$, deci $\frac{4}{4/5}=\frac5{\sin A}$, adică $5=\frac5{\sin A}$ și $\sin A=1$.
+
+=== 2013 S2R 04
+@ 1 progresii
+Q: Calculați suma primilor trei termeni ai progresiei aritmetice $(a_n)_{n\ge1}$, dacă $a_1=2$ și $a_3=8$.
+A: $15$
+D: $10$ ;; $12$ ;; $18$
+S: $S_3=\frac{(a_1+a_3)\cdot3}2=\frac{10\cdot3}2=15$.
+@ 2 functii-ecuatii
+Q: Determinați coordonatele vârfului parabolei asociate funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2-4x+2$.
+A: $V(2,-2)$
+D: $V(-2,-2)$ ;; $V(2,2)$ ;; $V(4,2)$
+S: $x_V=\frac42=2$ și $y_V=f(2)=4-8+2=-2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_3x=\log_3(4-x)$.
+A: $2$
+D: $4$ ;; $1$ ;; $\{2,4\}$
+S: $x=4-x$, deci $x=2$, care verifică ecuația.
+@ 4 probabilitati
+Q: Calculați probabilitatea ca, alegând la întâmplare un număr din mulțimea numerelor naturale de două cifre, produsul cifrelor acestuia să fie egal cu $4$.
+A: $\frac1{30}$
+D: $\frac1{15}$ ;; $\frac1{45}$ ;; $\frac1{10}$
+S: Sunt 90 de cazuri posibile. Numerele cu produsul cifrelor 4 sunt $14$, $22$ și $41$: 3 cazuri favorabile. $p=\frac3{90}=\frac1{30}$.
+@ 5 vectori
+Q: În reperul cartezian $xOy$ se consideră punctele $A(1,1)$ și $B(4,1)$. Determinați coordonatele punctului $M$, știind că $\overrightarrow{AM}=\frac13\overrightarrow{AB}$.
+A: $M(2,1)$
+D: $M(3,1)$ ;; $M\left(\frac52,1\right)$ ;; $M(5,1)$
+S: $\overrightarrow{AB}=3\vec i$ și $\overrightarrow{AM}=(x_M-1)\vec i+(y_M-1)\vec j=\vec i$, deci $x_M=2$ și $y_M=1$.
+@ 6 trigonometrie
+Q: Calculați $4\sin\frac\pi{12}\cos\frac\pi{12}$.
+A: $1$
+D: $2$ ;; $\frac12$ ;; $\sqrt3$
+S: $4\sin\frac\pi{12}\cos\frac\pi{12}=2\sin\frac\pi6=2\cdot\frac12=1$.
+
+=== 2013 SM Model
+@ 1 exponentiale-radicali
+Q: Calculați $n=\left(\sqrt5-1\right)^2+2\sqrt5$.
+A: $6$
+D: $4$ ;; $5$ ;; $6-4\sqrt5$
+S: $\left(\sqrt5-1\right)^2=6-2\sqrt5$, deci $n=6-2\sqrt5+2\sqrt5=6$.
+@ 2 functii-ecuatii
+Q: Determinați valorile reale ale lui $m$ pentru care graficul funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2+mx+4$ intersectează axa $Ox$ în două puncte distincte.
+A: $(-\infty,-4)\cup(4,+\infty)$
+D: $(-4,4)$ ;; $[4,+\infty)$ ;; $(-\infty,-4]\cup[4,+\infty)$
+S: Trebuie ca $\Delta=m^2-16>0$, deci $m\in(-\infty,-4)\cup(4,+\infty)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\log_2\left(2-x^2\right)=\log_2x$.
+A: $1$
+D: $-2$ ;; $\{-2,1\}$ ;; $2$
+S: $2-x^2=x$, deci $x^2+x-2=0$ și $x\in\{-2,1\}$. $x=1$ convine, iar $x=-2$ nu convine.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\{1,2,3,4,5,6,7\}$. Calculați probabilitatea ca, alegând la întâmplare una dintre submulțimile mulțimii $A$, aceasta să aibă cel mult un element.
+A: $\frac1{16}$
+D: $\frac18$ ;; $\frac1{32}$ ;; $\frac7{128}$
+S: $A$ are $2^7=128$ de submulțimi. Cu cel mult un element sunt $C_7^0+C_7^1=8$. $p=\frac8{128}=\frac1{16}$.
+@ 5 vectori
+Q: Se consideră punctele $A$, $B$ și $C$ astfel încât $\overrightarrow{AB}=\vec i+6\vec j$ și $\overrightarrow{BC}=4\vec i+6\vec j$. Determinați lungimea segmentului $[AC]$.
+A: $13$
+D: $17$ ;; $\sqrt{119}$ ;; $5$
+S: $\overrightarrow{AC}=\overrightarrow{AB}+\overrightarrow{BC}=5\vec i+12\vec j$, deci $AC=\sqrt{25+144}=13$.
+@ 6 trigonometrie
+Q: Se consideră numerele reale $a$ și $b$ astfel încât $a+b=\frac\pi3$. Exprimați $2\cos b$ în funcție de $\sin a$ și $\cos a$.
+A: $\cos a+\sqrt3\sin a$
+D: $\cos a-\sqrt3\sin a$ ;; $\sqrt3\cos a+\sin a$ ;; $\cos a+\sin a$
+S: $b=\frac\pi3-a$, deci $2\cos b=2\cos\left(\frac\pi3-a\right)=2\left(\frac12\cos a+\frac{\sqrt3}2\sin a\right)=\cos a+\sqrt3\sin a$.
+
+=== 2013 SS 03
+@ 1 progresii
+Q: Determinați numărul real $x$ pentru care numerele $1$, $2x+2$ și $7$ sunt termeni consecutivi ai unei progresii aritmetice.
+A: $1$
+D: $2$ ;; $\frac32$ ;; $3$
+S: $2x+2=\frac{1+7}{2}=4$, deci $x=1$.
+@ 2 functii-ecuatii
+Q: Calculați distanța dintre punctele de intersecție cu axa $Ox$ a graficului funcției $f:\mathbb R\to\mathbb R$, $f(x)=x^2-4x+3$.
+A: $2$
+D: $1$ ;; $3$ ;; $4$
+S: $f(x)=0$ dă $x\in\{1,3\}$, deci distanța dintre punctele $(1,0)$ și $(3,0)$ este $2$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în mulțimea numerelor reale ecuația $\sqrt{x^2+4}=x+2$.
+A: $0$
+D: $2$ ;; $-2$ ;; $\{-2,0\}$
+S: $x^2+4=x^2+4x+4$, deci $x=0$, care verifică ecuația.
+@ 4 combinatorica
+Q: Determinați câte numere impare $\overline{ab}$ se pot forma, știind că $a,b\in\{2,3,4,5\}$ și $a\ne b$.
+A: $6$
+D: $8$ ;; $9$ ;; $12$
+S: $b$ este impar, deci $b\in\{3,5\}$ (2 variante), iar pentru fiecare $b$, cifra $a$ se alege în 3 moduri. Sunt $2\cdot3=6$ numere.
+@ 5 vectori
+Q: În dreptunghiul $ABCD$, cu $AB=8$ și $BC=6$, se consideră $\{O\}=AC\cap BD$ și vectorul $\vec v=\overrightarrow{AB}+\overrightarrow{AO}+\overrightarrow{AD}$. Calculați lungimea vectorului $\vec v$.
+A: $15$
+D: $10$ ;; $5$ ;; $20$
+S: $\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}=2\overrightarrow{AO}$, deci $\vec v=3\overrightarrow{AO}$. $AC=10$, $AO=5$, iar $|\vec v|=15$.
+@ 6 trigonometrie
+Q: Calculați sinusul unghiului $A$ al triunghiului $ABC$ în care $AB=6$, $BC=10$ și $\sin C=\frac35$.
+A: $1$
+D: $\frac35$ ;; $\frac45$ ;; $\frac56$
+S: $\frac{AB}{\sin C}=\frac{BC}{\sin A}$ dă $\frac{6}{3/5}=\frac{10}{\sin A}$, adică $10=\frac{10}{\sin A}$ și $\sin A=1$.

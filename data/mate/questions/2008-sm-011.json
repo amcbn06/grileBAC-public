@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-011-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 11, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați $a,b\\in\\mathbb R$, știind că numerele $2,a,b$ sunt în progresie geometrică, iar $2,17,a$ sunt în progresie aritmetică.",
+  "options": [
+   "$a=-32,\\ b=512$",
+   "$a=32,\\ b=512$",
+   "$a=16,\\ b=128$",
+   "$a=32,\\ b=256$"
+  ],
+  "answer": 1,
+  "explanation": "$2\\cdot17=2+a$ dă $a=32$. Din $a^2=2b$ rezultă $b=512$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-011-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 11, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $f(f(x))=0$, știind că $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-3x+2$.",
+  "options": [
+   "$\\{0,1,2,3\\}$",
+   "$\\left\\{0,3,\\frac{3-\\sqrt5}2,\\frac{3+\\sqrt5}2\\right\\}$",
+   "$\\{0,3\\}$",
+   "$\\{1,2\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$f(x)\\in\\{1,2\\}$. $f(x)=2$ dă $x\\in\\{0,3\\}$, iar $f(x)=1$ dă $x^2-3x+1=0$, adică $x=\\frac{3\\pm\\sqrt5}2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-011-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 11, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea $[0,2\\pi)$ ecuația $\\operatorname{tg}(-x)=1-2\\operatorname{tg}x$.",
+  "options": [
+   "$\\left\\{\\frac\\pi4,\\frac{5\\pi}4\\right\\}$",
+   "$\\left\\{\\frac{3\\pi}4,\\frac{7\\pi}4\\right\\}$",
+   "$\\left\\{\\frac\\pi4,\\frac{3\\pi}4\\right\\}$",
+   "$\\left\\{\\frac\\pi4,\\frac{7\\pi}4\\right\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$-\\operatorname{tg}x=1-2\\operatorname{tg}x$ dă $\\operatorname{tg}x=1$, deci $x\\in\\left\\{\\frac\\pi4,\\frac{5\\pi}4\\right\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-011-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 11, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul funcțiilor $f:\\{0,1,2\\}\\to\\{0,1,2\\}$ care verifică relația $f(0)f(1)f(2)=0$.",
+  "options": [
+   "$8$",
+   "$20$",
+   "$19$",
+   "$18$"
+  ],
+  "answer": 2,
+  "explanation": "Din cele $27$ de funcții, cele cu produs nenul au valorile în $\\{1,2\\}$: $2^3=8$. Rămân $27-8=19$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-011-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 11, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$ și punctele $D,E$ astfel încât $\\overrightarrow{AD}=2\\overrightarrow{DB}$ și $\\overrightarrow{AE}=2\\overrightarrow{EC}$. Determinați numărul real $k$ pentru care $\\overrightarrow{DE}=k\\,\\overrightarrow{BC}$.",
+  "options": [
+   "$\\frac32$",
+   "$\\frac12$",
+   "$\\frac23$",
+   "$\\frac13$"
+  ],
+  "answer": 2,
+  "explanation": "$\\overrightarrow{AD}=\\frac23\\overrightarrow{AB}$ și $\\overrightarrow{AE}=\\frac23\\overrightarrow{AC}$, deci $\\overrightarrow{DE}=\\frac23\\overrightarrow{BC}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-011-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 11, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați lungimea razei cercului circumscris triunghiului $ABC$, știind că $A=\\frac\\pi4$, $B=\\frac\\pi6$ și $AB=6$.",
+  "options": [
+   "$\\frac{3\\left(\\sqrt6-\\sqrt2\\right)}2$",
+   "$3\\left(\\sqrt6+\\sqrt2\\right)$",
+   "$6\\left(\\sqrt6-\\sqrt2\\right)$",
+   "$3\\left(\\sqrt6-\\sqrt2\\right)$"
+  ],
+  "answer": 3,
+  "explanation": "$C=\\frac{7\\pi}{12}$, $\\sin C=\\frac{\\sqrt6+\\sqrt2}4$. $R=\\frac{AB}{2\\sin C}=\\frac{12}{\\sqrt6+\\sqrt2}=3\\left(\\sqrt6-\\sqrt2\\right)$.",
+  "review_status": "draft"
+ }
+]

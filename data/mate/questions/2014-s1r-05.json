@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2014-s1r-05-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "progresii",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S1R",
+   "item": "1",
+   "label": "BAC 2014, Sesiunea 1, rezervă, varianta 5, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $x$, știind că numerele $2$, $4$ și $x+5$ sunt termeni consecutivi ai unei progresii geometrice.",
+  "options": [
+   "$-3$",
+   "$5$",
+   "$3$",
+   "$11$"
+  ],
+  "answer": 2,
+  "explanation": "$4^2=2(x+5)$, deci $x+5=8$ și $x=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s1r-05-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S1R",
+   "item": "2",
+   "label": "BAC 2014, Sesiunea 1, rezervă, varianta 5, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați numărul punctelor de intersecție ale parabolei asociate funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+x+4$ cu axa $Ox$.",
+  "options": [
+   "$0$",
+   "$4$",
+   "$2$",
+   "$1$"
+  ],
+  "answer": 0,
+  "explanation": "$\\Delta=1-16=-15<0$, iar parabola este situată deasupra axei $Ox$, deci nu o intersectează.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s1r-05-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S1R",
+   "item": "3",
+   "label": "BAC 2014, Sesiunea 1, rezervă, varianta 5, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\sqrt[3]{x^2-1}=2$.",
+  "options": [
+   "$\\{-9,9\\}$",
+   "$\\{-3,3\\}$",
+   "$\\{-3\\}$",
+   "$\\{3\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$x^2-1=8$, deci $x^2=9$ și $x\\in\\{-3,3\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s1r-05-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S1R",
+   "item": "4",
+   "label": "BAC 2014, Sesiunea 1, rezervă, varianta 5, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă suma cifrelor egală cu $7$.",
+  "options": [
+   "$\\frac4{45}$",
+   "$\\frac1{15}$",
+   "$\\frac1{10}$",
+   "$\\frac7{90}$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt 90 de cazuri posibile. Numerele cu suma cifrelor 7 sunt $16,25,34,43,52,61,70$: 7 cazuri favorabile. $p=\\frac7{90}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s1r-05-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S1R",
+   "item": "5",
+   "label": "BAC 2014, Sesiunea 1, rezervă, varianta 5, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(-1,4)$ și $B(1,2)$. Calculați lungimea segmentului $OM$, unde $M$ este mijlocul segmentului $AB$.",
+  "options": [
+   "$\\sqrt{10}$",
+   "$5$",
+   "$\\sqrt{13}$",
+   "$3$"
+  ],
+  "answer": 3,
+  "explanation": "$M(0,3)$, deci $OM=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2014-s1r-05-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2014,
+   "session": "S1R",
+   "item": "6",
+   "label": "BAC 2014, Sesiunea 1, rezervă, varianta 5, item 6"
+  },
+  "type": "single",
+  "statement": "Știind că $x\\in\\left(0,\\frac\\pi2\\right)$ și $\\cos x=\\frac{\\sqrt3}2$, calculați $\\sin2x$.",
+  "options": [
+   "$1$",
+   "$\\frac{\\sqrt3}4$",
+   "$\\frac12$",
+   "$\\frac{\\sqrt3}2$"
+  ],
+  "answer": 3,
+  "explanation": "$x=\\frac\\pi6$, deci $\\sin2x=\\sin\\frac\\pi3=\\frac{\\sqrt3}2$.",
+  "review_status": "draft"
+ }
+]

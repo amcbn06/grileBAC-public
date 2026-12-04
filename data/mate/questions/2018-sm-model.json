@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2018-sm-model-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2018, Model, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $n=\\log_3\\left(\\sqrt7-2\\right)+\\log_3\\left(\\sqrt7+2\\right)$.",
+  "options": [
+   "$1$",
+   "$0$",
+   "$\\log_37$",
+   "$3$"
+  ],
+  "answer": 0,
+  "explanation": "$n=\\log_3\\left((\\sqrt7-2)(\\sqrt7+2)\\right)=\\log_3(7-4)=\\log_33=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-sm-model-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2018, Model, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=2x-1$ și $g(x)=x^2+6x+3$. Determinați coordonatele punctului de intersecție a graficelor celor două funcții.",
+  "options": [
+   "$(-5,-2)$",
+   "$(2,3)$",
+   "$(-2,-5)$",
+   "$(-2,5)$"
+  ],
+  "answer": 2,
+  "explanation": "$f(x)=g(x)$ dă $x^2+4x+4=0$, deci $x=-2$ și $y=f(-2)=-5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-sm-model-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2018, Model, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $(x+2)^3=(2-x)^3$.",
+  "options": [
+   "$0$",
+   "$\\{-2,2\\}$",
+   "$-2$",
+   "$2$"
+  ],
+  "answer": 0,
+  "explanation": "$x+2=2-x$, deci $x=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-sm-model-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2018, Model, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați câte numere naturale de două cifre distincte se pot forma cu elementele mulțimii $\\{0,2,4,6,8\\}$.",
+  "options": [
+   "$12$",
+   "$16$",
+   "$25$",
+   "$20$"
+  ],
+  "answer": 1,
+  "explanation": "Cifra zecilor se alege în 4 moduri (fără 0), iar cifra unităților, diferită de ea, în 4 moduri: $4\\cdot4=16$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-sm-model-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2018, Model, item 5"
+  },
+  "type": "single",
+  "statement": "Punctele $M$, $N$ și $P$ verifică relația $2\\overrightarrow{MN}+3\\overrightarrow{NP}=\\vec0$. Calculați lungimea segmentului $MP$, știind că $MN=3$.",
+  "options": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "$5$"
+  ],
+  "answer": 0,
+  "explanation": "Vectorii $\\overrightarrow{MN}$ și $\\overrightarrow{NP}$ au sensuri opuse și $NP=\\frac23MN=2$. Punctul $P$ aparține segmentului $MN$, deci $MP=MN-NP=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-sm-model-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2018, Model, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin x+\\sin(\\pi-x)+\\sin(\\pi+x)+\\sin(2\\pi-x)$, pentru orice număr real $x$.",
+  "options": [
+   "$0$",
+   "$4\\sin x$",
+   "$-2\\sin x$",
+   "$2\\sin x$"
+  ],
+  "answer": 0,
+  "explanation": "$\\sin(\\pi-x)=\\sin x$, $\\sin(\\pi+x)=-\\sin x$ și $\\sin(2\\pi-x)=-\\sin x$. Suma este $\\sin x+\\sin x-\\sin x-\\sin x=0$.",
+  "review_status": "draft"
+ }
+]

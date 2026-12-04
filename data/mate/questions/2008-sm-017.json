@@ -1,0 +1,102 @@
+[
+ {
+  "id": "2008-sm-017-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 17, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați partea imaginară a numărului $\\left(1+i\\sqrt3\\right)^3$.",
+  "options": [
+   "$0$",
+   "$3\\sqrt3$",
+   "$-8$",
+   "$8$"
+  ],
+  "answer": 0,
+  "explanation": "$1+i\\sqrt3=2\\left(\\cos\\frac\\pi3+i\\sin\\frac\\pi3\\right)$, deci $\\left(1+i\\sqrt3\\right)^3=8(\\cos\\pi+i\\sin\\pi)=-8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-017-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 17, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați imaginea funcției $f:\\mathbb R\\to\\mathbb R$, $f(x)=\\frac{x^2-x+2}{x^2+1}$.",
+  "options": [
+   "$\\left(\\frac{3-\\sqrt2}2,\\frac{3+\\sqrt2}2\\right)$",
+   "$\\left[\\frac{3-\\sqrt2}2,\\frac{3+\\sqrt2}2\\right]$",
+   "$\\left[\\frac{3-\\sqrt2}2,\\infty\\right)$",
+   "$[1,2]$"
+  ],
+  "answer": 1,
+  "explanation": "Din $y(x^2+1)=x^2-x+2$ rezultă $(y-1)x^2+x+y-2=0$, cu $\\Delta=1-4(y-1)(y-2)\\ge0$, adică $4y^2-12y+7\\le0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-017-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 17, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\sqrt[3]x+\\sqrt{x+1}=5$.",
+  "options": [
+   "$27$",
+   "$8$",
+   "$64$",
+   "$1$"
+  ],
+  "answer": 1,
+  "explanation": "Membrul stâng este strict crescător, iar $x=8$ dă $2+3=5$; este soluția unică.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-017-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 17, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați probabilitatea ca, alegând un număr $\\overline{abc}$ din mulțimea numerelor de trei cifre, să avem $a<b<c$.",
+  "options": [
+   "$\\frac7{75}$",
+   "$\\frac4{45}$",
+   "$\\frac{14}{75}$",
+   "$\\frac1{10}$"
+  ],
+  "answer": 0,
+  "explanation": "Cifrele sunt o submulțime de 3 elemente din $\\{1,\\dots,9\\}$: $C_9^3=84$ numere din $900$, adică $\\frac{84}{900}=\\frac7{75}$.",
+  "review_status": "draft"
+ }
+]

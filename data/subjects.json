@@ -1,0 +1,7 @@
+[
+  { "id": "bio",  "name": "Biologie",    "scope": "Anatomie · XI–XII", "available": true,  "cards": false,
+    "exam": { "title": "Subiectul I", "pointsPerItem": 2, "corrections": true } },
+  { "id": "mate", "name": "Matematică",  "scope": "M_mate-info · Subiectul I", "available": true, "cards": true,
+    "exam": { "title": "Subiectul I", "pointsPerItem": 5, "corrections": false } },
+  { "id": "info", "name": "Informatică", "scope": "în pregătire", "available": false, "cards": false }
+]

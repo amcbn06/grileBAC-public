@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2009-s1-iunie-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2009, Iunie, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați partea reală a numărului complex $\\left(\\sqrt3+i\\right)^6$.",
+  "options": [
+   "$-64$",
+   "$64$",
+   "$-32$",
+   "$0$"
+  ],
+  "answer": 0,
+  "explanation": "$\\sqrt3+i=2\\left(\\cos\\frac\\pi6+i\\sin\\frac\\pi6\\right)$, deci $\\left(\\sqrt3+i\\right)^6=2^6(\\cos\\pi+i\\sin\\pi)=-64$. Partea reală este $-64$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2009-s1-iunie-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2009, Iunie, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:(0,\\infty)\\to\\mathbb R$, $f(x)=\\frac1{\\sqrt[3]x}$. Calculați $(f\\circ f)(512)$.",
+  "options": [
+   "$8$",
+   "$\\frac18$",
+   "$\\frac12$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$f(512)=\\frac1{\\sqrt[3]{512}}=\\frac18$, iar $(f\\circ f)(512)=f\\left(\\frac18\\right)=\\frac1{\\sqrt[3]{1/8}}=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2009-s1-iunie-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2009, Iunie, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\cos2x+\\sin x=0$.",
+  "options": [
+   "$\\left\\{\\frac\\pi2+2k\\pi\\right\\}\\cup\\left\\{(-1)^{k+1}\\frac\\pi6+k\\pi\\right\\},\\ k\\in\\mathbb Z$",
+   "$\\left\\{\\frac\\pi2+2k\\pi\\right\\}\\cup\\left\\{(-1)^k\\frac\\pi6+k\\pi\\right\\},\\ k\\in\\mathbb Z$",
+   "$\\left\\{(-1)^k\\frac\\pi6+k\\pi\\right\\},\\ k\\in\\mathbb Z$",
+   "$\\left\\{\\frac\\pi2+2k\\pi\\right\\},\\ k\\in\\mathbb Z$"
+  ],
+  "answer": 0,
+  "explanation": "$\\cos2x=1-2\\sin^2x$, deci $2\\sin^2x-\\sin x-1=0$, cu $\\sin x=1$ sau $\\sin x=-\\frac12$. Prima dă $x=\\frac\\pi2+2k\\pi$, a doua $x=(-1)^k\\arcsin\\left(-\\frac12\\right)+k\\pi=(-1)^{k+1}\\frac\\pi6+k\\pi$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2009-s1-iunie-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2009, Iunie, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $M=\\{0,1,2,3,4,5\\}$. Determinați numărul tripletelor $(a,b,c)$ cu proprietatea că $a,b,c\\in M$ și $a<b<c$.",
+  "options": [
+   "$120$",
+   "$20$",
+   "$10$",
+   "$60$"
+  ],
+  "answer": 1,
+  "explanation": "Fiecare triplet corespunde unei submulțimi cu 3 elemente ale lui $M$, deci sunt $C_6^3=\\frac{6!}{3!\\,3!}=20$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2009-s1-iunie-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2009, Iunie, item 5"
+  },
+  "type": "single",
+  "statement": "Calculați distanța dintre dreptele paralele $x+2y=6$ și $2x+4y=11$.",
+  "options": [
+   "$\\frac12$",
+   "$\\frac{\\sqrt5}{10}$",
+   "$\\frac1{10}$",
+   "$\\frac{\\sqrt5}{5}$"
+  ],
+  "answer": 1,
+  "explanation": "Punctul $A(0,3)$ aparține primei drepte. Distanța de la $A$ la $2x+4y-11=0$ este $\\frac{|12-11|}{\\sqrt{4+16}}=\\frac1{2\\sqrt5}=\\frac{\\sqrt5}{10}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2009-s1-iunie-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2009,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2009, Iunie, item 6"
+  },
+  "type": "single",
+  "statement": "Paralelogramul $ABCD$ are $AB=1$, $BC=2$ și $m(\\angle BAD)=60^\\circ$. Calculați produsul scalar $\\overrightarrow{AC}\\cdot\\overrightarrow{AD}$.",
+  "options": [
+   "$6$",
+   "$3$",
+   "$4$",
+   "$5$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}$, deci $\\overrightarrow{AC}\\cdot\\overrightarrow{AD}=\\overrightarrow{AB}\\cdot\\overrightarrow{AD}+AD^2=1\\cdot2\\cdot\\cos60^\\circ+4=1+4=5$.",
+  "review_status": "draft"
+ }
+]

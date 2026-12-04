@@ -1,0 +1,98 @@
+## Permutări și matrice
+Semnul (signatura) unei permutări || $\varepsilon(\sigma)=(-1)^{m(\sigma)}$, unde $m(\sigma)$ este numărul inversiunilor. Pară: $\varepsilon=1$. Impară: $\varepsilon=-1$.
+Proprietățile signaturii || $\varepsilon(\sigma\delta)=\varepsilon(\sigma)\,\varepsilon(\delta),\qquad \varepsilon(\sigma^n)=\big(\varepsilon(\sigma)\big)^n$
+Matricea unitate și proprietatea ei || $I_2=\begin{pmatrix}1&0\\0&1\end{pmatrix},\ \ I_3=\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix},\qquad A\cdot I_n=I_n\cdot A=A$
+Urma unei matrice pătratice || $\operatorname{tr}(A)$ = suma elementelor de pe diagonala principală
+Transpusa unui produs || $(A\cdot B)^t=B^t\cdot A^t$
+Relația Hamilton–Cayley (ordin 2) || $X^2-\operatorname{tr}(X)\cdot X+\det(X)\cdot I_2=O_2$
+Determinantul de ordin 2 || $\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc$
+Determinantul unui produs și al unei puteri || $\det(A\cdot B)=\det A\cdot\det B,\qquad \det(A^n)=(\det A)^n,\qquad \det(A^t)=\det A$
+Proprietăți ale determinanților (linii nule, identice) || Un determinant cu o linie/coloană nulă sau cu două linii/coloane identice are valoarea $0$. Adăugând la o linie altă linie înmulțită cu un număr, valoarea nu se schimbă.
+Când este o matrice inversabilă? || $A$ este inversabilă $\iff\det A\ne0$, și atunci $A\cdot A^{-1}=A^{-1}\cdot A=I_n$
+Inversa unei matrice (pașii) || $A^{-1}=\dfrac1{\det A}\cdot A^*$, unde $A^*$ este adjuncta: $\delta_{ij}=(-1)^{i+j}\cdot$ determinantul obținut din $A^t$ prin eliminarea liniei $i$ și a coloanei $j$
+Ecuații matriceale || $A\cdot X=B\Rightarrow X=A^{-1}\cdot B,\qquad X\cdot A=B\Rightarrow X=B\cdot A^{-1}$ (cu $\det A\ne0$)
+
+## Sisteme liniare
+Rezolvarea unui sistem de tip Cramer || $\det A\ne0\Rightarrow$ sistem compatibil determinat, cu soluția $x=\dfrac{\Delta_x}{\det A},\ \ y=\dfrac{\Delta_y}{\det A},\ \ z=\dfrac{\Delta_z}{\det A}$
+Rangul unei matrice || $\operatorname{rang}A=r\iff$ există un minor de ordin $r$ nenul și toți minorii de ordin $r+1$ sunt nuli
+Când este un sistem incompatibil sau compatibil nedeterminat? (cazul $\det A=0$) || Se află minorul principal și minorii caracteristici. Dacă există un minor caracteristic nenul: incompatibil. Dacă toți sunt nuli: compatibil nedeterminat.
+
+## Legi de compoziție
+Proprietățile unei legi de compoziție $\circ$ pe $M$ || Parte stabilă: $x\circ y\in M$. Asociativă: $(x\circ y)\circ z=x\circ(y\circ z)$. Comutativă: $x\circ y=y\circ x$. Element neutru: $x\circ e=e\circ x=x$.
+Elemente simetrizabile || $x$ este simetrizabil dacă există $x'$ cu $x\circ x'=x'\circ x=e$ ($x'$ este simetricul lui $x$)
+Definiția unui monoid comutativ || $(M,\circ)$ cu: parte stabilă, asociativă, are element neutru, comutativă
+Definiția unui grup comutativ || $(G,\circ)$ cu: parte stabilă, asociativă, element neutru, orice element simetrizabil ($\mathcal U(G)=G$), comutativă
+Definiția unui inel comutativ || $(A,\circ,*)$ cu: $(A,\circ)$ grup comutativ, $(A,*)$ monoid comutativ, distributivitatea lui $*$ față de $\circ$
+Definiția unui corp comutativ || $(A,\circ,*)$ inel în care $(A\setminus\{e_\circ\},*)$ este grup comutativ
+Izomorfism de grupuri || $f:G_1\to G_2$ cu $f(x\circ y)=f(x)*f(y)$ pentru orice $x,y$ (morfism) și $f$ bijectivă. Proprietate: $f(e_1)=e_2$.
+Subgrup || $(H,\circ)$ este subgrup al lui $G$ dacă $x\circ y\in H$ și $x'\in H$ pentru orice $x,y\in H$
+
+## Polinoame
+Teorema împărțirii cu rest || $f=g\cdot c+r$, cu $\operatorname{grad}r<\operatorname{grad}g$ (deîmpărțit $f$, împărțitor $g$, cât $c$, rest $r$)
+Teorema restului || Restul împărțirii lui $f$ la $X-a$ este $r=f(a)$
+Suma coeficienților unui polinom || $a_n+a_{n-1}+\ldots+a_1+a_0=f(1)$
+Divizibilitatea prin $X-a$ || $f\,\vdots\,(X-a)\iff f(a)=0$
+Rădăcini ale unui polinom (Bezout) || $x=a$ este rădăcină $\iff f(a)=0\iff f\,\vdots\,(X-a)$. Rădăcină dublă: $f(a)=0$ și $f'(a)=0$.
+Descompunerea unui polinom în factori || Dacă $x_1,\ldots,x_n\in\mathbb C$ sunt rădăcinile lui $f$: $f=a_n(X-x_1)(X-x_2)\cdots(X-x_n)$
+Relațiile lui Viète pentru gradul 3 || $f=aX^3+bX^2+cX+d$: $x_1+x_2+x_3=-\dfrac ba,\quad x_1x_2+x_1x_3+x_2x_3=\dfrac ca,\quad x_1x_2x_3=-\dfrac da$
+Ecuația de gradul 3 cu rădăcinile $x_1,x_2,x_3$ || $x^3-S_1x^2+S_2x-S_3=0$, cu $S_1=x_1+x_2+x_3$, $S_2=x_1x_2+x_1x_3+x_2x_3$, $S_3=x_1x_2x_3$
+Suma pătratelor rădăcinilor (grad 3 și 4) || $x_1^2+x_2^2+x_3^2=S_1^2-2S_2$, la fel și pentru patru rădăcini: $\sum x_i^2=S_1^2-2S_2$
+Rădăcinile întregi și raționale ale unei ecuații cu coeficienți întregi || Rădăcinile întregi sunt divizori ai termenului liber. Rădăcinile raționale sunt de forma $\dfrac pq$, cu $p$ divizor al termenului liber și $q$ divizor al coeficientului dominant.
+Rădăcini conjugate || Coeficienți în $\mathbb Q$: dacă $a+\sqrt b$ este rădăcină, atunci și $a-\sqrt b$. Coeficienți în $\mathbb R$: dacă $a+bi$ este rădăcină, atunci și $a-bi$.
+Ecuația reciprocă de gradul 3 || $ax^3+bx^2+bx+a=0$ are rădăcina $x=-1$ și se scrie $(x+1)\big(ax^2+(b-a)x+a\big)=0$
+Ecuația reciprocă de gradul 4 || $ax^4+bx^3+cx^2+bx+a=0$: se împarte la $x^2$ și se notează $t=x+\dfrac1x$ (atunci $x^2+\dfrac1{x^2}=t^2-2$), obținând $at^2+bt+c-2a=0$
+
+## Derivate
+Derivata constantei și a lui $x$ || $c'=0,\qquad x'=1$
+Derivata unei puteri || $(x^n)'=n\,x^{n-1},\qquad \big(u^n\big)'=n\,u^{n-1}\cdot u'$
+Derivata radicalilor || $(\sqrt x)'=\dfrac1{2\sqrt x},\qquad (\sqrt[3]x)'=\dfrac1{3\sqrt[3]{x^2}},\qquad (\sqrt u)'=\dfrac{u'}{2\sqrt u}$
+Derivata exponențialelor || $(a^x)'=a^x\ln a,\qquad (e^x)'=e^x,\qquad (e^u)'=e^u\cdot u'$
+Derivata logaritmilor || $(\ln x)'=\dfrac1x,\qquad (\log_ax)'=\dfrac1{x\ln a},\qquad (\ln u)'=\dfrac{u'}u$
+Derivatele lui $\sin$ și $\cos$ || $(\sin x)'=\cos x,\qquad (\cos x)'=-\sin x$
+Derivatele lui $\operatorname{tg}$ și $\operatorname{ctg}$ || $(\operatorname{tg}x)'=\dfrac1{\cos^2x},\qquad (\operatorname{ctg}x)'=-\dfrac1{\sin^2x}$
+Derivatele funcțiilor trigonometrice inverse || $(\arcsin x)'=\dfrac1{\sqrt{1-x^2}},\quad (\arccos x)'=-\dfrac1{\sqrt{1-x^2}},\quad (\operatorname{arctg}x)'=\dfrac1{1+x^2},\quad (\operatorname{arcctg}x)'=-\dfrac1{1+x^2}$
+Derivata sumei, a produsului cu constantă și a produsului || $(f\pm g)'=f'\pm g',\qquad (c\cdot f)'=c\cdot f',\qquad (f\cdot g)'=f'g+fg'$
+Derivata câtului || $\left(\dfrac fg\right)'=\dfrac{f'g-fg'}{g^2},\qquad \left(\dfrac1g\right)'=-\dfrac{g'}{g^2}$
+Derivata funcției inverse || $\big(f^{-1}\big)'(y_0)=\dfrac1{f'(x_0)},\quad y_0=f(x_0)$
+
+## Limite și asimptote
+Limita șirului $q^n$ || $\lim q^n=\begin{cases}\text{nu există}, & q\le-1\\ 0, & q\in(-1,1)\\ 1, & q=1\\ \infty, & q>1\end{cases}$
+Limitele remarcabile cu $\sin$, $\operatorname{tg}$, $\arcsin$, $\operatorname{arctg}$ || Dacă $u(x)\to0$: $\dfrac{\sin u}{u}\to1,\quad \dfrac{\operatorname{tg}u}{u}\to1,\quad \dfrac{\arcsin u}{u}\to1,\quad \dfrac{\operatorname{arctg}u}{u}\to1$
+Limitele remarcabile cu $\ln$ și cu $a^u$ || Dacă $u(x)\to0$: $\dfrac{\ln(1+u)}{u}\to1,\qquad \dfrac{a^{u}-1}{u}\to\ln a$
+Cazul $1^\infty$ || $\lim\,(1+u)^{\frac1u}=e$, unde $u\to0$
+Cazurile $0^0$ și $\infty^0$ || $\lim f^g=\lim e^{\,g\ln f}$
+Regula lui l'Hospital || $\lim\dfrac{f(x)}{g(x)}=\lim\dfrac{f'(x)}{g'(x)}$ (în cazurile $\frac00$ și $\frac\infty\infty$)
+Limitele laterale și existența limitei || $l_s(x_0)=\lim_{x\to x_0,\,x<x_0}f(x),\ \ l_d(x_0)=\lim_{x\to x_0,\,x>x_0}f(x)$. Există $\lim_{x\to x_0}f(x)\iff l_s(x_0)=l_d(x_0)$
+Asimptota orizontală || $y=m$, unde $m=\lim_{x\to\pm\infty}f(x)$ (finit)
+Asimptota oblică || $y=mx+n$, cu $m=\lim_{x\to\pm\infty}\dfrac{f(x)}x$ și $n=\lim_{x\to\pm\infty}\big[f(x)-mx\big]$
+Asimptota verticală || $x=x_0$ este asimptotă verticală dacă cel puțin o limită laterală a lui $f$ în $x_0$ este infinită
+Rezultate utile pentru limite || $\dfrac1{0_+}=+\infty,\quad \dfrac1{0_-}=-\infty,\quad \ln0=-\infty,\quad \ln\infty=\infty,\quad e^{-\infty}=0,\quad \operatorname{arctg}\infty=\dfrac\pi2$
+Monotonia și convexitatea cu derivatele || $f'\ge0$ pe $I\Rightarrow f$ crescătoare. $f'\le0\Rightarrow f$ descrescătoare. $f''\ge0\Rightarrow f$ convexă. $f''\le0\Rightarrow f$ concavă.
+
+## Continuitate și derivabilitate
+Continuitatea într-un punct || $f$ continuă în $x_0\iff l_s(x_0)=l_d(x_0)=f(x_0)$
+Proprietatea lui Cauchy–Bolzano || $f$ continuă pe $[a,b]$ și $f(a)\cdot f(b)<0\Rightarrow$ ecuația $f(x)=0$ are cel puțin o soluție în $(a,b)$
+Definiția derivatei într-un punct || $f'(x_0)=\lim_{x\to x_0}\dfrac{f(x)-f(x_0)}{x-x_0}$
+Ecuația tangentei la graficul lui $f$ în $x_0$ || $y-f(x_0)=f'(x_0)\,(x-x_0)$, cu panta $m_{tg}=f'(x_0)$
+Teorema lui Fermat || Dacă $x_0\in(a,b)$ este punct de extrem al lui $f$ și $f$ este derivabilă în $x_0$, atunci $f'(x_0)=0$
+Teorema lui Lagrange || $f$ continuă pe $[a,b]$ și derivabilă pe $(a,b)\Rightarrow\exists\,c\in(a,b)$ cu $\dfrac{f(b)-f(a)}{b-a}=f'(c)$
+Teorema lui Rolle || $f$ continuă pe $[a,b]$, derivabilă pe $(a,b)$ și $f(a)=f(b)\Rightarrow\exists\,c\in(a,b)$ cu $f'(c)=0$
+
+## Integrale
+Definiția primitivei || $F$ este primitivă a lui $f$ pe $D$ dacă $F$ este derivabilă pe $D$ și $F'(x)=f(x)$
+Integrarea prin părți (nedefinită) || $\displaystyle\int f'(x)\,g(x)\,dx=f(x)\,g(x)-\int f(x)\,g'(x)\,dx$
+Formula Leibniz–Newton || $\displaystyle\int_a^bf(x)\,dx=F(x)\Big|_a^b=F(b)-F(a)$
+Integrala unei funcții pare sau impare pe $[-a,a]$ || $f$ impară: $\int_{-a}^af=0$. $f$ pară: $\int_{-a}^af=2\int_0^af$
+Proprietatea de aditivitate la interval || $\displaystyle\int_a^bf=\int_a^cf+\int_c^bf,\quad c\in[a,b]$
+Teorema de medie || $f$ continuă pe $[a,b]\Rightarrow\exists\,\xi\in[a,b]$ cu $\displaystyle\int_a^bf(x)\,dx=(b-a)\,f(\xi)$
+Integrarea prin părți (definită) || $\displaystyle\int_a^bf'(x)\,g(x)\,dx=f(x)\,g(x)\Big|_a^b-\int_a^bf(x)\,g'(x)\,dx$
+Primitivele lui $1$, $x^n$ și $\frac1x$ || $\int dx=x+C,\qquad \int x^n\,dx=\dfrac{x^{n+1}}{n+1}+C,\qquad \int\dfrac1x\,dx=\ln|x|+C$
+Primitivele exponențialelor || $\int e^x\,dx=e^x+C,\qquad \int a^x\,dx=\dfrac{a^x}{\ln a}+C$
+Primitivele lui $\sin$ și $\cos$ || $\int\sin x\,dx=-\cos x+C,\qquad \int\cos x\,dx=\sin x+C$
+Primitivele lui $\operatorname{tg}$ și $\operatorname{ctg}$ || $\int\operatorname{tg}x\,dx=-\ln|\cos x|+C,\qquad \int\operatorname{ctg}x\,dx=\ln|\sin x|+C$
+Primitivele lui $\frac1{\sin^2x}$ și $\frac1{\cos^2x}$ || $\int\dfrac1{\sin^2x}\,dx=-\operatorname{ctg}x+C,\qquad \int\dfrac1{\cos^2x}\,dx=\operatorname{tg}x+C$
+Primitivele lui $\frac1{x^2-a^2}$ și $\frac1{x^2+a^2}$ || $\int\dfrac1{x^2-a^2}\,dx=\dfrac1{2a}\ln\left|\dfrac{x-a}{x+a}\right|+C,\qquad \int\dfrac1{x^2+a^2}\,dx=\dfrac1a\operatorname{arctg}\dfrac xa+C$
+Primitivele cu radicali || $\int\dfrac1{\sqrt{x^2-a^2}}\,dx=\ln\left|x+\sqrt{x^2-a^2}\right|+C,\quad \int\dfrac1{\sqrt{x^2+a^2}}\,dx=\ln\left(x+\sqrt{x^2+a^2}\right)+C,\quad \int\dfrac1{\sqrt{a^2-x^2}}\,dx=\arcsin\dfrac xa+C$
+Aria suprafeței dintre graficul lui $f$, axa $Ox$ și dreptele $x=a$, $x=b$ || $\displaystyle\mathcal A=\int_a^b|f(x)|\,dx$
+Aria suprafeței cuprinse între graficele a două funcții || $\displaystyle\mathcal A=\int_a^b|f(x)-g(x)|\,dx$
+Volumul corpului de rotație determinat de $f:[a,b]\to\mathbb R$ || $\displaystyle V=\pi\int_a^bf^2(x)\,dx$

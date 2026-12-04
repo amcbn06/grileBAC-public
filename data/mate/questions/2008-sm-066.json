@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-066-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 66, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $(2+i)(3-2i)-(1-2i)(2-i)$.",
+  "options": [
+   "$8-6i$",
+   "$8+4i$",
+   "$4+8i$",
+   "$8-4i$"
+  ],
+  "answer": 1,
+  "explanation": "$(2+i)(3-2i)=8-i$ și $(1-2i)(2-i)=-5i$. Diferența este $8-i+5i=8+4i$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-066-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 66, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=\\{3x\\}$. Determinați o perioadă $T\\in(1,2)$ a funcției $f$.",
+  "options": [
+   "$T=\\frac74$",
+   "$T=\\frac54$",
+   "$T=\\frac32$",
+   "$T=\\frac43$ (la fel și $T=\\frac53$)"
+  ],
+  "answer": 3,
+  "explanation": "$\\{3(x+T)\\}=\\{3x+3T\\}=\\{3x\\}$ dacă $3T\\in\\mathbb Z$, deci $T=\\frac k3$. În $(1,2)$: $\\frac43$ și $\\frac53$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-066-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 66, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $[0,2\\pi]$ ecuația $\\sqrt3\\sin x-\\cos x=1$.",
+  "options": [
+   "$\\left\\{\\frac\\pi3,\\frac{5\\pi}3\\right\\}$",
+   "$\\left\\{\\frac\\pi3\\right\\}$",
+   "$\\left\\{\\frac\\pi6,\\pi\\right\\}$",
+   "$\\left\\{\\frac\\pi3,\\pi\\right\\}$"
+  ],
+  "answer": 3,
+  "explanation": "$2\\sin\\left(x-\\frac\\pi6\\right)=1$ dă $x-\\frac\\pi6\\in\\left\\{\\frac\\pi6,\\frac{5\\pi}6\\right\\}$, adică $x=\\frac\\pi3$ sau $x=\\pi$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-066-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 66, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați rangul celui mai mare termen al dezvoltării $\\left(\\frac15+\\frac45\\right)^{100}$.",
+  "options": [
+   "$81$",
+   "$82$",
+   "$80$",
+   "$41$"
+  ],
+  "answer": 0,
+  "explanation": "$\\frac{T_{k+2}}{T_{k+1}}=\\frac{4(100-k)}{k+1}\\ge1$ pentru $k\\le79{,}8$, deci termenii cresc până la $T_{81}$ ($k=80$) și apoi scad.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-066-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 66, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră punctele $A(2,3)$, $B(4,5)$, $C(2,2)$ și $D(m,n)$. Determinați $m,n$ astfel încât $ABCD$ să fie paralelogram.",
+  "options": [
+   "$m=-4,\\ n=0$",
+   "$m=4,\\ n=4$",
+   "$m=0,\\ n=0$",
+   "$m=0,\\ n=1$"
+  ],
+  "answer": 2,
+  "explanation": "$D=A+C-B=(2+2-4,\\ 3+2-5)=(0,0)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-066-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 66, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABCD$ un patrulater cu $AC\\cap BD=\\{O\\}$, iar $S_1,S_2,S_3,S_4$ ariile triunghiurilor $AOB$, $BOC$, $COD$, respectiv $DOA$. Produsul $S_1S_3$ este egal cu:",
+  "options": [
+   "$\\frac{S_2S_4}2$",
+   "$S_2+S_4$",
+   "$S_2S_4$",
+   "$S_1S_2$"
+  ],
+  "answer": 2,
+  "explanation": "$\\frac{S_1}{S_2}=\\frac{AO}{OC}=\\frac{S_4}{S_3}$, deci $S_1S_3=S_2S_4$.",
+  "review_status": "draft"
+ }
+]

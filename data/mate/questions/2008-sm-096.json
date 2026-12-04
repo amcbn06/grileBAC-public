@@ -1,0 +1,127 @@
+[
+ {
+  "id": "2008-sm-096-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 96, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+3x+2$. Calculați $f(a)+f(a+1)$ (se vede că este pozitivă sau nulă pentru orice $a$).",
+  "options": [
+   "$(a+2)^2$",
+   "$2(a+1)^2$",
+   "$2(a+2)^2$",
+   "$2a^2+8a+6$"
+  ],
+  "answer": 2,
+  "explanation": "$f(a)+f(a+1)=(a^2+3a+2)+(a^2+5a+6)=2a^2+8a+8=2(a+2)^2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-096-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 96, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați inecuația $\\log_2x+\\log_4x>3$.",
+  "options": [
+   "$(8,\\infty)$",
+   "$(2,\\infty)$",
+   "$[4,\\infty)$",
+   "$(4,\\infty)$"
+  ],
+  "answer": 3,
+  "explanation": "$\\log_2x\\left(1+\\frac12\\right)>3$ dă $\\log_2x>2$, deci $x>4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-096-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 96, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul natural $n$ pentru care $C_n^1+C_n^2=120$.",
+  "options": [
+   "$20$",
+   "$14$",
+   "$15$",
+   "$16$"
+  ],
+  "answer": 2,
+  "explanation": "$n+\\frac{n(n-1)}2=120$ dă $n^2+n-240=0$, deci $n=15$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-096-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 96, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră vectorii $\\vec u=2\\vec i-a\\vec j$ și $\\vec v=\\vec i+\\vec j$. Calculați produsul scalar $\\vec u\\cdot\\vec v$ (unghiul lor este obtuz dacă și numai dacă produsul este negativ, adică $a>2$).",
+  "options": [
+   "$2-a$",
+   "$2+a$",
+   "$a-2$",
+   "$2a$"
+  ],
+  "answer": 0,
+  "explanation": "$\\vec u\\cdot\\vec v=2\\cdot1+(-a)\\cdot1=2-a$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-096-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 96, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABC$ un triunghi cu $\\sin A=\\frac12$, $\\sin B=1$ și $BC=4$. Calculați aria triunghiului $ABC$.",
+  "options": [
+   "$8\\sqrt3$",
+   "$4\\sqrt3$",
+   "$8$",
+   "$16\\sqrt3$"
+  ],
+  "answer": 0,
+  "explanation": "$B=90^\\circ$ și $A=30^\\circ$ ($\\sin A=\\frac12$ și $A<90^\\circ$). $AB=\\frac{BC}{\\operatorname{tg}A}=4\\sqrt3$, deci aria este $\\frac{4\\cdot4\\sqrt3}2=8\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2018-s1-02-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2018, Sesiunea 1, varianta 2, item 1"
+  },
+  "type": "single",
+  "statement": "Determinați numărul complex $z$, știind că $2\\overline z-z=1-3i$, unde $\\overline z$ este conjugatul lui $z$.",
+  "options": [
+   "$1+3i$",
+   "$1+i$",
+   "$-1+i$",
+   "$1-i$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $z=a+bi$: $2\\overline z-z=a-3bi=1-3i$, deci $a=1$ și $b=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-s1-02-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2018, Sesiunea 1, varianta 2, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-mx+1$. Determinați numerele reale $m$, știind că vârful parabolei asociate funcției $f$ se află pe axa $Ox$.",
+  "options": [
+   "$\\{-2\\}$",
+   "$\\{-2,2\\}$",
+   "$\\{2\\}$",
+   "$\\{-4,4\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$y_V=0\\iff\\Delta=0$. Cum $\\Delta=m^2-4$, rezultă $m\\in\\{-2,2\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-s1-02-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2018, Sesiunea 1, varianta 2, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\frac{\\lg x}{\\lg(x+2)}=\\frac12$.",
+  "options": [
+   "$-1$",
+   "$\\{-1,2\\}$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$2\\lg x=\\lg(x+2)$, deci $x^2=x+2$ și $x^2-x-2=0$. $x=-1$ nu convine, iar $x=2$ convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-s1-02-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2018, Sesiunea 1, varianta 2, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele distincte și impare.",
+  "options": [
+   "$\\frac5{18}$",
+   "$\\frac29$",
+   "$\\frac15$",
+   "$\\frac14$"
+  ],
+  "answer": 1,
+  "explanation": "Sunt 90 de cazuri posibile și 20 de numere cu cifrele distincte și impare. $p=\\frac{20}{90}=\\frac29$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-s1-02-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2018, Sesiunea 1, varianta 2, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctul $A(-5,2)$ și dreapta $d$ de ecuație $y=x+1$. Determinați ecuația dreptei care trece prin $A$ și este perpendiculară pe dreapta $d$.",
+  "options": [
+   "$y=x+7$",
+   "$y=-x-3$",
+   "$y=-x-7$",
+   "$y=-x+3$"
+  ],
+  "answer": 1,
+  "explanation": "$m_d=1$, deci panta perpendicularei este $-1$. Ecuația $y-2=-(x+5)$ este $y=-x-3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2018-s1-02-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2018,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2018, Sesiunea 1, varianta 2, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin\\left(\\frac\\pi4+x\\right)-\\cos\\left(\\frac\\pi4-x\\right)$, pentru orice număr real $x$.",
+  "options": [
+   "$\\sqrt2\\cos x$",
+   "$1$",
+   "$\\sqrt2\\sin x$",
+   "$0$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin\\left(\\frac\\pi4+x\\right)=\\frac{\\sqrt2}2(\\cos x+\\sin x)$ și $\\cos\\left(\\frac\\pi4-x\\right)=\\frac{\\sqrt2}2(\\cos x+\\sin x)$, deci diferența este $0$.",
+  "review_status": "draft"
+ }
+]

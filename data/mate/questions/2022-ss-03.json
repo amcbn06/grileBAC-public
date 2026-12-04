@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2022-ss-03-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2022, Sesiune specială, varianta 3, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $5(1+2i)-2i(5-i)$, unde $i^2=-1$.",
+  "options": [
+   "$7$",
+   "$3$",
+   "$5$",
+   "$-3$"
+  ],
+  "answer": 1,
+  "explanation": "$5+10i-10i+2i^2=5-2=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-ss-03-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2022, Sesiune specială, varianta 3, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2-2x-3$. Determinați numărul real $a$ pentru care $f(a)=1+a^2$.",
+  "options": [
+   "$-\\frac12$",
+   "$2$",
+   "$-2$",
+   "$-1$"
+  ],
+  "answer": 2,
+  "explanation": "$a^2-2a-3=1+a^2$, deci $-2a=4$ și $a=-2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-ss-03-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2022, Sesiune specială, varianta 3, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_3(2x^2+1)=2$.",
+  "options": [
+   "$\\{-\\sqrt2,\\sqrt2\\}$",
+   "$\\{-2,2\\}$",
+   "$\\{2\\}$",
+   "$\\{-2\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$2x^2+1=9$, deci $x^2=4$ și $x\\in\\{-2,2\\}$, care convin.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-ss-03-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2022, Sesiune specială, varianta 3, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să aibă cifrele impare și distincte.",
+  "options": [
+   "$\\frac29$",
+   "$\\frac5{18}$",
+   "$\\frac14$",
+   "$\\frac15$"
+  ],
+  "answer": 0,
+  "explanation": "Sunt 90 de cazuri posibile. Cifra zecilor se alege în 5 moduri, iar cea a unităților (impară, diferită) în 4 moduri: 20 de cazuri favorabile. $p=\\frac{20}{90}=\\frac29$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-ss-03-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2022, Sesiune specială, varianta 3, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(2,0)$, $B(1,6)$ și $C(4,2)$. Determinați coordonatele punctului $D$, știind că $\\overrightarrow{AB}=\\overrightarrow{DC}$.",
+  "options": [
+   "$D(5,-4)$",
+   "$D(-5,4)$",
+   "$D(3,-4)$",
+   "$D(5,4)$"
+  ],
+  "answer": 0,
+  "explanation": "Patrulaterul $ABCD$ este paralelogram, deci $AC$ și $BD$ au același mijloc. Mijlocul lui $AC$ este $(3,1)$, de unde $D(5,-4)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2022-ss-03-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2022,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2022, Sesiune specială, varianta 3, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, astfel încât $BC=10$ și $\\sin B=2\\sin C$. Calculați lungimea laturii $AB$.",
+  "options": [
+   "$4\\sqrt5$",
+   "$2\\sqrt5$",
+   "$5\\sqrt2$",
+   "$2\\sqrt{10}$"
+  ],
+  "answer": 1,
+  "explanation": "$\\sin B=\\frac{AC}{BC}$ și $\\sin C=\\frac{AB}{BC}$, deci $AC=2AB$. Din $AB^2+AC^2=100$ rezultă $5AB^2=100$, deci $AB=2\\sqrt5$.",
+  "review_status": "draft"
+ }
+]

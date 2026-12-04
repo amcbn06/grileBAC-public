@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2012-s1-05-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2012, Iulie, varianta 5, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați modulul numărului complex $(1+i)^2$.",
+  "options": [
+   "$2$",
+   "$2\\sqrt2$",
+   "$\\sqrt2$",
+   "$4$"
+  ],
+  "answer": 0,
+  "explanation": "$(1+i)^2=1+2i+i^2=2i$, iar $|2i|=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-s1-05-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2012, Iulie, varianta 5, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați coordonatele punctelor de intersecție ale graficelor funcțiilor $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+2x$ și $g(x)=-x-2$.",
+  "options": [
+   "$(-1,1)$ și $(-2,0)$",
+   "$(1,-3)$ și $(2,-4)$",
+   "$(-1,-1)$ și $(2,0)$",
+   "$(-1,-1)$ și $(-2,0)$"
+  ],
+  "answer": 3,
+  "explanation": "$x^2+2x=-x-2$, deci $x^2+3x+2=0$ și $x\\in\\{-1,-2\\}$. $f(-1)=-1$ și $f(-2)=0$, deci punctele sunt $(-1,-1)$ și $(-2,0)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-s1-05-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2012, Iulie, varianta 5, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale inecuația $2^{x+1}\\le4$.",
+  "options": [
+   "$(-\\infty,2]$",
+   "$(-\\infty,1)$",
+   "$[1,+\\infty)$",
+   "$(-\\infty,1]$"
+  ],
+  "answer": 3,
+  "explanation": "$2^{x+1}\\le2^2$ și baza $2>1$, deci $x+1\\le2$, adică $x\\le1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-s1-05-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2012, Iulie, varianta 5, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând la întâmplare una dintre submulțimile cu trei elemente ale mulțimii $A=\\{1,2,3,4,5\\}$, elementele submulțimii alese să fie termeni consecutivi ai unei progresii aritmetice.",
+  "options": [
+   "$\\frac12$",
+   "$\\frac15$",
+   "$\\frac3{10}$",
+   "$\\frac25$"
+  ],
+  "answer": 3,
+  "explanation": "Sunt $C_5^3=10$ cazuri posibile. Cele favorabile sunt $\\{1,2,3\\},\\{2,3,4\\},\\{3,4,5\\},\\{1,3,5\\}$: 4 cazuri. $p=\\frac4{10}=\\frac25$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-s1-05-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2012, Iulie, varianta 5, item 5"
+  },
+  "type": "single",
+  "statement": "Determinați numărul real $a$ pentru care vectorii $\\vec u=\\vec i-2\\vec j$ și $\\vec v=a\\vec i-\\vec j$ au produsul scalar $\\vec u\\cdot\\vec v=3$.",
+  "options": [
+   "$2$",
+   "$1$",
+   "$-1$",
+   "$5$"
+  ],
+  "answer": 1,
+  "explanation": "$\\vec u\\cdot\\vec v=1\\cdot a+(-2)(-1)=a+2=3$, deci $a=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2012-s1-05-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2012,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2012, Iulie, varianta 5, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați cosinusul unghiului $A$ al triunghiului $ABC$ în care $AB=4$, $AC=5$ și $BC=7$.",
+  "options": [
+   "$\\frac15$",
+   "$-\\frac15$",
+   "$-\\frac45$",
+   "$-\\frac89$"
+  ],
+  "answer": 1,
+  "explanation": "$\\cos A=\\frac{AB^2+AC^2-BC^2}{2\\cdot AB\\cdot AC}=\\frac{16+25-49}{40}=-\\frac15$.",
+  "review_status": "draft"
+ }
+]

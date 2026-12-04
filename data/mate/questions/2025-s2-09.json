@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2025-s2-09-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "S2",
+   "item": "1",
+   "label": "BAC 2025, Sesiunea 2, varianta 9, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $3(4-5i)+5i(3+2i)$, unde $i^2=-1$.",
+  "options": [
+   "$-8$",
+   "$2$",
+   "$12$",
+   "$22$"
+  ],
+  "answer": 1,
+  "explanation": "$12-15i+15i+10i^2=12-10=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-s2-09-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "S2",
+   "item": "2",
+   "label": "BAC 2025, Sesiunea 2, varianta 9, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=x+4$ și $g(x)=2x+a$, unde $a$ este număr real. Determinați numărul real $a$ pentru care $(g\\circ f)(1)=1$.",
+  "options": [
+   "$-10$",
+   "$-4$",
+   "$-9$",
+   "$9$"
+  ],
+  "answer": 2,
+  "explanation": "$f(1)=5$ și $(g\\circ f)(1)=g(5)=10+a$. Din $10+a=1$ rezultă $a=-9$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-s2-09-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "S2",
+   "item": "3",
+   "label": "BAC 2025, Sesiunea 2, varianta 9, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_2(6x-x^2)=\\log_2(4+x)$.",
+  "options": [
+   "$\\{4\\}$",
+   "$\\{2,3\\}$",
+   "$\\{1,4\\}$",
+   "$\\{1\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$6x-x^2=4+x$, deci $x^2-5x+4=0$ și $x\\in\\{1,4\\}$. Ambele convin, fiindcă $6x-x^2>0$ și $4+x>0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-s2-09-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "S2",
+   "item": "4",
+   "label": "BAC 2025, Sesiunea 2, varianta 9, item 4"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{3,4,5,7,9\\}$. Determinați câte numere naturale impare, de două cifre distincte, se pot forma cu cifre din mulțimea $A$.",
+  "options": [
+   "$16$",
+   "$12$",
+   "$20$",
+   "$10$"
+  ],
+  "answer": 0,
+  "explanation": "Cifra unităților se alege în 4 moduri (3, 5, 7 sau 9), iar cifra zecilor, diferită de ea, în câte 4 moduri. Sunt $4\\cdot4=16$ numere.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-s2-09-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "S2",
+   "item": "5",
+   "label": "BAC 2025, Sesiunea 2, varianta 9, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $A(0,2)$ și $B(6,4)$. Determinați coordonatele punctului $C$ pentru care $2\\overrightarrow{AC}=\\overrightarrow{OB}$.",
+  "options": [
+   "$C(6,2)$",
+   "$C(6,6)$",
+   "$C(3,2)$",
+   "$C(3,4)$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{OB}=6\\vec i+4\\vec j$ și $2\\overrightarrow{AC}=2x_C\\vec i+2(y_C-2)\\vec j$, deci $x_C=3$ și $y_C=4$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2025-s2-09-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-plana",
+  "source": {
+   "kind": "official",
+   "year": 2025,
+   "session": "S2",
+   "item": "6",
+   "label": "BAC 2025, Sesiunea 2, varianta 9, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, dreptunghic în $A$, cu $AB=4$ și raza cercului circumscris egală cu $4$. Calculați aria triunghiului $ABC$.",
+  "options": [
+   "$16$",
+   "$4\\sqrt3$",
+   "$16\\sqrt3$",
+   "$8\\sqrt3$"
+  ],
+  "answer": 3,
+  "explanation": "Raza cercului circumscris este $\\frac{BC}{2}=4$, deci $BC=8$. Atunci $AC=\\sqrt{64-16}=4\\sqrt3$, iar aria este $\\frac{4\\cdot4\\sqrt3}{2}=8\\sqrt3$.",
+  "review_status": "draft"
+ }
+]

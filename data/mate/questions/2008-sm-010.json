@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-010-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 10, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor complexe ecuația $z^5=\\overline z$.",
+  "options": [
+   "$\\{0\\}\\cup\\{z\\in\\mathbb C\\mid z^4=1\\}$",
+   "$\\{0,1,-1\\}$",
+   "$\\{0\\}\\cup\\{z\\in\\mathbb C\\mid z^6=1\\}$",
+   "$\\{z\\in\\mathbb C\\mid z^6=1\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$|z|^5=|z|$ dă $z=0$ sau $|z|=1$. În al doilea caz $z^6=z\\overline z=1$, deci $z$ este rădăcină de ordinul 6 a unității.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-010-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 10, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați funcția $f$ de gradul întâi pentru care $f(f(x))=2f(x)+1$, oricare ar fi $x\\in\\mathbb R$.",
+  "options": [
+   "$f(x)=2x-1$",
+   "$f(x)=2x+1$",
+   "$f(x)=-2x+1$",
+   "$f(x)=x+1$"
+  ],
+  "answer": 1,
+  "explanation": "Cu $f=ax+b$: $a^2x+ab+b=2ax+2b+1$. Rezultă $a^2=2a$, adică $a=2$, iar $3b=2b+1$ dă $b=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-010-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 10, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\lg(x+1)-\\lg9=1-\\lg x$.",
+  "options": [
+   "$9$",
+   "$10$",
+   "$-10$",
+   "$\\{-10,9\\}$"
+  ],
+  "answer": 0,
+  "explanation": "$\\lg\\frac{x+1}9=\\lg\\frac{10}x$ dă $x(x+1)=90$, adică $x\\in\\{9,-10\\}$. Convine doar $x=9$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-010-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 10, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați numărul termenilor iraționali din dezvoltarea $\\left(3+\\sqrt[3]3\\right)^{2008}$.",
+  "options": [
+   "$1338$",
+   "$670$",
+   "$1339$",
+   "$1340$"
+  ],
+  "answer": 2,
+  "explanation": "$T_{k+1}=C_{2008}^k\\,3^{2008-k}\\,3^{k/3}$ este rațional dacă $3\\mid k$ ($k=0,3,\\dots,2007$): $670$ termeni. Dezvoltarea are $2009$ termeni, deci $2009-670=1339$ iraționali.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-010-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 10, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valorile lui $a\\in\\mathbb R$ pentru care vectorii $\\vec u=(a-2)\\vec i+3\\vec j$ și $\\vec v=8\\vec i-(20-2a)\\vec j$ sunt coliniari.",
+  "options": [
+   "$\\left\\{6-\\sqrt7,\\ 6+\\sqrt7\\right\\}$",
+   "$\\left\\{-6-2\\sqrt7,\\ -6+2\\sqrt7\\right\\}$",
+   "$\\left\\{6-2\\sqrt7,\\ 6+2\\sqrt7\\right\\}$",
+   "$\\{2,10\\}$"
+  ],
+  "answer": 2,
+  "explanation": "$\\frac{a-2}8=\\frac3{-(20-2a)}$ dă $a^2-12a+8=0$, deci $a=6\\pm2\\sqrt7$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-010-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 10, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați produsul scalar al vectorilor $\\vec u=5\\vec i-4\\vec j$ și $\\vec v=2\\vec i+3\\vec j$ (semnul lui arată dacă unghiul este ascuțit sau obtuz).",
+  "options": [
+   "$2$",
+   "$22$",
+   "$-22$",
+   "$-2$"
+  ],
+  "answer": 3,
+  "explanation": "$\\vec u\\cdot\\vec v=5\\cdot2+(-4)\\cdot3=-2<0$, deci vectorii formează un unghi obtuz.",
+  "review_status": "draft"
+ }
+]

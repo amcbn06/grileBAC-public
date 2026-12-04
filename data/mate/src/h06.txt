@@ -1,0 +1,255 @@
+=== 2008 SM 051 | Model 2008, varianta 51
+@ 1 multimi-numere
+Q: Determinați numărul elementelor mulțimii $(A\setminus B)\cap\mathbb Z$, știind că $A=(-3,4]$ și $B=(1,5]$.
+A: $4$
+D: $5$ ;; $3$ ;; $6$
+S: $A\setminus B=(-3,1]$, cu elementele întregi $-2,-1,0,1$.
+@ 2 functii-ecuatii
+Q: Determinați punctele de intersecție dintre dreapta $2x+1=y$ și parabola $y=x^2-x+3$.
+A: $\{(1,3),\ (2,5)\}$
+D: $\{(1,3)\}$ ;; $\{(-1,-1),\ (-2,-3)\}$ ;; $\{(1,3),\ (2,4)\}$
+S: $x^2-x+3=2x+1$ dă $x^2-3x+2=0$, deci $x\in\{1,2\}$ și punctele $(1,3)$, $(2,5)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\sqrt{x-1}+\sqrt{2-x}=1$.
+A: $\{1,2\}$
+D: $\{1\}$ ;; $\{2\}$ ;; $\left\{\frac32\right\}$
+S: Pentru $x\in[1,2]$, cu $a=\sqrt{x-1}$ și $b=\sqrt{2-x}$: $a^2+b^2=1$ și $a+b=1$, deci $ab=0$, adică $x=1$ sau $x=2$.
+@ 4 combinatorica
+Q: Determinați numărul soluțiilor $(x,y)$, $x,y\in\mathbb N$, ale sistemului de inecuații $\begin{cases}x!<7\\y!<25\end{cases}$.
+A: $20$
+D: $12$ ;; $30$ ;; $16$
+S: $x!<7$ pentru $x\in\{0,1,2,3\}$ (4 valori), $y!<25$ pentru $y\in\{0,1,2,3,4\}$ (5 valori). Total $4\cdot5=20$.
+@ 5 geometrie-analitica
+Q: Calculați distanța de la punctul $A(1,1)$ la dreapta $d:\ 5x+12y-4=0$.
+A: $1$
+D: $\frac{17}{13}$ ;; $13$ ;; $\frac{21}{13}$
+S: $d(A,d)=\frac{|5+12-4|}{\sqrt{25+144}}=\frac{13}{13}=1$.
+@ 6 trigonometrie
+Q: Pentru $a,b\in\left(-\frac\pi4,\frac\pi4\right)$, expresia $1-\operatorname{tg}a\operatorname{tg}b-\operatorname{tg}a+\operatorname{tg}b$ este egală cu:
+A: $(1-\operatorname{tg}a)(1+\operatorname{tg}b)$, deci este pozitivă
+D: $(1+\operatorname{tg}a)(1+\operatorname{tg}b)$ ;; $(1-\operatorname{tg}a)(1-\operatorname{tg}b)$ ;; $(1+\operatorname{tg}a)(1-\operatorname{tg}b)$
+S: $1-\operatorname{tg}a\operatorname{tg}b-\operatorname{tg}a+\operatorname{tg}b=(1-\operatorname{tg}a)(1+\operatorname{tg}b)$, iar $|\operatorname{tg}|<1$ pe interval, deci ambii factori sunt pozitivi.
+
+=== 2008 SM 052 | Model 2008, varianta 52
+@ 1 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=|4x-8|-2|4-2x|$. Calculați $f(x)$.
+A: $0$
+D: $8|x-2|$ ;; $4|x-2|$ ;; $-4|x-2|$
+S: $|4x-8|=4|x-2|$ și $2|4-2x|=4|x-2|$, deci $f(x)=0$ pentru orice $x$ (funcție constantă).
+@ 2 functii-ecuatii
+Q: Determinați valorile lui $a\in\mathbb R^*$ pentru care parabola $y=ax^2-2(a+1)x+a-1$ și dreapta $y=2x+3$ au două puncte distincte comune.
+A: $\left(-\frac12,0\right)\cup(0,\infty)$
+D: $\left(-\frac12,\infty\right)$ ;; $\left(-\infty,-\frac12\right)$ ;; $\left[-\frac12,0\right)\cup(0,\infty)$
+S: $ax^2-(2a+4)x+a-4=0$ cu $\Delta'=(a+2)^2-a(a-4)=8a+4>0$, deci $a>-\frac12$; cum $a\ne0$, $a\in\left(-\frac12,0\right)\cup(0,\infty)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\sqrt[3]{x-1}+1=x$.
+A: $\{0,1,2\}$
+D: $\{1,2\}$ ;; $\{0,1\}$ ;; $\{-1,0,1\}$
+S: Cu $t=\sqrt[3]{x-1}$: $t+1=t^3+1$, deci $t^3=t$ și $t\in\{0,1,-1\}$, adică $x\in\{1,2,0\}$.
+@ 4 combinatorica
+Q: Determinați numărul termenilor iraționali ai dezvoltării $\left(\sqrt[3]5+1\right)^{144}$.
+A: $96$
+D: $49$ ;; $95$ ;; $97$
+S: $T_{k+1}=C_{144}^k\,5^{\frac{144-k}3}$ este rațional dacă $3\mid k$ ($49$ termeni). Dezvoltarea are $145$ de termeni, deci $145-49=96$ sunt iraționali.
+@ 5 vectori
+Q: Determinați $m\in\mathbb R$ astfel încât vectorii $\vec u=(m+1)\vec i+8\vec j$ și $\vec v=(m-1)\vec i-4\vec j$ să fie coliniari.
+A: $\frac13$
+D: $3$ ;; $-\frac13$ ;; $\frac12$
+S: $(m+1)(-4)-8(m-1)=0$ dă $-12m+4=0$, deci $m=\frac13$.
+@ 6 trigonometrie
+Q: Triunghiul $ABC$ are lungimile laturilor $AB=5$, $BC=7$ și $AC=8$. Calculați $m(\angle A)$.
+A: $60^\circ$
+D: $30^\circ$ ;; $45^\circ$ ;; $120^\circ$
+S: $\cos A=\frac{25+64-49}{2\cdot5\cdot8}=\frac12$, deci $A=60^\circ$.
+
+=== 2008 SM 053 | Model 2008, varianta 53
+@ 1 exponentiale-radicali
+Q: Calculați $\left[\sqrt{2008}\right]+3\left\{-\frac13\right\}$, unde $[x]$ este partea întreagă, iar $\{x\}$ partea fracționară a lui $x$.
+A: $46$
+D: $44$ ;; $45$ ;; $47$
+S: $44^2=1936<2008<2025=45^2$, deci $[\sqrt{2008}]=44$. $\left\{-\frac13\right\}=-\frac13-(-1)=\frac23$, deci $3\cdot\frac23=2$. Total $46$.
+@ 2 functii-ecuatii
+Q: Determinați imaginea intervalului $[1,3]$ prin funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2-4x+3$.
+A: $[-1,0]$
+D: $[0,3]$ ;; $[-1,3]$ ;; $[-4,0]$
+S: Vârful este în $x=2\in[1,3]$, cu $f(2)=-1$ (minim). $f(1)=f(3)=0$ (maxim).
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $\sqrt{x+8}-\sqrt x=2$.
+A: $1$
+D: $4$ ;; $0$ ;; $9$
+S: $\sqrt{x+8}=\sqrt x+2$ dă $x+8=x+4\sqrt x+4$, deci $\sqrt x=1$ și $x=1$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un element al mulțimii divizorilor naturali ai numărului $56$, acesta să fie divizibil cu $4$.
+A: $\frac12$
+D: $\frac14$ ;; $\frac38$ ;; $\frac58$
+S: Divizorii lui $56$ sunt $1,2,4,7,8,14,28,56$ (8). Divizibili cu 4: $4,8,28,56$ (4). $p=\frac48=\frac12$.
+@ 5 vectori
+Q: Fie vectorii $\vec a=\vec i+\vec j$, $\vec b=\vec i-\vec j$ și $\vec u=2\vec i+2\vec j$. Determinați $p,r\in\mathbb R$ astfel încât $\vec u=p\vec a+r\vec b$.
+A: $p=2,\ r=0$
+D: $p=0,\ r=2$ ;; $p=1,\ r=1$ ;; $p=2,\ r=2$
+S: $p\vec a+r\vec b=(p+r)\vec i+(p-r)\vec j=2\vec i+2\vec j$ dă $p=2$, $r=0$.
+@ 6 geometrie-plana
+Q: Calculați lungimea razei cercului circumscris unui triunghi care are lungimile laturilor $5$, $7$ și $8$.
+A: $\frac{7\sqrt3}3$
+D: $\frac{7\sqrt3}6$ ;; $\frac72$ ;; $7\sqrt3$
+S: Unghiul opus laturii $7$ are $\cos=\frac{25+64-49}{80}=\frac12$, deci $60^\circ$. $R=\frac{7}{2\sin60^\circ}=\frac7{\sqrt3}=\frac{7\sqrt3}3$.
+
+=== 2008 SM 054 | Model 2008, varianta 54
+@ 1 exponentiale-radicali
+Q: Determinați partea întreagă a numărului $\left(\sqrt3+\sqrt7\right)^2$.
+A: $19$
+D: $20$ ;; $18$ ;; $10$
+S: $\left(\sqrt3+\sqrt7\right)^2=10+2\sqrt{21}\approx19{,}17$.
+@ 2 functii-ecuatii
+Q: Rezolvați în $\mathbb R$ inecuația $\frac{2x-1}{1-x}\ge\frac{3x+2}{1-2x}$.
+A: $\left(\frac12,1\right)$
+D: $\left[\frac12,1\right]$ ;; $\left(-\infty,\frac12\right)\cup(1,\infty)$ ;; $(1,\infty)$
+S: Diferența este $\frac{-x^2+3x-3}{(1-x)(1-2x)}$. Numărătorul este negativ pentru orice $x$ ($\Delta<0$), deci trebuie $(1-x)(1-2x)<0$, adică $x\in\left(\frac12,1\right)$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $\sqrt[3]{2-x}+x=2$.
+A: $\{1,2,3\}$
+D: $\{1,2\}$ ;; $\{2,3\}$ ;; $\{0,1,2\}$
+S: Cu $t=\sqrt[3]{2-x}$: $t+2-t^3=2$, deci $t^3=t$ și $t\in\{0,1,-1\}$, adică $x\in\{2,1,3\}$.
+@ 4 combinatorica
+Q: În dezvoltarea $\left(\sqrt[3]{x^2}+\sqrt y\right)^{49}$ se caută termenul care îi conține pe $x$ și pe $y$ la aceleași puteri. Determinați rangul lui.
+A: $29$
+D: $28$ ;; $30$ ;; $21$
+S: $T_{k+1}=C_{49}^k\,x^{\frac{2(49-k)}3}y^{\frac k2}$. Egalitatea $\frac{2(49-k)}3=\frac k2$ dă $k=28$, deci termenul este $T_{29}$.
+@ 5 vectori
+Q: Vectorii de poziție ai vârfurilor triunghiului $ABC$ sunt $\vec r_A=2\vec i+\vec j$, $\vec r_B=\vec i+3\vec j$, $\vec r_C=3\vec i+2\vec j$. Determinați vectorul de poziție al centrului de greutate.
+A: $2\vec i+2\vec j$
+D: $6\vec i+6\vec j$ ;; $\vec i+\vec j$ ;; $2\vec i+3\vec j$
+S: $\vec r_G=\frac{\vec r_A+\vec r_B+\vec r_C}3=\frac{6\vec i+6\vec j}3=2\vec i+2\vec j$.
+@ 6 trigonometrie
+Q: Într-un triunghi ascuțitunghic $ABC$ (cu $a=BC$, $b=AC$, $c=AB$), exprimați $\frac{\operatorname{tg}A-\operatorname{tg}B}{\operatorname{tg}A+\operatorname{tg}B}$ în funcție de $a$, $b$, $c$.
+A: $\frac{a^2-b^2}{c^2}$
+D: $\frac{a-b}{c}$ ;; $\frac{a^2+b^2}{c^2}$ ;; $\frac{a^2-b^2}{a^2+b^2}$
+S: $\frac{\operatorname{tg}A-\operatorname{tg}B}{\operatorname{tg}A+\operatorname{tg}B}=\frac{\sin(A-B)}{\sin(A+B)}=\frac{\sin^2A-\sin^2B}{\sin^2C}$, iar cu teorema sinusurilor aceasta este $\frac{a^2-b^2}{c^2}$.
+
+=== 2008 SM 055 | Model 2008, varianta 55
+@ 1 exponentiale-radicali
+Q: Calculați $[-\sqrt8]+[\sqrt{18}]+[\sqrt{28}]-\{-2{,}8\}$, unde $[x]$ este partea întreagă, iar $\{x\}$ partea fracționară a lui $x$.
+A: $\frac{29}5$
+D: $6$ ;; $\frac{27}5$ ;; $\frac{28}5$
+S: $[-\sqrt8]=-3$, $[\sqrt{18}]=4$, $[\sqrt{28}]=5$ și $\{-2{,}8\}=0{,}2$. Rezultat: $-3+4+5-0{,}2=5{,}8=\frac{29}5$.
+@ 2 numere-complexe
+Q: Determinați numărul soluțiilor $(x,y)\in\mathbb C\times\mathbb C$ ale sistemului $\begin{cases}x^2+y^2=13\\x^3+y^3=35\end{cases}$.
+A: $6$
+D: $2$ ;; $4$ ;; $8$
+S: Cu $s=x+y$, $p=xy$: $s^2-2p=13$ și $s^3-3sp=35$, deci $s^3-39s+70=0$, adică $s\in\{5,2,-7\}$. Fiecare $s$ dă o pereche $\{x,y\}$ (ordonată în 2 moduri): $2+2+2=6$ soluții.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $4^x-5\cdot2^{x+1}+16=0$.
+A: $\{1,3\}$
+D: $\{2,8\}$ ;; $\{1\}$ ;; $\{0,3\}$
+S: Cu $t=2^x$: $t^2-10t+16=0$, deci $t\in\{2,8\}$ și $x\in\{1,3\}$.
+@ 4 combinatorica
+Q: Determinați $x\in\mathbb N$ astfel încât $C_x^2+A_x^2=30$.
+A: $5$
+D: $4$ ;; $6$ ;; $10$
+S: $\frac{x(x-1)}2+x(x-1)=\frac32x(x-1)=30$, deci $x(x-1)=20$ și $x=5$.
+@ 5 vectori
+Q: Fie punctele $O(0,0)$, $A(2,1)$ și $B(-2,1)$. Determinați cosinusul unghiului format de vectorii $\overrightarrow{OA}$ și $\overrightarrow{OB}$.
+A: $-\frac35$
+D: $\frac35$ ;; $-\frac45$ ;; $\frac45$
+S: $\overrightarrow{OA}\cdot\overrightarrow{OB}=-4+1=-3$ și $OA\cdot OB=5$, deci $\cos=-\frac35$.
+@ 6 geometrie-analitica
+Q: Determinați coordonatele centrului de greutate al triunghiului determinat de dreptele $x-2y-1=0$, $3x-y+7=0$ și $x+3y-11=0$.
+A: $\left(\frac13,\frac43\right)$
+D: $\left(\frac23,\frac43\right)$ ;; $\left(\frac13,\frac83\right)$ ;; $\left(1,\frac43\right)$
+S: Vârfurile sunt $(-3,-2)$, $(5,2)$ și $(-1,4)$. Centrul de greutate: $\left(\frac{-3+5-1}3,\frac{-2+2+4}3\right)=\left(\frac13,\frac43\right)$.
+
+=== 2008 SM 056 | Model 2008, varianta 56
+@ 1 numere-complexe
+Q: Rezolvați în $\mathbb C$ ecuația $|z|+z=4+4i$.
+A: $4i$
+D: $4+4i$ ;; $3+4i$ ;; $-4i$
+S: Cu $z=a+bi$: $b=4$ și $\sqrt{a^2+16}+a=4$, deci $\sqrt{a^2+16}=4-a$ și $a=0$. $z=4i$.
+@ 2 functii-ecuatii
+Q: Știind că $x_1$ și $x_2$ sunt rădăcinile ecuației $x^2+3x+1=0$, calculați $\frac{x_1^2+1}{x_1+1}+\frac{x_2^2+1}{x_2+1}$.
+A: $-3$
+D: $3$ ;; $1$ ;; $-1$
+S: Din $x^2=-3x-1$: $x^2+1=-3x$. Suma este $-3\left(\frac{x_1}{x_1+1}+\frac{x_2}{x_2+1}\right)=-3\cdot\frac{2P+S}{P+S+1}=-3\cdot\frac{-1}{-1}=-3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $5\cdot3^{2x}+\frac13\cdot15^x-2\cdot25^x=0$.
+A: $1$
+D: $-1$ ;; $0$ ;; $2$
+S: Împărțind la $25^x$ și notând $t=\left(\frac35\right)^x$: $15t^2+t-6=0$, deci $t=\frac35$ și $x=1$.
+@ 4 combinatorica
+Q: În dezvoltarea $\left(a^2+\frac1{\sqrt[3]a}\right)^9$, $a\ne0$, determinați rangul termenului care îl conține pe $a^4$.
+A: $7$
+D: $6$ ;; $8$ ;; $9$
+S: $T_{k+1}=C_9^k\,a^{18-2k-\frac k3}$. Din $18-\frac{7k}3=4$ rezultă $k=6$, deci rangul este $7$.
+@ 5 vectori
+Q: Calculați $\vec u^{\,2}-\vec v^{\,2}$, știind că $\vec u-\vec v=3\vec i+2\vec j$ și $\vec u+\vec v=2\vec i+3\vec j$.
+A: $12$
+D: $13$ ;; $5$ ;; $0$
+S: $\vec u^{\,2}-\vec v^{\,2}=(\vec u-\vec v)\cdot(\vec u+\vec v)=3\cdot2+2\cdot3=12$.
+@ 6 geometrie-plana
+Q: Calculați lungimea razei cercului circumscris unui triunghi dreptunghic care are catetele de lungimi $5$ și $12$.
+A: $\frac{13}2$
+D: $13$ ;; $6$ ;; $\frac{17}2$
+S: Ipotenuza este $13$, iar raza cercului circumscris este jumătate din ea.
+
+=== 2008 SM 057 | Model 2008, varianta 57
+@ 1 exponentiale-radicali
+Q: Fie $a=\frac7{11}$. Calculați $\left[\frac{10}a+10a\right]$, unde $[x]$ este partea întreagă a lui $x$.
+A: $22$
+D: $21$ ;; $23$ ;; $15$
+S: $\frac{10}a+10a=\frac{110}7+\frac{70}{11}\approx15{,}714+6{,}364=22{,}08$.
+@ 2 functii-ecuatii
+Q: Calculați valoarea maximă a expresiei $\frac1{x^2+2x+2}$, pentru $x\in\mathbb R$. (Ea este mai mică sau egală cu valoarea minimă a lui $x^2+4x+5$.)
+A: $1$
+D: $\frac12$ ;; $2$ ;; $\frac14$
+S: $x^2+2x+2=(x+1)^2+1\ge1$, deci expresia este cel mult $1$ (atinsă pentru $x=-1$), iar $x^2+4x+5=(x+2)^2+1\ge1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $\log_2^2x+\log_2(4x)=4$.
+A: $\left\{\frac14,\ 2\right\}$
+D: $\{2\}$ ;; $\left\{\frac14\right\}$ ;; $\{-2,\ 1\}$
+S: Cu $t=\log_2x$: $t^2+2+t=4$, deci $t\in\{1,-2\}$ și $x\in\left\{2,\frac14\right\}$.
+@ 4 combinatorica
+Q: În dezvoltarea $\left(\sqrt[3]x+\frac2{\sqrt x}\right)^{200}$, $x>0$, determinați termenul care nu îl conține pe $x$.
+A: $C_{200}^{80}\cdot2^{80}$
+D: $C_{200}^{80}$ ;; $C_{200}^{120}\cdot2^{120}$ ;; $C_{200}^{80}\cdot2^{120}$
+S: Exponentul lui $x$ în $T_{k+1}$ este $\frac{200-k}3-\frac k2=0$, deci $k=80$ și termenul este $C_{200}^{80}\cdot2^{80}$.
+@ 5 geometrie-analitica
+Q: Determinați ecuația dreptei care trece prin punctul $A(2,1)$ și este paralelă cu dreapta $d:\ 4x-8y+1=0$.
+A: $y=\frac12x$
+D: $y=2x-3$ ;; $y=\frac12x+\frac12$ ;; $y=-\frac12x+2$
+S: $m_d=\frac12$, deci $y-1=\frac12(x-2)$, adică $y=\frac12x$.
+@ 6 geometrie-plana
+Q: Fie triunghiul $ABC$ cu $AB=2$, $AC=4$ și $m(\angle A)=60^\circ$. Calculați lungimea medianei duse din $A$.
+A: $\sqrt7$
+D: $\sqrt3$ ;; $3$ ;; $2\sqrt3$
+S: $BC^2=4+16-2\cdot2\cdot4\cdot\frac12=12$. $m_a^2=\frac{2\cdot16+2\cdot4-12}4=7$.
+
+=== 2008 SM 058 | Model 2008, varianta 58
+@ 1 exponentiale-radicali
+Q: Pentru $n=5$, calculați diferența $2^n-(n^2+n+1)$. (Inegalitatea $2^n>n^2+n+1$ este adevărată pentru orice $n\ge5$, prin inducție.)
+A: $1$
+D: $0$ ;; $-1$ ;; $2$
+S: $2^5=32$ și $5^2+5+1=31$, deci diferența este $1>0$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=3x^2-6x+1$. Determinați axa de simetrie a graficului funcției.
+A: $x=1$
+D: $x=-1$ ;; $x=2$ ;; $x=3$
+S: Axa de simetrie este $x=-\frac b{2a}=\frac6{6}=1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați în $\mathbb R$ ecuația $3^{x+1}+3^{1-x}=10$.
+A: $\{-1,1\}$
+D: $\{1\}$ ;; $\{-1\}$ ;; $\{-3,3\}$
+S: Cu $t=3^x$: $3t+\frac3t=10$, deci $3t^2-10t+3=0$ și $t\in\left\{3,\frac13\right\}$, adică $x=\pm1$.
+@ 4 probabilitati
+Q: Determinați probabilitatea ca, alegând un element al mulțimii $A=\{1,3,5,\dots,2007\}$, acesta să fie multiplu de $3$.
+A: $\frac{335}{1004}$
+D: $\frac13$ ;; $\frac{167}{502}$ ;; $\frac{84}{251}$
+S: $A$ are $1004$ elemente. Multiplii impari ai lui 3 sunt $3,9,15,\dots,2007$: $\frac{2007-3}6+1=335$.
+@ 5 geometrie-analitica
+Q: Se consideră dreapta $d:\ 2x+y-1=0$ și punctul $A(3,2)$. Determinați ecuația dreptei care trece prin $A$ și este perpendiculară pe dreapta $d$.
+A: $x-2y+1=0$
+D: $x+2y-7=0$ ;; $2x-y-4=0$ ;; $x-2y-1=0$
+S: $m_d=-2$, deci panta perpendicularei este $\frac12$: $y-2=\frac12(x-3)$, adică $x-2y+1=0$.
+@ 6 geometrie-plana
+Q: Fie triunghiul $ABC$ cu $AB=AC=5$ și $BC=6$. Calculați distanța de la centrul de greutate al triunghiului $ABC$ la dreapta $BC$.
+A: $\frac43$
+D: $4$ ;; $2$ ;; $\frac{12}5$
+S: Înălțimea din $A$ este $\sqrt{25-9}=4$, iar centrul de greutate este la o treime din ea față de $BC$: $\frac43$.

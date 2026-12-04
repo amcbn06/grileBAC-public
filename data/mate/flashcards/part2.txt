@@ -1,0 +1,70 @@
+## Geometrie analitică
+Distanța dintre două puncte $A(x_A,y_A)$ și $B(x_B,y_B)$ || $AB=\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}$
+Coordonatele mijlocului unui segment || $M\!\left(\dfrac{x_A+x_B}2,\ \dfrac{y_A+y_B}2\right)$
+Panta dreptei care trece prin $A$ și $B$ || $m_{AB}=\dfrac{y_B-y_A}{x_B-x_A},\quad x_B\ne x_A$
+Panta unei drepte, în funcție de unghiul cu $Ox$ || $m_d=\operatorname{tg}\alpha$, unde $\alpha$ este unghiul format de $d$ cu axa $Ox$
+Panta dreptei $ax+by+c=0$ || $m_d=-\dfrac ab,\quad b\ne0$. Pentru $y=mx+n$ panta este $m$.
+Ecuația dreptei prin $A(x_A,y_A)$ cu panta $m_d$ || $y-y_A=m_d\,(x-x_A)$
+Ecuația dreptei $AB$ (două forme) || $\dfrac{x-x_A}{x_B-x_A}=\dfrac{y-y_A}{y_B-y_A}$, sau $\begin{vmatrix}x&y&1\\x_A&y_A&1\\x_B&y_B&1\end{vmatrix}=0$
+Ce este mediatoarea unui segment? || Perpendiculara dusă prin mijlocul segmentului. (Înălțimea: perpendiculara dintr-un vârf pe latura opusă. Mediana: segmentul de la un vârf la mijlocul laturii opuse.)
+Drepte paralele și drepte perpendiculare, prin pante || $d_1\parallel d_2\iff m_1=m_2,\qquad d_1\perp d_2\iff m_1\cdot m_2=-1$
+Poziția relativă a dreptelor $a_1x+b_1y+c_1=0$ și $a_2x+b_2y+c_2=0$ || Concurente: $\dfrac{a_1}{a_2}\ne\dfrac{b_1}{b_2}$. Paralele: $\dfrac{a_1}{a_2}=\dfrac{b_1}{b_2}\ne\dfrac{c_1}{c_2}$. Confundate: $\dfrac{a_1}{a_2}=\dfrac{b_1}{b_2}=\dfrac{c_1}{c_2}$
+Aria triunghiului $ABC$ cu coordonate || $A_{\triangle ABC}=\dfrac12\,|\Delta|,\quad \Delta=\begin{vmatrix}x_A&y_A&1\\x_B&y_B&1\\x_C&y_C&1\end{vmatrix}$
+Condiția ca trei puncte să fie coliniare || $A,B,C$ coliniare $\iff\Delta=0$, cu $\Delta=\begin{vmatrix}x_A&y_A&1\\x_B&y_B&1\\x_C&y_C&1\end{vmatrix}$
+Distanța de la un punct la o dreaptă || $d(A,d)=\dfrac{|ax_A+by_A+c|}{\sqrt{a^2+b^2}}$, pentru $d:\ ax+by+c=0$
+Când aparține punctul $A$ dreptei $d$? || $A\in d\iff ax_A+by_A+c=0$
+Coordonatele centrului de greutate al unui triunghi || $G\!\left(\dfrac{x_A+x_B+x_C}3,\ \dfrac{y_A+y_B+y_C}3\right)$ (intersecția medianelor)
+
+## Vectori
+Regula triunghiului și regula paralelogramului || $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$. Pentru paralelogramul $ABCD$: $\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}$.
+Vectorul opus || $\overrightarrow{AB}=-\overrightarrow{BA}$
+Vectori coliniari || $\vec u,\vec v$ coliniari $\iff\exists\,\alpha\in\mathbb R^*$ cu $\vec u=\alpha\cdot\vec v$
+Vectorul de poziție al mijlocului unui segment || $M$ mijlocul lui $AB\ \Rightarrow\ \overrightarrow{OM}=\dfrac{\overrightarrow{OA}+\overrightarrow{OB}}{2}$, pentru orice punct $O$
+Vector în reper cartezian și lungimea lui || $\vec v=x\vec i+y\vec j\iff\vec v(x,y),\qquad |\vec v|=\sqrt{x^2+y^2}$
+Vectorul $\overrightarrow{AB}$ în reper cartezian || $\overrightarrow{AB}=(x_B-x_A)\vec i+(y_B-y_A)\vec j$
+Doi vectori $\vec v_1(x_1,y_1)$ și $\vec v_2(x_2,y_2)$ sunt coliniari dacă || $\dfrac{x_1}{x_2}=\dfrac{y_1}{y_2}$
+Produsul scalar a doi vectori || $\vec v_1\cdot\vec v_2=x_1x_2+y_1y_2=|\vec v_1|\cdot|\vec v_2|\cdot\cos\big(\angle(\vec v_1,\vec v_2)\big)$
+Condiția de perpendicularitate a doi vectori || $\vec v_1\perp\vec v_2\iff\vec v_1\cdot\vec v_2=0$
+
+## Trigonometrie
+Valorile lui $\sin$ și $\cos$ în $0,\ \frac\pi2,\ \pi,\ \frac{3\pi}2,\ 2\pi$ || $\sin$: $0,\ 1,\ 0,\ -1,\ 0$. $\cos$: $1,\ 0,\ -1,\ 0,\ 1$.
+Valorile lui $\sin$ pentru $30^\circ,\ 45^\circ,\ 60^\circ$ || $\sin\dfrac\pi6=\dfrac12,\qquad \sin\dfrac\pi4=\dfrac{\sqrt2}2,\qquad \sin\dfrac\pi3=\dfrac{\sqrt3}2$
+Valorile lui $\cos$ pentru $30^\circ,\ 45^\circ,\ 60^\circ$ || $\cos\dfrac\pi6=\dfrac{\sqrt3}2,\qquad \cos\dfrac\pi4=\dfrac{\sqrt2}2,\qquad \cos\dfrac\pi3=\dfrac12$
+Valorile lui $\operatorname{tg}$ pentru $30^\circ,\ 45^\circ,\ 60^\circ$ || $\operatorname{tg}\dfrac\pi6=\dfrac1{\sqrt3},\qquad \operatorname{tg}\dfrac\pi4=1,\qquad \operatorname{tg}\dfrac\pi3=\sqrt3$
+Valorile lui $\operatorname{ctg}$ pentru $30^\circ,\ 45^\circ,\ 60^\circ$ || $\operatorname{ctg}\dfrac\pi6=\sqrt3,\qquad \operatorname{ctg}\dfrac\pi4=1,\qquad \operatorname{ctg}\dfrac\pi3=\dfrac1{\sqrt3}$
+Semnul funcțiilor trigonometrice pe cadrane || Cadran I: $\sin>0,\ \cos>0$. Cadran II: $\sin>0,\ \cos<0$. Cadran III: $\sin<0,\ \cos<0$. Cadran IV: $\sin<0,\ \cos>0$.
+Mărginirea funcțiilor $\sin$ și $\cos$ || $-1\le\sin x\le1,\qquad -1\le\cos x\le1$
+Paritatea funcțiilor trigonometrice || $\sin(-x)=-\sin x,\quad \cos(-x)=\cos x,\quad \operatorname{tg}(-x)=-\operatorname{tg}x,\quad \operatorname{ctg}(-x)=-\operatorname{ctg}x$
+Periodicitatea funcțiilor trigonometrice || $\sin(x+2k\pi)=\sin x,\quad \cos(x+2k\pi)=\cos x,\quad \operatorname{tg}(x+k\pi)=\operatorname{tg}x$
+Formula fundamentală a trigonometriei || $\sin^2x+\cos^2x=1$
+Formulele de reducere la primul cadran || $\sin(90^\circ-x)=\cos x,\ \ \cos(90^\circ-x)=\sin x,\ \ \sin(180^\circ-x)=\sin x,\ \ \cos(180^\circ-x)=-\cos x$
+Sinusul sumei și al diferenței || $\sin(a\pm b)=\sin a\cos b\pm\cos a\sin b$
+Cosinusul sumei și al diferenței || $\cos(a\pm b)=\cos a\cos b\mp\sin a\sin b$
+Sinusul unghiului dublu || $\sin2x=2\sin x\cos x$
+Cosinusul unghiului dublu (trei forme) || $\cos2x=\cos^2x-\sin^2x=2\cos^2x-1=1-2\sin^2x$
+Tangenta și cotangenta în funcție de $\sin$ și $\cos$ || $\operatorname{tg}x=\dfrac{\sin x}{\cos x},\qquad \operatorname{ctg}x=\dfrac{\cos x}{\sin x}$
+Tangenta sumei și a diferenței || $\operatorname{tg}(a\pm b)=\dfrac{\operatorname{tg}a\pm\operatorname{tg}b}{1\mp\operatorname{tg}a\operatorname{tg}b}$
+Tangenta unghiului dublu || $\operatorname{tg}2x=\dfrac{2\operatorname{tg}x}{1-\operatorname{tg}^2x}$
+Exprimarea lui $\sin x$ și $\cos x$ prin $\operatorname{tg}\frac x2$ || $\sin x=\dfrac{2\operatorname{tg}\frac x2}{1+\operatorname{tg}^2\frac x2},\qquad \cos x=\dfrac{1-\operatorname{tg}^2\frac x2}{1+\operatorname{tg}^2\frac x2}$
+Transformarea sumei de sinusuri în produs || $\sin a+\sin b=2\sin\dfrac{a+b}2\cos\dfrac{a-b}2$
+Transformarea diferenței de sinusuri în produs || $\sin a-\sin b=2\sin\dfrac{a-b}2\cos\dfrac{a+b}2$
+Transformarea sumei de cosinusuri în produs || $\cos a+\cos b=2\cos\dfrac{a+b}2\cos\dfrac{a-b}2$
+Transformarea diferenței de cosinusuri în produs || $\cos a-\cos b=-2\sin\dfrac{a+b}2\sin\dfrac{a-b}2$
+Funcțiile trigonometrice inverse: domeniu și imagine || $\arcsin:[-1,1]\to\left[-\frac\pi2,\frac\pi2\right],\quad \arccos:[-1,1]\to[0,\pi],\quad \operatorname{arctg}:\mathbb R\to\left(-\frac\pi2,\frac\pi2\right),\quad \operatorname{arcctg}:\mathbb R\to(0,\pi)$
+Paritatea funcțiilor trigonometrice inverse || $\arcsin(-x)=-\arcsin x,\qquad \operatorname{arctg}(-x)=-\operatorname{arctg}x,\qquad \arccos(-x)=\pi-\arccos x,\qquad \operatorname{arcctg}(-x)=\pi-\operatorname{arcctg}x$
+
+## Geometrie plană
+Teorema cosinusului (în triunghiul $ABC$) || $\cos A=\dfrac{AB^2+AC^2-BC^2}{2\cdot AB\cdot AC}$ (analog pentru $B$ și $C$)
+Teorema sinusurilor || $\dfrac{BC}{\sin A}=\dfrac{AC}{\sin B}=\dfrac{AB}{\sin C}=2R$, unde $R$ este raza cercului circumscris
+Când folosim teorema cosinusului și când teorema sinusurilor? || Cosinusului: când avem toate laturile (pentru un unghi) sau două laturi și unghiul dintre ele (pentru a treia latură). Altfel, teorema sinusurilor.
+Aria unui triunghi oarecare (cu sinus) || $A_\triangle=\dfrac{l_1\cdot l_2\cdot\sin\alpha}2$, unde $\alpha$ este unghiul format de laturile $l_1$ și $l_2$
+Aria unui triunghi: baza și înălțimea || $A_\triangle=\dfrac{b\cdot h}2$
+Formula lui Heron || $A_\triangle=\sqrt{p(p-a)(p-b)(p-c)},\qquad p=\dfrac{a+b+c}2$
+Raza cercului circumscris, cu laturile și aria || $R=\dfrac{a\cdot b\cdot c}{4\cdot A_\triangle}$
+Raza cercului înscris în triunghi || $r=\dfrac{A_\triangle}{p}$, cu $p$ semiperimetrul
+Teorema lui Pitagora || $ip^2=c_1^2+c_2^2$
+Aria triunghiului dreptunghic || $A_\triangle=\dfrac{c_1\cdot c_2}2$
+Înălțimea corespunzătoare ipotenuzei || $h=\dfrac{c_1\cdot c_2}{ip}$
+Mediana corespunzătoare ipotenuzei și raza cercului circumscris || $\text{mediana}=\dfrac{ip}2,\qquad R=\dfrac{ip}2$
+Funcțiile trigonometrice în triunghiul dreptunghic || $\sin\alpha=\dfrac{\text{cat. opusă}}{ip},\quad \cos\alpha=\dfrac{\text{cat. alăturată}}{ip},\quad \operatorname{tg}\alpha=\dfrac{\text{cat. opusă}}{\text{cat. alăturată}},\quad \operatorname{ctg}\alpha=\dfrac{\text{cat. alăturată}}{\text{cat. opusă}}$
+Triunghiul echilateral de latură $l$: perimetru, arie, înălțime || $P=3l,\qquad A_\triangle=\dfrac{l^2\sqrt3}4,\qquad h=\dfrac{l\sqrt3}2$

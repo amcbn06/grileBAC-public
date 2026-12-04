@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2020-ss-01-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2020, Sesiune specială, varianta 1, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $a=3+2\\sqrt2+\\frac1{3+2\\sqrt2}$.",
+  "options": [
+   "$9$",
+   "$3+4\\sqrt2$",
+   "$6$",
+   "$4$"
+  ],
+  "answer": 2,
+  "explanation": "$\\frac1{3+2\\sqrt2}=\\frac{3-2\\sqrt2}{9-8}=3-2\\sqrt2$. Deci $a=3+2\\sqrt2+3-2\\sqrt2=6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-ss-01-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2020, Sesiune specială, varianta 1, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=2x+1$. Calculați $(f\\circ f)(1)$.",
+  "options": [
+   "$5$",
+   "$7$",
+   "$3$",
+   "$9$"
+  ],
+  "answer": 1,
+  "explanation": "$f(1)=3$, iar $(f\\circ f)(1)=f(3)=7$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-ss-01-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2020, Sesiune specială, varianta 1, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $9^{x^2}=3\\cdot3^x$.",
+  "options": [
+   "$\\{1\\}$",
+   "$\\left\\{-\\frac12,1\\right\\}$",
+   "$\\left\\{-\\frac12\\right\\}$",
+   "$\\left\\{-1,\\frac12\\right\\}$"
+  ],
+  "answer": 1,
+  "explanation": "$3^{2x^2}=3^{x+1}$, deci $2x^2-x-1=0$ și $x\\in\\left\\{-\\frac12,1\\right\\}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-ss-01-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2020, Sesiune specială, varianta 1, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați numărul natural nenul $n$, știind că mulțimea $A=\\{1,2,3,\\dots,n\\}$ are exact $10$ submulțimi cu două elemente.",
+  "options": [
+   "$4$",
+   "$10$",
+   "$5$",
+   "$6$"
+  ],
+  "answer": 2,
+  "explanation": "$C_n^2=\\frac{n(n-1)}{2}=10$, deci $n^2-n-20=0$ și, cum $n$ este natural, $n=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-ss-01-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2020, Sesiune specială, varianta 1, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $M(1,0)$, $N(7,0)$ și $A(a,3)$, unde $a$ este număr real. Știind că $AM=AN$, determinați lungimea segmentului $AO$.",
+  "options": [
+   "$7$",
+   "$\\sqrt{58}$",
+   "$4$",
+   "$5$"
+  ],
+  "answer": 3,
+  "explanation": "$AM=AN$ dă $a=4$ (mijlocul lui $MN$). Atunci $A(4,3)$ și $AO=\\sqrt{3^2+4^2}=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2020-ss-01-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2020,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2020, Sesiune specială, varianta 1, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră $x\\in\\left(0,\\frac\\pi2\\right)$ pentru care $3\\cos x-2=2\\cos2x$. Calculați $\\cos x$.",
+  "options": [
+   "$\\frac34$",
+   "$\\frac14$",
+   "$\\frac23$",
+   "$\\frac12$"
+  ],
+  "answer": 0,
+  "explanation": "$2\\cos2x=4\\cos^2x-2$, deci $4\\cos^2x-3\\cos x=0$, adică $\\cos x(4\\cos x-3)=0$. Cum $x\\in\\left(0,\\frac\\pi2\\right)$, $\\cos x=\\frac34$.",
+  "review_status": "draft"
+ }
+]

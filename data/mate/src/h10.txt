@@ -1,0 +1,255 @@
+=== 2008 SM 083 | Model 2008, varianta 83
+@ 1 exponentiale-radicali
+Q: Ordonați crescător numerele $\sqrt2$, $\sqrt[3]3$ și $\log_25$.
+A: $\sqrt2<\sqrt[3]3<\log_25$
+D: $\sqrt[3]3<\sqrt2<\log_25$ ;; $\sqrt2<\log_25<\sqrt[3]3$ ;; $\log_25<\sqrt2<\sqrt[3]3$
+S: $\sqrt2\approx1{,}414$, $\sqrt[3]3\approx1{,}442$, $\log_25\approx2{,}32$.
+@ 2 functii-ecuatii
+Q: Aflați valorile reale ale lui $m$ știind că $x^2+3x+m\ge0$, oricare ar fi $x\in\mathbb R$.
+A: $\left[\frac94,\infty\right)$
+D: $\left(\frac94,\infty\right)$ ;; $\left(-\infty,\frac94\right]$ ;; $\left[-\frac94,\infty\right)$
+S: Trebuie $\Delta=9-4m\le0$, adică $m\ge\frac94$.
+@ 3 trigonometrie
+Q: Determinați numărul soluțiilor din intervalul $[0,4\pi]$ ale ecuației $\cos2x=\frac13$.
+A: $8$
+D: $4$ ;; $6$ ;; $16$
+S: Cu $t=2x\in[0,8\pi]$, ecuația $\cos t=\frac13$ are $2$ soluții pe fiecare perioadă $2\pi$, deci $8$.
+@ 4 probabilitati
+Q: Într-o urnă sunt $49$ de bile înscripționate cu numerele de la $1$ la $49$. Se extrag două bile. Calculați probabilitatea ca pe ambele bile extrase să fie scrise numere pare.
+A: $\frac{23}{98}$
+D: $\frac14$ ;; $\frac{12}{49}$ ;; $\frac{25}{98}$
+S: Sunt $24$ de numere pare. $p=\frac{C_{24}^2}{C_{49}^2}=\frac{276}{1176}=\frac{23}{98}$.
+@ 5 vectori
+Q: Se consideră vectorii $\vec u=2\vec i-3\vec j$ și $\vec v=m\vec i+4\vec j$, $m\in\mathbb R$. Determinați $m$ știind că vectorii sunt perpendiculari.
+A: $6$
+D: $-6$ ;; $\frac23$ ;; $12$
+S: $\vec u\cdot\vec v=2m-12=0$, deci $m=6$.
+@ 6 trigonometrie
+Q: Calculați produsul $P=\operatorname{tg}1^\circ\cdot\operatorname{tg}2^\circ\cdot\operatorname{tg}3^\circ\cdots\operatorname{tg}89^\circ$.
+A: $1$
+D: $0$ ;; $89$ ;; $-1$
+S: $\operatorname{tg}k^\circ\cdot\operatorname{tg}(90^\circ-k)^\circ=1$, iar factorul din mijloc este $\operatorname{tg}45^\circ=1$.
+
+=== 2008 SM 084 | Model 2008, varianta 84
+@ 1 numere-complexe
+Q: Fie $z=a+bi\in\mathbb C$. Calculați partea imaginară a numărului $2z+3\overline z$ (aceasta arată că $2z+3\overline z\in\mathbb R$ implică $z\in\mathbb R$).
+A: $-b$
+D: $5b$ ;; $b$ ;; $0$
+S: $2z+3\overline z=5a-bi$, cu partea imaginară $-b$. Dacă este număr real, $b=0$.
+@ 2 functii-ecuatii
+Q: Determinați funcția de gradul al doilea al cărei grafic conține punctele $(0,4)$, $(1,-2)$ și $(-1,1)$.
+A: $f(x)=-\frac92x^2-\frac32x+4$
+D: $f(x)=\frac92x^2+\frac32x+4$ ;; $f(x)=-\frac92x^2+\frac32x+4$ ;; $f(x)=-3x^2-3x+4$
+S: $f=ax^2+bx+4$: $a+b=-6$ și $a-b=-3$, deci $a=-\frac92$, $b=-\frac32$.
+@ 3 functii-ecuatii
+Q: Se consideră o funcție bijectivă $f:\mathbb R\to\mathbb R$ cu $f(1)=2$ și $f(f(1))=4$. Calculați $f^{-1}(4)$.
+A: $2$
+D: $1$ ;; $4$ ;; $3$
+S: $f(f(1))=f(2)=4$, deci $f^{-1}(4)=2$.
+@ 4 combinatorica
+Q: Determinați numerele naturale $n$ astfel încât $C_n^2=C_n^8$.
+A: $10$
+D: $8$ ;; $6$ ;; $12$
+S: $C_n^2=C_n^8$ implică $2+8=n$, deci $n=10$.
+@ 5 vectori
+Q: Se consideră punctele $A,B,C,D$ astfel încât $\overrightarrow{AB}=\overrightarrow{CD}$. Calculați $\overrightarrow{AC}+\overrightarrow{DB}$.
+A: $\vec0$
+D: $2\overrightarrow{AB}$ ;; $\overrightarrow{AD}$ ;; $\overrightarrow{CB}$
+S: $\overrightarrow{AC}+\overrightarrow{DB}=(\overrightarrow{AB}+\overrightarrow{BC})+(\overrightarrow{DC}+\overrightarrow{CB})=\overrightarrow{AB}+\overrightarrow{DC}=\overrightarrow{AB}-\overrightarrow{CD}=\vec0$.
+@ 6 trigonometrie
+Q: Fie $a,b\in\mathbb R$ cu $a-b=\pi$. Exprimați $\cos a\cdot\cos b$ în funcție de $b$.
+A: $-\cos^2b$
+D: $\cos^2b$ ;; $-\sin^2b$ ;; $\sin^2b$
+S: $a=b+\pi$, deci $\cos a=-\cos b$ și $\cos a\cos b=-\cos^2b\le0$.
+
+=== 2008 SM 085 | Model 2008, varianta 85
+@ 1 numere-complexe
+Q: Fie $z=a+bi\in\mathbb C$. Calculați $i(z-\overline z)$ (care arată că este număr real).
+A: $-2b$
+D: $2b$ ;; $2bi$ ;; $-2bi$
+S: $z-\overline z=2bi$, iar $i\cdot2bi=-2b\in\mathbb R$.
+@ 2 functii-ecuatii
+Q: Se consideră funcția $f:\mathbb R\to\mathbb R$, $f(x)=x^2+(m+1)x+m$. Determinați $m$ pentru care parabola asociată funcției $f$ este tangentă axei $Ox$.
+A: $1$
+D: $-1$ ;; $0$ ;; $2$
+S: $\Delta=(m+1)^2-4m=(m-1)^2=0$, deci $m=1$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\sqrt{x+1}+\sqrt{2x+1}=2$.
+A: $0$
+D: $1$ ;; $\frac12$ ;; $-\frac12$
+S: Membrul stâng este strict crescător pe $\left[-\frac12,\infty\right)$, iar pentru $x=0$ se obține $1+1=2$.
+@ 4 combinatorica
+Q: Termenul din mijloc al dezvoltării $(1+2)^{2n}$, $n\in\mathbb N^*$, este egal cu $24$. Determinați $n$.
+A: $2$
+D: $1$ ;; $3$ ;; $4$
+S: $T_{n+1}=C_{2n}^n\cdot2^n=24$. Pentru $n=2$: $C_4^2\cdot4=24$.
+@ 5 vectori
+Q: Fie $ABC$ un triunghi echilateral de arie $\sqrt3$. Calculați produsul scalar $\overrightarrow{AB}\cdot\overrightarrow{AC}$.
+A: $2$
+D: $4$ ;; $1$ ;; $\sqrt3$
+S: $\frac{l^2\sqrt3}4=\sqrt3$ dă $l=2$. $\overrightarrow{AB}\cdot\overrightarrow{AC}=2\cdot2\cos60^\circ=2$.
+@ 6 trigonometrie
+Q: Fie $a,b\in\mathbb R$ astfel încât $a+b=\frac{3\pi}2$. Calculați $\sin2a-\sin2b$.
+A: $0$
+D: $2\sin(a-b)$ ;; $1$ ;; $-1$
+S: $\sin2a-\sin2b=2\cos(a+b)\sin(a-b)=2\cos\frac{3\pi}2\sin(a-b)=0$.
+
+=== 2008 SM 086 | Model 2008, varianta 86
+@ 1 numere-complexe
+Q: Calculați $\frac{1+3i}{1-3i}+\frac{1-3i}{1+3i}$.
+A: $-\frac85$
+D: $\frac85$ ;; $-\frac45$ ;; $2$
+S: Suma este $\frac{(1+3i)^2+(1-3i)^2}{10}=\frac{2(1-9)}{10}=-\frac85$.
+@ 2 functii-ecuatii
+Q: Numerele reale $a$ și $b$ au suma $5$ și produsul $2$. Calculați valoarea sumei $\frac ab+\frac ba$.
+A: $\frac{21}2$
+D: $\frac52$ ;; $\frac{25}2$ ;; $\frac{29}2$
+S: $\frac{a^2+b^2}{ab}=\frac{25-4}2=\frac{21}2$.
+@ 3 trigonometrie
+Q: Rezolvați în $\mathbb R$ ecuația $\sin x=\cos x$.
+A: $\left\{\frac\pi4+k\pi\mid k\in\mathbb Z\right\}$
+D: $\left\{\frac\pi4+2k\pi\mid k\in\mathbb Z\right\}$ ;; $\left\{\frac\pi4+\frac{k\pi}2\mid k\in\mathbb Z\right\}$ ;; $\left\{\frac{3\pi}4+k\pi\mid k\in\mathbb Z\right\}$
+S: $\operatorname{tg}x=1$ (cosinusul nu poate fi nul), deci $x=\frac\pi4+k\pi$.
+@ 4 probabilitati
+Q: Se consideră mulțimea $A=\left\{x\mid x=C_{11}^k,\ k\in\mathbb N,\ k\le11\right\}$. Calculați probabilitatea ca, alegând un element al mulțimii $A$, acesta să fie divizibil cu $11$.
+A: $\frac56$
+D: $\frac12$ ;; $\frac23$ ;; $\frac45$
+S: $A=\{1,11,55,165,330,462\}$ (valori distincte, 6 elemente). Divizibile cu 11: $11,55,165,330,462$, adică 5.
+@ 5 vectori
+Q: Fie $ABCD$ un dreptunghi cu $AB=3$ și $AD=6$. Calculați modulul vectorului $\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AD}$.
+A: $6\sqrt5$
+D: $3\sqrt5$ ;; $12$ ;; $9$
+S: $\overrightarrow{AB}+\overrightarrow{AD}=\overrightarrow{AC}$, deci suma este $2\overrightarrow{AC}$, de modul $2\sqrt{9+36}=6\sqrt5$.
+@ 6 trigonometrie
+Q: Calculați suma $\cos1^\circ+\cos2^\circ+\cos3^\circ+\dots+\cos179^\circ$.
+A: $0$
+D: $1$ ;; $-1$ ;; $179$
+S: $\cos k^\circ+\cos(180^\circ-k^\circ)=0$, iar termenul din mijloc este $\cos90^\circ=0$.
+
+=== 2008 SM 087 | Model 2008, varianta 87
+@ 1 numere-complexe
+Q: Fie $z\in\mathbb C$ o rădăcină de ordin $n$ a unității, diferită de $1$. Calculați $1+z+z^2+z^3+\dots+z^{n-1}$.
+A: $0$
+D: $1$ ;; $n$ ;; $-1$
+S: Suma este $\frac{z^n-1}{z-1}=0$, deoarece $z^n=1$ și $z\ne1$.
+@ 2 functii-ecuatii
+Q: Determinați soluțiile întregi ale inecuației $x^2+x-6\le0$.
+A: $\{-3,-2,-1,0,1,2\}$
+D: $\{-2,-1,0,1,2\}$ ;; $\{-3,-2,-1,0,1\}$ ;; $\{-3,\dots,3\}$
+S: Rădăcinile sunt $-3$ și $2$, deci $x\in[-3,2]$.
+@ 3 functii-ecuatii
+Q: Se consideră funcția $f:\{1,2,3,\dots,100\}\to\{1,2,3,\dots,100\}$, $f(x)=101-x$. Calculați $f(f(x))$ (de aici rezultă că $f$ este bijectivă).
+A: $x$
+D: $101-x$ ;; $202-x$ ;; $0$
+S: $f(f(x))=101-(101-x)=x$, deci $f$ este propria ei inversă, adică bijectivă.
+@ 4 combinatorica
+Q: Numărul $\frac{n(n+1)(n+2)}6$ este întreg, pentru orice $n\in\mathbb N^*$, deoarece este egal cu:
+A: $C_{n+2}^3$
+D: $C_{n+2}^2$ ;; $A_{n+2}^3$ ;; $C_n^3$
+S: $C_{n+2}^3=\frac{(n+2)(n+1)n}{3!}$.
+@ 5 vectori
+Q: Se consideră vectorii $\overrightarrow{v_1}=a\vec i+(a+1)\vec j$ și $\overrightarrow{v_2}=3\vec i+5\vec j$, cu $a\in\mathbb R$. Determinați $a$ pentru care vectorii sunt coliniari.
+A: $\frac32$
+D: $\frac53$ ;; $3$ ;; $2$
+S: $5a-3(a+1)=0$ dă $2a=3$.
+@ 6 geometrie-plana
+Q: Triunghiul $ABC$ are laturile $AB=3$, $BC=5$ și $AC=7$. Calculați lungimea razei cercului înscris în triunghi.
+A: $\frac{\sqrt3}2$
+D: $\frac{\sqrt3}4$ ;; $\sqrt3$ ;; $\frac{3\sqrt3}2$
+S: Semiperimetrul $p=\frac{15}2$ și aria (Heron) $\frac{15\sqrt3}4$ (unghiul opus laturii 7 este de $120^\circ$). $r=\frac Ap=\frac{\sqrt3}2$.
+
+=== 2008 SM 088 | Model 2008, varianta 88
+@ 1 numere-complexe
+Q: Se consideră numărul complex $z=\frac{-1+i\sqrt3}2$. Calculați $z^9$.
+A: $1$
+D: $-1$ ;; $i$ ;; $z$
+S: $z^3=1$, deci $z^9=1$.
+@ 2 functii-ecuatii
+Q: Determinați imaginea intervalului $[-2,1]$ prin funcția $f:\mathbb R\to\mathbb R$, $f(x)=-x^2-2x$.
+A: $[-3,1]$
+D: $[0,1]$ ;; $[-3,0]$ ;; $[-2,1]$
+S: Vârful este în $x=-1$, cu $f(-1)=1$ (maxim). $f(-2)=0$, $f(1)=-3$ (minim).
+@ 3 trigonometrie
+Q: Rezolvați ecuația $\arcsin(1-x)+\arccos x=\frac\pi2$.
+A: $\frac12$
+D: $1$ ;; $0$ ;; $\frac14$
+S: $\arcsin(1-x)=\frac\pi2-\arccos x=\arcsin x$, deci $1-x=x$ și $x=\frac12$.
+@ 4 probabilitati
+Q: Fie $A=\{1,2,3,4,5\}$ și $M$ mulțimea funcțiilor definite pe $A$ cu valori în $A$. Calculați probabilitatea ca, alegând o funcție din $M$, aceasta să fie bijectivă.
+A: $\frac{24}{625}$
+D: $\frac{24}{3125}$ ;; $\frac4{125}$ ;; $\frac6{125}$
+S: Sunt $5^5=3125$ de funcții, dintre care $5!=120$ bijective. $p=\frac{120}{3125}=\frac{24}{625}$.
+@ 5 geometrie-analitica
+Q: Fie triunghiul $ABC$ și $M(0,3)$, $N(1,1)$, $P(-1,2)$ mijloacele laturilor $AB$, $BC$, respectiv $AC$. Determinați coordonatele punctelor $A$, $B$, $C$.
+A: $A(-2,4)$, $B(2,2)$, $C(0,0)$
+D: $A(2,2)$, $B(-2,4)$, $C(0,0)$ ;; $A(-2,4)$, $B(0,0)$, $C(2,2)$ ;; $A(-2,2)$, $B(2,4)$, $C(0,0)$
+S: $A=M+P-N=(-2,4)$, $B=M+N-P=(2,2)$, $C=N+P-M=(0,0)$.
+@ 6 trigonometrie
+Q: Fie $a\in\left(0,\frac\pi2\right)$ astfel încât $\sin a=\frac45$. Calculați $\operatorname{tg}\frac a2$.
+A: $\frac12$
+D: $2$ ;; $\frac13$ ;; $\frac34$
+S: $\cos a=\frac35$, deci $\operatorname{tg}\frac a2=\frac{\sin a}{1+\cos a}=\frac{4/5}{8/5}=\frac12$.
+
+=== 2008 SM 089 | Model 2008, varianta 89
+@ 1 numere-complexe
+Q: Determinați numerele complexe $z$ care verifică relația $z+3i=6\overline z$.
+A: $-\frac{3i}7$
+D: $\frac{3i}7$ ;; $-3i$ ;; $-\frac35i$
+S: Cu $z=a+bi$: $a+(b+3)i=6a-6bi$, deci $a=0$ și $b+3=-6b$, adică $b=-\frac37$.
+@ 2 functii-ecuatii
+Q: Rezolvați ecuația $|1-2x|=|x+4|$.
+A: $\{-1,5\}$
+D: $\{-1\}$ ;; $\{5\}$ ;; $\{-5,1\}$
+S: $1-2x=x+4$ dă $x=-1$, iar $1-2x=-x-4$ dă $x=5$.
+@ 3 functii-ecuatii
+Q: Determinați imaginea funcției $f:\mathbb R\to\mathbb R$, $f(x)=\frac x{1+4x^2}$.
+A: $\left[-\frac14,\frac14\right]$
+D: $\left(-\frac14,\frac14\right)$ ;; $\left[-\frac12,\frac12\right]$ ;; $\left[0,\frac14\right]$
+S: Din $y(1+4x^2)=x$: $4yx^2-x+y=0$, cu $\Delta=1-16y^2\ge0$, adică $y\in\left[-\frac14,\frac14\right]$ ($y=0$ pentru $x=0$).
+@ 4 combinatorica
+Q: Determinați numărul funcțiilor strict monotone $f:\{1,2,3\}\to\{5,6,7,8\}$.
+A: $8$
+D: $4$ ;; $24$ ;; $16$
+S: Strict crescătoare: $C_4^3=4$. Strict descrescătoare: $4$. Total $8$.
+@ 5 vectori
+Q: Fie $M$ un punct din planul paralelogramului $ABCD$. Calculați $\overrightarrow{MA}+\overrightarrow{MC}-\overrightarrow{MB}-\overrightarrow{MD}$.
+A: $\vec0$
+D: $2\overrightarrow{MA}$ ;; $\overrightarrow{AC}$ ;; $\overrightarrow{BD}$
+S: Diagonalele au același mijloc $O$, deci $\overrightarrow{MA}+\overrightarrow{MC}=2\overrightarrow{MO}=\overrightarrow{MB}+\overrightarrow{MD}$.
+@ 6 trigonometrie
+Q: Fie $a,b$ numere reale astfel încât $a+b=\frac\pi3$. Calculați $\sin2a-\sin2b-\sin(a-b)$.
+A: $0$
+D: $1$ ;; $\sin(a-b)$ ;; $2\sin(a-b)$
+S: $\sin2a-\sin2b=2\cos(a+b)\sin(a-b)=\sin(a-b)$ (deoarece $\cos\frac\pi3=\frac12$), deci diferența este $0$.
+
+=== 2008 SM 090 | Model 2008, varianta 90
+@ 1 progresii
+Q: Se consideră progresia aritmetică $(a_n)_{n\ge1}$ cu rația $3$. Știind că suma primilor $10$ termeni este $150$, determinați $a_1$.
+A: $\frac32$
+D: $3$ ;; $1$ ;; $\frac52$
+S: $S_{10}=\frac{10(2a_1+9\cdot3)}2=5(2a_1+27)=150$, deci $2a_1=3$.
+@ 2 functii-ecuatii
+Q: Determinați numărul perechilor $(a,b)$ de numere reale pentru care $a^2+b^2=a^3+b^3=2$.
+A: $3$
+D: $1$ ;; $2$ ;; $4$
+S: Cu $S=a+b$, $P=ab$: $S^3-6S+4=0$, adică $(S-2)(S^2+2S-2)=0$. $S=2$ dă $a=b=1$; $S=-1+\sqrt3$ dă două perechi reale (ordonate); $S=-1-\sqrt3$ nu dă soluții reale. Total $3$.
+@ 3 exponentiale-radicali
+Q: Rezolvați ecuația $\lg x+\lg(9-2x)=1$.
+A: $\left\{2,\frac52\right\}$
+D: $\{2\}$ ;; $\left\{\frac52\right\}$ ;; $\{2,5\}$
+S: $x(9-2x)=10$ dă $2x^2-9x+10=0$, cu $x\in\left\{2,\frac52\right\}$; ambele sunt în $\left(0,\frac92\right)$.
+@ 4 combinatorica
+Q: Câte numere de cinci cifre au cifrele distincte?
+A: $27216$
+D: $30240$ ;; $90000$ ;; $27000$
+S: Prima cifră: $9$ moduri (nenulă); apoi $9,8,7,6$: $9\cdot9\cdot8\cdot7\cdot6=27216$.
+@ 5 geometrie-analitica
+Q: Se consideră punctele $A(0,2)$, $B(1,-1)$ și $C(5,1)$. Determinați ecuația dreptei duse din $A$ perpendicular pe dreapta $BC$.
+A: $y=-2x+2$
+D: $y=\frac12x+2$ ;; $y=-2x-2$ ;; $y=2x+2$
+S: $m_{BC}=\frac{1+1}{5-1}=\frac12$, deci panta perpendicularei este $-2$.
+@ 6 trigonometrie
+Q: Calculați $1+\cos\frac{2\pi}5+\cos\frac{4\pi}5+\cos\frac{6\pi}5+\cos\frac{8\pi}5$.
+A: $0$
+D: $1$ ;; $-1$ ;; $5$
+S: Numerele sunt părțile reale ale rădăcinilor de ordinul 5 ale unității, a căror sumă este $0$.

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-044-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 44, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați partea imaginară a numărului complex $z=\\frac{1-i}{1+i}$.",
+  "options": [
+   "$-1$",
+   "$-2$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": 0,
+  "explanation": "$z=\\frac{(1-i)^2}{2}=\\frac{-2i}2=-i$, deci partea imaginară este $-1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-044-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 44, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați valorile reale ale lui $m$ pentru care $x^2+mx\\ge-1$, oricare ar fi $x\\in\\mathbb R$.",
+  "options": [
+   "$(-2,2)$",
+   "$[-2,2]$",
+   "$(-\\infty,-2]\\cup[2,\\infty)$",
+   "$[-1,1]$"
+  ],
+  "answer": 1,
+  "explanation": "$x^2+mx+1\\ge0$ pentru orice $x$ dacă $\\Delta=m^2-4\\le0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-044-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 44, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați în $\\mathbb R$ ecuația $(2+\\sqrt3)^x+(2-\\sqrt3)^x=4$.",
+  "options": [
+   "$\\{-2,2\\}$",
+   "$\\{-1\\}$",
+   "$\\{1\\}$",
+   "$\\{-1,1\\}$"
+  ],
+  "answer": 3,
+  "explanation": "Cum $(2-\\sqrt3)=\\frac1{2+\\sqrt3}$, cu $t=(2+\\sqrt3)^x$: $t+\\frac1t=4$, deci $t=2\\pm\\sqrt3$ și $x=\\pm1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-044-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 44, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră mulțimea $A=\\{0,1,2,\\dots,9\\}$. Determinați numărul submulțimilor lui $A$ care au $5$ elemente, dintre care exact două sunt numere pare.",
+  "options": [
+   "$252$",
+   "$50$",
+   "$200$",
+   "$100$"
+  ],
+  "answer": 3,
+  "explanation": "Pare: $0,2,4,6,8$ (5); impare: 5. Se aleg 2 pare și 3 impare: $C_5^2\\cdot C_5^3=10\\cdot10=100$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-044-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 44, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "În sistemul cartezian se consideră punctele $B(-2,2)$ și $C(2,-2)$. Determinați coordonatele punctelor $A$ pentru care triunghiul $ABC$ este echilateral.",
+  "options": [
+   "$\\left(2\\sqrt3,-2\\sqrt3\\right)$ și $\\left(-2\\sqrt3,2\\sqrt3\\right)$",
+   "$\\left(2\\sqrt3,2\\sqrt3\\right)$ și $\\left(-2\\sqrt3,-2\\sqrt3\\right)$",
+   "$(2,2)$ și $(-2,-2)$",
+   "$\\left(\\sqrt3,\\sqrt3\\right)$ și $\\left(-\\sqrt3,-\\sqrt3\\right)$"
+  ],
+  "answer": 1,
+  "explanation": "$BC=4\\sqrt2$, mijlocul $O(0,0)$. $A$ este pe mediatoarea $y=x$ la distanța $\\frac{\\sqrt3}2\\cdot4\\sqrt2=2\\sqrt6$ de $O$, adică $A=\\pm2\\sqrt3(1,1)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-044-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 44, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Știind că $\\alpha\\in\\left(\\frac\\pi2,\\pi\\right)$ și $\\sin\\alpha=\\frac35$, calculați $\\operatorname{ctg}\\alpha$.",
+  "options": [
+   "$\\frac34$",
+   "$-\\frac43$",
+   "$\\frac43$",
+   "$-\\frac34$"
+  ],
+  "answer": 1,
+  "explanation": "$\\cos\\alpha=-\\frac45$, deci $\\operatorname{ctg}\\alpha=\\frac{-4/5}{3/5}=-\\frac43$.",
+  "review_status": "draft"
+ }
+]

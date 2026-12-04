@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-072-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 72, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\left(\\cos\\frac\\pi4+i\\sin\\frac\\pi4\\right)^{2008}$.",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$0$",
+   "$i$"
+  ],
+  "answer": 1,
+  "explanation": "Formula lui Moivre: $\\cos\\frac{2008\\pi}4+i\\sin\\frac{2008\\pi}4=\\cos502\\pi+i\\sin502\\pi=1$ (număr real).",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-072-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 72, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R^*\\to\\mathbb R$, $f(x)=x^3-\\frac1x$. Calculați $f(x)+f(-x)$ (valoarea arată că funcția este impară).",
+  "options": [
+   "$0$",
+   "$-\\frac2x$",
+   "$2x^3$",
+   "$2f(x)$"
+  ],
+  "answer": 0,
+  "explanation": "$f(-x)=-x^3+\\frac1x=-f(x)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-072-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 72, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Determinați mulțimea $A$ pentru care $f:[-3,4]\\to A$, $f(x)=x^2-3x$ este surjectivă.",
+  "options": [
+   "$\\left[-\\frac94,4\\right]$",
+   "$\\left[-\\frac94,18\\right]$",
+   "$[-3,4]$",
+   "$[0,18]$"
+  ],
+  "answer": 1,
+  "explanation": "Imaginea lui $[-3,4]$: minimul în $x=\\frac32$ este $-\\frac94$, iar maximul $f(-3)=18$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-072-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 72, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $C_{2008}^0\\cdot5^{2008}-C_{2008}^1\\cdot5^{2007}\\cdot4+C_{2008}^2\\cdot5^{2006}\\cdot4^2-\\dots+C_{2008}^{2008}\\cdot4^{2008}$.",
+  "options": [
+   "$5^{2008}-4^{2008}$",
+   "$1$",
+   "$0$",
+   "$9^{2008}$"
+  ],
+  "answer": 1,
+  "explanation": "Suma este dezvoltarea lui $(5-4)^{2008}=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-072-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 72, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră punctul $A(1,2)$ și dreapta $d:\\ 4x-2y+5=0$. Determinați ecuația perpendicularei duse din $A$ pe $d$.",
+  "options": [
+   "$x-2y+3=0$",
+   "$x+2y+5=0$",
+   "$x+2y-5=0$",
+   "$2x+y-4=0$"
+  ],
+  "answer": 2,
+  "explanation": "$m_d=2$, deci panta perpendicularei este $-\\frac12$: $y-2=-\\frac12(x-1)$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-072-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 72, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin75^\\circ\\cdot\\cos15^\\circ$.",
+  "options": [
+   "$\\frac{2-\\sqrt3}4$",
+   "$\\frac{2+\\sqrt3}4$",
+   "$\\frac{\\sqrt3}4$",
+   "$\\frac14$"
+  ],
+  "answer": 1,
+  "explanation": "$\\cos15^\\circ=\\sin75^\\circ$, deci produsul este $\\sin^275^\\circ=\\frac{1-\\cos150^\\circ}2=\\frac{1+\\frac{\\sqrt3}2}2=\\frac{2+\\sqrt3}4$.",
+  "review_status": "draft"
+ }
+]

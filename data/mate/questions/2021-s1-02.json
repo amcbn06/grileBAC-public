@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2021-s1-02-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S1",
+   "item": "1",
+   "label": "BAC 2021, Sesiunea 1, varianta 2, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați $(1+i)^2-2(1+i)+2$, unde $i^2=-1$.",
+  "options": [
+   "$0$",
+   "$2i$",
+   "$2$",
+   "$-2$"
+  ],
+  "answer": 0,
+  "explanation": "$1+2i+i^2-2-2i+2=1-1=0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-s1-02-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S1",
+   "item": "2",
+   "label": "BAC 2021, Sesiunea 1, varianta 2, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+ax-5$, unde $a$ este număr real. Determinați numărul real $a$, știind că punctul $M(1,2)$ aparține graficului funcției $f$.",
+  "options": [
+   "$2$",
+   "$6$",
+   "$8$",
+   "$-6$"
+  ],
+  "answer": 1,
+  "explanation": "$f(1)=2$, deci $1+a-5=2$ și $a=6$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-s1-02-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S1",
+   "item": "3",
+   "label": "BAC 2021, Sesiunea 1, varianta 2, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $\\log_4(x^2+1)=\\log_4x+\\log_4(x+1)$.",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$2$",
+   "$0$"
+  ],
+  "answer": 1,
+  "explanation": "$\\log_4(x^2+1)=\\log_4(x(x+1))$, deci $x^2+1=x^2+x$ și $x=1$, care convine.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-s1-02-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S1",
+   "item": "4",
+   "label": "BAC 2021, Sesiunea 1, varianta 2, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie divizibil cu $2$ și cu $5$.",
+  "options": [
+   "$\\frac12$",
+   "$\\frac15$",
+   "$\\frac1{10}$",
+   "$\\frac19$"
+  ],
+  "answer": 2,
+  "explanation": "Sunt 90 de cazuri posibile. Numerele divizibile cu 2 și cu 5 sunt multiplii lui 10: 9 cazuri favorabile. $p=\\frac{9}{90}=\\frac{1}{10}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-s1-02-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S1",
+   "item": "5",
+   "label": "BAC 2021, Sesiunea 1, varianta 2, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră punctele $M(3,4)$, $N(0,1)$ și $P(3,0)$. Determinați ecuația dreptei $d$ care trece prin $P$ și este paralelă cu dreapta $MN$.",
+  "options": [
+   "$y=-x+3$",
+   "$y=x+3$",
+   "$y=x-3$",
+   "$y=-x-3$"
+  ],
+  "answer": 2,
+  "explanation": "$m_{MN}=1$, deci $m_d=1$. Cum $P\\in d$, ecuația este $y-0=1\\cdot(x-3)$, adică $y=x-3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2021-s1-02-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2021,
+   "session": "S1",
+   "item": "6",
+   "label": "BAC 2021, Sesiunea 1, varianta 2, item 6"
+  },
+  "type": "single",
+  "statement": "Se consideră triunghiul $ABC$, dreptunghic în $C$. Calculați $\\operatorname{tg}A\\cdot\\operatorname{tg}B$.",
+  "options": [
+   "$-1$",
+   "$1$",
+   "$0$",
+   "$2$"
+  ],
+  "answer": 1,
+  "explanation": "$\\operatorname{tg}A=\\frac{BC}{AC}$ și $\\operatorname{tg}B=\\frac{AC}{BC}$, deci $\\operatorname{tg}A\\cdot\\operatorname{tg}B=1$.",
+  "review_status": "draft"
+ }
+]

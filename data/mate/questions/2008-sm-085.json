@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2008-sm-085-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2008, Model, varianta 85, item 1",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $z=a+bi\\in\\mathbb C$. Calculați $i(z-\\overline z)$ (care arată că este număr real).",
+  "options": [
+   "$-2bi$",
+   "$-2b$",
+   "$2b$",
+   "$2bi$"
+  ],
+  "answer": 1,
+  "explanation": "$z-\\overline z=2bi$, iar $i\\cdot2bi=-2b\\in\\mathbb R$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-085-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2008, Model, varianta 85, item 2",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Se consideră funcția $f:\\mathbb R\\to\\mathbb R$, $f(x)=x^2+(m+1)x+m$. Determinați $m$ pentru care parabola asociată funcției $f$ este tangentă axei $Ox$.",
+  "options": [
+   "$0$",
+   "$-1$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 2,
+  "explanation": "$\\Delta=(m+1)^2-4m=(m-1)^2=0$, deci $m=1$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-085-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2008, Model, varianta 85, item 3",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Rezolvați ecuația $\\sqrt{x+1}+\\sqrt{2x+1}=2$.",
+  "options": [
+   "$0$",
+   "$-\\frac12$",
+   "$\\frac12$",
+   "$1$"
+  ],
+  "answer": 0,
+  "explanation": "Membrul stâng este strict crescător pe $\\left[-\\frac12,\\infty\\right)$, iar pentru $x=0$ se obține $1+1=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-085-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2008, Model, varianta 85, item 4",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Termenul din mijloc al dezvoltării $(1+2)^{2n}$, $n\\in\\mathbb N^*$, este egal cu $24$. Determinați $n$.",
+  "options": [
+   "$4$",
+   "$2$",
+   "$3$",
+   "$1$"
+  ],
+  "answer": 1,
+  "explanation": "$T_{n+1}=C_{2n}^n\\cdot2^n=24$. Pentru $n=2$: $C_4^2\\cdot4=24$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-085-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2008, Model, varianta 85, item 5",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $ABC$ un triunghi echilateral de arie $\\sqrt3$. Calculați produsul scalar $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$.",
+  "options": [
+   "$\\sqrt3$",
+   "$4$",
+   "$1$",
+   "$2$"
+  ],
+  "answer": 3,
+  "explanation": "$\\frac{l^2\\sqrt3}4=\\sqrt3$ dă $l=2$. $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=2\\cdot2\\cos60^\\circ=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2008-sm-085-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2008,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2008, Model, varianta 85, item 6",
+   "note": "răspuns calculat, fără barem oficial"
+  },
+  "type": "single",
+  "statement": "Fie $a,b\\in\\mathbb R$ astfel încât $a+b=\\frac{3\\pi}2$. Calculați $\\sin2a-\\sin2b$.",
+  "options": [
+   "$-1$",
+   "$2\\sin(a-b)$",
+   "$1$",
+   "$0$"
+  ],
+  "answer": 3,
+  "explanation": "$\\sin2a-\\sin2b=2\\cos(a+b)\\sin(a-b)=2\\cos\\frac{3\\pi}2\\sin(a-b)=0$.",
+  "review_status": "draft"
+ }
+]

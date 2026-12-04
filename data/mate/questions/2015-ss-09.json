@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2015-ss-09-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SS",
+   "item": "1",
+   "label": "BAC 2015, Sesiune specială, varianta 9, item 1"
+  },
+  "type": "single",
+  "statement": "Se consideră numerele complexe $z_1=2+3i$ și $z_2=1-3i$. Calculați $z_1+z_2$.",
+  "options": [
+   "$3+6i$",
+   "$1$",
+   "$3$",
+   "$-3$"
+  ],
+  "answer": 2,
+  "explanation": "$z_1+z_2=(2+1)+(3-3)i=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-ss-09-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SS",
+   "item": "2",
+   "label": "BAC 2015, Sesiune specială, varianta 9, item 2"
+  },
+  "type": "single",
+  "statement": "Se consideră funcțiile $f,g:\\mathbb R\\to\\mathbb R$, $f(x)=x-1$ și $g(x)=3x$. Calculați $(f\\circ g)(1)$.",
+  "options": [
+   "$0$",
+   "$3$",
+   "$2$",
+   "$4$"
+  ],
+  "answer": 2,
+  "explanation": "$g(1)=3$, deci $(f\\circ g)(1)=f(3)=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-ss-09-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SS",
+   "item": "3",
+   "label": "BAC 2015, Sesiune specială, varianta 9, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $4^x-64=0$.",
+  "options": [
+   "$4$",
+   "$16$",
+   "$3$",
+   "$2$"
+  ],
+  "answer": 2,
+  "explanation": "$4^x=64=4^3$, deci $x=3$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-ss-09-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "probabilitati",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SS",
+   "item": "4",
+   "label": "BAC 2015, Sesiune specială, varianta 9, item 4"
+  },
+  "type": "single",
+  "statement": "Calculați probabilitatea ca, alegând un număr din mulțimea numerelor naturale de două cifre, acesta să fie divizibil cu $7$.",
+  "options": [
+   "$\\frac2{15}$",
+   "$\\frac{13}{90}$",
+   "$\\frac7{45}$",
+   "$\\frac17$"
+  ],
+  "answer": 1,
+  "explanation": "Sunt 90 de cazuri posibile și 13 numere de două cifre divizibile cu 7. $p=\\frac{13}{90}$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-ss-09-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "geometrie-analitica",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SS",
+   "item": "5",
+   "label": "BAC 2015, Sesiune specială, varianta 9, item 5"
+  },
+  "type": "single",
+  "statement": "În reperul cartezian $xOy$ se consideră dreapta $d$ de ecuație $y=4x+1$ și punctul $A(2,0)$. Determinați ecuația paralelei duse prin $A$ la dreapta $d$.",
+  "options": [
+   "$y=4x-8$",
+   "$y=-\\frac14x+\\frac12$",
+   "$y=4x+1$",
+   "$y=4x+8$"
+  ],
+  "answer": 0,
+  "explanation": "Paralela are panta 4, deci ecuația este $y=4(x-2)$, adică $y=4x-8$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2015-ss-09-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2015,
+   "session": "SS",
+   "item": "6",
+   "label": "BAC 2015, Sesiune specială, varianta 9, item 6"
+  },
+  "type": "single",
+  "statement": "Calculați $\\sin(\\pi-x)\\sin x-\\cos(\\pi-x)\\cos x$, pentru orice număr real $x$.",
+  "options": [
+   "$0$",
+   "$1$",
+   "$-1$",
+   "$\\cos2x$"
+  ],
+  "answer": 1,
+  "explanation": "$\\sin(\\pi-x)=\\sin x$ și $\\cos(\\pi-x)=-\\cos x$. Expresia este $\\sin^2x+\\cos^2x=1$.",
+  "review_status": "draft"
+ }
+]

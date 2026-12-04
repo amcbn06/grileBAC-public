@@ -1,0 +1,146 @@
+[
+ {
+  "id": "2019-sm-simulare-1",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "numere-complexe",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SM",
+   "item": "1",
+   "label": "BAC 2019, Simulare, item 1"
+  },
+  "type": "single",
+  "statement": "Calculați modulul numărului complex $z=(2-i)(3+2i)-4(1+i)$.",
+  "options": [
+   "$5$",
+   "$\\sqrt7$",
+   "$25$",
+   "$7$"
+  ],
+  "answer": 0,
+  "explanation": "$z=6+4i-3i-2i^2-4-4i=4-3i$, deci $|z|=\\sqrt{16+9}=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sm-simulare-2",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "functii-ecuatii",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SM",
+   "item": "2",
+   "label": "BAC 2019, Simulare, item 2"
+  },
+  "type": "single",
+  "statement": "Determinați valorile reale ale lui $m$ pentru care $x^2-(2m+1)x+m(m-1)\\ge0$, pentru orice număr real $x$.",
+  "options": [
+   "$\\left[-\\frac18,+\\infty\\right)$",
+   "$\\left(-\\infty,\\frac18\\right]$",
+   "$\\left(-\\infty,-\\frac18\\right]$",
+   "$\\left(-\\infty,-\\frac18\\right)$"
+  ],
+  "answer": 2,
+  "explanation": "Trebuie ca $\\Delta\\le0$. $\\Delta=(2m+1)^2-4m(m-1)=8m+1$, deci $m\\le-\\frac18$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sm-simulare-3",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "exponentiale-radicali",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SM",
+   "item": "3",
+   "label": "BAC 2019, Simulare, item 3"
+  },
+  "type": "single",
+  "statement": "Rezolvați în mulțimea numerelor reale ecuația $2\\log_2x-\\log_x2=1$.",
+  "options": [
+   "$\\left\\{\\frac12,2\\right\\}$",
+   "$\\{2\\}$",
+   "$\\left\\{\\frac{\\sqrt2}{2},2\\right\\}$",
+   "$\\left\\{\\frac{\\sqrt2}{2}\\right\\}$"
+  ],
+  "answer": 2,
+  "explanation": "Cu $t=\\log_2x$: $2t-\\frac1t=1$, deci $(2t+1)(t-1)=0$. Atunci $t=-\\frac12$ sau $t=1$, adică $x=\\frac{1}{\\sqrt2}=\\frac{\\sqrt2}2$ sau $x=2$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sm-simulare-4",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "combinatorica",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SM",
+   "item": "4",
+   "label": "BAC 2019, Simulare, item 4"
+  },
+  "type": "single",
+  "statement": "Determinați numărul de elemente ale unei mulțimi $A$, știind că $A$ are exact $16$ submulțimi cu cel mult două elemente.",
+  "options": [
+   "$5$",
+   "$6$",
+   "$4$",
+   "$15$"
+  ],
+  "answer": 0,
+  "explanation": "$C_n^0+C_n^1+C_n^2=1+n+\\frac{n(n-1)}2=16$, deci $n=5$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sm-simulare-5",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "vectori",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SM",
+   "item": "5",
+   "label": "BAC 2019, Simulare, item 5"
+  },
+  "type": "single",
+  "statement": "În triunghiul $ABC$, $M$ este mijlocul laturii $BC$, iar $N$ este mijlocul segmentului $AM$. Calculați $2\\overrightarrow{AN}+\\overrightarrow{BN}+\\overrightarrow{CN}$.",
+  "options": [
+   "$2\\overrightarrow{MN}$",
+   "$\\overrightarrow{NM}$",
+   "$\\overrightarrow{AM}$",
+   "$\\vec0$"
+  ],
+  "answer": 3,
+  "explanation": "$\\overrightarrow{BN}+\\overrightarrow{CN}=2\\overrightarrow{MN}$ și $\\overrightarrow{MN}=\\overrightarrow{NA}$, deci suma este $2\\overrightarrow{AN}+2\\overrightarrow{NA}=\\vec0$.",
+  "review_status": "draft"
+ },
+ {
+  "id": "2019-sm-simulare-6",
+  "subject": "mate",
+  "format": "tex",
+  "chapter": "trigonometrie",
+  "source": {
+   "kind": "official",
+   "year": 2019,
+   "session": "SM",
+   "item": "6",
+   "label": "BAC 2019, Simulare, item 6"
+  },
+  "type": "single",
+  "statement": "Determinați $x\\in\\left(\\frac\\pi2,\\pi\\right)$, știind că $1+3\\cos x=2\\cos^2x-1$.",
+  "options": [
+   "$\\frac{3\\pi}4$",
+   "$\\frac\\pi3$",
+   "$\\frac{2\\pi}3$",
+   "$\\frac{5\\pi}6$"
+  ],
+  "answer": 2,
+  "explanation": "$2\\cos^2x-3\\cos x-2=0$, deci $(\\cos x-2)(2\\cos x+1)=0$. Atunci $\\cos x=-\\frac12$ și, pentru $x\\in\\left(\\frac\\pi2,\\pi\\right)$, $x=\\frac{2\\pi}3$.",
+  "review_status": "draft"
+ }
+]
