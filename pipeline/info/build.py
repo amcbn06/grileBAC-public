@@ -3,7 +3,7 @@ plus data/info/questions/sessions.json (variantele complete, pentru modul examen
 
 Format:
   === 2025 v01 | BAC 2025, varianta 1
-  @ 1 capitol
+  @ 1 capitol            (opțional: `@ 2 capitol | II.1`, eticheta itemului când nu e simplu numărul lui)
   Q: enunț, pe mai multe rânduri dacă e nevoie; codul între ```cpp și ```
   O: a ;; b ;; c ;; d        (variantele oficiale, în ordinea din subiect; nu se amestecă)
   K: b                       (litera din barem)
@@ -28,7 +28,10 @@ def parse(text: str):
         for line in body:
             if line.startswith("@ "):
                 _, n, chapter = line.split(None, 2)
-                cur = {"item": int(n), "chapter": chapter.strip(), "Q": [], "S": []}
+                tag = None
+                if "|" in chapter:
+                    chapter, tag = (x.strip() for x in chapter.split("|", 1))
+                cur = {"item": int(n), "chapter": chapter.strip(), "tag": tag, "Q": [], "S": []}
                 items.append(cur)
                 field = None
             elif line[:2] in ("Q:", "S:"):
@@ -61,8 +64,8 @@ def main():
                     continue
                 qs.append({
                     "id": qid, "subject": "info", "chapter": it["chapter"], "format": "code", "type": "single",
-                    "source": {"kind": "official", "year": year, "session": var, "item": str(it["item"]),
-                               "label": f"{label}, item {it['item']}"},
+                    "source": {"kind": "official", "year": year, "session": var, "item": it["tag"] or str(it["item"]),
+                               "label": f"{label}, item {it['tag'] or it['item']}"},
                     "statement": "\n".join(it["Q"]).strip(),
                     "options": opts,
                     "answer": "abcd".index(k),
