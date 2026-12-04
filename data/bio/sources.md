@@ -20,7 +20,7 @@ Collected 2026-11-29.
 - Subiectul III (30p): two parts with short answers + minieseu.
 
 ## Ghid (user-provided)
-- `~/Downloads/384022912-Ghid-Pentru-Bacalaureat-de-Nota-10-XI-XII-S-Ene.pdf`: S. Ene (coord.), *Ghid pentru bacalaureat de nota 10, Biologie XI–XII*, Ed. Gimnasium, 2018. Scanned, 246 pages, no text layer (OCR needed; tesseract isn't installed). PDF page = printed page − 1.
+- Ghidul S. Ene (furnizat de utilizator, nu e în repo): S. Ene (coord.), *Ghid pentru bacalaureat de nota 10, Biologie XI–XII*, Ed. Gimnasium, 2018. Scanned, 246 pages, no text layer (OCR needed; tesseract isn't installed). PDF page = printed page − 1.
 - Printed pp. 11–63: clasa XI theory (same order as the programa); pp. 64–86: clasa XII (genetică moleculară 64, genetică umană 75, ecologie umană 79); pp. 87–208: 45 practice tests in BAC format with bareme; pp. 209–247: past BAC subjects (no year labels).
 - Copyrighted. Use: fact reference for writing our own questions and explanations, especially for genetică umană and ecologie, where official items are rare. Don't import its 45 tests verbatim (open question for the user).
 

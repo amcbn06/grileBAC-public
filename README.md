@@ -1,46 +1,105 @@
 # grileBAC
 
-Grile pentru BAC, pe materii: **biologie** (*Anatomie și fiziologie umană, genetică și ecologie umană*, XI–XII), **matematică** (M_mate-info, Subiectul I) și **informatică** (mate-info, C/C++, Subiectul I). Urmează admiterea la ATM și UPB (informatică). La fiecare materie: exersare pe capitole sau din toată materia, grile greșite puse deoparte până le recuperezi, examen cu variante oficiale, resetare pe capitol și un clasament pentru un grup mic de prieteni. Fiecare materie își are „lumea” ei: `/bio/...`, `/mate/...`, `/info/...`; alegerea materiei e la `/materii`.
+**Un site de exersat grile pentru BAC: biologie, matematică și informatică.**
+Alegi materia, rezolvi grile din subiectele oficiale, vezi imediat explicația, iar ce ai greșit rămâne pus deoparte până îți iese de două ori. Poți da și variante întregi de examen, cu cronometru, și te compari cu prietenii într-un clasament.
 
-Live: https://grilebac.up.railway.app (privat, cu cont). Fostul bioBAC; mate a fost importată din `subiectul-1`.
-
-## Cum arată
-
-Capturile sunt făcute pe o instanță locală cu utilizatori de demonstrație (`DEMO_SEED=1`).
-
-**Alegerea materiei.** Bacalaureat și admitere, cu progresul tău la fiecare.
+Făcut pentru un grup mic de elevi care se pregătesc împreună. Site-ul nostru e privat (cu cont), dar codul e aici, ca să-l poți rula sau adapta și tu.
 
 ![Alegerea materiei](docs/screenshots/materii.png)
 
-**Acasă, la o materie.** Ce ai rezolvat, cât ai nimerit din prima, ce ai de recuperat și progresul pe fiecare capitol, câte o celulă pe grilă.
+## Ce poți face pe site
 
-![Pagina de acasă la biologie](docs/screenshots/bio-acasa.png)
+| | |
+|---|---|
+| **Exersezi pe capitole** | Alegi un capitol (de exemplu „Sistemul nervos” sau „Grafuri”) și primești grilele lui, întâi pe cele pe care nu le-ai văzut. |
+| **Exersezi din toată materia** | Grile amestecate din toate capitolele, ca la o recapitulare. |
+| **Recuperezi greșelile** | O grilă greșită intră într-o listă și iese abia după două răspunsuri corecte, în zile diferite. |
+| **Dai un examen întreg** | O variantă oficială completă, cu cronometru și notare ca la BAC. |
+| **Înveți formulele** (matematică) | Flashcarduri: te gândești la formulă, întorci cardul și spui dacă o știai. |
+| **Te compari cu prietenii** | Clasament pe săptămână și de la început. Contează doar prima încercare la fiecare grilă, deci reîncercările nu urcă pe nimeni. |
 
-**Un capitol.** Fiecare pătrățel e o grilă: nevăzută, rezolvată corect sau de recuperat.
+### Un capitol
+Fiecare pătrățel e o grilă: verde = corectă, roșu = de recuperat, gri = nevăzută.
 
 ![Pagina unui capitol](docs/screenshots/bio-capitol.png)
 
-**Exersare.** După răspuns vezi varianta corectă, explicația și sursa (an, sesiune, variantă, item). La mate formulele sunt randate cu KaTeX.
+### Exersarea
+După fiecare răspuns apare varianta corectă, o explicație scurtă și sursa grilei (anul, sesiunea, varianta, itemul). La matematică, formulele se afișează ca în carte.
 
 ![Exersare la matematică, după un răspuns greșit](docs/screenshots/mate-exersare.png)
 
-**Examen.** O variantă oficială întreagă, cu cronometru și notare ca la BAC. La informatică, codul apare ca în subiect.
+### Examenul
+La informatică, codul apare exact ca în subiect.
 
 ![Examen la informatică](docs/screenshots/info-examen.png)
 
-**Formule.** Flashcarduri cu formulele de la mate: te gândești, întorci cardul și spui dacă o știai.
+### Pagina ta de pornire
+Ce ai rezolvat, cât ai nimerit din prima, ce ai de recuperat și cum stai la fiecare capitol.
+
+![Pagina de acasă la biologie](docs/screenshots/bio-acasa.png)
+
+### Formulele și clasamentul
 
 ![Flashcarduri cu formule](docs/screenshots/mate-formule.png)
 
-**Clasament.** Răspunsurile corecte din prima încercare, pe săptămână și de la început.
-
 ![Clasament](docs/screenshots/clasament.png)
 
-**Pe telefon.**
+### Merge și pe telefon
 
 <img src="docs/screenshots/telefon-info.png" alt="Exersare la informatică pe telefon" width="320">
 
-## Rulare locală
+*Capturile sunt făcute pe o instanță de test, cu utilizatori inventați.*
+
+## Ce conține
+
+| Materie | Grile | Variante de examen | Despre |
+|---|---|---|---|
+| **Biologie** | 460 | 55 | Anatomie și fiziologie umană, genetică și ecologie umană (clasele XI–XII). 48 dintre ele sunt probleme de genetică generate de calculator, cu rezolvarea pas cu pas. |
+| **Matematică** | 1106 | 176 | Subiectul I, profilul mate-info, din 2008 până în 2027. Plus 259 de flashcarduri cu formule. |
+| **Informatică** | 65 | 13 | Subiectul I, mate-info, limbajul C/C++, 2025–2027. Restul anilor urmează. |
+
+**Urmează:** informatica de la admitere (ATM și UPB) și restul variantelor de BAC la informatică.
+
+### De unde vin grilele
+- **Subiectele și baremele** sunt cele oficiale, publicate de Ministerul Educației. Răspunsul corect vine din barem.
+- **Explicațiile, încadrarea pe capitole și corecturile** sunt scrise de noi, nu copiate din manuale sau culegeri.
+- La matematică, variantele din 2008 nu au barem oficial. Răspunsurile lor au fost calculate și apoi recalculate independent.
+- La informatică, cheile vin din barem. Cele care depind de un cod au fost verificate rulându-l, iar cele de grafuri și backtracking prin enumerarea tuturor cazurilor.
+
+### Cât de sigure sunt
+Toate grilele sunt marcate **„draft”**: nu le-a verificat un profesor. Dacă vezi o greșeală, apasă „Semnalează o greșeală” sub grilă (sau deschide un *issue* aici). Cine administrează site-ul vede semnalările.
+
+## Cum funcționează, pe scurt
+
+```mermaid
+flowchart LR
+  A["Subiecte și bareme oficiale<br/>(PDF)"] --> B["Rescrise ca fișiere text<br/>cu răspuns și explicație"]
+  B --> C["Scripturi care verifică<br/>fiecare grilă"]
+  C --> D["Grile gata de folosit<br/>(fișiere JSON)"]
+  D --> E["Site-ul grileBAC"]
+  F[("Baza de date:<br/>conturi, progres,<br/>clasament")] <--> E
+```
+
+Grilele sunt fișiere, nu intrări într-o bază de date. Baza de date ține doar ce face fiecare elev: răspunsurile, greșelile, scorurile. Așa, grilele pot fi corectate cu un editor de text și verificate automat înainte să ajungă pe site.
+
+| Parte | Cu ce e făcută | De ce |
+|---|---|---|
+| Site-ul | Next.js (React, TypeScript) | Un singur program face și paginile, și partea de server. |
+| Conturi și progres | SQLite (inclus în Node.js) | Pentru un grup mic, un singur fișier e mai simplu decât un server de baze de date. |
+| Formule | KaTeX | Formulele de la matematică arată ca în manual. |
+| Verificarea grilelor | Scripturi Python | Un script respinge grilele cu variante duplicate, cheie lipsă sau capitol inexistent. |
+| Găzduire | Railway, cu volum persistent | Deploy automat la fiecare modificare, iar baza de date supraviețuiește deploy-urilor. |
+
+**Despre conturi:** parolele sunt salvate doar sub formă de hash (scrypt), sesiunile stau într-un cookie care nu poate fi citit din JavaScript, iar autentificarea are limită de încercări. Răspunsul corect nu ajunge în browser înainte să răspunzi, deci nu poate fi „citit” din pagină. Înscrierea se poate închide, poate cere un cod sau poate fi plafonată ca număr de conturi.
+
+---
+
+## Pentru cei care vor să ruleze sau să modifice proiectul
+
+<details>
+<summary><b>Rulare locală</b></summary>
+
+Ai nevoie de Node.js 22.13 sau mai nou și de Python 3.
 
 ```bash
 cp .env.example .env      # setează APP_USERNAME și APP_PASSWORD pentru primul administrator
@@ -49,46 +108,64 @@ npm run build
 npm start                 # http://localhost:3000
 ```
 
-Dezvoltare cu reîncărcare: `npm run dev`. La prima pornire, cu baza de date goală, se creează administratorul din `.env`; cu `DEMO_SEED=1` se adaugă și trei colegi de demonstrație cu activitate, care nu se pot autentifica (se pot șterge din pagina Cont).
+Pentru dezvoltare cu reîncărcare automată: `npm run dev`. La prima pornire, cu baza de date goală, se creează administratorul din `.env`. Cu `DEMO_SEED=1` se adaugă și trei colegi de demonstrație cu activitate, ca să aibă clasamentul ce arăta (nu se pot autentifica și se pot șterge din pagina Cont).
 
-## Cum funcționează
+După orice modificare în `data/`: `npm run data` reconstruiește grilele și le validează.
 
-- **Materii**: registrul e `data/subjects.json` (id, nume, dacă are flashcarduri, regulile examenului). Progresul, greșelile și clasamentul sunt pe materie; seria de zile numără orice materie.
-- **Exersare**: pe capitol (întâi grilele nevăzute, apoi greșelile), din toată materia, sau doar grilele de recuperat. Tastele 1–4 (sau 1–6) aleg varianta, A/F la adevărat-fals, Enter trece mai departe. Răspunsul corect nu ajunge în browser înainte să răspunzi.
-- **Examen**: o variantă oficială întreagă, cu cronometru. La bio: Subiectul I (C + D), notare ca la BAC (2p pe item, plus corecturile afirmațiilor false, pe care elevul și le notează singur), maximum 20p (A și B nu sunt incluși). La mate: cei 6 itemi de la Subiectul I, 5p fiecare, 30p. La informatică: cei 5 itemi de la Subiectul I, 4p fiecare, 20p.
-- **Explicații**: fiecare grilă are o explicație scurtă; la afirmațiile false, forma adevărată. La mate formulele se randează cu KaTeX, la informatică codul apare în blocuri monospace.
-- **Formule** (mate): 259 de flashcarduri cu formule, cu progres salvat pe server (`/mate/formule`).
-- **Genetică moleculară**: 48 de probleme generate din cod (`pipeline/bio/genetics.py`), cu răspunsul calculat și rezolvarea pas cu pas.
-- **Grile de recuperat**: o grilă greșită iese din listă după 2 răspunsuri corecte la rând, în zile diferite.
-- **Resetare capitol**: șterge progresul și greșelile capitolului; clasamentul rămâne neschimbat.
-- **Clasament**: răspunsurile corecte din prima încercare, pe săptămână (de luni, ora României) și de la început.
-- **Conturi**: înscriere din pagina de login (cu cod opțional, plafon de conturi și limită pe IP) sau create de administrator în pagina Cont. Parole cu scrypt, sesiuni în cookie httpOnly, limită de încercări la autentificare.
-- **Greșeli semnalate**: butonul de sub fiecare grilă; administratorul le vede în pagina Cont.
+</details>
 
-## Date
+<details>
+<summary><b>Cum e organizat codul</b></summary>
 
-Fiecare materie are un folder `data/<materie>/`: `taxonomy.json` (capitolele), `src/*.txt` (sursa editabilă), `questions/*.json` (generat, nu se editează de mână), `sources.md`, `urls.txt` și, local, `raw/` (PDF-uri oficiale, gitignored). Scripturile sunt în `pipeline/<materie>/`; `pipeline/validate.py` validează toate materiile. `npm run data` rulează build-urile și validarea.
+```
+app/            paginile și rutele site-ului (Next.js)
+components/     piese de interfață (navigare, formule și cod, avatare)
+lib/            logica: banca de grile, progres, examen, conturi, baza de date
+data/
+  subjects.json   lista materiilor și regulile de examen
+  bio/  mate/  info/
+    taxonomy.json   capitolele materiei
+    src/            grilele, scrise în format text compact (se editează aici)
+    questions/      grilele generate din src/ (nu se editează de mână)
+    sources.md      de unde vin
+    urls.txt        lista PDF-urilor oficiale (PDF-urile nu sunt în repo)
+pipeline/       scripturi Python: construire, validare, extragere din PDF
+docs/           ghiduri pentru adăugarea și verificarea grilelor
+```
 
-Cum adaugi grile noi: bio în [docs/ADAUGARE-GRILE.md](docs/ADAUGARE-GRILE.md), mate în [docs/MATE.md](docs/MATE.md), informatică în `pipeline/info/build.py` (formatul sursei) și [docs/PLAN-INFO.md](docs/PLAN-INFO.md) (ce urmează). Detalii: `CLAUDE.md`, `PLAN.md`, `docs/PLAN-GRILEBAC.md`, `data/bio/sources.md`, `data/mate/sources.md`, `data/info/sources.md`. Toate grilele sunt `draft`: cheile vin din bareme; capitolele, explicațiile și corecturile sunt scrise de noi. A doua verificare și ce e de decis: [docs/VERIFICARE.md](docs/VERIFICARE.md). Aprobare: `python3 pipeline/bio/approve.py <id sau prefix>`.
+Fiecare materie își are folderul `data/<materie>/` și scripturile `pipeline/<materie>/`. `pipeline/validate.py` validează toate materiile odată: capitole existente, chei valide, id-uri unice între materii, variante de examen complete.
 
-## O materie nouă
+Cum adaugi grile noi: [biologie](docs/ADAUGARE-GRILE.md), [matematică](docs/MATE.md), informatică (formatul sursei e descris în `pipeline/info/build.py`). Cum se verifică și se aprobă: [docs/VERIFICARE.md](docs/VERIFICARE.md).
 
-1. O intrare în `data/subjects.json` (`id`, `name`, `scope`, `available`, `cards`, `exam`).
-2. Folderul `data/<id>/` cu `taxonomy.json` (formatul din `data/bio/taxonomy.json`: `subject`, `source`, `chapters[]`).
-3. `pipeline/<id>/build.py`, care scrie `data/<id>/questions/*.json` și `sessions.json` în formatul comun (câmpuri ca în `data/mate/questions/`; `format: "tex"` pentru formule între `$...$`), plus un pas în scriptul `data` din `package.json`. Id-urile întrebărilor trebuie să fie unice între materii.
-4. Admiterea (`atm-info`, `upb-info`) e deja în registru, cu `available: false` și `group: "admitere"`; `options` poate fi 4–6 variante.
+</details>
 
-## Tehnic
+<details>
+<summary><b>Adăugarea unei materii noi</b></summary>
 
-Next.js 16 (App Router), React 19, SQLite prin `node:sqlite` (Node ≥ 22.13), KaTeX pentru formule, fără alte dependențe la rulare. La pornire, o bază de date veche (doar bio) primește coloana `subject` (`'bio'` pe rândurile existente). Stil: CSS simplu cu tokeni în `app/globals.css`.
+1. O intrare în `data/subjects.json`: `id`, `name`, `scope`, `available`, `group` (`bac` sau `admitere`), `options` (câte variante de răspuns are o grilă), `cards` (flashcarduri) și `exam` (punctajul și textul examenului).
+2. Folderul `data/<id>/` cu `taxonomy.json` (același format ca în `data/bio/taxonomy.json`).
+3. `pipeline/<id>/build.py`, care scrie `data/<id>/questions/*.json` și `sessions.json` în formatul comun, plus un pas în scriptul `data` din `package.json`. Textele pot fi simple, cu formule între `$...$` (`format: "tex"`) sau cu cod între ```` ```cpp ```` și ```` ``` ```` (`format: "code"`). Id-urile grilelor trebuie să fie unice între materii.
 
-## Deploy pe Railway
+Admiterea (`atm-info`, `upb-info`) e deja în registru, marcată `available: false`.
 
-Live: https://grilebac.up.railway.app (proiectul Railway `biobac`, serviciul `app`, deploy din 2026-11-29; adresa schimbată din `biobac.up.railway.app` pe 2026-12-04). Vechiul serviciu `subiectul-1` a fost oprit pe 2026-12-04.
+</details>
 
-- Volum `app-volume` montat la `/data`; baza de date e `DATABASE_PATH=/data/biobac.db` și supraviețuiește deploy-urilor.
-- Variabile: `APP_USERNAME`, `APP_PASSWORD` (parola e și local, în `.env.railway`, ignorat de git), `NODE_ENV=production`, `DEMO_SEED=0`.
-- Administratorul se creează la prima autentificare din `APP_USERNAME`/`APP_PASSWORD`. După aceea parola se schimbă din pagina Cont; variabila nu mai contează.
-- Deploy automat la fiecare push pe `main` (serviciul e legat la GitHub, `amcbn06/grileBAC`). Manual, din folder: `railway up --ci --service app`; `.railwayignore` ține atunci afară `.env`, PDF-urile și baza locală.
-- Înscrierea liberă e pornită implicit; `SIGNUP_CODE` cere un cod, `SIGNUP_DISABLED=1` o închide, `MAX_USERS` plafonează conturile (implicit 40).
-- Loguri: `railway logs`.
+<details>
+<summary><b>Găzduire și deploy</b></summary>
+
+Serviciul rulează pe [Railway](https://railway.com), cu deploy automat la fiecare push pe `main`.
+
+- Un volum persistent e montat la `/data`, iar baza de date e `DATABASE_PATH=/data/biobac.db`.
+- Variabile de mediu: `APP_USERNAME` și `APP_PASSWORD` (primul administrator, creat la prima autentificare), `NODE_ENV=production`, `DEMO_SEED=0`.
+- Înscriere: e deschisă implicit. `SIGNUP_CODE` cere un cod, `SIGNUP_DISABLED=1` o închide, iar `MAX_USERS` plafonează numărul de conturi (implicit 40).
+- Un deploy manual, din folder: `railway up --ci --service app`. `.railwayignore` ține afară de upload fișierele locale (`.env`, PDF-urile, baza locală).
+- La pornire, o bază de date veche, doar cu biologie, primește automat coloana `subject`, iar rândurile existente rămân la biologie.
+
+</details>
+
+<details>
+<summary><b>Istoric</b></summary>
+
+Proiectul a început ca „bioBAC”, doar cu biologie. Matematica a fost mutată aici dintr-un proiect separat, cu aceleași grile, iar informatica a fost adăugată ulterior.
+
+</details>

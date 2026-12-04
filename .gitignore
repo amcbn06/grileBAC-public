@@ -12,3 +12,10 @@ next-env.d.ts
 .env.railway
 *.db-*
 __pycache__/
+
+# notițe interne și instrucțiuni pentru agenți (rămân doar local)
+CLAUDE.md
+.claude/
+brainstorming.txt
+PLAN.md
+docs/PLAN-*.md
