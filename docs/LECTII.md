@@ -74,3 +74,15 @@ Cod: `lib/lessons.ts` (citirea fișierelor), `components/lesson/parse.ts` (forma
 - Pentru lecții din alte materii (mate, bio) widgeturile de grafuri nu ajută; formatul și restul componentelor merg la fel.
 - Programele din lecții se colorează cu un colorator mic pentru C/C++ (`components/lesson/highlight.ts`), nu cu o bibliotecă.
 - Grilele din lecții nu se salvează în progres și nu intră în clasament; sunt doar pentru învățat. Exersarea cu progres rămâne în `/<materie>/capitol/…`.
+
+## Fluxul BUILD&PUBLISH (lecții noi sau actualizate)
+
+Lecțiile vin de la o sesiune generatoare (`~/Dev/teaching/local/stefan/bac/pregatire/<NN>-<slug>/`), după verificare de către un al doilea model. Sesiunea aceasta primește mesajul `BUILD&PUBLISH: <cale>/HANDOFF.md`.
+
+1. Citește `HANDOFF.md`: `STATUS: APPROVED`, slug propus, titlu, subtitlu, structura, figurile (`% FIG: <tip>`), grilele cu litera corectă, extensiile față de programă și îndoielile rămase, demonstrațiile propuse. Sursa e `<slug>.tex` cu `cod/*.cpp` și PDF-ul final.
+2. Creează `data/<materie>/lectii/<slug>/` cu `lectie.md` (`title`, `subtitle`, `summary`, `order`), `figuri.json` (`{}` dacă nu sunt grafuri), `cod/*.cpp` copiat și `lectie.pdf` copiat. La actualizare se refac și textul, și `cod/`, și PDF-ul.
+3. Portarea din `.tex`: `\section` → `## N.`, `\section*` de parte → `# Partea …`, `formule`/`retinut`/`atentie`/`exemplu` → `:::…`, `\lstinputlisting{cod/x.cpp}` → `::cod x.cpp | Titlu`, `\texttt` → cod inline, formule `$…$`.
+4. Grilele: comentariile `% VARIANTE: a) … b) …` și `% CORECT: <literă>` devin variantele `( )`/`(x)`, în ordinea din sursă (generatorul a distribuit deja literele corecte). Codul din enunț se scrie ca rânduri separate de cod inline, fiindcă nu există blocuri de cod în grile. Explicația merge după `---`.
+5. Figurile `% FIG:` care nu sunt grafuri se înlocuiesc cu un widget (vezi tabelul); demonstrațiile propuse în handoff se fac ca widgeturi proprii (`widgets-<temă>.tsx`, înregistrate în `render.tsx`).
+6. Verificare: `npx tsc --noEmit`, pagina în `grilebac-dev` (grilele, programele, demonstrațiile cu valori comparate cu PDF-ul), apoi commit. Din 2026-12-08 se face și `git push` imediat, fără alt OK (Railway face deploy automat). Alte modificări rămân doar la cererea utilizatorului.
+7. Raportează observațiile din handoff care rămân deschise (distractori scriși de generator, împărțirea pe părți dedusă fără programa oficială, figuri neportate).
