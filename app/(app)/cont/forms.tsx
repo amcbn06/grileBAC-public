@@ -1,6 +1,6 @@
 "use client";
 import { useActionState } from "react";
-import { createUserAction, passwordAction, profileAction, resetPasswordAction, type FormState } from "@/app/actions";
+import { createUserAction, passwordAction, profileAction, resetPasswordAction, usernameAction, type FormState } from "@/app/actions";
 
 function Msg({ state }: { state: FormState }) {
   if (state?.error) return <p className="msg err" role="alert">{state.error}</p>;
@@ -18,6 +18,24 @@ export function ProfileForm({ name }: { name: string }) {
       </div>
       <Msg state={state} />
       <div><button className="btn primary" disabled={pending}>Salvează</button></div>
+    </form>
+  );
+}
+
+export function UsernameForm({ username }: { username: string }) {
+  const [state, action, pending] = useActionState(usernameAction, undefined);
+  return (
+    <form action={action} className="form">
+      <div className="field">
+        <label htmlFor="uname">Nume de utilizator</label>
+        <input id="uname" name="username" className="input" defaultValue={username} autoCapitalize="none" autoComplete="username" minLength={3} maxLength={24} pattern="[A-Za-z0-9._\-]{3,24}" title="3–24 caractere: litere, cifre, . _ -" required />
+      </div>
+      <div className="field">
+        <label htmlFor="uname-pass">Parola, ca să confirmi</label>
+        <input id="uname-pass" name="current" type="password" className="input" autoComplete="current-password" required />
+      </div>
+      <Msg state={state} />
+      <div><button className="btn primary" disabled={pending}>Schimbă numele de utilizator</button></div>
     </form>
   );
 }

@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import { cookies } from "next/headers";
 import { revalidatePath } from "next/cache";
 import { logIn, logOut, noteSignup, requireAdmin, requireUser, signupAllowed, startSession } from "@/lib/auth";
-import { createUser, signupConfig } from "@/lib/users";
+import { createUser, renameUser, signupConfig } from "@/lib/users";
 import { timingSafeEqual } from "node:crypto";
 import { bank } from "@/lib/bank";
 import { subject } from "@/lib/subjects";
@@ -45,6 +45,16 @@ export async function profileAction(_: FormState, f: FormData): Promise<FormStat
   db().prepare("UPDATE users SET name = ? WHERE id = ?").run(name, user.id);
   revalidatePath("/", "layout");
   return { ok: "Numele a fost salvat." };
+}
+
+export async function usernameAction(_: FormState, f: FormData): Promise<FormState> {
+  const user = await requireUser();
+  const row = db().prepare("SELECT pass FROM users WHERE id = ?").get(user.id) as { pass: string };
+  if (!verifyPassword(String(f.get("current") ?? ""), row.pass)) return { error: "Parola nu e corectă." };
+  const r = renameUser(user.id, str(f, "username"));
+  if ("error" in r) return r;
+  revalidatePath("/", "layout");
+  return { ok: `Numele de utilizator este acum „${r.ok}”. Data viitoare intri cu el.` };
 }
 
 export async function passwordAction(_: FormState, f: FormData): Promise<FormState> {

@@ -6,7 +6,7 @@ import { cookies } from "next/headers";
 import { Avatar } from "@/components/Avatar";
 import { nr } from "@/lib/format";
 import { Rich } from "@/components/Rich";
-import { CreateUserForm, PasswordForm, ProfileForm, ResetPasswordForm } from "./forms";
+import { CreateUserForm, PasswordForm, ProfileForm, ResetPasswordForm, UsernameForm } from "./forms";
 
 const when = new Intl.DateTimeFormat("ro-RO", { timeZone: "Europe/Bucharest", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 
@@ -47,6 +47,10 @@ export default async function AccountPage() {
               ))}
             </div>
           </form>
+        </section>
+        <section className="setting">
+          <div><h2>Nume de utilizator</h2><p>Cu el intri în cont. Progresul rămâne la fel. 3–24 caractere: litere, cifre, . _ -</p></div>
+          <UsernameForm username={user.username} />
         </section>
         <section className="setting">
           <div><h2>Parolă</h2><p>Cel puțin 8 caractere.</p></div>

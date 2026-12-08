@@ -3,6 +3,16 @@ import { hashPassword } from "./password";
 
 export const USERNAME_RULE = "3–24 caractere: litere mici, cifre, . _ -";
 
+/** Schimbă numele de utilizator; progresul e legat de id, nu de nume, deci rămâne neatins. */
+export function renameUser(id: number, rawUsername: string): { ok: string } | { error: string } {
+  const username = rawUsername.trim().toLowerCase();
+  if (!/^[a-z0-9._-]{3,24}$/.test(username)) return { error: `Numele de utilizator: ${USERNAME_RULE}.` };
+  const d = db();
+  if (d.prepare("SELECT 1 FROM users WHERE username = ? AND id <> ?").get(username, id)) return { error: "Există deja un cont cu acest nume." };
+  d.prepare("UPDATE users SET username = ? WHERE id = ?").run(username, id);
+  return { ok: username };
+}
+
 /** Creează un cont nou; folosit de administrator și de înscriere. */
 export function createUser(rawUsername: string, rawName: string, password: string): { id: number } | { error: string } {
   const username = rawUsername.trim().toLowerCase();
