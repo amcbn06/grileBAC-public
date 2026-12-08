@@ -8,6 +8,7 @@ import { Quiz } from "./Quiz";
 import type { Block, BoxKind } from "./parse";
 import { ChainChecker, DragGraph, Complement, Components, Explorer, PlusMinus, Representations, TopSort } from "./widgets";
 import { AlmostPrime, Anagrams, CallTrace, EuclidTrace, MatrixFill, NumberLine, Window } from "./widgets-sim";
+import { BinaryTraversal, LeafCount, ParentVector, TreeCheck, TreeExplorer } from "./widgets-tree";
 import { lessonCode } from "@/lib/lessons";
 
 export type Ctx = { subject: string; slug: string; figures: Record<string, GraphSpec> };
@@ -59,6 +60,9 @@ function Leaf({ name, args, ctx }: { name: string; args: string; ctx: Ctx }) {
       case "anagrams": return <Anagrams />;
       case "window": return <Window />;
       case "numberline": return <NumberLine />;
+      case "parents": return <ParentVector />;
+      case "treecheck": return <TreeCheck />;
+      case "leafcount": return <LeafCount />;
     }
     const g = fig(ctx, figName);
     switch (kind) {
@@ -69,6 +73,8 @@ function Leaf({ name, args, ctx }: { name: string; args: string; ctx: Ctx }) {
       case "complement": return <Complement graph={g} />;
       case "components": return <Components graph={g} />;
       case "chains": return <ChainChecker graph={g} />;
+      case "treeexplorer": return <TreeExplorer graph={g} />;
+      case "bintraversal": return <BinaryTraversal graph={g} />;
     }
     throw new Error(`widget necunoscut: ${kind}`);
   }
