@@ -164,7 +164,7 @@ export function Practice(props: { subject: string; mode: Mode; chapter: string |
           </p>
           <p>
             Corecte: <b className="num">{stats.ok}</b> din <b className="num">{stats.n}</b>.
-            {mode === "wrong" && stats.ok > 0 && " Cele răspunse corect ies din listă după încă un răspuns corect, într-o altă zi."}
+            {mode === "wrong" && stats.ok > 0 && " Cele răspunse corect au ieșit din listă."}
           </p>
           <div className="p-actions">
             {missed.current.size > 0 && mode !== "wrong" && (
@@ -243,12 +243,8 @@ export function Practice(props: { subject: string; mode: Mode; chapter: string |
               {(q.type === "single" || result.answer === true) && result.explanation && <p><Rich text={result.explanation} format={q.format} /></p>}
               {result.recovery && (
                 <p className="note">
-                  {!result.correct && "A intrat la grilele de recuperat. Iese după 2 răspunsuri corecte, în zile diferite."}
+                  {!result.correct && "A intrat la grilele de recuperat. Iese din listă la primul răspuns corect."}
                   {result.correct && result.recovery.done && "Recuperată: a ieșit din grilele de recuperat."}
-                  {result.correct && !result.recovery.done && result.recovery.sameDay &&
-                    "Ai răspuns deja corect azi. Mai răspunde o dată corect, într-o altă zi, ca să iasă din listă."}
-                  {result.correct && !result.recovery.done && !result.recovery.sameDay &&
-                    `${result.recovery.streak} din ${result.recovery.needed} răspunsuri corecte. Mai una, într-o altă zi.`}
                 </p>
               )}
             </div>

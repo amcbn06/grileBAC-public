@@ -118,7 +118,7 @@ export default async function Home({ params }: { params: Promise<{ subject: stri
               <Link className="btn block" href={`${base}/exersare?mode=wrong`} aria-disabled={wrong === 0}>
                 Grile de recuperat <span className="num">{wrong}</span>
               </Link>
-              <p className="hint">Ies din listă după 2 răspunsuri corecte, în zile diferite</p>
+              <p className="hint">Ies din listă după primul răspuns corect</p>
             </div>
           </section>
           <section className="panel" aria-labelledby="h-wr">

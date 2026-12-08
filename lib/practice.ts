@@ -6,8 +6,8 @@ import { dayKey, weekStartKey } from "./time";
 export type QState = "unseen" | "ok" | "wrong";
 export type Mode = "chapter" | "random" | "wrong";
 
-/** O grilă greșită iese din lista de recuperat după atâtea răspunsuri corecte la rând, în zile diferite. */
-export const RECOVER_AFTER = 2;
+/** O grilă greșită iese din lista de recuperat după atâtea răspunsuri corecte. */
+export const RECOVER_AFTER = 1;
 
 export function questionStates(userId: number, subject: string): Map<string, QState> {
   const d = db();
