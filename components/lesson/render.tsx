@@ -8,6 +8,7 @@ import { Quiz } from "./Quiz";
 import type { Block, BoxKind } from "./parse";
 import { ChainChecker, DragGraph, Complement, Components, Explorer, PlusMinus, Representations, TopSort } from "./widgets";
 import { AlmostPrime, Anagrams, CallTrace, EuclidTrace, MatrixFill, NumberLine, Window } from "./widgets-sim";
+import { SpiralDemo, TransformDemo, ZonesDemo } from "./widgets-mat";
 import { MergeDemo, ShiftDemo, SortDemo } from "./widgets-vec";
 import { KthComb, PermTree, Queens } from "./widgets-bt";
 import { FactStack, FibTree, Hanoi, OrderDemo } from "./widgets-rec";
@@ -70,6 +71,9 @@ function Leaf({ name, args, ctx }: { name: string; args: string; ctx: Ctx }) {
       case "strcells": return <StrCells />;
       case "stredit": return <StrEdit />;
       case "words": return <Words />;
+      case "zone": return <ZonesDemo />;
+      case "spiral": return <SpiralDemo />;
+      case "transf": return <TransformDemo />;
       case "shift": return <ShiftDemo />;
       case "merge": return <MergeDemo />;
       case "sortdemo": return <SortDemo />;
