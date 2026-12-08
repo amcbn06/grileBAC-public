@@ -8,6 +8,7 @@ import { Quiz } from "./Quiz";
 import type { Block, BoxKind } from "./parse";
 import { ChainChecker, DragGraph, Complement, Components, Explorer, PlusMinus, Representations, TopSort } from "./widgets";
 import { AlmostPrime, Anagrams, CallTrace, EuclidTrace, MatrixFill, NumberLine, Window } from "./widgets-sim";
+import { FactStack, FibTree, Hanoi, OrderDemo } from "./widgets-rec";
 import { Caesar, Rle, StrCells, StrEdit, Words } from "./widgets-str";
 import { BinaryTraversal, LeafCount, ParentVector, TreeCheck, TreeExplorer } from "./widgets-tree";
 import { lessonCode } from "@/lib/lessons";
@@ -67,6 +68,10 @@ function Leaf({ name, args, ctx }: { name: string; args: string; ctx: Ctx }) {
       case "strcells": return <StrCells />;
       case "stredit": return <StrEdit />;
       case "words": return <Words />;
+      case "stiva": return <FactStack />;
+      case "ordine": return <OrderDemo />;
+      case "fibtree": return <FibTree />;
+      case "hanoi": return <Hanoi />;
       case "caesar": return <Caesar />;
       case "rle": return <Rle />;
     }
