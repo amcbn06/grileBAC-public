@@ -15,6 +15,7 @@ Făcut pentru un grup mic de elevi care se pregătesc împreună. Site-ul nostru
 | **Exersezi din toată materia** | Grile amestecate din toate capitolele, ca la o recapitulare. |
 | **Recuperezi greșelile** | O grilă greșită intră într-o listă și iese abia după două răspunsuri corecte, în zile diferite. |
 | **Dai un examen întreg** | O variantă oficială completă, cu cronometru și notare ca la BAC. |
+| **Citești lecții** (informatică) | Pagini de resurse cu teoria, grile și programe rezolvate, demonstrații pas cu pas (DFS, BFS, sortare topologică), rezolvări care se deschid și PDF de descărcat. |
 | **Înveți formulele** (matematică) | Flashcarduri: te gândești la formulă, întorci cardul și spui dacă o știai. |
 | **Te compari cu prietenii** | Clasament pe săptămână și de la început. Contează doar prima încercare la fiecare grilă, deci reîncercările nu urcă pe nimeni. |
 

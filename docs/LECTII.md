@@ -1,0 +1,75 @@
+# Lecții (Resurse)
+
+Fiecare materie poate avea lecții în `data/<materie>/lectii/<lecție>/`. Dacă există cel puțin una, în meniu apare „Resurse” (`/<materie>/resurse`). Pagina lecției (`/<materie>/resurse/<lecție>`) are cuprins, grile și demonstrații interactive, rezolvări care se deschid, programe cu copiere și două butoane pentru PDF (`/pdf` deschide, `/pdf?download=1` descarcă). Totul cere cont, inclusiv PDF-ul.
+
+```
+data/info/lectii/grafuri/
+  lectie.md      textul lecției (format mai jos)
+  figuri.json    grafurile desenate (coordonate, muchii)
+  cod/*.cpp      programele, incluse cu ::cod
+  lectie.pdf     fișierul de descărcat
+```
+
+Lecția „Grafuri” vine din `~/Dev/teaching/local/stefan/bac/pregatire/01-grafuri` (LaTeX). Pagina e o portare făcută de mână, deci la o modificare în `.tex` se actualizează și `lectie.md`, și se copiază din nou PDF-ul și `cod/`.
+
+Lecție nouă: un director nou cu `lectie.md` (cadrul `---` cu `title`, `subtitle`, `summary`, `order`), iar restul după nevoie. Nu e nimic de înregistrat în altă parte. La dezvoltare modificările se văd la reîncărcarea paginii; în producție lecțiile se țin în memorie până la repornire.
+
+## Formatul `lectie.md`
+
+Markdown mic, cu formule KaTeX între `$…$`, `$$…$$` pe rând separat, `**aldin**`, `*cursiv*`, `` `cod` ``, `[text](/cale)`, liste cu `-` sau `1.` și tabele cu `|`. Un tabel cu antet gol (`| | |`) devine tabel de definiții.
+
+| Sintaxă | Ce face |
+|---|---|
+| `# Titlu` | partea lecției (în cuprins) |
+| `## 1. Titlu` | secțiune (în cuprins) |
+| `### Titlu` | subsecțiune |
+| `:::formule` / `:::retinut` / `:::atentie` | casete colorate; titlul poate fi schimbat: `:::formule Alt titlu` |
+| `:::exemplu Titlu` | exemplu; ce urmează după un rând `---` se ascunde într-un „Arată rezolvarea” |
+| `:::grila Titlu` | grilă interactivă, vezi mai jos |
+| `:::pseudo` | pseudocod; indentarea contează (2 spații = un nivel), `**cuvânt**` pentru cuvintele cheie |
+| `::cod fișier.cpp \| Titlu` | program din `cod/`, colorat, cu „Copiază” și închidere |
+| `::fig Nume \| legendă` | figură din `figuri.json` |
+| `::figs A B C \| legenda A \| legenda B \| legenda C` | mai multe figuri pe un rând |
+| `::widget …` | demonstrație interactivă, vezi mai jos |
+
+Containerele se închid cu un rând `:::` și nu se imbrică.
+
+Grila: enunțul, apoi variantele, apoi `---` și explicația. Varianta corectă se marchează cu `(x)`, celelalte cu `( )`; trebuie să fie exact una, altfel pagina dă eroare. Titlul grilei e text simplu, fără formule. Pune răspunsul corect pe poziții diferite de la o grilă la alta.
+
+```
+:::grila Grilă: graf complementar
+Un graf $G$ are 10 noduri și 30 de muchii. Câte muchii are $\overline G$?
+( ) 30
+( ) 45
+(x) 15
+( ) 60
+---
+$K_{10}$ are $45$ de muchii, deci $45-30=15$.
+:::
+```
+
+## Figuri
+
+`figuri.json`: un obiect cu grafuri. Coordonatele sunt în „cm”, ca în TikZ (y în sus). Câmpuri: `nodes` (`"id": [x, y]`), `edges` (`[u, v]` sau `[u, v, {"bend": 14, "dashed": true, "color": "red"}]`), `directed`, `labels` (text în nod), `fills` (`blue`, `grn`, `amb`, `red`), `texts` (text liber în figură) și `alt` (muchiile complementarului, pentru `complement`). `bend` curbează muchia, în pixeli, spre stânga sensului u→v.
+
+## Demonstrații (`::widget`)
+
+Toate calculează singure pașii din graful dat, deci merg pe orice figură.
+
+| Widget | Ce arată |
+|---|---|
+| `::widget explore G1 dfs` / `bfs` | DFS sau BFS pas cu pas, din nodul ales (butoane sau clic pe nod), cu stivă sau coadă și ordinea vizitării |
+| `::widget topsort T` | sortare topologică cu grade interioare, pentru un graf orientat aciclic |
+| `::widget plusminus D1` | algoritmul plus–minus pentru un nod ales, apoi toate componentele tare conexe |
+| `::widget repr G1` | matrice, liste și lista de muchii; clic pe un nod îi arată linia în fiecare |
+| `::widget complement P4` | graful, complementarul lui sau amândouă (cere `alt` în figură) |
+| `::widget components H` | componentele conexe, colorate la cerere |
+| `::widget chains G1` | verificator de lanțuri: scrii sau apeși nodurile și afli dacă e lanț elementar, simplu, compus, ciclu sau nimic |
+
+Cod: `lib/lessons.ts` (citirea fișierelor), `components/lesson/parse.ts` (formatul), `render.tsx` (blocuri → React), `widgets.tsx` și `graph-algos.ts` (demonstrațiile), `Graph.tsx` (desenul SVG). Stilurile sunt în `app/globals.css`, la secțiunea „lecții”.
+
+## De avut în vedere
+
+- Pentru lecții din alte materii (mate, bio) widgeturile de grafuri nu ajută; formatul și restul componentelor merg la fel.
+- Programele din lecții se colorează cu un colorator mic pentru C/C++ (`components/lesson/highlight.ts`), nu cu o bibliotecă.
+- Grilele din lecții nu se salvează în progres și nu intră în clasament; sunt doar pentru învățat. Exersarea cu progres rămâne în `/<materie>/capitol/…`.

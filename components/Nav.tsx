@@ -4,13 +4,14 @@ import { usePathname } from "next/navigation";
 import { Mark } from "./Mark";
 
 /** Ce trebuie să știe navigarea despre o materie. */
-export type NavSubject = { id: string; name: string; scope: string; cards: boolean };
+export type NavSubject = { id: string; name: string; scope: string; cards: boolean; lessons: boolean };
 
 const ICONS: Record<string, React.ReactNode> = {
   home: <path d="M3 8.5 8 4l5 4.5V13H3z" />,
   exam: <><rect x="3.5" y="2.5" width="9" height="11" rx="1.5" /><path d="M6 6h4M6 8.5h4M6 11h2" /></>,
   board: <path d="M3 13V8h3v5M6.5 13V4h3v9M10 13V6.5h3V13" />,
   cards: <><rect x="2.5" y="4.5" width="9" height="8" rx="1.5" /><path d="M5 2.5h7.5a1 1 0 0 1 1 1V10" /></>,
+  book: <><path d="M3 3.5h4a1 1 0 0 1 1 1V13a1 1 0 0 0-1-1H3z" /><path d="M13 3.5H9a1 1 0 0 0-1 1V13a1 1 0 0 1 1-1h4z" /></>,
   subjects: <><rect x="2.5" y="2.5" width="4.5" height="4.5" rx="1" /><rect x="9" y="2.5" width="4.5" height="4.5" rx="1" /><rect x="2.5" y="9" width="4.5" height="4.5" rx="1" /><rect x="9" y="9" width="4.5" height="4.5" rx="1" /></>,
   account: <><circle cx="8" cy="5.5" r="2.5" /><path d="M3 13.5c.6-2.4 2.6-3.6 5-3.6s4.4 1.2 5 3.6" /></>,
 };
@@ -35,6 +36,7 @@ function items(path: string, subject: NavSubject | undefined, wrong: Record<stri
     { href: `${b}/clasament`, label: "Clasament", icon: "board", on: under("clasament") },
   ];
   if (subject.cards) main.push({ href: `${b}/formule`, label: "Formule", icon: "cards", on: under("formule") });
+  if (subject.lessons) main.push({ href: `${b}/resurse`, label: "Resurse", icon: "book", on: under("resurse") });
   return {
     main,
     recover: { href: `${b}/exersare?mode=wrong`, label: "Grile de recuperat", icon: "wrong", on: false, count: wrong[subject.id] ?? 0 },
@@ -72,7 +74,7 @@ export function SideNav({ subjects, wrong }: { subjects: NavSubject[]; wrong: Re
   return (
     <nav className="nav" aria-label="Principal">
       {all.map((it) => (
-        <Link key={it.href + it.label} href={it.href} aria-current={it.on ? "page" : undefined}>
+        <Link key={it.href + it.label} href={it.href} title={it.label} aria-current={it.on ? "page" : undefined}>
           <Icon name={it.icon} />
           {it.label}
           {!!it.count && <span className="nav-count num">{it.count}</span>}

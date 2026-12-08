@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const config: NextConfig = {
   // întrebările se citesc de pe disc la pornire
-  outputFileTracingIncludes: { "/**": ["./data/subjects.json", "./data/*/taxonomy.json", "./data/*/questions/*.json", "./data/*/flashcards.json"] },
+  outputFileTracingIncludes: { "/**": ["./data/subjects.json", "./data/*/taxonomy.json", "./data/*/questions/*.json", "./data/*/flashcards.json", "./data/*/lectii/**/*"] },
   // adresele vechi (înainte de materii) duc la biologie; query string-ul se păstrează
   async redirects() {
     return [
