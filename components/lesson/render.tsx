@@ -8,6 +8,7 @@ import { Quiz } from "./Quiz";
 import type { Block, BoxKind } from "./parse";
 import { ChainChecker, DragGraph, Complement, Components, Explorer, PlusMinus, Representations, TopSort } from "./widgets";
 import { AlmostPrime, Anagrams, CallTrace, EuclidTrace, MatrixFill, NumberLine, Window } from "./widgets-sim";
+import { MergeDemo, ShiftDemo, SortDemo } from "./widgets-vec";
 import { KthComb, PermTree, Queens } from "./widgets-bt";
 import { FactStack, FibTree, Hanoi, OrderDemo } from "./widgets-rec";
 import { Caesar, Rle, StrCells, StrEdit, Words } from "./widgets-str";
@@ -69,6 +70,9 @@ function Leaf({ name, args, ctx }: { name: string; args: string; ctx: Ctx }) {
       case "strcells": return <StrCells />;
       case "stredit": return <StrEdit />;
       case "words": return <Words />;
+      case "shift": return <ShiftDemo />;
+      case "merge": return <MergeDemo />;
+      case "sortdemo": return <SortDemo />;
       case "bttree": return <PermTree />;
       case "kthcomb": return <KthComb />;
       case "queens": return <Queens />;
