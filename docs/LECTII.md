@@ -70,6 +70,7 @@ Toate calculează singure pașii din graful dat, deci merg pe orice figură.
 | `::widget bttree` / `kthcomb` / `queens` | lecția „Backtracking”, fără figură: arborele de căutare la permutări (nivelurile, încercările respinse, frunzele în ordine), al k-lea element la combinări prin sărirea ramurilor, problema reginelor până la prima soluție (`widgets-bt.tsx`) |
 | `::widget shift` / `merge` / `sortdemo` | lecția „Vectori”, fără figură: inserare și ștergere cu deplasarea elementelor, interclasare cu doi indici (comparări numărate), selecție și bubble sort cu schimbări, comparări și inversiuni (`widgets-vec.tsx`) |
 | `::widget zone` / `spiral` / `transf` | lecția „Matrici”, fără figură: zonele și diagonalele unei matrici pătratice (condiție, număr de elemente, sumă), parcurgerea în spirală cu marginile li/ls/ci/cs, transpusă/rotire/oglindire cu locul unde ajunge fiecare element (`widgets-mat.tsx`) |
+| `::widget growth` / `loops` / `steps` | lecția „Eficiență”, fără figură: creșterea claselor de complexitate și ce încape în o secundă, numărul exact de execuții pentru modelele de cicluri, pașii la căutare binară, primalitate, Euclid, putere rapidă și Fibonacci (`widgets-eff.tsx`) |
 
 Cod: `lib/lessons.ts` (citirea fișierelor), `components/lesson/parse.ts` (formatul), `render.tsx` (blocuri → React), `widgets.tsx` și `graph-algos.ts` (demonstrațiile), `Graph.tsx` (desenul SVG). Stilurile sunt în `app/globals.css`, la secțiunea „lecții”.
 
