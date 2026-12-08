@@ -63,20 +63,20 @@ $$\sum_{x\in X} d(x)=2m$$
 
 :::grila Grilă: grup de prieteni
 Un grup are 5 persoane. Este posibil ca fiecare să aibă exact 3 prieteni în grup? (Prietenia e reciprocă.)
-( ) Da, deoarece $3\le n-1=4$
-( ) Da, dacă graful prieteniilor este conex
-(x) Nu, deoarece suma gradelor ar fi $5\cdot3=15$, număr impar
-( ) Nu, deoarece 5 nu se împarte exact la 3
+( ) Da, are 7 muchii
+( ) Da, e graful complet $K_5$
+(x) Nu, suma gradelor ar fi impară
+( ) Da, are 15 muchii
 ---
 Prietenia e relație simetrică, deci graful e neorientat, cu 5 vârfuri, toate de grad 3. Suma gradelor ar fi $5\cdot3=15$, număr impar, dar ar trebui să fie $2m$. Imposibil.
 :::
 
 :::grila Grilă: numărul de muchii din grade
 Câte muchii are un graf cu gradele $4,3,3,2,2,1,1$?
-( ) 16
 (x) 8
 ( ) 7
-( ) 9
+( ) 4
+( ) 16
 ---
 Suma gradelor este $4+3+3+2+2+1+1=16$, deci $m=16/2=\mathbf{8}$. Cifra 16 este suma gradelor, nu numărul de muchii.
 :::
@@ -115,8 +115,8 @@ Teorema gradelor este condiție *necesară*, nu suficientă: o secvență cu sum
 Un graf $G$ are 10 noduri și 30 de muchii. Câte muchii are $\overline G$?
 ( ) 30
 ( ) 45
+( ) 75
 (x) 15
-( ) 60
 ---
 $K_{10}$ are $\frac{10\cdot9}2=45$ de muchii, deci $\overline G$ are $45-30=\mathbf{15}$. Numărul 45 e al grafului complet, nu al complementarului.
 :::
@@ -150,20 +150,20 @@ Pe $G_1$ ți-am pregătit un verificator: scrie o succesiune de noduri (sau apas
 
 :::grila Grilă: graf neconex cu număr maxim de muchii
 Care este numărul maxim de muchii al unui graf *neconex* cu 6 noduri?
-(x) 10
 ( ) 15
-( ) 11
+(x) 10
 ( ) 5
+( ) 11
 ---
 Maximul se atinge pentru $K_5$ și un nod izolat: $\frac{5\cdot4}2=\mathbf{10}$. Deci orice graf cu 6 noduri și $11=10+1$ muchii este conex. $15$ este numărul de muchii al lui $K_6$ (graf conex), iar $5=n-1$ e minimul pentru conexitate, nu maximul pentru neconexitate.
 :::
 
 :::grila Grilă: componentele unui graf definit prin condiție
 Graful $G$ are nodurile $1,\dots,6$, iar $[i,j]\in U\iff i\ne j$ și $i+j$ este par. Câte componente conexe și câte muchii are?
-( ) 1 componentă, 9 muchii
-(x) 2 componente, 6 muchii
-( ) 2 componente, 9 muchii
-( ) 3 componente, 6 muchii
+( ) $c=1$, $m=9$
+( ) $c=2$, $m=9$
+(x) $c=2$, $m=6$
+( ) $c=3$, $m=3$
 ---
 Nodurile impare $\{1,3,5\}$ sunt toate adiacente între ele (suma a două numere impare e pară), la fel cele pare $\{2,4,6\}$; între un impar și un par suma e impară, deci nu există muchii. Rezultă două componente conexe, fiecare $K_3$: $c=2$, $m=3+3=6$.
 :::
@@ -345,10 +345,10 @@ Dacă graful e deja tare conex (un singur nod în condensare), răspunsul este $
 
 :::grila Grilă: simularea din decembrie 2025 (tip)
 Un graf orientat are $n=6$ noduri și arcele $(x,2x)$ pentru $x\in\{1,2,3\}$ și $(x,x-1)$ pentru $x\in\{2,\dots,6\}$. Câte arce trebuie adăugate, minim, ca graful să devină tare conex?
-( ) 2
 ( ) 1
-(x) 0
+( ) 2
 ( ) 3
+(x) 0
 ---
 Arcele sunt $1\!\to\!2,\ 2\!\to\!4,\ 3\!\to\!6,\ 2\!\to\!1,\ 3\!\to\!2,\ 4\!\to\!3,\ 5\!\to\!4,\ 6\!\to\!5$. Circuitele $1\leftrightarrow2$, $2\to4\to3\to2$ și $3\to6\to5\to4\to3$ se suprapun și acoperă toate nodurile, deci graful e deja **tare conex**: $0$ arce.
 
@@ -362,7 +362,7 @@ Arcele unui graf orientat sunt $(1,2),(2,1),(2,5),(3,4),(4,3),(4,5),(5,6),(6,5)$
 ( ) 3
 (x) 2
 ---
-Componentele $\{1,2\}$ și $\{3,4\}$ (fiecare circuit) au arce spre $\{5,6\}$. Surse: 2, scufundări: 1, deci $\max(2,1)=\mathbf2$ arce (de exemplu de la $5$ la $1$ și de la $5$ la $3$). Rezultatul a fost verificat prin căutare exhaustivă.
+Componentele $\{1,2\}$ și $\{3,4\}$ (fiecare circuit) au arce spre $\{5,6\}$. Surse: 2, scufundări: 1, deci $\max(2,1)=\mathbf2$ arce (de exemplu de la $5$ la $1$ și de la $5$ la $3$).
 :::
 
 ### 7.2 Sortare topologică
@@ -385,20 +385,20 @@ Un graf orientat are sortare topologică $\iff$ e aciclic $\iff$ algoritmul de m
 
 :::grila G1. Teorema gradelor
 Un graf neorientat are 7 noduri cu gradele $3,3,2,2,2,1,1$. Câte muchii are?
-(x) 7
 ( ) 14
+(x) 7
 ( ) 6
-( ) 8
+( ) 10
 ---
 $3+3+2+2+2+1+1=14$, deci $m=14/2=\mathbf7$.
 :::
 
 :::grila G2. Graf complet
 Câte muchii trebuie adăugate unui graf neorientat cu 8 noduri și 20 de muchii ca să devină complet?
-( ) 28
-( ) 14
 (x) 8
-( ) 10
+( ) 28
+( ) 48
+( ) 20
 ---
 $K_8$ are $\frac{8\cdot7}2=28$ de muchii, deci $28-20=\mathbf8$. Numărul 28 e al grafului complet, nu diferența.
 :::
@@ -407,8 +407,8 @@ $K_8$ are $\frac{8\cdot7}2=28$ de muchii, deci $28-20=\mathbf8$. Numărul 28 e a
 Care este numărul minim de muchii care garantează că un graf cu 7 noduri este conex?
 ( ) 15
 ( ) 21
-( ) 17
 (x) 16
+( ) 6
 ---
 Maximul unui graf neconex: $\frac{6\cdot5}2=15$ ($K_6$ și un nod izolat); deci $15+1=\mathbf{16}$. Cu 15 muchii graful poate fi încă neconex.
 :::
@@ -416,29 +416,29 @@ Maximul unui graf neconex: $\frac{6\cdot5}2=15$ ($K_6$ și un nod izolat); deci 
 :::grila G4. Componente conexe
 Graful are nodurile $1,\dots,10$ și $[i,j]\in U\iff|i-j|=5$. Câte componente conexe are?
 ( ) 10
+( ) 1
+( ) 2
 (x) 5
-( ) 4
-( ) 6
 ---
 Muchiile sunt $[1,6],[2,7],[3,8],[4,9],[5,10]$, deci 5 componente de câte 2 noduri: $\mathbf5$ (și $5=n-m$, cum e de așteptat pentru un graf aciclic).
 :::
 
 :::grila G5. Graf complementar și grade
 Într-un graf cu 9 noduri, nodul $x$ are gradul 3. Ce grad are $x$ în graful complementar?
+(x) 5
 ( ) 6
 ( ) 3
-(x) 5
-( ) 9
+( ) 8
 ---
 $n-1-3=\mathbf5$. Gradul 6 ar rezulta din $n-3$ (se uită că nodul nu e adiacent cu el însuși).
 :::
 
 :::grila G6. Muchii de eliminat
 Un graf conex are 12 noduri și 15 muchii. Câte muchii trebuie eliminate, cel puțin, ca să devină aciclic (arbore)?
-( ) 15
 ( ) 3
-( ) 5
 (x) 4
+( ) 15
+( ) 12
 ---
 $m-n+c=15-12+1=\mathbf4$ (rămân $11=n-1$ muchii). Formula cu $c=1$ componentă: nu uita să adaugi 1.
 :::
@@ -447,8 +447,8 @@ $m-n+c=15-12+1=\mathbf4$ (rămân $11=n-1$ muchii). Formula cu $c=1$ componentă
 Un graf orientat are $n=4$ noduri și arcele $(1,2),(1,3),(2,4),(3,4)$. Câte arce trebuie adăugate, minim, ca să devină tare conex?
 ( ) 2
 ( ) 0
+( ) 4
 (x) 1
-( ) 3
 ---
 Fiecare nod e o componentă tare conexă (nu există circuite). Surse: $\{1\}$, deci $s=1$; scufundări: $\{4\}$, deci $t=1$. Răspunsul este $\max(1,1)=\mathbf1$. Într-adevăr, arcul $(4,1)$ creează circuitele $1\to2\to4\to1$ și $1\to3\to4\to1$, care acoperă toate nodurile.
 :::
