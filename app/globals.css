@@ -738,6 +738,43 @@ a.lec-card:active { transform: scale(0.995); }
 .lec-card p { margin: 0; color: var(--muted); max-width: 70ch; }
 .lec-card .tags { display: flex; gap: 6px; margin-top: 6px; }
 
+/* demonstrații din rezolvarea simulării */
+.lec-field { display: flex; align-items: center; gap: 8px; }
+.lec-field label { color: var(--muted); font-size: 14px; white-space: nowrap; }
+.lec-field .input { height: 36px; font-variant-numeric: tabular-nums; }
+.lec-cap { margin: 0 0 6px; font-size: 12.5px; color: var(--muted); }
+.lec-stack { display: flex; flex-direction: column; gap: 4px; min-height: 120px; justify-content: flex-end; }
+.lec-stack > div { align-self: flex-start; padding: 5px 12px; border-radius: 8px; background: var(--raised); border: 1px solid var(--border); font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+.lec-stack > div.top { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.lec-cells { display: flex; flex-wrap: wrap; gap: 4px; }
+.cell-on { min-width: 34px; padding: 5px 8px; text-align: center; border-radius: 8px; background: color-mix(in srgb, var(--lec-amber) 24%, var(--raised)); font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: 600; }
+.lec-grid { border-collapse: separate; border-spacing: 4px; font-variant-numeric: tabular-nums; }
+.lec-grid th { font-weight: 500; color: var(--muted); font-size: 12.5px; padding: 0 6px; text-align: center; }
+.lec-grid td { width: 52px; height: 40px; text-align: center; border-radius: 8px; border: 1px dashed var(--border); font-weight: 600; transition: background-color 150ms var(--ease); }
+.lec-grid td.even { background: color-mix(in srgb, var(--lec-blue) 20%, var(--raised)); border-style: solid; border-color: transparent; }
+.lec-grid td.odd { background: color-mix(in srgb, var(--lec-amber) 22%, var(--raised)); border-style: solid; border-color: transparent; }
+.lec-grid td.now { box-shadow: 0 0 0 2px var(--lec-red); }
+.lec-tiles { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.lec-tiles .tile { min-width: 62px; padding: 6px 8px; text-align: center; border-radius: 10px; background: var(--raised); border: 1px solid var(--border); font-variant-numeric: tabular-nums; }
+.lec-tiles .tile b { display: block; font-size: 16px; }
+.lec-tiles .tile span { display: block; font-size: 12px; color: var(--muted); }
+.lec-tiles .tile.ok { background: color-mix(in srgb, var(--lec-grn) 20%, var(--raised)); border-color: var(--lec-grn); }
+.lec-tiles .tile.pick { box-shadow: 0 0 0 2px var(--lec-red); }
+.lec-arr { display: flex; gap: 3px; padding: 18px 0 4px; width: max-content; }
+.lec-arr > div { display: flex; flex-direction: column; align-items: center; min-width: 30px; padding: 2px 0 4px; border-radius: 8px; border: 1px solid var(--border); background: var(--raised); font-variant-numeric: tabular-nums; }
+.lec-arr small { font-size: 10px; color: var(--muted); }
+.lec-arr b { font-family: ui-monospace, Menlo, Consolas, monospace; }
+.lec-arr em { font-style: normal; font-size: 11px; font-weight: 700; color: var(--lec-red); height: 14px; margin-bottom: -2px; }
+.lec-arr .unread { opacity: 0.45; }
+.lec-arr .hit { background: color-mix(in srgb, var(--lec-amber) 30%, var(--raised)); border-color: var(--lec-amber); }
+.lec-arr .in { box-shadow: 0 2px 0 0 var(--lec-grn); background: color-mix(in srgb, var(--lec-grn) 18%, var(--raised)); }
+.lec-arr .in.hit { background: color-mix(in srgb, var(--lec-grn) 32%, var(--raised)); }
+.lec-ans > summary { color: var(--lec-grn); background: color-mix(in srgb, var(--lec-grn) 12%, var(--ground)); }
+.lec-ans { border-top-color: color-mix(in srgb, var(--lec-grn) 40%, transparent); --c: var(--lec-grn); }
+.lec-ans .lec-sol-b { padding: 8px 12px; margin-top: 8px; border-radius: 10px; background: color-mix(in srgb, var(--lec-grn) 8%, var(--ground)); border: 1px solid color-mix(in srgb, var(--lec-grn) 35%, var(--ground)); }
+.lec-ans .lec-sol-b > :first-child { margin-top: 0; }
+.lec-ans .lec-sol-b > :last-child { margin-bottom: 0; }
+
 @media (max-width: 1080px) {
   .lec { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 0; }
   .lec > .lec-side { display: none; }

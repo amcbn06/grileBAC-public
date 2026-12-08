@@ -1,6 +1,6 @@
 // Parserul formatului de lecție (descris în docs/LECTII.md): markdown mic + containere `:::tip Titlu … :::` + directive `::nume argumente`.
 
-export type BoxKind = "formule" | "retinut" | "atentie" | "exemplu";
+export type BoxKind = "formule" | "retinut" | "atentie" | "exemplu" | "raspuns";
 
 export type Block =
   | { t: "h"; level: 1 | 2 | 3; text: string; id: string }
@@ -13,7 +13,7 @@ export type Block =
   | { t: "pseudo"; lines: { indent: number; text: string }[] }
   | { t: "leaf"; name: string; args: string };
 
-const BOXES = new Set<string>(["formule", "retinut", "atentie", "exemplu"]);
+const BOXES = new Set<string>(["formule", "retinut", "atentie", "exemplu", "raspuns"]);
 
 export const slugify = (s: string) =>
   s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");

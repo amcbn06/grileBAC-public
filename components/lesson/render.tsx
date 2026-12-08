@@ -7,11 +7,12 @@ import { DisplayMath, Inline } from "./Inline";
 import { Quiz } from "./Quiz";
 import type { Block, BoxKind } from "./parse";
 import { ChainChecker, DragGraph, Complement, Components, Explorer, PlusMinus, Representations, TopSort } from "./widgets";
+import { AlmostPrime, Anagrams, CallTrace, EuclidTrace, MatrixFill, NumberLine, Window } from "./widgets-sim";
 import { lessonCode } from "@/lib/lessons";
 
 export type Ctx = { subject: string; slug: string; figures: Record<string, GraphSpec> };
 
-const TITLES: Record<BoxKind, string> = { formule: "Formule și definiții", retinut: "De reținut", atentie: "Atenție!", exemplu: "Exemplu" };
+const TITLES: Record<BoxKind, string> = { formule: "Formule și definiții", retinut: "De reținut", atentie: "Atenție!", exemplu: "Exemplu", raspuns: "Răspuns" };
 
 function fig(ctx: Ctx, name: string): GraphSpec {
   const f = ctx.figures[name];
@@ -50,6 +51,15 @@ function Leaf({ name, args, ctx }: { name: string; args: string; ctx: Ctx }) {
   }
   if (name === "widget") {
     const [kind, figName, extra] = words;
+    switch (kind) {
+      case "calltrace": return <CallTrace />;
+      case "euclid": return <EuclidTrace />;
+      case "matrixfill": return <MatrixFill />;
+      case "almostprime": return <AlmostPrime />;
+      case "anagrams": return <Anagrams />;
+      case "window": return <Window />;
+      case "numberline": return <NumberLine />;
+    }
     const g = fig(ctx, figName);
     switch (kind) {
       case "explore": return <Explorer graph={g} mode={extra === "bfs" ? "bfs" : "dfs"} />;
@@ -109,6 +119,15 @@ function one(b: Block, ctx: Ctx): React.ReactNode {
         </div>
       );
     case "box":
+      // răspunsul: tot conținutul e ascuns până la clic
+      if (b.kind === "raspuns") {
+        return (
+          <details className="lec-sol lec-ans">
+            <summary><span className="when-closed">Arată {(b.title ?? "răspunsul").toLowerCase()}</span><span className="when-open">Ascunde {(b.title ?? "răspunsul").toLowerCase()}</span></summary>
+            <div className="lec-sol-b"><Blocks blocks={b.main} ctx={ctx} /></div>
+          </details>
+        );
+      }
       return (
         <section className={`lec-box k-${b.kind}`}>
           <header className="lec-box-h"><span><Inline text={b.title ?? TITLES[b.kind]} /></span></header>

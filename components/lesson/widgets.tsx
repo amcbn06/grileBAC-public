@@ -8,7 +8,7 @@ import { Inline } from "./Inline";
 const list = (xs: string[]) => (xs.length ? xs.join(", ") : "—");
 
 /** Pașii unei demonstrații: înapoi, înainte, de la capăt și rulare automată. */
-function useSteps(len: number) {
+export function useSteps(len: number) {
   const [pos, setPos] = useState(0);
   const [play, setPlay] = useState(false);
   const at = Math.min(pos, len - 1);
@@ -21,7 +21,7 @@ function useSteps(len: number) {
   return { at, len, back: () => { setPlay(false); setPos(Math.max(0, at - 1)); }, next: () => { setPlay(false); setPos(Math.min(len - 1, at + 1)); }, reset: () => { setPlay(false); setPos(0); }, play, toggle: () => { if (at >= len - 1) setPos(0); setPlay(!play); } };
 }
 
-function Controls({ s }: { s: ReturnType<typeof useSteps> }) {
+export function Controls({ s }: { s: ReturnType<typeof useSteps> }) {
   return (
     <div className="lec-ctl">
       <button type="button" className="btn" onClick={s.back} disabled={s.at === 0}>← Înapoi</button>
@@ -33,7 +33,7 @@ function Controls({ s }: { s: ReturnType<typeof useSteps> }) {
   );
 }
 
-function Chips({ label, items, value, onPick }: { label: string; items: { id: string; text: string }[]; value: string | null; onPick: (id: string) => void }) {
+export function Chips({ label, items, value, onPick }: { label: string; items: { id: string; text: string }[]; value: string | null; onPick: (id: string) => void }) {
   return (
     <div className="lec-chips" role="group" aria-label={label}>
       {items.map((it) => (
@@ -43,7 +43,7 @@ function Chips({ label, items, value, onPick }: { label: string; items: { id: st
   );
 }
 
-function Demo({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
+export function Demo({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
   return (
     <section className="lec-box lec-demo" aria-label={title}>
       <header className="lec-box-h"><span>{title}</span><span className="lec-tag">interactiv</span></header>
