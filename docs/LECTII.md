@@ -65,6 +65,7 @@ Toate calculează singure pașii din graful dat, deci merg pe orice figură.
 | `::widget complement P4` | graful, complementarul lui sau amândouă (cere `alt` în figură) |
 | `::widget components H` | componentele conexe, colorate la cerere |
 | `::widget chains G1` | verificator de lanțuri: scrii sau apeși nodurile și afli dacă e lanț elementar, simplu, compus, ciclu sau nimic |
+| `::widget strcells` / `stredit` / `words` / `caesar` / `rle` | lecția „Șiruri”, fără figură: șirul în memorie, ștergere și inserare pas cu pas, cuvinte și `strtok`, Cezar, comprimare (`widgets-str.tsx`) |
 
 Cod: `lib/lessons.ts` (citirea fișierelor), `components/lesson/parse.ts` (formatul), `render.tsx` (blocuri → React), `widgets.tsx` și `graph-algos.ts` (demonstrațiile), `Graph.tsx` (desenul SVG). Stilurile sunt în `app/globals.css`, la secțiunea „lecții”.
 
