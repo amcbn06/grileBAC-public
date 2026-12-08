@@ -67,6 +67,7 @@ Toate calculează singure pașii din graful dat, deci merg pe orice figură.
 | `::widget chains G1` | verificator de lanțuri: scrii sau apeși nodurile și afli dacă e lanț elementar, simplu, compus, ciclu sau nimic |
 | `::widget strcells` / `stredit` / `words` / `caesar` / `rle` | lecția „Șiruri”, fără figură: șirul în memorie, ștergere și inserare pas cu pas, cuvinte și `strtok`, Cezar, comprimare (`widgets-str.tsx`) |
 | `::widget stiva` / `ordine` / `fibtree` / `hanoi` | lecția „Recursivitate”, fără figură: stiva apelurilor la factorial, afișare înainte/după apel, arborele de apeluri la Fibonacci (clic pe nod luminează argumentele egale), Hanoi (`widgets-rec.tsx`) |
+| `::widget bttree` / `kthcomb` / `queens` | lecția „Backtracking”, fără figură: arborele de căutare la permutări (nivelurile, încercările respinse, frunzele în ordine), al k-lea element la combinări prin sărirea ramurilor, problema reginelor până la prima soluție (`widgets-bt.tsx`) |
 
 Cod: `lib/lessons.ts` (citirea fișierelor), `components/lesson/parse.ts` (formatul), `render.tsx` (blocuri → React), `widgets.tsx` și `graph-algos.ts` (demonstrațiile), `Graph.tsx` (desenul SVG). Stilurile sunt în `app/globals.css`, la secțiunea „lecții”.
 
