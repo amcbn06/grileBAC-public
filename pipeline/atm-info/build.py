@@ -2,11 +2,10 @@
 plus data/atm-info/questions/sessions.json (chestionarele complete, pentru modul examen).
 
 Format:
-  === book usor | Culegere ATM 2025, ușor-mediu          (probleme din culegere; fără an, nu intră în examen)
   === official iulie-2021 2021 | Admitere ATM, iulie 2021  (chestionar oficial; al treilea cuvânt = anul)
   @ 1 capitol            (opțional: `@ 2 capitol | 7`, eticheta itemului când nu e simplu numărul lui)
   Q: enunț, pe mai multe rânduri dacă e nevoie; codul între ```cpp și ```
-  O: a ;; b ;; c ;; d [;; e]  (4 variante la culegere și din 2023, 5 la chestionarele 2021–2022)
+  O: a ;; b ;; c ;; d [;; e]  (4 variante din 2023, 5 la chestionarele 2021–2022)
   K: b                       (litera din barem)
   S: explicație scurtă (scrisă de noi), poate continua pe rândurile următoare
 Un rând care nu începe cu „@ ”, „Q:”, „O:”, „K:” sau „S:” continuă câmpul precedent (Q sau S).
